@@ -89,6 +89,7 @@ jobs:
           git add venues.json
           [ -f times.json ] && git add times.json || true
           [ -f prices.json ] && git add prices.json || true
+          [ -f paradiso_cache.json ] && git add paradiso_cache.json || true
           [ -f filmmeta.json ] && git add filmmeta.json || true
           [ -f translations.json ] && git add translations.json || true
           if ! git diff --cached --quiet; then

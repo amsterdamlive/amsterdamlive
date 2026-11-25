@@ -382,6 +382,31 @@ def merge_protests(out):
     if merged: print(f"  merged {merged} protests listed by more than one agenda")
     return keep
 
+# Festivals spread over several venues: each event stays on its own day and gets a small festival label ("fest").
+# Known festivals by name; others when the title starts with "<Name> Festival:" (or "<Name> Festival –", "x", "presents").
+FESTIVALS = [("Humans of Film Festival", r"humans of film"), ("Anarchist Film Festival", r"anarchist film festival|\bAFF 20\d\d\b"),
+             ("RIGHTABOUTNOW Festival", r"rightaboutnow"), ("Amsterdam Light Festival", r"amsterdam light festival"),
+             ("Kaboom Animation Festival", r"kaboom"), ("Sprouts Film Festival", r"sprouts film festival"),
+             ("Winterfestival", r"\bwinterfestival\b"), ("Imagine Film Festival", r"imagine film festival"), ("IDFA", r"\bidfa\b"),
+             ("Cinedans", r"\bcinedans\b"), ("Amsterdam Museum Festival", r"amsterdam museum festival"), ("Oorzaken Festival", r"oorzaken festival")]
+FEST_RX = [(n, re.compile(r, re.I)) for n, r in FESTIVALS]
+FEST_PREFIX = re.compile(r"^\W*((?:[A-Z0-9][\w'&.-]*\s){0,4}[\w'&.-]*\s?Festival)\s*(?:20\d\d\s*)?(?::|\u2013|-|\bx\b|presents)", re.I)
+
+
+def tag_festivals(events):
+    n = 0
+    for e in events:
+        if e.get("fest") or e.get("c") == "exhibition": continue
+        txt = (e.get("t") or "") + " " + (e.get("b") or "")
+        name = next((fn for fn, rx in FEST_RX if rx.search(txt)), None)
+        if not name:
+            m = FEST_PREFIX.match(e.get("t") or "")
+            if m and len(m.group(1)) > 9: name = re.sub(r"\s+", " ", m.group(1)).strip()
+        if name and name.lower() != (e.get("t") or "").strip().lower():   # an event that is only the festival itself is not "part of" it
+            e["fest"] = name; n += 1
+    return n
+
+
 def merge(per):
     order = {"iamsterdam": 3, "radar": 2, "amsterdamalternative": 1, "offbeat": 1}
     allev = [e for k in per for e in per[k]]
@@ -434,6 +459,7 @@ def merge(per):
                     e["oc"], e["c"], e["og"] = e["c"], "exhibition", 1
             except ValueError: pass
     out = merge_protests(out)
+    tag_festivals(out)
     for e in out:
         if e.get("nl") or e.pop("en", None) or e.get("c") not in LANGCATS: continue
         words = re.findall(r"[a-zà-ÿ']+", (e["t"] + " " + e.get("b", "")).lower())

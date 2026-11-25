@@ -70,14 +70,15 @@ def fetch_sitemap(skip_ids, today):
     idx = _get(BASE + "/sitemap.xml") or ""
     since = (today - datetime.timedelta(days=200)).isoformat()
     todo = []
+    floor = (min(int(i) for i in skip_ids if str(i).isdigit()) - 60000) if skip_ids else 2800000   # older ids are past events
     for sm in re.findall(r"<loc>(https://www\.paradiso\.nl/sitemap/event_\d+\.xml)</loc>", idx):
         body = _get(sm) or ""
         items = re.findall(r'<url>.*?href="(https://www\.paradiso\.nl/en/program/[^"]+/(\d+))" hreflang="en".*?</url>', body, re.S)
         mods = re.findall(r"<lastmod>([^<]+)</lastmod>", body)
-        if not mods or max(mods) < since: break          # files run from newest to oldest
+        if not mods or max(mods) < since or not items or max(int(i) for _, i in items) < floor: break   # files run from newest to oldest
         soon = (today + datetime.timedelta(days=10)).isoformat()
         for url, eid in items:
-            if eid in skip_ids: continue
+            if eid in skip_ids or int(eid) < floor: continue
             c = cache.get(eid)
             if c is None or (c.get("d", "") <= soon and c.get("chk") != today.isoformat()): todo.append((url, eid))
         time.sleep(1)
