@@ -80,6 +80,8 @@ SOURCES = {
     "nieuweliefde": ("De Nieuwe Liefde", "https://denieuweliefde.com/agenda/"),
     "pllek": ("Pllek", "https://pllek.nl/agenda/"),
     "comedycafe": ("Comedy Café Amsterdam", "https://www.comedycafe.nl/agenda/"),
+    "maloemelo": ("Maloe Melo", "https://www.maloemelo.com/"),
+    "muziekgebouw": ("Muziekgebouw aan 't IJ", "https://www.muziekgebouw.nl/agenda"),
     "zaal100": ("Zaal 100", "https://www.zaal100.nl/programma/"),
     "perdu": ("Perdu", "https://www.perdu.nl/agenda/"),
     "framerframed": ("Framer Framed", "https://framerframed.nl/en/agenda/"),
@@ -221,11 +223,11 @@ def collect(today):
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
     per["debalie"] = run("debalie", importlib.import_module("debalie").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
-    for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso", "zaal100", "perdu", "framerframed"):
+    for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso", "zaal100", "perdu", "framerframed", "muziekgebouw"):
         _d = os.path.join(DATA, _k)
-        if os.path.exists(os.path.join(_d, "list.html")):
-            _m = importlib.import_module(_k)
-            per[_k] = run(_k, _m.parse_pages, *_m.load(_d), today)
+        _m = importlib.import_module(_k)
+        _in = _m.load(_d) if os.path.isdir(_d) else ("", {})
+        if _in[0]: per[_k] = run(_k, _m.parse_pages, *_in, today)
         else: per[_k] = []           # fetch failed this run: the previous events are kept below
     _tr = importlib.import_module("tribe")
     _data, _ = _tr.load(os.path.join(DATA, "tribe"))
@@ -452,7 +454,7 @@ def main():
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
             kept.append(k)
     # Venues read from their own site: drop the I amsterdam / RA copies for the dates that site covers
-    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café")):
+    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo")):
         own = per.get(src) or []
         if not own: continue
         last = max(e["d"] for e in own)

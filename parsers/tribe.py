@@ -15,6 +15,7 @@ except ImportError:
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
 SITES = {
     "comedycafe": {"base": "https://www.comedycafe.nl", "c": "comedy", "v": "Comedy Café Amsterdam", "name": "Comedy Café Amsterdam"},
+    "maloemelo": {"base": "https://www.maloemelo.com", "c": "live", "v": "Maloe Melo", "name": "Maloe Melo"},
 }
 MAX_PAGES = 4
 NL = set("de het een en van voor met over wat hoe jouw je jij niet ook maar naar bij zijn wordt worden deze dit die onze avond tijd beste komen jouw maken grappen".split())
@@ -61,6 +62,7 @@ def _cat(k, title, cats):
     if base == "comedy":
         if re.search(r"workshop|class|cursus", s): return "class"
         return "comedy"
+    if re.search(r"\bjam\b|jamsess", s): return "live"
     return base
 
 
@@ -76,7 +78,7 @@ def parse_pages(data, details, today):
             if d < today.isoformat(): continue
             if re.search(r"cancel+ed|geannuleerd|afgelast", title, re.I): continue
             ven = _t((e.get("venue") or {}).get("venue") if isinstance(e.get("venue"), dict) else "") or cfg["v"]
-            if re.search(r"comedy cafe", ven, re.I): ven = cfg["v"]
+            if re.search(r"comedy cafe|maloe", ven, re.I) or not ven: ven = cfg["v"]
             so = bool(re.search(r"\[?sold out\]?|uitverkocht", title, re.I))
             title = re.sub(r"\s*\[(?:sold out|uitverkocht)\]\s*", " ", title, flags=re.I).strip()
             cats = [c.get("name", "") for c in (e.get("categories") or []) if isinstance(c, dict)]
@@ -94,7 +96,8 @@ def parse_pages(data, details, today):
             ex = _t(e.get("excerpt") or e.get("description") or "")
             words = re.findall(r"[a-zà-ÿ]+", (title + " " + ex).lower())
             dutch = words and sum(w in NL for w in words) / len(words) > 0.12
-            if not re.search(r"\((?:en|eng|english)\)|english", title, re.I) and (dutch or re.search(r"\((?:nl|dutch)\)|nederlandstalig", title, re.I)):
+            if cfg["c"] in ("live", "club"): pass   # music: language does not matter
+            elif not re.search(r"\((?:en|eng|english)\)|english", title, re.I) and (dutch or re.search(r"\((?:nl|dutch)\)|nederlandstalig", title, re.I)):
                 ev["nl"] = 1
             elif not dutch: ev["en"] = 1     # English listing: build.py keeps it unmarked
             if ex: ev["b"] = ex[:220]

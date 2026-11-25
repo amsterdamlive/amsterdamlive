@@ -319,6 +319,10 @@ def fetch_extras(status, today, want):
         import stadspas
         try: status["stadspas"] = f"ok ({stadspas.fetch(os.path.join(DATA, 'stadspas'))} deals)"
         except Exception as ex: status["stadspas"] = f"error {str(ex)[:60]}"
+    if not want or "muziekgebouw" in want:
+        import muziekgebouw
+        try: status["muziekgebouw"] = f"ok ({muziekgebouw.fetch(os.path.join(DATA, 'muziekgebouw'))} events)"
+        except Exception as ex: status["muziekgebouw"] = f"error {str(ex)[:60]}"
     if not want or "paradiso" in want:
         import paradiso, shutil
         try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"
