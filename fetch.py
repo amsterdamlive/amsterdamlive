@@ -24,6 +24,8 @@ def cavia_urls(today):
     return urls
 
 PAGES = {
+    "supermercator": "https://www.supermercator.nl/cinemercator",
+    "supermercator6040": "https://www.supermercator.nl/6040-playspace/6040-playspace-agenda",
     "mezrab": "https://mezrab.nl/full-program/",
     "vrankrijk": "https://vrankrijk.org/events/",
     "aralez": "https://stichtingaralez.com/events/",
@@ -387,6 +389,13 @@ def fetch_extras(status, today, want):
         try: status[key] = f"ok ({mod.fetch(out)} items)"
         except Exception as ex:
             status[key] = f"error {str(ex)[:60]}"
+            if os.path.exists(out): os.remove(out)
+    if not want or "aktieagenda" in want:
+        import aktieagenda
+        out = os.path.join(DATA, "aktieagenda.html")
+        try: status["aktieagenda"] = f"ok ({aktieagenda.fetch(out)} Amsterdam entries)"
+        except Exception as ex:
+            status["aktieagenda"] = f"error {str(ex)[:60]}"
             if os.path.exists(out): os.remove(out)
     if not want or "activismeagenda" in want:
         import activismeagenda

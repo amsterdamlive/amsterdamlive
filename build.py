@@ -14,15 +14,16 @@ sys.path.insert(0, os.path.join(HERE, "parsers"))
 
 CINEMA_KEYS = ["eye", "rialto", "uitkijk", "themovies", "studiok", "ketelhuis", "hyena", "filmhallen", "cinecenter",
                "melkwegcinema", "amstelveen", "devlugt", "thepulse", "omval", "docpaviljoen", "kriterion", "filmladder"]
-AGG = {"radar", "offbeat", "amsterdamalternative", "iamsterdam", "luma", "amsterdamcal", "activismeagenda"}
+AGG = {"radar", "offbeat", "amsterdamalternative", "iamsterdam", "luma", "amsterdamcal", "activismeagenda", "aktieagenda"}
 # Page keys whose markdown feeds a parser of the same name
 MD_KEYS = ["mezrab", "vrankrijk", "aralez", "desering", "amsterdamalternative", "offbeat", "likeminds",
            "garagenoord", "skatecafe", "deceuvel", "nieuweanita", "verzetsmuseum", "wereldmuseum", "odessa",
            "ot301", "ccamstel", "volkshotel", "lab111", "tolhuistuin", "dezwijger", "schooloflife",
            "verbroederij", "radion", "parallel", "opsolder", "grachten", "dehallen", "waterkant", "brecht", "iisg",
-           "frascati", "amsterdammuseum", "marineterrein", "tanker", "prik", "theaternl"]
+           "frascati", "amsterdammuseum", "marineterrein", "tanker", "prik", "theaternl", "supermercator", "supermercator6040"]
 
 SOURCES = {
+    "supermercator": ("Supermercator", "https://www.supermercator.nl/"),
     "mezrab": ("Mezrab", "https://mezrab.nl/full-program/"),
     "vrankrijk": ("Vrankrijk", "https://vrankrijk.org/events/"),
     "aralez": ("Stichting Aralez", "https://stichtingaralez.com/events/"),
@@ -91,6 +92,7 @@ SOURCES = {
     "framerframed": ("Framer Framed", "https://framerframed.nl/en/agenda/"),
     "amsterdamcal": ("City of Amsterdam activities", "https://activiteiten.amsterdam.nl/"),
     "activismeagenda": ("Activisme Agenda", "https://activismeagenda.nl/events/"),
+    "aktieagenda": ("Aktie Agenda", "https://www.aktieagenda.nl/"),
     "waag": ("Waag Futurelab", "https://waag.org/en/events/"),
     "jck": ("Jewish Cultural Quarter", "https://jck.nl/en/agenda"),
     "allardpierson": ("Allard Pierson", "https://www.allardpierson.nl/agenda/"),
@@ -130,6 +132,7 @@ NOTES = {"filmladder": "big chains, a week ahead; hidden in the Cinema tab until
          "xr": "national agenda, Amsterdam events only, translated to English",
          "socialisme": "national agenda, Amsterdam entries only, translated to English",
          "activismeagenda": "national activist agenda, Amsterdam entries only, translated to English",
+         "aktieagenda": "national grassroots action agenda, Amsterdam entries only, translated to English",
          "paradiso": "only the next few days are on their page; later dates come from I amsterdam", "amsterdamcal": "city sessions and meetings: council and district meetings show always, neighbourhood sessions only under Community or in search"}
 
 NL = set("de het een en van voor met over wat hoe waarom jouw je jij niet ook naar uit bij als wordt worden zijn onze ons wij we leer leren samen avond middag lezing gesprek voorstelling kinderen jeugd verhaal nieuwe zonder tegen door dan kan maar deze dit welkom spreekuur buurt".split())
@@ -263,6 +266,8 @@ def collect(today):
         per[key] = run(key, importlib.import_module(key).parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "activismeagenda.json")
     per["activismeagenda"] = run("activismeagenda", importlib.import_module("activismeagenda").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
+    f = os.path.join(DATA, "aktieagenda.html")
+    per["aktieagenda"] = run("aktieagenda", importlib.import_module("aktieagenda").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "waag.html")
     per["waag"] = run("waag", importlib.import_module("waag").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "amsterdamcal.json")
