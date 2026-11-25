@@ -407,6 +407,39 @@ def tag_festivals(events):
     return n
 
 
+BOTH = re.compile(r"\b(?:nl\s*[/&+]\s*en|en\s*[/&+]\s*nl|dutch (?:and|&) english|english (?:and|&) dutch|nederlands (?:en|&) engels|"
+                  r"engels (?:en|&) nederlands|bilingual|tweetalig|english subtitles|engelse ondertiteling|english surtitles|engelse boventitels|"
+                  r"surtitled in english)\b", re.I)
+EN_MARK = re.compile(r"\b(?:in english|english[- ]spoken|english[- ]friendly|language:? english|\(en\)|\(eng\)|engelstalig|voertaal engels|"
+                     r"spoken in english|english only|no dutch needed|language no problem)\b", re.I)
+
+
+NONVERBAL = re.compile(r"\b(?:dansvoorstelling|dance performance|circus|mime|acrobat\w*|silent disco|dj|beats|rave|jam session)\b", re.I)   # shows without words (classes have a spoken language, so they stay out)
+EN_MORE = set("year eve party family drinks expat night day show live with tour guide edition special presents meets "
+              "christmas new open free kids walk dinner market festival club session series week weekend".split())
+NL_MORE = set("mijn jouw zijn haar hun nog kleuren gelooft avond middag ochtend kerst nieuwjaar familie vrouwen mannen "
+              "gesprek lezing voorstelling buurtkamer huiskamer ontmoeting koffie ochtend cursus inloop voor iedereen".split())
+
+
+def lang_of(e):
+    """Spoken language of an event, for the talk, stage and community types: en, nl, both, x (no words needed), or ? when unclear.
+    Music, club nights, film, exhibitions and protests get none: language does not matter there (films have subtitles)."""
+    if e.get("c") not in LANGCATS: return None
+    txt = (e.get("t") or "") + " " + (e.get("b") or "")
+    if BOTH.search(txt): return "both"
+    if e.get("nl"): return "nl"
+    if e.get("en") or EN_MARK.search(txt): return "en"
+    if NONVERBAL.search(txt): return "x"           # no words needed: dance, circus, yoga, open mic...
+    words = re.findall(r"[a-zà-ÿ']+", txt.lower())
+    n = sum(w in NL or w in NL_MORE for w in words); en = sum(w in EN or w in EN_MORE for w in words)
+    if en >= 1 and n == 0 and len(words) >= 2: return "en"
+    if n >= 1 and en == 0: return "nl"
+    if re.search(r"\bcabaret\b|\btry-?out\b", txt, re.I) and e.get("c") == "comedy": return "nl"   # Dutch cabaret
+    if en >= 2 and en >= 2 * n: return "en"
+    if n >= 2 and n >= 2 * en: return "nl"
+    return "?"
+
+
 def merge(per):
     order = {"iamsterdam": 3, "radar": 2, "amsterdamalternative": 1, "offbeat": 1}
     allev = [e for k in per for e in per[k]]
@@ -461,11 +494,12 @@ def merge(per):
     out = merge_protests(out)
     tag_festivals(out)
     for e in out:
-        if e.get("nl") or e.pop("en", None) or e.get("c") not in LANGCATS: continue
+        if e.get("nl") or e.get("en") or e.get("c") not in LANGCATS: continue
         words = re.findall(r"[a-zà-ÿ']+", (e["t"] + " " + e.get("b", "")).lower())
         n = sum(w in NL for w in words); en = sum(w in EN for w in words)
         if e["s"] in DUTCH_ALWAYS and not re.search(r"english|engels|\(en\)|surtitle|boventitel", e["t"] + " " + e.get("b", ""), re.I): e["nl"] = 1; continue
         if (e["s"] in DUTCH_VENUES and en == 0 and n >= 1) or (n >= 2 and n > en): e["nl"] = 1
+    for e in out: e["lg"] = lang_of(e); e.pop("en", None)
     out.sort(key=lambda e: (e["d"], e.get("h") or "99"))
     return out
 
