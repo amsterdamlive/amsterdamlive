@@ -469,6 +469,11 @@ def main():
         import filmmeta
         filmmeta.enrich(events, today)
     except Exception as ex: print(f"  !! film info lookup failed ({ex}); continuing without it")
+    try:                                             # Stadspas deals: discount price for events at partner venues
+        sp = importlib.import_module("stadspas")
+        n_sp = sp.apply(events, sp.load(os.path.join(DATA, "stadspas")))
+        if n_sp: print(f"  stadspas: deal price on {n_sp} events")
+    except Exception as ex: print(f"  !! stadspas deals skipped ({ex})")
     import geo
     looked = geo.enrich(events)
     src = {k: {"name": n, "url": u, "agg": k in AGG, **({"note": NOTES[k]} if k in NOTES else {})} for k, (n, u) in SOURCES.items()}

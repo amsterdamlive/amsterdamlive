@@ -315,6 +315,10 @@ def fetch_extras(status, today, want):
         try: status["tribe"] = f"ok ({tribe.fetch(os.path.join(DATA, 'tribe'), [k for k in tribe.SITES if not want or k in want])} events)"
         except Exception as ex:
             status["tribe"] = f"error {str(ex)[:60]}"
+    if not want or "stadspas" in want:
+        import stadspas
+        try: status["stadspas"] = f"ok ({stadspas.fetch(os.path.join(DATA, 'stadspas'))} deals)"
+        except Exception as ex: status["stadspas"] = f"error {str(ex)[:60]}"
     if not want or "paradiso" in want:
         import paradiso, shutil
         try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"

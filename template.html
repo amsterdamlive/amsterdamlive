@@ -416,6 +416,7 @@ body.shared #sharednote{display:flex}
 .pass .pc.on{background:var(--ink);color:#fff}
 .pass .pi{font:800 11px var(--body);border:var(--bw,2px) solid var(--ink);border-left:0;background:#fff;width:22px;cursor:pointer;padding:0;color:#555}
 .pi.cvi{font:800 11px var(--body);border:2px solid var(--ink);background:#fff;width:22px;height:22px;cursor:pointer;padding:0;color:#555;margin-left:4px}
+.spd{font-weight:800;color:var(--ink);font-size:12px;border-bottom:1px solid var(--ink);text-decoration:none}
 .pinfo{margin-top:8px;padding:8px 10px;border:2px solid var(--ink);background:#FFF8D6;font:500 13px/1.35 var(--body)}
 .pinfo a{color:var(--ink);font-weight:800;white-space:nowrap}
 .fnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:var(--bw,2px) solid var(--ink,#111);background:#F2D06B;padding:8px 10px;margin:8px 0 10px;font:600 13px var(--body,Archivo,sans-serif)}
@@ -798,7 +799,7 @@ const wantLabel = on => on ? "✓ On my list" : "+ Want to see";
 function metaLine(e){
   const [mp,who]=myPrice(e);
   const bits=[e.v, e.ar, mp?(who?mp+" with "+PASSES.find(x=>x[0]===who)[1]:mp):(state.price!==null?"No price":"")].filter(Boolean).map(esc);
-  return bits.join(" · ") + (e.fest?`<span class="fest">Part of ${esc(e.fest)}</span>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
+  return bits.join(" · ") + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<span class="fest">Part of ${esc(e.fest)}</span>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
 }
 function rowEv(e){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s];
