@@ -455,6 +455,29 @@ body.shared #sharednote{display:flex}
 .chip.xmas.on,.row.allon .chip.xmas.on{background:#7E3040;color:#fff;opacity:1}
 .chip.xmas.on b{color:#F2D06B}
 .xmh{display:none!important}
+/* list rows: colour stripe for the type; Queer tag in rainbow; phone: stripe + coloured word instead of the type tag,
+   sticky day-part headings, List | Map as a bar at the bottom */
+.ev.st{position:relative;padding-left:20px}
+.ev.st::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--tc)}
+.ev .tw{display:none}
+.tag.tq{background:linear-gradient(90deg,#C0392B,#D9731F,#C9A21B,#2E8B57,#2F5DA8,#7B3F9E)!important;text-shadow:0 0 2px rgba(0,0,0,.55),0 1px 0 rgba(0,0,0,.4)}
+@media(max-width:700px){
+  .ev.st{padding-left:16px}
+  .ev.st::before{width:5px}
+  .ev.st .tag.ty{display:none}
+  .ev.st .tw{display:inline;font:800 11px var(--body);text-transform:uppercase;letter-spacing:.05em}
+  .ev.st .tw::after{content:" · ";color:#444;font-weight:400}
+  .ev.st .tags:not(:has(.tag:not(.ty))){display:none}
+  #view-agenda .grp{position:sticky;top:0;z-index:5;background:var(--card);margin:12px 0 0;padding:8px 2px 4px;border-bottom:3px solid var(--ink);justify-content:space-between}
+  #view-agenda .grp span{background:none;padding:0;color:#555}
+  #view-agenda .grp + .evl{border-top:0}
+  #view-agenda .viewsw{position:fixed;left:0;right:0;justify-self:stretch;width:auto;bottom:0;z-index:150;display:grid;grid-template-columns:1fr 1fr;border:0;border-top:2px solid var(--ink);background:var(--card);padding-bottom:env(safe-area-inset-bottom,0px)}
+  #view-agenda .viewsw button{padding:12px 4px;font-size:13px;background:transparent}
+  #view-agenda .viewsw button.on{background:var(--ink);color:#fff}
+  body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+  body.mapopen #view-agenda .viewsw{display:none}
+}
+
 .pass{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid #ddd}
 .pass .pl{font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:#555;margin-right:2px}
 .pass .pw{display:inline-flex}
@@ -673,7 +696,7 @@ const priceVal = () => state.price===null?51:state.price;
 const priceFill = () => (priceVal()/51*100)+"%";
 const pricePanelH = open => `<div class="ddp pr${open?" on":""}"><span class="prbig" id="prbig">${priceBig(state.price)}</span><input type="range" class="prr" id="prr" min="0" max="51" step="1" value="${priceVal()}" style="--f:${priceFill()}" aria-label="Maximum price in euros" aria-valuetext="${priceBig(state.price)}"><div class="prt" aria-hidden="true"><span>Free</span><span>€10</span><span>€20</span><span>€30</span><span>€40</span><span>€50</span><span>Any</span></div><p class="prn">Events with no price stay in the list.</p><div class="pass"><span class="pl">I have</span>${PASSES.map(([k,l,info,url])=>`<span class="pw"><button type="button" class="pc${MYPASS.has(k)?" on":""}" data-a="ag.pass" data-v="${k}" aria-pressed="${MYPASS.has(k)}">${l}</button><button type="button" class="pi" data-a="ag.passinfo" data-v="${k}" aria-label="What is ${l}?">?</button></span>`).join("")}</div><div class="pinfo" id="pinfo" hidden></div><p class="prn">Discount prices show where the venue's ticket shop lists them. Saved on this browser.</p></div>`;
 const grpH = (label,hours) => `<h3 class="grp">${esc(label)}${hours?`<span>${hours}</span>`:""}</h3>`;
-const tagH = ([l,c]) => `<span class="tag" style="background:${c}">${esc(l)}</span>`;
+const tagH = ([l,c],cls="") => `<span class="tag${cls}${l==="Queer"?" tq":""}" style="background:${c}">${esc(l)}</span>`;
 function setFilters(sel,html){
   const p=document.querySelector(sel+" .ddp.on"), st=p?p.scrollTop:0;
   document.querySelector(sel).innerHTML=html;
@@ -787,10 +810,10 @@ const tagFor = e => {
 const tagsH = e => {
   if(e.exs||e.ak||e.c==="exhibition") return tagH(tagFor(e));
   const out=[], L=labelsOf(e);
-  if(!L.includes("protest")) out.push(tagFor(e));
-  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([c[1],c[2]]); });
+  if(!L.includes("protest")) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
+  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([c[1],c[2],k==="protest"?" ty":""]); });
   if(e.c==="kids") out.push(KIDS);
-  return `<span class="tags">${out.map(tagH).join("")}</span>`;
+  return `<span class="tags">${out.map(([l,c,cls])=>tagH([l,c],cls||"")).join("")}</span>`;
 };
 
 /* ---------- Want to see (saved in this browser, lives inside Exhibitions) ---------- */
@@ -867,7 +890,8 @@ function rowEv(e){
   let tm = e.h ? `${e.h}${e.eh&&!span(e)?`<small>– ${e.eh}</small>`:""}` : (e.ad ? `<small>All day</small>` : `<small>TBC</small>`);
   if(span(e) && !e.h) tm=`<small>until</small>${fmt(e.ed)}`;
   else if(span(e)) tm+=`<small>until ${fmt(e.ed)}</small>`;
-  return `<div class="ev${e.so?" soldout":""}"><div class="t${span(e)&&!e.h?" sp":""}">${tm}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a>${e.so?'<span class="sold">Sold out</span>':""}<p>${metaLine(e)}${e.lb?` <span class="lbl">${esc(e.lb)}</span>`:""}</p>${e.b?`<p class="bl">${esc(e.b)}</p>`:""}</div>${tagsH(e)}<a class="ib cal" href="#" data-i="${i}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${CAL_ICON}</a></div>`;
+  const pr=labelsOf(e).includes("protest"), [tl,tc]=pr?LABELS.find(x=>x[0]==="protest").slice(1):tagFor(e);   // protests show as Protest, like their tag
+  return `<div class="ev st${e.so?" soldout":""}" style="--tc:${tc}"><div class="t${span(e)&&!e.h?" sp":""}">${tm}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a>${e.so?'<span class="sold">Sold out</span>':""}<p><span class="tw" style="color:${tc}">${esc(tl)}</span>${metaLine(e)}${e.lb?` <span class="lbl">${esc(e.lb)}</span>`:""}</p>${e.b?`<p class="bl">${esc(e.b)}</p>`:""}</div>${tagsH(e)}<a class="ib cal" href="#" data-i="${i}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${CAL_ICON}</a></div>`;
 }
 const daysLeft = (endIso) => Math.round((parse(endIso)-parse(todayIso))/864e5);
 function leftText(e){
