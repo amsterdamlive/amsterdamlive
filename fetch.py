@@ -279,6 +279,18 @@ def fetch_extras(status, today, want):
         except Exception as ex:
             status["debalie"] = f"error {str(ex)[:60]}"
             if os.path.exists(out): os.remove(out)   # build.py then keeps the previous events
+    if not want or "bimhuis" in want:
+        import bimhuis, shutil
+        try: status["bimhuis"] = f"ok ({bimhuis.fetch(os.path.join(DATA, 'bimhuis'))} events)"
+        except Exception as ex:
+            status["bimhuis"] = f"error {str(ex)[:60]}"
+            shutil.rmtree(os.path.join(DATA, "bimhuis"), ignore_errors=True)
+    if not want or "nieuweliefde" in want:
+        import nieuweliefde, shutil
+        try: status["nieuweliefde"] = f"ok ({nieuweliefde.fetch(os.path.join(DATA, 'nieuweliefde'))} events)"
+        except Exception as ex:
+            status["nieuweliefde"] = f"error {str(ex)[:60]}"
+            shutil.rmtree(os.path.join(DATA, "nieuweliefde"), ignore_errors=True)
     if not want or "paradiso" in want:
         import paradiso, shutil
         try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"

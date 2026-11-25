@@ -76,6 +76,8 @@ SOURCES = {
     "felixmeritis": ("Felix Meritis", "https://felixmeritis.nl/programma/"),
     "melkweg": ("Melkweg", "https://www.melkweg.nl/en/agenda/"),
     "paradiso": ("Paradiso", "https://www.paradiso.nl/en/program"),
+    "bimhuis": ("Bimhuis", "https://www.bimhuis.nl/agenda"),
+    "nieuweliefde": ("De Nieuwe Liefde", "https://denieuweliefde.com/agenda/"),
     "amsterdamcal": ("City of Amsterdam activities", "https://activiteiten.amsterdam.nl/"),
     "activismeagenda": ("Activisme Agenda", "https://activismeagenda.nl/events/"),
     "waag": ("Waag Futurelab", "https://waag.org/en/events/"),
@@ -212,6 +214,11 @@ def collect(today):
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
     per["debalie"] = run("debalie", importlib.import_module("debalie").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
+    for _k in ("bimhuis", "nieuweliefde"):
+        _d = os.path.join(DATA, _k)
+        if os.path.exists(os.path.join(_d, "list.html")):
+            _m = importlib.import_module(_k)
+            per[_k] = run(_k, _m.parse_pages, *_m.load(_d), today)
     pd_dir = os.path.join(DATA, "paradiso")
     if os.path.exists(os.path.join(pd_dir, "list.html")):
         pdm = importlib.import_module("paradiso")
