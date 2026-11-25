@@ -409,7 +409,9 @@ def merge(per):
     try:
         cp = json.load(open(os.path.join(HERE, "cinema_prices.json")))
         for e in out:
-            if e.get("c") == "film" and not e.get("p") and isinstance(cp.get(e.get("v")), dict): e["p"] = cp[e["v"]]["p"]
+            if e.get("c") == "film" and not e.get("p") and isinstance(cp.get(e.get("v")), dict):
+                e["p"] = cp[e["v"]]["p"]
+                if cp[e["v"]].get("pd") and not e.get("pd"): e["pd"] = dict(cp[e["v"]]["pd"])   # pass prices from the cinema's own price page
     except (OSError, ValueError): pass
     for e in out:
         if e.get("c") in ("other", None, ""): e["c"] = classify_other(e)

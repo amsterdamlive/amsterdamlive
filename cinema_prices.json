@@ -29,5 +29,46 @@
   "p": "€13",
   "src": "https://www.lab111.nl/ticketinfo/",
   "checked": "2026-11-25"
+ },
+ "The Movies": {
+  "p": "€13,50",
+  "pd": {
+   "cjp": "€9",
+   "student": "€9",
+   "stadspas": "€8"
+  },
+  "src": "https://themovies.nl/en/information/opening-hours-tickets/",
+  "checked": "2026-11-26",
+  "note": "discounts at the box office only"
+ },
+ "Rialto De Pijp": {
+  "p": "€14",
+  "pd": {
+   "cjp": "€10",
+   "student": "€10",
+   "stadspas": "€9,50"
+  },
+  "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
+  "checked": "2026-11-26"
+ },
+ "Rialto VU": {
+  "p": "€14",
+  "pd": {
+   "cjp": "€10",
+   "student": "€10",
+   "stadspas": "€9,50"
+  },
+  "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
+  "checked": "2026-11-26"
+ },
+ "Rialto": {
+  "p": "€14",
+  "pd": {
+   "cjp": "€10",
+   "student": "€10",
+   "stadspas": "€9,50"
+  },
+  "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
+  "checked": "2026-11-26"
  }
 }
