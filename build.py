@@ -216,23 +216,16 @@ def collect(today):
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
     per["debalie"] = run("debalie", importlib.import_module("debalie").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
-    for _k in ("bimhuis", "nieuweliefde", "pllek"):
+    for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso"):
         _d = os.path.join(DATA, _k)
         if os.path.exists(os.path.join(_d, "list.html")):
             _m = importlib.import_module(_k)
             per[_k] = run(_k, _m.parse_pages, *_m.load(_d), today)
+        else: per[_k] = []           # fetch failed this run: the previous events are kept below
     _tr = importlib.import_module("tribe")
     _data, _ = _tr.load(os.path.join(DATA, "tribe"))
-    for _k, _evs in _data.items():
-        if _evs: per[_k] = run(_k, _tr.parse_pages, {_k: _evs}, {}, today)
-    pd_dir = os.path.join(DATA, "paradiso")
-    if os.path.exists(os.path.join(pd_dir, "list.html")):
-        pdm = importlib.import_module("paradiso")
-        per["paradiso"] = run("paradiso", pdm.parse_pages, *pdm.load(pd_dir), today)
-    mw_dir = os.path.join(DATA, "melkweg")
-    if os.path.exists(os.path.join(mw_dir, "list.html")):
-        mw = importlib.import_module("melkweg")
-        per["melkweg"] = run("melkweg", mw.parse_pages, *mw.load(mw_dir), today)
+    for _k in _tr.SITES:
+        per[_k] = run(_k, _tr.parse_pages, {_k: _data[_k]}, {}, today) if _data.get(_k) else []
     fm_pages = [open(p, errors="ignore").read() for p in sorted(glob.glob(os.path.join(DATA, "felixmeritis", "p*.html")))]
     fm_det = {os.path.basename(p)[:-5]: open(p, errors="ignore").read() for p in glob.glob(os.path.join(DATA, "felixmeritis", "detail", "*.html"))}
     per["felixmeritis"] = run("felixmeritis", importlib.import_module("felixmeritis").parse_pages, fm_pages, fm_det, today) if fm_pages else []
@@ -445,6 +438,14 @@ def main():
             for e in per[k]:
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
             kept.append(k)
+    # Venues read from their own site: drop the I amsterdam / RA copies for the dates that site covers
+    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café")):
+        own = per.get(src) or []
+        if not own: continue
+        last = max(e["d"] for e in own)
+        for agg in ("iamsterdam", "ra"):
+            if per.get(agg):
+                per[agg] = [e for e in per[agg] if not (e.get("v", "").startswith(vname) and e["d"] <= last and e.get("c") != "film" and not e.get("ed"))]
     events = merge(per)
     try:
         import translate

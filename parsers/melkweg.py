@@ -53,7 +53,9 @@ def fetch(dirpath, today=None):
     today = today or datetime.date.today()
     os.makedirs(os.path.join(dirpath, "detail"), exist_ok=True)
     path = os.path.join(dirpath, "list.html")
-    if _curl(LIST, path) != "200": raise RuntimeError("melkweg agenda not reachable")
+    if _curl(LIST, path) != "200":
+        time.sleep(20)
+        if _curl(LIST, path) != "200": raise RuntimeError("melkweg agenda not reachable")
     evs = _events(open(path, errors="ignore").read())
     if not evs: raise RuntimeError("melkweg: no events in page (layout change?)")
     n = 0
