@@ -229,7 +229,13 @@ a{color:inherit}
 .leaflet-marker-icon:hover .pin2{transform:scale(1.15)}
 .leaflet-popup-content-wrapper{border-radius:0!important;border:2px solid #151213;box-shadow:4px 4px 0 #151213!important}
 .leaflet-popup-tip{border:2px solid #151213}
-.leaflet-popup-content .pv{font:400 18px/1 var(--display);text-transform:uppercase}
+.leaflet-popup-content a{color:#151213!important;text-decoration:none}
+.leaflet-popup-content a:hover{text-decoration:underline;text-underline-offset:2px}
+.leaflet-popup-content a.pv{font:400 18px/1 var(--display);text-transform:uppercase;border-bottom:2px solid #151213}
+.leaflet-popup-content a.pv:hover{text-decoration:none;color:var(--hred)!important;border-color:var(--hred)}
+.leaflet-popup-content a.pa{border-bottom:1px dotted #555;color:#555!important}
+.leaflet-popup-content li a{font-weight:700}
+
 .leaflet-popup-content li i,.maplist i{display:inline-block;width:8px;height:8px;margin-right:5px;vertical-align:1px}
 .leaflet-bar a{border-radius:0!important;color:#151213!important;font-weight:800}
 .leaflet-bar{border:2px solid #151213!important;border-radius:0!important;box-shadow:2px 2px 0 #151213}
@@ -911,7 +917,7 @@ function drawMap(list,id="map"){
     const icon=L.divIcon({className:"",html:`<div class="pin2" style="width:${size}px;height:${size}px;background:${col}">${n>1?n:""}</div>`,iconSize:[size,size],iconAnchor:[size/2,size/2],popupAnchor:[0,-size/2]});
     const venue=evs[0].v.split(" · ")[0];
     const items=evs.map(e=>{const tg=tagFor(e);return `<li><span>${e.h||(span(e)?"until "+fmt(e.ed):"–")}</span><a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a> <i style="background:${tg[1]}"></i></li>`}).join("");
-    const m=L.marker([la,lo],{icon,riseOnHover:true}).addTo(MAP).bindPopup(`<b class="pv">${esc(venue)}</b>${evs[0].ar?`<small> · ${esc(evs[0].ar)}</small>`:""}<ul>${items}</ul>`,{maxWidth:280});
+    const m=L.marker([la,lo],{icon,riseOnHover:true}).addTo(MAP).bindPopup(`<a class="pv" href="venue.html#${encodeURIComponent(evs[0].v)}">${esc(venue)}</a>${evs[0].ar?`<small> · <a class="pa" href="#" data-area="${esc(evs[0].ar)}">${esc(evs[0].ar)}</a></small>`:""}<ul>${items}</ul>`,{maxWidth:280});
     marks.push({m,la,lo,evs,venue,col});
   }
   if(pts.length>1){ const q=(a,f)=>{const x=[...a].sort((m,n)=>m-n);return x[Math.min(x.length-1,Math.max(0,Math.round(f*(x.length-1))))];};
@@ -935,6 +941,7 @@ function drawMap(list,id="map"){
   };
   lst.onclick=e=>{ const b=e.target.closest("button"); if(!b) return; const x=marks[+b.closest("li").dataset.i]; if(!x) return; MAP.setView([x.la,x.lo],Math.max(MAP.getZoom(),15)); x.m.openPopup(); box.scrollIntoView({behavior:"smooth",block:"center"}); };
   MAP.on("moveend",follow); follow();
+  box.addEventListener("click",e=>{ const a=e.target.closest("a.pa"); if(!a) return; e.preventDefault(); if(window.__pickF) window.__pickF("area",a.dataset.area); });
 }
 
 /* ---------- ADE tab (Amsterdam Dance Event, straight from ADE's own programme) ---------- */
@@ -1367,7 +1374,8 @@ function calm(){
     if(tod&&!/^any$/i.test(tod.textContent.trim())){parts.push(tod.textContent.trim());n++;} else parts.push('Any time');
     const chips=[...af.querySelectorAll('.chip:not(.xmas):not(.none)')]; const on=chips.filter(c=>c.classList.contains('on'));
     if(chips.length&&on.length<chips.length){n++;parts.push(on.length<=2?on.map(c=>c.textContent.trim()).join(', '):on.length+' types');} else parts.push('all types');
-    af.querySelectorAll('.ddb.on').forEach(b=>{n++;parts.push(b.textContent.replace('▾','').trim());});
+    ['area','venue'].forEach(k=>{ const on=[...af.querySelectorAll('input[data-a="ag.'+k+'"]:checked')].map(i=>i.dataset.v); if(on.length){n++;parts.push(on.length<=2?on.join(', '):on.length+(k==='area'?' areas':' venues'));} });
+    const pr=af.querySelector('.ddb[data-v="price"]'); if(pr&&/€|free/i.test(pr.textContent)&&!/^price/i.test(pr.textContent.trim())){n++;parts.push(pr.textContent.replace('▾','').trim());}
     if(af.querySelector('.sw input:checked')){n++;parts.push('English-friendly');}
     fbar.querySelector('.s').textContent=parts.join(' · ');
     fbar.classList.toggle('on',n>0);
@@ -1416,6 +1424,7 @@ function pickF(kind,name){
     setTimeout(()=>{ const b=af.querySelector('.ddb[data-v="'+kind+'"]'); if(b&&b.classList.contains('on')) b.click(); window.scrollTo({top:Math.max(0,($('#agtitle').getBoundingClientRect().top+scrollY)-140),behavior:'smooth'}); },140); },140);
 }
 function pendingPick(){ try{const pv=sessionStorage.getItem('pickVenue'); if(pv){sessionStorage.removeItem('pickVenue'); setTimeout(()=>pickF('venue',pv),300);}}catch(e){} }
+window.__pickF=(k,v)=>pickF(k,v);
 function venueLinks(){
   const vset=new Set([...af.querySelectorAll('input[data-a="ag.venue"]')].map(i=>i.dataset.v)), aset=new Set([...af.querySelectorAll('input[data-a="ag.area"]')].map(i=>i.dataset.v));
   document.querySelectorAll('#aglist .ev .mid p:not(.bl)').forEach(p=>{ if(p.dataset.vl) return; const n=p.firstChild; if(!n||n.nodeType!==3) return; p.dataset.vl=1;
