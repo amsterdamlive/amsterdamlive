@@ -16,7 +16,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 QUERY = ("query GET_EVENT_LISTINGS($filters: FilterInputDtoInput, $filterOptions: FilterOptionsInputDtoInput, "
          "$page: Int, $pageSize: Int, $sort: SortInputDtoInput) { eventListings(filters: $filters, "
          "filterOptions: $filterOptions, pageSize: $pageSize, page: $page, sort: $sort) { data { id listingDate "
-         "event { id title date startTime endTime contentUrl isTicketed cost venue { id name area { name } } "
+         "event { id title date startTime endTime contentUrl isTicketed cost tickets(queryType: AVAILABLE) { title priceRetail validType } venue { id name area { name } } "
          "artists { name } genres { name } } } totalResults } }")
 LIVE = re.compile(r"\b(live|concert|orchestra|choir|recital)\b", re.I)
 
@@ -82,7 +82,17 @@ def parse_pages(pages, today):
                 end = None
             if end and "h" in ev and end > start and end - start < datetime.timedelta(hours=24):
                 ev["eh"] = end.strftime("%H:%M")
-            price = clean_price(v.get("cost"))
+            # RA's own ticket tiers (fees and VAT included) beat the free-text "cost"; group tickets are left out
+            tiers = [float(t["priceRetail"]) for t in v.get("tickets") or []
+                     if t.get("priceRetail") is not None and t.get("validType", "VALID") == "VALID" and not re.search(r"group|groep|\btable\b|vip", t.get("title") or "", re.I)]
+            price = None
+            if tiers:
+                lo, hi = min(tiers), max(tiers)
+                fmt = lambda x: clean_price(f"{x:.2f}".replace(".", ","))
+                if hi == 0: price = "Free"
+                elif lo == 0: price = "Free to " + fmt(hi)
+                else: price = fmt(lo) if hi == lo else "from " + fmt(lo)
+            if not price: price = clean_price(v.get("cost"))
             if price: ev["p"] = price
             artists = [a["name"] for a in v.get("artists") or [] if a.get("name")]
             if artists: ev["b"] = ", ".join(artists[:4])[:120]
