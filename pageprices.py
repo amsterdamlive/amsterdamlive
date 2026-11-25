@@ -300,10 +300,46 @@ def link_stager(t, url):
     return m.group(0) if m else None
 
 
+DISCOUNT = re.compile(r"cjp|stadspas|student|65\+|korting|kind|jong|jeugd|reduc|vriend|friend|member|lid\b|groep|group|rolstoel|begeleider|u-pas|pas\b", re.I)
+
+
+def read_activetickets(t):
+    """Active Tickets shops (tickets.debalie.nl, tickets.ccamstel.nl, ...): the show page embeds its ticket types as
+    JSON, "Items":[{"Name":"Regulier Zaal","Price":18.5000, ...}]. The regular price is the lowest ticket that is not a
+    discount (CJP, Stadspas, student, 65+); several regular prices give "from". Prices on the shop include VAT."""
+    items = re.findall(r'"IsProduct":false,"Name":"([^"]*)","Price":(\d+(?:\.\d+)?)', t)
+    if not items:
+        return None
+    regular = [float(p) for n, p in items if not DISCOUNT.search(n)] or [float(p) for _, p in items]
+    lo, hi = min(regular), max(regular)
+    if hi == 0:
+        return "Free"
+    lo = lo if lo > 0 else min(x for x in regular if x > 0)
+    p = clean(f"{lo:.2f}".replace(".", ","))
+    return ("from " + p) if p and hi > lo else p
+
+
+def link_activetickets(t, url):
+    """The event page links straight to the shop (CC Amstel), or to a /tickets/ page that holds the shop link (De Balie)."""
+    m = re.search(r"https://tickets\.[\w-]+\.nl/[a-z]{2}-[A-Z]{2}/Show/Details/\d+", t)
+    if m:
+        return m.group(0)
+    m = re.search(r"\]\((https://debalie\.nl/programma/[^)\s]+/tickets/)\)", t)
+    if m:
+        from fetch import UA
+        r = subprocess.run(["curl", "-sS", "-L", "-m", "20", "-A", UA, m.group(1)], capture_output=True, text=True)
+        time.sleep(HOST_GAP)
+        m2 = re.search(r"https://tickets\.debalie\.nl/[a-z]{2}-[A-Z]{2}/Show/Details/\d+", r.stdout or "")
+        return m2.group(0) if m2 else None
+    return None
+
+
 PLATFORMS = [(re.compile(r"(^|\.)tickets\.paradiso\.nl$"), read_paylogic), (re.compile(r"\.weticket\.io$"), read_weticket_shop),
-             (re.compile(r"\.stager\.co$"), read_stager_event)]
+             (re.compile(r"\.stager\.co$"), read_stager_event),
+             (re.compile(r"^(tickets\.(debalie|ccamstel)\.nl|activetickets\.[\w-]+\.nl)$"), read_activetickets)]
 FOLLOW = {"tolhuistuin": link_paradiso, "garagenoord": link_weticket, "desering": link_weticket,
-          "skatecafe": link_weticket, "volkshotel": link_weticket, "cinetol": link_stager, "radion": link_stager}
+          "skatecafe": link_weticket, "volkshotel": link_weticket, "cinetol": link_stager, "radion": link_stager,
+          "debalie": link_activetickets, "ccamstel": link_activetickets}
 RENDER_HOSTS = {"garagenoord.weticket.io", "skatecafe.weticket.io", "tickets.paradiso.nl", "cinetol.stager.co", "radionamsterdam.stager.co"}    # ticket shop hosts that need a real browser (all others: plain HTTP)
 
 
@@ -332,7 +368,7 @@ READERS = {
     "radar": read_radar, "amsterdammuseum": read_amsterdammuseum, "verzetsmuseum": read_verzetsmuseum,
     "verbroederij": read_verbroederij, "xr": read_xr, "iisg": read_iisg, "marineterrein": read_marineterrein,
     "offbeat": read_offbeat, "odessa": read_odessa, "dezwijger": read_dezwijger,
-    "radion": _nothing, "garagenoord": _nothing, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
+    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
 }
 
 
@@ -371,7 +407,8 @@ def _fetch_http(urls, deadline):
             r = subprocess.run(["curl", "-sS", "-L", "--compressed", "-m", "25", "-A", UA, "-w", "\n%{http_code}", url],
                                capture_output=True, text=True)
             body, _, code = r.stdout.rpartition("\n")
-            text = to_md(body) if code.strip() == "200" and body else None
+            ok = code.strip() == "200" and body
+            text = (body if "/Show/Details/" in url else to_md(body)) if ok else None   # Active Tickets: prices sit in page JSON
         except Exception:
             text = None
         with mu:

@@ -173,3 +173,14 @@ class TicketShops(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_activetickets_regular_price():
+    t = '"Items":[{"IsProduct":false,"Name":"Regulier Zaal","Price":18.5000,"X":1},{"IsProduct":false,"Name":"CJP / Stadspas / Student / 65+  Zaal","Price":16.5000}]'
+    assert pp.read_activetickets(t) == "€18,50"
+
+
+def test_activetickets_free_and_from():
+    assert pp.read_activetickets('{"IsProduct":false,"Name":"Gratis ticket","Price":0.0000}') == "Free"
+    t = '{"IsProduct":false,"Name":"Regulier","Price":12.0000}{"IsProduct":false,"Name":"Regulier balkon","Price":15.0000}'
+    assert pp.read_activetickets(t) == "from €12"
