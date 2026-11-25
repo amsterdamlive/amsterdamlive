@@ -359,6 +359,18 @@ def read_ticket_page(ticket_url, text, title=None, date=None):
     return None
 
 
+def read_vrankrijk(t):
+    """Vrankrijk writes entry in the text: 'free entry', 'entrance: donation', 'entry €5'. Food on donation does not count."""
+    m = _m(r"\b(?:entry|entrance|entree|toegang)\s*:?\s*€\s*(\d+(?:[.,]\d{1,2})?)", t)
+    if m:
+        return clean("€" + m.group(1))
+    if _m(r"\bfree (?:entry|entrance)\b|\bentrance (?:is )?free\b|\bgratis (?:entree|toegang)\b", t):
+        return "Free"
+    if _m(r"\b(?:entry|entrance|entree)\s*(?::|is|by|on)?\s*(?:a )?donation", t):
+        return "Donation"
+    return None
+
+
 def _nothing(t):
     return None
 
@@ -368,7 +380,7 @@ READERS = {
     "radar": read_radar, "amsterdammuseum": read_amsterdammuseum, "verzetsmuseum": read_verzetsmuseum,
     "verbroederij": read_verbroederij, "xr": read_xr, "iisg": read_iisg, "marineterrein": read_marineterrein,
     "offbeat": read_offbeat, "odessa": read_odessa, "dezwijger": read_dezwijger,
-    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
+    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "vrankrijk": read_vrankrijk, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
 }
 
 
