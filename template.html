@@ -1020,7 +1020,7 @@ function drawMap(list,id="map"){
     const lb=box.querySelector('[data-m="list"]'); if(lb) lb.innerHTML=`&#9776; List (${rows.length})`;
     rows.sort((a,b)=>(a.e.h||"99").localeCompare(b.e.h||"99"));
     const hidden=list.length-list.filter(e=>e.la).length;
-    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${rows.length===1?"event":"events"} in view${MAPV.now?" · on now or within 2 hours":""}${hidden&&!MAPV.now?` <small>· ${hidden} without a location are only in the list</small>`:""}</div>`+
+    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${id==="exmap"?(rows.length===1?"exhibition":"exhibitions"):(rows.length===1?"event":"events")} in view${MAPV.now?" · on now or within 2 hours":""}${hidden&&!MAPV.now?` <small>· ${hidden} without a location are only in the list</small>`:""}</div>`+
       (rows.length?`<ul>${rows.slice(0,80).map(r=>{const tg=tagFor(r.e);return `<li data-i="${marks.indexOf(r.x)}"><b class="${r.e.d===todayISO&&r.e.h&&r.e.h<nowHM&&!r.e.ed&&!isNow(r.e)?"past":""}${isNow(r.e)?" now":""}">${r.e.h||(span(r.e)?"until "+fmt(r.e.ed):"")}</b><span><a href="${esc(r.e.u||"#")}" target="_blank" rel="noopener">${esc(r.e.t)}</a><small><i style="background:${tg[1]}"></i>${esc(r.x.venue)}</small></span><button type="button" aria-label="Show on map">&#8599;</button></li>`}).join("")}</ul>${rows.length>80?`<div class="mlh"><small>Zoom in to see the rest.</small></div>`:""}`:`<div class="mlh"><small>${MAPV.now?"Nothing on right now in this part of the map.":"Nothing in this part of the map. Zoom out or drag around."}</small></div>`);
   };
   lst.onclick=e=>{ const b=e.target.closest("button"); if(!b) return; const x=marks[+b.closest("li").dataset.i]; if(!x) return;
