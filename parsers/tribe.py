@@ -96,6 +96,7 @@ def parse_pages(data, details, today):
             dutch = words and sum(w in NL for w in words) / len(words) > 0.12
             if not re.search(r"\((?:en|eng|english)\)|english", title, re.I) and (dutch or re.search(r"\((?:nl|dutch)\)|nederlandstalig", title, re.I)):
                 ev["nl"] = 1
+            elif not dutch: ev["en"] = 1     # English listing: build.py keeps it unmarked
             if ex: ev["b"] = ex[:220]
             key = (title, d, h)
             if key in seen: continue

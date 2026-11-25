@@ -149,6 +149,8 @@ def classify_other(e):
     return "other"
 LANGCATS = {"talk", "theatre", "comedy", "workshop", "community", "kids", "other"}
 DUTCH_VENUES = {"dezwijger", "schooloflife", "nieuweanita", "ccamstel", "verzetsmuseum"}
+# Venues whose shows are in Dutch unless the listing says otherwise (DeLaMar plays even "Cats" and "The Bodyguard" in Dutch)
+DUTCH_ALWAYS = {"delamar"}
 
 def clean(e):
     e["t"] = re.sub(r"\]?\s*\((?:/|https?://)[^)]*\)", "", e.get("t", "")).strip().rstrip("]").lstrip("[").strip()
@@ -412,6 +414,7 @@ def merge(per):
         if e.get("nl") or e.pop("en", None) or e.get("c") not in LANGCATS: continue
         words = re.findall(r"[a-zà-ÿ']+", (e["t"] + " " + e.get("b", "")).lower())
         n = sum(w in NL for w in words); en = sum(w in EN for w in words)
+        if e["s"] in DUTCH_ALWAYS and not re.search(r"english|engels|\(en\)|surtitle|boventitel", e["t"] + " " + e.get("b", ""), re.I): e["nl"] = 1; continue
         if (e["s"] in DUTCH_VENUES and en == 0 and n >= 1) or (n >= 2 and n > en): e["nl"] = 1
     out.sort(key=lambda e: (e["d"], e.get("h") or "99"))
     return out
