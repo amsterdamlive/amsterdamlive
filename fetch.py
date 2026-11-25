@@ -254,6 +254,24 @@ def fetch_iamsterdam_ballet(status, listing_dir):
 def fetch_extras(status, today, want):
     """Sources read from an API or a plain page, no browser needed. Each failure keeps the previous data (see build.py)."""
     sys.path.insert(0, os.path.join(HERE, "parsers"))
+    if not want or "dehallen" in want:
+        # De Hallen's agenda (Webflow) pages with ?<id>_page=N; read every page and add it to the browser render.
+        try:
+            first = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, "https://www.dehallen-amsterdam.nl/en/agenda"], capture_output=True, text=True).stdout
+            pm = re.search(r'href="\?([a-z0-9]+)_page=2"', first)
+            parts, seen = [to_md(first)], set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', first))
+            for n in range(2, 12) if pm else []:
+                body = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, f"https://www.dehallen-amsterdam.nl/en/agenda?{pm.group(1)}_page={n}"], capture_output=True, text=True).stdout
+                got = set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', body))
+                if not got - seen: break
+                seen |= got; parts.append(to_md(body)); time.sleep(1.5)
+            if len(parts) > 1:
+                f = os.path.join(DATA, "dehallen.md")
+                old = open(f).read() if os.path.exists(f) else "SOURCE: https://www.dehallen-amsterdam.nl/en/agenda\n\n"
+                open(f, "w").write(old + "\n\n" + "\n\n".join(parts))
+                status["dehallen"] = f"ok ({len(seen)} agenda pages linked, {len(parts)} list pages)"
+        except Exception as ex:
+            status["dehallen"] = f"paged fetch error {str(ex)[:50]}"
     if not want or "frascati" in want:
         # Frascati's agenda is paged (?p54_page=N, 10 productions a page) and needs a cookie jar; read every page,
         # convert to the same markdown the browser render gives, and replace the one-page render.
