@@ -127,5 +127,15 @@
   "src": "https://www.theaterdeomval.nl/kassa-en-kaartverkoop-sb2l",
   "checked": "2026-11-26",
   "note": "youth films €7,50"
+ },
+ "Het Documentaire Paviljoen": {
+  "p": "€12",
+  "pd": {
+   "cjp": "€9",
+   "stadspas": "€9",
+   "student": "€6,50"
+  },
+  "src": "https://idfa.nl/en/vondelpark/plan-your-visit",
+  "checked": "2026-11-26"
  }
 }
