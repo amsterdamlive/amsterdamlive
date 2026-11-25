@@ -51,17 +51,7 @@
   "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
   "checked": "2026-11-26"
  },
- "Rialto VU": {
-  "p": "€14",
-  "pd": {
-   "cjp": "€10",
-   "student": "€10",
-   "stadspas": "€9,50"
-  },
-  "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
-  "checked": "2026-11-26"
- },
- "Rialto": {
+ "Rialto VU Griffioen": {
   "p": "€14",
   "pd": {
    "cjp": "€10",
