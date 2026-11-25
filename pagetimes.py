@@ -104,7 +104,7 @@ def read_odessa(page, today):
 
 
 # --- sources that list only a date; the start time sits on the event page -------------------------
-T = r"(\d{1,2})[:.](\d{2})(?:\s*([ap]m))?"
+T = r"(\d{1,2})[:.](\d{2})(?:\s*([ap])\.?m\b\.?)?"
 RANGE = re.compile(rf"{T}\s*(?:-|\u2013|\u2014|tot|to|until)\s*{T}", re.I)
 ONE = re.compile(rf"(?<![\d:.])(?:[01]?\d|2[0-3])[:.][0-5]\d(?!\d)(?:\s*[ap]m)?|(?<!\d)\d{{1,2}}\s*[ap]m", re.I)
 
@@ -112,7 +112,7 @@ ONE = re.compile(rf"(?<![\d:.])(?:[01]?\d|2[0-3])[:.][0-5]\d(?!\d)(?:\s*[ap]m)?|
 def _t(h, m, ap=None):
     h, m = int(h), int(m)
     if ap:
-        h = h % 12 + (12 if ap.lower() == "pm" else 0)
+        h = h % 12 + (12 if ap.lower().startswith("p") else 0)
     return f"{h:02d}:{m:02d}" if h < 24 and m < 60 else None
 
 
@@ -126,7 +126,8 @@ def _range_in(line):
     if not m:
         return None
     g = m.groups()
-    a, b = _t(g[0], g[1], g[2]), _t(g[3], g[4], g[5])
+    ap1 = g[2] or (g[5] if g[5] and int(g[0]) % 12 <= int(g[3]) % 12 else None)   # "3:00 - 4:00 p.m.": the p.m. covers both
+    a, b = _t(g[0], g[1], ap1), _t(g[3], g[4], g[5])
     return {"h": a, **({"eh": b} if b and b != a else {})} if a else None
 
 
