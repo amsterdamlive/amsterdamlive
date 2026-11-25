@@ -2,7 +2,9 @@
 
 The program page is server-rendered with the next few days of events embedded as Next.js data ("eventType" objects with
 startDateTime in local time, subtitle, location and a soldOut flag). Later events load in the browser only, so this
-reader covers the coming days and the I amsterdam agenda stays the backup for the weeks after. Each event's own page
+part is covered by the list page. Later dates come from Paradiso's public sitemap: every event page holds schema.org
+Event data (start, end, place, price, availability), read once and kept in paradiso_cache.json, so each run only opens
+pages it has not seen (and re-checks events in the next 10 days for sold out). Each event's own page
 gives the ticket price ("Ticket € 45,40", plus a note when a membership is needed); those pages are fetched once
 (one per second). Highlight blocks on the page use another time format and are ignored.
 """
@@ -43,6 +45,83 @@ def _events(html):
     return list(out.values())
 
 
+CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "paradiso_cache.json")
+MAX_NEW = 300
+
+
+def _get(url):
+    r = subprocess.run(["curl", "-sS", "-L", "-m", "30", "-A", UA, "-w", "\n%{http_code}", url], capture_output=True, text=True)
+    body, _, code = r.stdout.rpartition("\n")
+    return body if code.strip() == "200" else None
+
+
+def _ld(html):
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html or "", re.S)
+    try: d = json.loads(m.group(1)) if m else None
+    except ValueError: return None
+    return d if isinstance(d, dict) and d.get("@type") == "Event" else None
+
+
+def fetch_sitemap(skip_ids, today):
+    """Read event pages listed in Paradiso's sitemap that the list page does not show. Returns how many were read."""
+    try: cache = json.load(open(CACHE))
+    except Exception: cache = {}
+    cache = {k: v for k, v in cache.items() if (v.get("d") or "9999") >= today.isoformat()}
+    idx = _get(BASE + "/sitemap.xml") or ""
+    since = (today - datetime.timedelta(days=200)).isoformat()
+    todo = []
+    for sm in re.findall(r"<loc>(https://www\.paradiso\.nl/sitemap/event_\d+\.xml)</loc>", idx):
+        body = _get(sm) or ""
+        items = re.findall(r'<url>.*?href="(https://www\.paradiso\.nl/en/program/[^"]+/(\d+))" hreflang="en".*?</url>', body, re.S)
+        mods = re.findall(r"<lastmod>([^<]+)</lastmod>", body)
+        if not mods or max(mods) < since: break          # files run from newest to oldest
+        soon = (today + datetime.timedelta(days=10)).isoformat()
+        for url, eid in items:
+            if eid in skip_ids: continue
+            c = cache.get(eid)
+            if c is None or (c.get("d", "") <= soon and c.get("chk") != today.isoformat()): todo.append((url, eid))
+        time.sleep(1)
+    n = 0
+    for url, eid in todo[:MAX_NEW]:
+        html = _get(url); time.sleep(1)
+        ld = _ld(html)
+        if not ld or not ld.get("startDate"):
+            cache[eid] = {"d": "0000", "chk": today.isoformat()}; continue    # archive or non-event page: forget next run
+        st = ld["startDate"]; en = ld.get("endDate") or ""
+        price, room = _detail(html)
+        offer = ld.get("offers") or {}
+        cache[eid] = {"t": unescape(ld.get("name") or ""), "st": st, "en": en, "d": st[:10], "u": url,
+                      "loc": ((ld.get("location") or {}).get("name") or "Paradiso"), "room": room, "p": price,
+                      "so": 1 if "SoldOut" in (offer.get("availability") or "") else 0,
+                      "status": (ld.get("eventStatus") or "").rsplit("/", 1)[-1], "chk": today.isoformat()}
+        n += 1
+    json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True, ensure_ascii=False)
+    return n
+
+
+def from_cache(skip_ids, today):
+    try: cache = json.load(open(CACHE))
+    except Exception: return []
+    out = []
+    for eid, c in cache.items():
+        if eid in skip_ids or not c.get("st") or c["d"] < today.isoformat(): continue
+        if c.get("status") in ("EventCancelled", "EventPostponed"): continue
+        try: st = datetime.datetime.fromisoformat(c["st"])
+        except ValueError: continue
+        title = re.sub(r"\s+", " ", c["t"]).strip()
+        e = {"t": title, "d": st.date().isoformat(), "h": st.strftime("%H:%M"), "v": c.get("loc") or "Paradiso", "u": c["u"],
+             "c": "club" if CLUB.search(title) else "music", "s": "paradiso"}
+        if e["v"] == "Paradiso" and c.get("room"): e["v"] = "Paradiso · " + c["room"]
+        try:
+            en = datetime.datetime.fromisoformat(c["en"]) if c.get("en") else None
+            if en and en > st and en - st < datetime.timedelta(hours=14): e["eh"] = en.strftime("%H:%M")
+        except ValueError: pass
+        if c.get("p"): e["p"] = c["p"]
+        if c.get("so"): e["so"] = 1
+        out.append(e)
+    return out
+
+
 def fetch(dirpath):
     os.makedirs(os.path.join(dirpath, "detail"), exist_ok=True)
     path = os.path.join(dirpath, "list.html")
@@ -52,6 +131,8 @@ def fetch(dirpath):
     for o in evs:
         _curl(BASE + "/en/" + o["uri"], os.path.join(dirpath, "detail", o["id"] + ".html"))
         time.sleep(1)
+    try: fetch_sitemap({o["id"] for o in evs}, datetime.date.today())
+    except Exception as ex: print(f"  paradiso sitemap skipped ({ex})")
     return len(evs)
 
 
@@ -90,6 +171,7 @@ def parse_pages(list_html, details, today):
         sub = re.sub(r"\s*/\s*[^/]+$", "", sub) if "/" in sub else sub
         if sub: e["b"] = sub[:220]
         out.append(e)
+    out += from_cache({o["id"] for o in _events(list_html)}, today)     # later dates, from the sitemap pages
     return out
 
 
