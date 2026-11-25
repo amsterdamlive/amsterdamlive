@@ -303,6 +303,21 @@ def link_stager(t, url):
 DISCOUNT = re.compile(r"cjp|stadspas|student|65\+|korting|kind|jong|jeugd|reduc|vriend|friend|member|lid\b|groep|group|rolstoel|begeleider|u-pas|pas\b", re.I)
 
 
+PASSES = {"cjp": re.compile(r"\bcjp\b", re.I), "stadspas": re.compile(r"stadspas", re.I), "student": re.compile(r"student", re.I)}
+
+
+def discounts_activetickets(t):
+    """Discount tiers on an Active Tickets shop, e.g. {"cjp": "€16,50", "stadspas": "€16,50", "student": "€16,50"}.
+    Only tiers the shop names explicitly; a combined "CJP / Stadspas / Student / 65+" tier counts for each pass."""
+    out = {}
+    for n, p in re.findall(r'"IsProduct":false,"Name":"([^"]*)","Price":(\d+(?:\.\d+)?)', t):
+        for k, rx in PASSES.items():
+            if rx.search(n):
+                v = float(p)
+                if k not in out or v < out[k][0]: out[k] = (v, "Free" if v == 0 else clean(f"{v:.2f}".replace(".", ",")))
+    return {k: v[1] for k, v in out.items() if v[1]}
+
+
 def read_activetickets(t):
     """Active Tickets shops (tickets.debalie.nl, tickets.ccamstel.nl, ...): the show page embeds its ticket types as
     JSON, "Items":[{"Name":"Regulier Zaal","Price":18.5000, ...}]. The regular price is the lowest ticket that is not a
@@ -579,6 +594,9 @@ def fill(events, today, max_fetch=None):
                     continue
                 p = read_ticket_page(tk, text, titles.get(u), wanted[u][0])
                 cache[u] = {"p": p, "t": today.isoformat(), "tk": tk}
+                if "/Show/Details/" in tk:
+                    pd = discounts_activetickets(text)
+                    if pd: cache[u]["pd"] = pd
                 stats["fetched"] += 1; st["read"] += 1; st["shop"] += 1
                 if p:
                     stats["found"] += 1; st["price"] += 1
@@ -589,6 +607,7 @@ def fill(events, today, max_fetch=None):
         c = cache.get(e.get("u"))
         if c and c.get("p"):
             e["p"] = c["p"]; n += 1
+            if c.get("pd"): e["pd"] = c["pd"]
     stats["applied"] = n
     keep = {u: c for u, c in cache.items() if u in wanted or (c.get("t") or "") >= (today - datetime.timedelta(days=60)).isoformat()}
     json.dump(keep, open(CACHE, "w"), indent=0, sort_keys=True, ensure_ascii=False)

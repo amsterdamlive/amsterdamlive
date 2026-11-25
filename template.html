@@ -409,6 +409,15 @@ body.shared #sharednote{display:flex}
 .chip.xmas.on,.row.allon .chip.xmas.on{background:#7E3040;color:#fff;opacity:1}
 .chip.xmas.on b{color:#F2D06B}
 .xmh{display:none!important}
+.pass{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid #ddd}
+.pass .pl{font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:#555;margin-right:2px}
+.pass .pw{display:inline-flex}
+.pass .pc{font:800 12px var(--body);border:var(--bw,2px) solid var(--ink);background:#fff;color:var(--ink);padding:4px 9px;cursor:pointer;border-radius:0}
+.pass .pc.on{background:var(--ink);color:#fff}
+.pass .pi{font:800 11px var(--body);border:var(--bw,2px) solid var(--ink);border-left:0;background:#fff;width:22px;cursor:pointer;padding:0;color:#555}
+.pi.cvi{font:800 11px var(--body);border:2px solid var(--ink);background:#fff;width:22px;height:22px;cursor:pointer;padding:0;color:#555;margin-left:4px}
+.pinfo{margin-top:8px;padding:8px 10px;border:2px solid var(--ink);background:#FFF8D6;font:500 13px/1.35 var(--body)}
+.pinfo a{color:var(--ink);font-weight:800;white-space:nowrap}
 .fnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:var(--bw,2px) solid var(--ink,#111);background:#F2D06B;padding:8px 10px;margin:8px 0 10px;font:600 13px var(--body,Archivo,sans-serif)}
 .fnote button{font:800 12px var(--body,Archivo,sans-serif);text-transform:uppercase;letter-spacing:.05em;border:var(--bw,2px) solid var(--ink,#111);background:#fff;padding:4px 8px;cursor:pointer}
 .fnote .x{margin-left:auto;border:0;background:transparent;font-size:18px;padding:0 4px}
@@ -614,7 +623,7 @@ const priceLabel = v => v===null?"Price":v===0?"Price: free":"Price: up to €"+
 const priceBig = v => v===null?"Any price":v===0?"Free":"Up to €"+v;
 const priceVal = () => state.price===null?51:state.price;
 const priceFill = () => (priceVal()/51*100)+"%";
-const pricePanelH = open => `<div class="ddp pr${open?" on":""}"><span class="prbig" id="prbig">${priceBig(state.price)}</span><input type="range" class="prr" id="prr" min="0" max="51" step="1" value="${priceVal()}" style="--f:${priceFill()}" aria-label="Maximum price in euros" aria-valuetext="${priceBig(state.price)}"><div class="prt" aria-hidden="true"><span>Free</span><span>€10</span><span>€20</span><span>€30</span><span>€40</span><span>€50</span><span>Any</span></div><p class="prn">Events with no price stay in the list.</p></div>`;
+const pricePanelH = open => `<div class="ddp pr${open?" on":""}"><span class="prbig" id="prbig">${priceBig(state.price)}</span><input type="range" class="prr" id="prr" min="0" max="51" step="1" value="${priceVal()}" style="--f:${priceFill()}" aria-label="Maximum price in euros" aria-valuetext="${priceBig(state.price)}"><div class="prt" aria-hidden="true"><span>Free</span><span>€10</span><span>€20</span><span>€30</span><span>€40</span><span>€50</span><span>Any</span></div><p class="prn">Events with no price stay in the list.</p><div class="pass"><span class="pl">I have</span>${PASSES.map(([k,l,info,url])=>`<span class="pw"><button type="button" class="pc${MYPASS.has(k)?" on":""}" data-a="ag.pass" data-v="${k}" aria-pressed="${MYPASS.has(k)}">${l}</button><button type="button" class="pi" data-a="ag.passinfo" data-v="${k}" aria-label="What is ${l}?">?</button></span>`).join("")}</div><div class="pinfo" id="pinfo" hidden></div><p class="prn">Discount prices show where the venue's ticket shop lists them. Saved on this browser.</p></div>`;
 const grpH = (label,hours) => `<h3 class="grp">${esc(label)}${hours?`<span>${hours}</span>`:""}</h3>`;
 const tagH = ([l,c]) => `<span class="tag" style="background:${c}">${esc(l)}</span>`;
 function setFilters(sel,html){
@@ -662,6 +671,11 @@ const save = () => put("agenda-prefs-v6",{cats:[...state.cats],areas:[...state.a
 const ALLVEN = [...new Set(EVENTS.map(e=>e.v).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
 const okCats = (store.cats||[]).filter(k=>CATS.some(c=>c[0]===k));
 const first = SNAP, last = EVENTS.reduce((m,e)=>e.d>m?e.d:m, SNAP);
+const PASSES = [["cjp","CJP","A discount card for culture, for people up to 30.","https://www.cjp.nl"],["stadspas","Stadspas","The City of Amsterdam's pass for residents on a low income.","https://www.amsterdam.nl/stadspas/"],["student","Student","Student rates, with a valid student card."]];
+let MYPASS = new Set((()=>{ try{ return JSON.parse(localStorage.getItem("agenda-passes")||"[]"); }catch(e){ return []; } })());
+const savePass = () => { try{ localStorage.setItem("agenda-passes",JSON.stringify([...MYPASS])); }catch(e){} };
+/* Price this visitor pays: the lowest discount tier they hold, when the ticket shop lists one. */
+const myPrice = e => { if(!e.pd||!MYPASS.size) return [e.p,null]; let best=null,who=null; for(const k of MYPASS){ const v=e.pd[k]; if(v){ const lo=lowPrice(v); if(best===null||lo<best[0]){best=[lo,v];who=k;} } } return best?[best[1],who]:[e.p,null]; };
 const state = {
   day: (todayIso>=first && todayIso<=last) ? todayIso : first,
   cats: new Set(okCats.length ? okCats : CATS.map(c=>c[0])),
@@ -696,7 +710,7 @@ function passes(e){
   else if(!keysOf(e).every(k=>state.cats.has(k))) return false;                                                           // otherwise an event is hidden when any of its chips is off
   if(e.q && !state.q && !(state.cats.has("community") && state.cats.size<CATS.length)) return false;   // quiet city sessions: only with Community filtered on, or in search
   if(state.en && e.nl) return false;
-  if(state.price!==null){ const lo=lowPrice(e.p); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
+  if(state.price!==null){ const lo=lowPrice(myPrice(e)[0]); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
   if(state.venues.size && !state.venues.has(e.v)) return false;
   if(state.areas.size && !state.areas.has(e.ar||"")) return false;
   if(state.q){ const q=state.q.toLowerCase(); if(!(e.t+" "+e.v+" "+(e.b||"")+" "+e.c+" "+(e.lb||"")).toLowerCase().includes(q)) return false; }
@@ -782,7 +796,8 @@ const wantLabel = on => on ? "✓ On my list" : "+ Want to see";
 
 /* ---------- Event rows ---------- */
 function metaLine(e){
-  const bits=[e.v, e.ar, e.p||(state.price!==null?"No price":"")].filter(Boolean).map(esc);
+  const [mp,who]=myPrice(e);
+  const bits=[e.v, e.ar, mp?(who?mp+" with "+PASSES.find(x=>x[0]===who)[1]:mp):(state.price!==null?"No price":"")].filter(Boolean).map(esc);
   return bits.join(" · ") + (e.fest?`<span class="fest">Part of ${esc(e.fest)}</span>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
 }
 function rowEv(e){
@@ -1095,7 +1110,7 @@ function renderCin(){
     ${genres.length?`<div class="row"><span class="lab">Genre</span>${genres.map(g=>chipH(g,gOn.has(g),"cin.genre",g,GCOL[g]||"#55524F")).join("")}${allNoneH("cin.genreall",genres.every(g=>gOn.has(g)))}</div>`:""}
     <div class="row"><span class="lab">Cinemas</span><span class="kind-wrap"><div class="kind" id="cinkind" data-v="${cinState.kind}">${[["all","All"],["independent","Independent"],["mainstream","Mainstream"]].map(([k,l])=>`<button data-a="cin.kind" data-v="${k}" class="${cinState.kind===k?"on":""}">${l}</button>`).join("")}<span class="thumb"></span></div>${ddH("cin.panel","venue","Choose cinemas",cinState.venues.size,cinState.panel==="venue")}</span></div>
     ${panelH("cin.venue","cin.clrvenue",cinVenueGroups(),cinState.venues,cinState.panel==="venue")}
-    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${swH("cin.cv","Cineville only",cinState.cv,"yel")}</div>
+    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${swH("cin.cv","Cineville only",cinState.cv,"yel")}<button type="button" class="pi cvi" data-a="cin.cvinfo" aria-label="What is Cineville?">?</button></div><div class="pinfo" id="cvinfo" hidden><b>Cineville</b> A monthly pass for unlimited films at independent cinemas, including most in Amsterdam. <a href="https://www.cineville.nl" target="_blank" rel="noopener">cineville.nl &#8599;</a></div>
   </div>`);
   lastFilms=new Map(arr.map(f=>[f.k,f]));
   const picks=cinPicks(arr,weekCount);
@@ -1243,6 +1258,9 @@ const ACT = {
   "ag.clrarea":()=>{ state.areas.clear(); save(); render(); },
   "ag.clrvenue":()=>{ state.venues.clear(); save(); render(); },
   "ag.en":(v,el)=>{ state.en=el.checked; save(); render(); },
+  "cin.cvinfo":()=>{ const b=document.getElementById("cvinfo"); if(b) b.hidden=!b.hidden; },
+  "ag.pass":v=>{ MYPASS.has(v)?MYPASS.delete(v):MYPASS.add(v); savePass(); render(); },
+  "ag.passinfo":v=>{ const p=PASSES.find(x=>x[0]===v), box=document.getElementById("pinfo"); if(!p||!box) return; if(!box.hidden&&box.dataset.k===v){ box.hidden=true; return; } box.dataset.k=v; box.innerHTML=`<b>${p[1]}</b> ${esc(p[2])}${p[3]?` <a href="${p[3]}" target="_blank" rel="noopener">${p[3].replace(/^https:\/\/(www\.)?/,"").replace(/\/$/,"")} &#8599;</a>`:""}`; box.hidden=false; },
   "ag.view":v=>{ state.view=v; render(); },
 
   "ade.day":v=>{ adeState.day=v; renderAde(); },
