@@ -753,9 +753,23 @@ function lowPrice(p){
   if(/^\s*up to/i.test(p)) return 0;
   return Math.min(...n);
 }
+/* Christmas chip: adds Christmassy events to the types that are on. Saved in this browser. */
+const XM_RX=/christmas|kerst|xmas|sinterklaas|nutcracker|notenkraker|carol|advent|santa|oud en nieuw|oudejaar|new year|winter ?market|wintermarkt|light festival|lichtfestival|ice skat|schaatsen/i;
+let XM=false; try{XM=localStorage.getItem('xm')==='1'}catch(e){}
+let xmLt=0, xmBefore=null;
+window.__xm={ on:()=>XM, tap:()=>{ const now=Date.now();
+  if(now-xmLt<350 && xmBefore){ // double tap: Christmas only, again brings everything back, like the type chips
+    const solo=xmBefore.xm && !xmBefore.cats.size; XM=!solo; state.cats=solo?new Set(CATS.map(c=>c[0])):new Set(); xmLt=0; xmBefore=null;
+  } else { xmBefore={xm:XM,cats:new Set(state.cats)}; xmLt=now; XM=!XM; }   // single tap: adds or removes Christmas events, nothing else changes
+  try{localStorage.setItem('xm',XM?'1':'0')}catch(x){} save(); render(); } };
+const isXmas = e => XM_RX.test(e.t+" "+(e.b||"")+" "+(e.lb||""));
+function typeOk(e){
+  if(!state.cats.size) return false;
+  if(state.cats.size===1){ const k=[...state.cats][0]; return keysOf(e).includes(k) || alsoOf(e).includes(k); }   // one chip on: show everything that carries it
+  return keysOf(e).every(k=>state.cats.has(k));                                                                   // otherwise an event is hidden when any of its chips is off
+}
 function passes(e){
-  if(state.cats.size===1){ const k=[...state.cats][0]; if(!keysOf(e).includes(k) && !alsoOf(e).includes(k)) return false; }   // one chip on: show everything that carries it
-  else if(!keysOf(e).every(k=>state.cats.has(k))) return false;                                                           // otherwise an event is hidden when any of its chips is off
+  if(!typeOk(e) && !(XM && isXmas(e))) return false;   // the Christmas chip adds its events to whatever types are on
   if(e.q && !state.q && !(state.cats.has("community") && state.cats.size<CATS.length)) return false;   // quiet city sessions: only with Community filtered on, or in search
   if(state.en && e.nl) return false;
   if(state.price!==null){ const lo=lowPrice(myPrice(e)[0]); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
@@ -1331,6 +1345,7 @@ let lastTap=null, skipTap=false;
 function soloCat(v,before){
   const wasSolo=before.size===1 && before.has(v);
   state.cats = wasSolo ? new Set(CATS.map(c=>c[0])) : new Set([v]);
+  if(!wasSolo && XM){ XM=false; try{localStorage.setItem('xm','0')}catch(x){} }
   egg=eggFresh=state.cats.size===1 && state.cats.has("queer"); save(); render();
 }
 let lpTimer=null;
@@ -1482,9 +1497,9 @@ function calm(){
     const cEl=$('#agcount'), clr=$('#agclr');
     if(!window.__fnote && clr && list && list.querySelector('.ev')){ window.__fnote=1; if(!clr.hidden){ const n=document.createElement('div'); n.className='fnote'; n.innerHTML='<span>Filters from your last visit are still on.</span><button type="button">Show everything</button><button type="button" class="x" aria-label="Dismiss">&times;</button>'; n.querySelector('button').onclick=()=>{clr.click(); n.remove();}; n.querySelector('.x').onclick=()=>n.remove(); const dh=document.querySelector('#agenda .dayhead')||clr.closest('.dayhead'); if(dh) dh.after(n); } }
     const rows=list?list.querySelectorAll('.ev:not(.xmh)').length:0;
-    const filtered=(clr&&!clr.hidden)||XM;
+    const filtered=!!(clr&&!clr.hidden);
     if(list&&!list.querySelector('#map')){
-      if(!filtered) totals[title]=rows; else if(XM&&totals[title]==null&&list) totals[title]=list.querySelectorAll('.ev').length;
+      if(!filtered) totals[title]=rows;
       const tot=totals[title];
       const txt=filtered&&tot!=null?(rows+' of '+tot+' events'):(rows+' events');
       if(cEl.textContent!==txt) cEl.textContent=txt;
@@ -1525,21 +1540,12 @@ function venuePanel(){
   const apply=()=>{const t=q.value.trim().toLowerCase(); let shown=0; labels.forEach(l=>{const ok=t?l._v.includes(t):(l._chk||l._c>0); l.style.display=ok?'':'none'; if(ok) shown++;}); note.textContent=t?shown+' matching':'Busiest first. Type to find any of '+labels.length+' venues.';};
   q.addEventListener('input',()=>{vq=q.value;apply();}); apply();
 }
-const XM_RX=/christmas|kerst|xmas|sinterklaas|nutcracker|notenkraker|carol|advent|santa|oud en nieuw|oudejaar|new year|winter ?market|wintermarkt|light festival|lichtfestival|ice skat|schaatsen/i;
-let XM=false; try{XM=localStorage.getItem('xm')==='1'}catch(e){}
 function xmas(){
   const row=[...af.querySelectorAll('.fpanel .row')].find(r=>r.querySelector('.lab')&&/type/i.test(r.querySelector('.lab').textContent)); if(!row) return;
   let b=row.querySelector('.xmas');
-  if(!b){ const first=row.querySelector('.chip'); if(!first) return; b=document.createElement('button'); b.type='button'; b.className='chip xmas'; b.innerHTML='<b>&#10052;</b>Christmas'; b.setAttribute('aria-pressed',String(XM)); first.before(b);
-    b.addEventListener('click',e=>{e.stopPropagation(); XM=!XM; try{localStorage.setItem('xm',XM?'1':'0')}catch(x){} b.setAttribute('aria-pressed',String(XM)); b.classList.toggle('on',XM); calm();}); }
-  b.classList.toggle('on',XM);
-  const list=$('#aglist');
-  if(!list||list.querySelector('#map')) return;
-  list.querySelectorAll('.ev').forEach(r=>r.classList.toggle('xmh',XM&&!XM_RX.test(r.textContent)));
-  list.querySelectorAll('.evl').forEach(l=>{ const empty=XM&&!l.querySelector('.ev:not(.xmh)'); l.classList.toggle('xmh',empty); const g=l.previousElementSibling; if(g&&g.classList.contains('grp')) g.classList.toggle('xmh',empty); });
-  let z=list.querySelector('.xm0'); const none=XM&&!list.querySelector('.ev:not(.xmh)');
-  if(none&&!z){ z=document.createElement('p'); z.className='xm0 sx-intro'; z.textContent='Nothing Christmassy on this day. Try another day, or switch the Christmas chip off.'; list.appendChild(z); }
-  if(!none&&z) z.remove();
+  if(!b){ const first=row.querySelector('.chip'); if(!first) return; b=document.createElement('button'); b.type='button'; b.className='chip xmas'; b.innerHTML='<b>&#10052;</b>Christmas'; b.setAttribute('aria-pressed','false'); first.before(b);
+    b.addEventListener('click',e=>{e.stopPropagation(); if(window.__xm) window.__xm.tap();}); }
+  const on=!!(window.__xm&&window.__xm.on()); b.classList.toggle('on',on); b.setAttribute('aria-pressed',String(on));
 }
 function pickF(kind,name){
   const btn=af.querySelector('.ddb[data-v="'+kind+'"]'); if(!btn) return;
