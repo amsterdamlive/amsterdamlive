@@ -79,6 +79,7 @@ SOURCES = {
     "bimhuis": ("Bimhuis", "https://www.bimhuis.nl/agenda"),
     "nieuweliefde": ("De Nieuwe Liefde", "https://denieuweliefde.com/agenda/"),
     "pllek": ("Pllek", "https://pllek.nl/agenda/"),
+    "comedycafe": ("Comedy Café Amsterdam", "https://www.comedycafe.nl/agenda/"),
     "amsterdamcal": ("City of Amsterdam activities", "https://activiteiten.amsterdam.nl/"),
     "activismeagenda": ("Activisme Agenda", "https://activismeagenda.nl/events/"),
     "waag": ("Waag Futurelab", "https://waag.org/en/events/"),
@@ -220,6 +221,10 @@ def collect(today):
         if os.path.exists(os.path.join(_d, "list.html")):
             _m = importlib.import_module(_k)
             per[_k] = run(_k, _m.parse_pages, *_m.load(_d), today)
+    _tr = importlib.import_module("tribe")
+    _data, _ = _tr.load(os.path.join(DATA, "tribe"))
+    for _k, _evs in _data.items():
+        if _evs: per[_k] = run(_k, _tr.parse_pages, {_k: _evs}, {}, today)
     pd_dir = os.path.join(DATA, "paradiso")
     if os.path.exists(os.path.join(pd_dir, "list.html")):
         pdm = importlib.import_module("paradiso")
