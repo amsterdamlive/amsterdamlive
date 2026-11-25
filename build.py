@@ -499,7 +499,9 @@ def merge(per):
         n = sum(w in NL for w in words); en = sum(w in EN for w in words)
         if e["s"] in DUTCH_ALWAYS and not re.search(r"english|engels|\(en\)|surtitle|boventitel", e["t"] + " " + e.get("b", ""), re.I): e["nl"] = 1; continue
         if (e["s"] in DUTCH_VENUES and en == 0 and n >= 1) or (n >= 2 and n > en): e["nl"] = 1
-    for e in out: e["lg"] = lang_of(e); e.pop("en", None)
+    for e in out:
+        sl = lang_of(e); e.pop("en", None)
+        if sl: e["sl"] = sl          # spoken language (lg is the film-language field from filmmeta)
     out.sort(key=lambda e: (e["d"], e.get("h") or "99"))
     return out
 
