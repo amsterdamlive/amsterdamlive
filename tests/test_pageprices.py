@@ -184,3 +184,8 @@ def test_activetickets_free_and_from():
     assert pp.read_activetickets('{"IsProduct":false,"Name":"Gratis ticket","Price":0.0000}') == "Free"
     t = '{"IsProduct":false,"Name":"Regulier","Price":12.0000}{"IsProduct":false,"Name":"Regulier balkon","Price":15.0000}'
     assert pp.read_activetickets(t) == "from €12"
+
+
+def test_weticket_shop_times():
+    assert pp.shop_times("Details Saturday, Nov 28, 2026, 23:30 - 07:00 Garage Noord") == {"h": "23:30", "eh": "07:00"}
+    assert pp.shop_times("no times here") == {}

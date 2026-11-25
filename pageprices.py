@@ -542,6 +542,18 @@ def _fresh(entry, today):
     return age < (RECHECK_FOUND_DAYS if entry.get("p") else RECHECK_MISSING_DAYS)
 
 
+SHOP_TIMES = {"garagenoord", "skatecafe", "desering", "volkshotel"}   # WeTicket shops print "Saturday, Nov 28, 2026, 23:30 - 07:00"
+
+
+def shop_times(text):
+    """Start and end time from a WeTicket shop page, or {} when it shows none."""
+    m = re.search(r"\b20\d\d,?\s+([01]?\d|2[0-3]):([0-5]\d)\s*[-\u2013]\s*([01]?\d|2[0-3]):([0-5]\d)\b", text or "")
+    if not m:
+        return {}
+    h, eh = f"{int(m.group(1)):02d}:{m.group(2)}", f"{int(m.group(3)):02d}:{m.group(4)}"
+    return {"h": h, **({"eh": eh} if eh != h else {})}
+
+
 def fill(events, today, max_fetch=None):
     """Add 'p' to events that have none, from the cache and from up to max_fetch new page reads. Returns stats."""
     max_fetch = MAX_FETCH if max_fetch is None else max_fetch
@@ -549,16 +561,21 @@ def fill(events, today, max_fetch=None):
     horizon = (today + datetime.timedelta(days=LOOKAHEAD_DAYS)).isoformat()
     wanted = {}   # url -> (earliest date, source)
     titles = {}
+    need_times = set()
     for e in events:
-        if e.get("p") or e.get("c") == "film" or e.get("s") not in READERS or not (e.get("u") or "").startswith("http"):
+        if e.get("c") == "film" or e.get("s") not in READERS or not (e.get("u") or "").startswith("http"):
+            continue
+        want_t = e.get("s") in SHOP_TIMES and not e.get("eh") and "tm" not in cache.get(e["u"], {})
+        if e.get("p") and not want_t:
             continue
         if e["d"] > horizon:
             continue
+        if want_t: need_times.add(e["u"])
         cur = wanted.get(e["u"])
         if not cur or e["d"] < cur[0]:
             wanted[e["u"]] = (e["d"], e["s"])
             titles[e["u"]] = e.get("t") or ""
-    todo = sorted((u for u in wanted if not (u in cache and _fresh(cache[u], today))), key=lambda u: wanted[u][0])[:max_fetch]
+    todo = sorted((u for u in wanted if u in need_times or not (u in cache and _fresh(cache[u], today))), key=lambda u: wanted[u][0])[:max_fetch]
     stats = {"wanted": len(wanted), "fetched": 0, "unreadable": 0, "found": 0, "by_source": {}}
     if todo and max_fetch > 0:
         t0 = time.monotonic()
@@ -605,6 +622,7 @@ def fill(events, today, max_fetch=None):
                     continue
                 p = read_ticket_page(tk, text, titles.get(u), wanted[u][0])
                 cache[u] = {"p": p, "t": today.isoformat(), "tk": tk}
+                if src in SHOP_TIMES: cache[u]["tm"] = shop_times(text)
                 if "/Show/Details/" in tk:
                     pd = discounts_activetickets(text)
                     if pd: cache[u]["pd"] = pd
@@ -612,6 +630,11 @@ def fill(events, today, max_fetch=None):
                 if p:
                     stats["found"] += 1; st["price"] += 1
     n = 0
+    for e in events:            # start and end times seen on ticket shops fill gaps, whatever the price
+        c = cache.get(e.get("u")) if e.get("s") in SHOP_TIMES else None
+        tm = (c or {}).get("tm") or {}
+        if tm.get("h") and not e.get("h"): e["h"] = tm["h"]
+        if tm.get("eh") and not e.get("eh") and e.get("h") == tm.get("h"): e["eh"] = tm["eh"]
     for e in events:
         if e.get("p") or e.get("c") == "film" or e.get("s") not in READERS:
             continue
