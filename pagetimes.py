@@ -13,6 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "times.json")
 UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
 SOURCES = ("tolhuistuin", "cinetol", "iamsterdam", "odessa", "marineterrein", "amsterdammuseum", "parallel", "radion", "dehallen")
+# sources whose event pages also give an end time: events that already have a start time are read for the end time too
+END_SOURCES = ("radion", "parallel", "cinetol", "tolhuistuin", "dehallen")
 MAX_FETCH = int(os.environ.get("PAGE_TIMES_MAX", "300"))
 RETRY_AFTER_DAYS = 7
 HM = re.compile(r"\b([01]?\d|2[0-3]):([0-5]\d)\b")
@@ -210,8 +212,18 @@ def _fresh_miss(ent, today):
         return False
 
 
+def _need(key, e):
+    if e.get("ed") or not e.get("u"):
+        return False
+    return not e.get("h") or (key in END_SOURCES and not e.get("eh"))
+
+
 def _apply(e, ent):
     got = ent.get("dates", {}).get(e["d"]) if "dates" in ent else ent
+    if got and e.get("h"):     # start time known from the list: only take the end time, and only when the page agrees on the start
+        if got.get("eh") and got.get("h") == e["h"] and got["eh"] != e["h"]:
+            e["eh"] = got["eh"]; return True
+        return False
     if got and got.get("h"):
         e["h"] = got["h"]
         if got.get("eh") and got["eh"] != got["h"]:
@@ -226,7 +238,7 @@ def enrich(per, today):
     todo, applied = [], 0
     for key in SOURCES:
         for e in per.get(key, []):
-            if e.get("h") or e.get("ed") or not e.get("u"):
+            if not _need(key, e):
                 continue
             ent = cache.get(e["u"])
             if ent is None or ("none" in ent and not _fresh_miss(ent, today)):
@@ -247,7 +259,7 @@ def enrich(per, today):
         failed += 0 if got else 1
     for key in SOURCES:
         for e in per.get(key, []):
-            if e.get("h") or e.get("ed") or not e.get("u"):
+            if not _need(key, e):
                 continue
             ent = cache.get(e["u"])
             if ent and "none" not in ent and _apply(e, ent):
