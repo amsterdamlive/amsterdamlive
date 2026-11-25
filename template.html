@@ -218,13 +218,24 @@ a{color:inherit}
 
 /* map */
 #map,#exmap{height:min(60vh,460px);border:var(--bw) solid var(--ink);z-index:0;background:#E6E2D8}
-#map .leaflet-tile-pane,#exmap .leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.08)}
+#map .leaflet-tile-pane,#exmap .leaflet-tile-pane{filter:grayscale(1) contrast(1.18) brightness(1.06)}
+#map::after,#exmap::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:250;background-image:radial-gradient(rgba(21,18,19,.16) .75px,transparent 1px);background-size:4px 4px;mix-blend-mode:multiply}
 .pin{background:var(--hred);color:#fff;border:2px solid #151213;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 12px var(--body)}
 .leaflet-popup-content{font:13px/1.4 var(--body);margin:10px 12px}
 .leaflet-popup-content ul{margin:6px 0 0;padding:0;list-style:none;max-height:220px;overflow:auto}
 .leaflet-popup-content li{padding:3px 0;border-top:1px solid #ddd}
 .leaflet-popup-content li span{font-weight:800;margin-right:6px;color:var(--hred)}
 .maphint{font-size:12px;color:#555}
+@keyframes pinpop{0%{transform:scale(0) translateY(6px);opacity:0}70%{transform:scale(1.12)}100%{transform:none;opacity:1}}
+.pin2,.clu{animation:pinpop .38s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(194,58,53,.7),0 0 0 3px #fff}70%{box-shadow:0 0 0 12px rgba(194,58,53,0),0 0 0 3px #fff}100%{box-shadow:0 0 0 0 rgba(194,58,53,0),0 0 0 3px #fff}}
+.pin2.live{animation:pinpop .38s both,pulse 1.8s ease-out .4s infinite}
+.medot{width:16px;height:16px;border-radius:50%;background:#2F6FDE;border:3px solid #fff;box-shadow:0 0 0 0 rgba(47,111,222,.6);animation:mepulse 2s ease-out infinite}
+@keyframes mepulse{0%{box-shadow:0 0 0 0 rgba(47,111,222,.55)}80%{box-shadow:0 0 0 16px rgba(47,111,222,0)}100%{box-shadow:0 0 0 0 rgba(47,111,222,0)}}
+@keyframes popin{from{transform:translateY(8px) rotate(-1deg);opacity:0}to{transform:none;opacity:1}}
+.leaflet-popup{animation:popin .22s ease-out}
+@media (prefers-reduced-motion:reduce){.pin2,.clu,.pin2.live,.medot,.leaflet-popup{animation:none}}
+
 .leaflet-popup-content{margin:10px 12px}
 .leaflet-popup-content .pph{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .leaflet-popup-content ul{list-style:none;margin:0;padding:0;max-height:220px;overflow:auto}
@@ -1003,7 +1014,7 @@ function drawMap(list,id="map"){
     w.innerHTML=`<button type="button" class="mapbtn" data-m="near" title="Show where I am">&#9678; Near me</button>`+(hasToday?`<button type="button" class="mapbtn${MAPV.now?" on":""}" data-m="now" title="Only what is on now or starts within 2 hours">&#9679; Now</button>`:"")+`<button type="button" class="mapbtn sq" data-m="full" aria-label="Full screen" title="Full screen">&#x26F6;</button><button type="button" class="mapbtn lb" data-m="list">&#9776; List</button>`;
     w.onclick=ev=>{ const b=ev.target.closest("button"); if(!b) return; const k=b.dataset.m;
       if(k==="near"){ if(!navigator.geolocation){b.textContent="Not available";return;} b.textContent="Finding you…";
-        navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.circleMarker(ll,{radius:8,color:"#fff",weight:3,fillColor:"#2F6FDE",fillOpacity:1}).addTo(MAP); MAP.setView(ll,15); b.innerHTML="&#9678; Near me";},
+        navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); b.innerHTML="&#9678; Near me";},
           ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML="&#9678; Near me",2500);},{timeout:8000,maximumAge:60000}); }
       if(k==="now"){ MAPV.now=!MAPV.now; b.classList.toggle("on",MAPV.now); build();
         if(MAPV.now&&marks.length) MAP.fitBounds(marks.map(x=>[x.la,x.lo]),{padding:[60,60],maxZoom:15}); follow(); }
@@ -1045,11 +1056,12 @@ function drawMap(list,id="map"){
   lst.onmouseleave=()=>{ if(hot) hot.classList.remove("hot"); hot=null; };
   lst.onclick=e=>{ const b=e.target.closest("button"); if(!b) return; const x=marks[+b.closest("li").dataset.i]; if(!x) return;
     if(MAPV.full) setFull(false);
-    if(layer.zoomToShowLayer) layer.zoomToShowLayer(x.m,()=>x.m.openPopup()); else { MAP.setView([x.la,x.lo],Math.max(MAP.getZoom(),15)); x.m.openPopup(); }
+    MAP.flyTo([x.la,x.lo],Math.max(MAP.getZoom(),16),{duration:.7});
+    MAP.once("moveend",()=>{ if(layer.zoomToShowLayer) layer.zoomToShowLayer(x.m,()=>x.m.openPopup()); else x.m.openPopup(); });
     box.scrollIntoView({behavior:"smooth",block:"center"}); };
   let moved=false; MAP.on("dragstart zoomstart",()=>{ moved=true; });
   MAP.on("moveend",()=>{ if(moved) MAPV.view={id,c:MAP.getCenter(),z:MAP.getZoom()}; follow(); }); follow();
-  if(ME&&MAPV.me) ME=L.circleMarker(MAPV.me,{radius:8,color:"#fff",weight:3,fillColor:"#2F6FDE",fillOpacity:1}).addTo(MAP);
+  if(ME&&MAPV.me) ME=L.marker(MAPV.me,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP);
   box.addEventListener("click",e=>{ const a=e.target.closest("a.pa"); if(!a) return; e.preventDefault(); if(window.__pickF) window.__pickF("area",a.dataset.area); });
 }
 
