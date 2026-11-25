@@ -252,6 +252,26 @@ def fetch_iamsterdam_ballet(status, listing_dir):
 def fetch_extras(status, today, want):
     """Sources read from an API or a plain page, no browser needed. Each failure keeps the previous data (see build.py)."""
     sys.path.insert(0, os.path.join(HERE, "parsers"))
+    if not want or "frascati" in want:
+        # Frascati's agenda is paged (?p54_page=N, 10 productions a page) and needs a cookie jar; read every page,
+        # convert to the same markdown the browser render gives, and replace the one-page render.
+        import tempfile, time as _t
+        jar = tempfile.mktemp(suffix=".cookies"); parts, seen = [], set()
+        try:
+            for n in range(1, 9):
+                url = "https://www.frascatitheater.nl/nl/agenda" + ("" if n == 1 else f"?p54_page={n}")
+                r = subprocess.run(["curl", "-sS", "-L", "--max-redirs", "8", "-m", "40", "-A", UA, "-c", jar, "-b", jar, "-w", "\n%{http_code}", url], capture_output=True, text=True)
+                body, _, code = r.stdout.rpartition("\n")
+                ids = set(re.findall(r'data-entry-id="(\d+)"', body)) if code.strip() == "200" else set()
+                if not ids - seen: break
+                seen |= ids; parts.append(to_md(body)); _t.sleep(1.5)
+        except Exception as ex:
+            status["frascati"] = f"paged fetch error {str(ex)[:50]}"
+        finally:
+            if os.path.exists(jar): os.remove(jar)
+        if len(seen) >= 10:
+            open(os.path.join(DATA, "frascati.md"), "w").write("SOURCE: https://www.frascatitheater.nl/nl/agenda\n\n" + "\n\n".join(parts))
+            status["frascati"] = f"ok ({len(seen)} productions, {len(parts)} pages)"
     if not want or "ra" in want:
         import ra
         try: status["ra"] = f"ok ({ra.fetch(os.path.join(DATA, 'ra'), today)} listings)"

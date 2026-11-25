@@ -13,7 +13,8 @@ except ImportError:  # pragma: no cover
     from parsers._dates import MONTHS, make_date, hhmm
 
 BASE = "https://www.frascatitheater.nl"
-PERF = re.compile(r"\+\s*(?:ma|di|wo|do|vr|za|zo)\s+(\d{1,2})\s+([a-z]+)\s*\n\s*(\d{1,2}:\d{2})([^+]*)", re.I)
+PERF = re.compile(r"\+\s*(?:ma|di|wo|do|vr|za|zo)\s+(\d{1,2})\s+([a-z]+)(?:\s+(20\d\d))?\s*\n\s*(\d{1,2}:\d{2})([^+]*)", re.I)
+TOUR = re.compile(r"tourlocatie|op reis", re.I)   # Frascati productions touring outside Amsterdam
 
 
 def parse(text, today):
@@ -27,14 +28,16 @@ def parse(text, today):
         cat = "dance" if re.search(r"\bdans\b", genres) else ("music" if "muziektheater" in genres else "theatre")
         price = re.search(r"€\s?(\d+),(\d{2})", blk)
         for m in PERF.finditer(blk):
-            day, mon, hm, rest = m.groups()
+            day, mon, yr, hm, rest = m.groups()
             mo = MONTHS.get(mon.lower()[:4]) or MONTHS.get(mon.lower()[:3])
-            if not mo or "Geweest" in rest:
+            if not mo or "Geweest" in rest or TOUR.search(rest):
                 continue
-            d = make_date(int(day), mo, None, today)
+            d = make_date(int(day), mo, int(yr) if yr else None, today)
             if not d or d < today or d > today + timedelta(days=240):
                 continue
-            e = {"t": title, "d": d.isoformat(), "h": hhmm(hm), "v": "Frascati", "c": cat, "u": url, "s": "frascati"}
+            hall = re.search(r"\bFrascati [1-4]\b", rest)
+            e = {"t": title, "d": d.isoformat(), "h": hhmm(hm), "v": "Frascati" + (f" · {hall.group(0)}" if hall else ""), "c": cat, "u": url, "s": "frascati"}
+            if re.search(r"uitverkocht", rest, re.I): e["so"] = 1
             note = []
             if re.search(r"première", rest, re.I):
                 note.append("Premiere")
