@@ -84,6 +84,8 @@ SOURCES = {
     "muziekgebouw": ("Muziekgebouw aan 't IJ", "https://www.muziekgebouw.nl/agenda"),
     "splendor": ("Splendor", "https://www.splendoramsterdam.com/en/agenda"),
     "orgelpark": ("Orgelpark", "https://www.orgelpark.nl/en/agenda"),
+    "bellevue": ("Theater Bellevue", "https://www.theaterbellevue.nl/agenda"),
+    "kleinekomedie": ("De Kleine Komedie", "https://www.dekleinekomedie.nl/agenda"),
     "zaal100": ("Zaal 100", "https://www.zaal100.nl/programma/"),
     "perdu": ("Perdu", "https://www.perdu.nl/agenda/"),
     "framerframed": ("Framer Framed", "https://framerframed.nl/en/agenda/"),
@@ -231,6 +233,10 @@ def collect(today):
         _in = _m.load(_d) if os.path.isdir(_d) else ("", {})
         if _in[0]: per[_k] = run(_k, _m.parse_pages, *_in, today)
         else: per[_k] = []           # fetch failed this run: the previous events are kept below
+    _ec = importlib.import_module("eventcard")
+    _ecd = _ec.load(os.path.join(DATA, "eventcard"))
+    for _k in _ec.SITES:
+        per[_k] = run(_k, _ec.parse_site, _k, _ecd[_k], today) if _ecd.get(_k) else []
     _tr = importlib.import_module("tribe")
     _data, _ = _tr.load(os.path.join(DATA, "tribe"))
     for _k in _tr.SITES:
@@ -456,7 +462,7 @@ def main():
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
             kept.append(k)
     # Venues read from their own site: drop the I amsterdam / RA copies for the dates that site covers
-    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo")):
+    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo"), ("bellevue", "Theater Bellevue"), ("kleinekomedie", "De Kleine Komedie"), ("splendor", "Splendor"), ("orgelpark", "Orgelpark")):
         own = per.get(src) or []
         if not own: continue
         last = max(e["d"] for e in own)

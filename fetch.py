@@ -331,6 +331,10 @@ def fetch_extras(status, today, want):
         import orgelpark
         try: status["orgelpark"] = f"ok ({orgelpark.fetch(os.path.join(DATA, 'orgelpark'))} events)"
         except Exception as ex: status["orgelpark"] = f"error {str(ex)[:60]}"
+    import eventcard
+    if not want or any(k in want for k in eventcard.SITES):
+        try: status["eventcard"] = f"ok ({eventcard.fetch(os.path.join(DATA, 'eventcard'), [k for k in eventcard.SITES if not want or k in want])} shows)"
+        except Exception as ex: status["eventcard"] = f"error {str(ex)[:60]}"
     if not want or "paradiso" in want:
         import paradiso, shutil
         try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"
