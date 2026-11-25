@@ -61,7 +61,7 @@ PAGES = {
     "tanker": "https://www.detanker.nl/agenda",
     "prik": "https://www.prikamsterdam.nl",
 }
-KEEP_HTML = {"cinetol"}
+KEEP_HTML = {"cinetol", "tolhuistuin"}
 LOAD_MORE = {"tolhuistuin", "dehallen", "frascati"}
 BLOCKED_OK = {"schooloflife"}  # Claude writes this file via WebFetch, keep it
 EMPTY_HINTS = ["Sorry, no events right now"]

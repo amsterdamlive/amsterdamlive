@@ -189,6 +189,10 @@ def collect(today):
         f = os.path.join(DATA, f"{key}.md")
         if not os.path.exists(f): per[key] = []; continue
         per[key] = run(key, importlib.import_module(key).parse, open(f, errors="ignore").read(), today)
+    th = os.path.join(DATA, "tolhuistuin.html")          # Tolhuistuin's own event JSON: times, end times, prices, halls
+    if os.path.exists(th):
+        _evs = run("tolhuistuin", importlib.import_module("tolhuistuin").parse_json, open(th, errors="ignore").read(), today)
+        if _evs: per["tolhuistuin"] = _evs
     _det = importlib.import_module("_detail")
     for key in _det.SOURCES:
         if per.get(key):
