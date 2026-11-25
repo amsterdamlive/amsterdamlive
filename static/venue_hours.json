@@ -166,5 +166,35 @@
   "sun": "09:00-17:00",
   "src": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours",
   "note": "Hours change by month, check the site"
+ },
+ "Nationaal Holocaustmuseum": {
+  "mon": "10:00-17:00",
+  "tue": "10:00-17:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "10:00-17:00",
+  "sat": "10:00-17:00",
+  "sun": "10:00-17:00",
+  "src": "https://jck.nl/en/location/national-holocaust-museum"
+ },
+ "Moco Museum": {
+  "mon": "09:00-19:00",
+  "tue": "09:00-19:00",
+  "wed": "09:00-19:00",
+  "thu": "09:00-19:00",
+  "fri": "09:00-20:00",
+  "sat": "09:00-20:00",
+  "src": "https://www.mocomuseum.com/amsterdam/visit-tickets-amsterdam/",
+  "note": "Hours change through the year; these run to 17 Dec"
+ },
+ "Ambassade Art Gallery": {
+  "mon": "closed",
+  "tue": "12:00-15:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "11:00-19:00",
+  "sat": "11:00-19:00",
+  "sun": "12:00-17:00",
+  "src": "https://www.ambassadeartgallery.com/"
  }
 }

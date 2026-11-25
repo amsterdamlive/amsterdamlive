@@ -2,8 +2,9 @@
 
 Only events that a parser marks with "tl": 1 are touched. That is the protest and activism sources, where the
 language of the source should not keep people away. Results are saved in translations.json, so every text uses
-DeepL's free quota once. Without a DEEPL_API_KEY (GitHub repository secret), or when DeepL is down or over quota,
-the original text simply stays and nothing else breaks.
+DeepL's free quota once. Without a DEEPL_API_KEY (GitHub repository secret) the open Opus-MT Dutch-to-English model
+(Helsinki-NLP/opus-mt-nl-en, run inside the refresh, no account needed) is used instead. If neither works, the original
+text simply stays and nothing else breaks.
 
 The original title is kept in "to" whenever it was translated.
 """
@@ -38,6 +39,25 @@ def _call(key, texts):
         return [t["text"] for t in json.load(r)["translations"]]
 
 
+_MODEL = None
+
+
+def _call_local(key, texts):
+    """Opus-MT on the refresh machine. Loaded once, only when there is something new to translate."""
+    global _MODEL
+    from transformers import MarianMTModel, MarianTokenizer
+    if _MODEL is None:
+        name = "Helsinki-NLP/opus-mt-nl-en"
+        _MODEL = (MarianTokenizer.from_pretrained(name), MarianMTModel.from_pretrained(name))
+    tok, model = _MODEL
+    out = []
+    for i in range(0, len(texts), 8):
+        batch = tok(texts[i:i + 8], return_tensors="pt", padding=True, truncation=True, max_length=400)
+        gen = model.generate(**batch, max_new_tokens=400, num_beams=2)
+        out += tok.batch_decode(gen, skip_special_tokens=True)
+    return out
+
+
 def enrich(events, call=_call):
     """Replace Dutch title and description with English on events marked tl=1. Returns how many texts were newly translated."""
     flagged = [e for e in events if e.pop("tl", None)]
@@ -53,8 +73,13 @@ def enrich(events, call=_call):
                 need.append(s)
     done = 0
     if need and not key:
-        print(f"  translation skipped: no DEEPL_API_KEY, {len(need)} texts stay as the source wrote them")
-    elif need:
+        try:
+            import transformers  # noqa: F401
+            call, key = _call_local, "local"
+            print(f"  translating {len(need)} texts with Opus-MT (no DeepL key)")
+        except ImportError:
+            print(f"  translation skipped: no DEEPL_API_KEY and no local model, {len(need)} texts stay as the source wrote them")
+    if need and key:
         budget = MAX_CHARS
         i = 0
         while i < len(need) and budget > 0:
