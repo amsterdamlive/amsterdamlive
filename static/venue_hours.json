@@ -336,5 +336,15 @@
   "sat": "10:00-17:00",
   "sun": "10:00-17:00",
   "src": "https://www.museum.nl/en/museum-van-loon"
+ },
+ "Beautiful Distress": {
+  "mon": "closed",
+  "tue": "closed",
+  "wed": "closed",
+  "thu": "12:00-17:30",
+  "fri": "12:00-17:30",
+  "sat": "12:00-17:30",
+  "sun": "12:00-17:30",
+  "src": "https://www.beautifuldistress.org/"
  }
 }
