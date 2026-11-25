@@ -386,6 +386,17 @@ def read_vrankrijk(t):
     return None
 
 
+def read_westergas(t):
+    """Westergas links to each hall's own page. Theater De Krakeling: 'Prijzen tussen **€ 1,00** en **€ 5,00**' or
+    'Prijs **€ 12,50**'. Gashouder and Comedytrain sell through Ticketmaster or their own shops and show no price."""
+    m = _m(r"Prijzen tussen\s*\**\s*€\s*(\d+(?:[.,]\d{1,2})?)\s*\**\s*en\s*\**\s*€\s*(\d+(?:[.,]\d{1,2})?)", t)
+    if m:
+        f = lambda x: "€" + re.sub(r"[.,]00$", "", x.replace(".", ","))
+        return f(m.group(1)) + " to " + f(m.group(2))
+    m = _m(r"\bPrijs:?\s*\**\s*€\s*(\d+(?:[.,]\d{1,2})?)", t)
+    return clean("€" + m.group(1)) if m else None
+
+
 def _nothing(t):
     return None
 
@@ -395,7 +406,7 @@ READERS = {
     "radar": read_radar, "amsterdammuseum": read_amsterdammuseum, "verzetsmuseum": read_verzetsmuseum,
     "verbroederij": read_verbroederij, "xr": read_xr, "iisg": read_iisg, "marineterrein": read_marineterrein,
     "offbeat": read_offbeat, "odessa": read_odessa, "dezwijger": read_dezwijger,
-    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "vrankrijk": read_vrankrijk, "splendor": _nothing, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
+    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "vrankrijk": read_vrankrijk, "splendor": _nothing, "westergas": read_westergas, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
 }
 
 
