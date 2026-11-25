@@ -1107,7 +1107,7 @@ let cinTimer; $("#cinq").addEventListener("input",e=>{ clearTimeout(cinTimer); c
 
 /* ---------- Exhibitions tab (All | My list) ---------- */
 const EXH = EVENTS.filter(e=>span(e) && e.c==="exhibition" && (e.ed||e.d)>=todayIso);
-const EX_SUBJ = [["Art","#A8504B"],["Photography","#46698F"],["Design","#775A8E"],["Science","#45808A"],["History","#7A6A3F"],["Other","#8A857F"]];
+const EX_SUBJ = [["Art","#A8504B"],["Photography","#46698F"],["Design","#775A8E"],["Science","#45808A"],["History","#7A6A3F"],["Ongoing","#4F7A68"],["Other","#8A857F"]];
 const EX_RX = [
   ["Photography", /fotograf|photo|\bfoam\b|\bfoto/i],
   ["Design", /architect|arcam|design|ontwerp|fashion|mode\b|\bhuis\b.*stijl/i],
@@ -1116,6 +1116,7 @@ const EX_RX = [
   ["Art", /\bart\b|kunst|gallery|galerie|moco|straat|stedelijk|rijksmuseum|van gogh|arti et|painting|schilder|sculpt|beeld|exhibition|expositie|tentoonstelling|museum/i]
 ];
 function exSubject(e){
+  if(e.og) return "Ongoing";
   if(e.c!=="exhibition" && !/museum|expo|tentoonst|galer/i.test((e.t||"")+" "+(e.v||""))) return "Other";
   const t=(e.t||"")+" "+(e.v||"")+" "+(e.b||"");
   for(const [k,rx] of EX_RX) if(rx.test(t)) return k;

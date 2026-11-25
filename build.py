@@ -400,6 +400,13 @@ def merge(per):
     for e in out:
         if e.get("c") == "protest": e.pop("nl", None)    # protests are never hidden by the English-friendly filter
         if not e.get("p") and (e.get("c") == "protest" or e.get("s") == "amsterdamcal"): e["p"] = "Free"   # public meetings and demonstrations cost nothing
+        # Things that run for weeks with no set time (markets, light festivals, long programmes) are list items, not
+        # calendar items: they go to the Exhibitions tab under "Ongoing".
+        if e.get("ed") and not e.get("h") and e.get("c") not in ("film", "exhibition", "protest"):
+            try:
+                if (datetime.date.fromisoformat(e["ed"]) - datetime.date.fromisoformat(e["d"])).days > 10:
+                    e["oc"], e["c"], e["og"] = e["c"], "exhibition", 1
+            except ValueError: pass
     out = merge_protests(out)
     for e in out:
         if e.get("nl") or e.pop("en", None) or e.get("c") not in LANGCATS: continue
