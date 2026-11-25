@@ -196,5 +196,54 @@
   "sat": "11:00-19:00",
   "sun": "12:00-17:00",
   "src": "https://www.ambassadeartgallery.com/"
+ },
+ "H'ART Museum": {
+  "mon": "10:00-17:00",
+  "tue": "10:00-17:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "10:00-17:00",
+  "sat": "10:00-17:00",
+  "sun": "10:00-17:00",
+  "src": "https://www.hartmuseum.nl/en/plan-your-visit/"
+ },
+ "Museum Rembrandthuis": {
+  "mon": "10:00-17:00",
+  "tue": "10:00-17:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "10:00-17:00",
+  "sat": "10:00-17:00",
+  "sun": "10:00-17:00",
+  "src": "https://www.rembrandthuis.nl/en/plan-your-visit/visitor-information/opening-hours-fees/",
+  "note": "Until 18:00 from 19 Dec; holiday hours on the site"
+ },
+ "Arti et Amicitiae": {
+  "mon": "closed",
+  "tue": "12:00-17:00",
+  "wed": "12:00-17:00",
+  "thu": "12:00-17:00",
+  "fri": "12:00-17:00",
+  "sat": "12:00-17:00",
+  "sun": "12:00-17:00",
+  "src": "https://arti.nl/openingstijden/",
+  "note": "Exhibition hours"
+ },
+ "Stadsmuseum Weesp": {
+  "tue": "11:00-17:00",
+  "wed": "11:00-17:00",
+  "thu": "11:00-17:00",
+  "fri": "11:00-17:00",
+  "sat": "13:00-16:00",
+  "sun": "13:00-16:00",
+  "src": "https://museumweesp.nl/actueel/openingstijden-en-prijzen"
+ },
+ "IISG": {
+  "mon": "08:00-18:00",
+  "tue": "08:00-18:00",
+  "wed": "08:00-18:00",
+  "thu": "08:00-18:00",
+  "fri": "08:00-18:00",
+  "src": "https://iisg.amsterdam/en"
  }
 }
