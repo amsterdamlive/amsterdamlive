@@ -457,13 +457,13 @@ body.shared #sharednote{display:flex}
 .xmh{display:none!important}
 /* list rows: colour stripe for the type; Queer tag in rainbow; phone: stripe + coloured word instead of the type tag,
    sticky day-part headings, List | Map as a bar at the bottom */
-.ev.st{position:relative;padding-left:20px}
-.ev.st::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--tc)}
+.ev.st{position:relative;padding-left:18px}
+.ev.st::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--tc)}
 .ev .tw{display:none}
 .tag.tq{background:linear-gradient(90deg,#C0392B,#D9731F,#C9A21B,#2E8B57,#2F5DA8,#7B3F9E)!important;text-shadow:0 0 2px rgba(0,0,0,.55),0 1px 0 rgba(0,0,0,.4)}
 @media(max-width:700px){
   .ev.st{padding-left:16px}
-  .ev.st::before{width:5px}
+  .ev.st::before{width:3px}
   .ev.st .tag.ty{display:none}
   .ev.st .tw{display:inline;font:800 11px var(--body);text-transform:uppercase;letter-spacing:.05em}
   .ev.st .tw::after{content:" · ";color:#444;font-weight:400}
