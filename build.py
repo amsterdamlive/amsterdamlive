@@ -82,6 +82,8 @@ SOURCES = {
     "comedycafe": ("Comedy Café Amsterdam", "https://www.comedycafe.nl/agenda/"),
     "maloemelo": ("Maloe Melo", "https://www.maloemelo.com/"),
     "muziekgebouw": ("Muziekgebouw aan 't IJ", "https://www.muziekgebouw.nl/agenda"),
+    "splendor": ("Splendor", "https://www.splendoramsterdam.com/en/agenda"),
+    "orgelpark": ("Orgelpark", "https://www.orgelpark.nl/en/agenda"),
     "zaal100": ("Zaal 100", "https://www.zaal100.nl/programma/"),
     "perdu": ("Perdu", "https://www.perdu.nl/agenda/"),
     "framerframed": ("Framer Framed", "https://framerframed.nl/en/agenda/"),
@@ -223,7 +225,7 @@ def collect(today):
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
     per["debalie"] = run("debalie", importlib.import_module("debalie").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
-    for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso", "zaal100", "perdu", "framerframed", "muziekgebouw"):
+    for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso", "zaal100", "perdu", "framerframed", "muziekgebouw", "splendor", "orgelpark"):
         _d = os.path.join(DATA, _k)
         _m = importlib.import_module(_k)
         _in = _m.load(_d) if os.path.isdir(_d) else ("", {})

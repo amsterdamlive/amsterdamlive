@@ -354,8 +354,8 @@ PLATFORMS = [(re.compile(r"(^|\.)tickets\.paradiso\.nl$"), read_paylogic), (re.c
              (re.compile(r"^(tickets\.(debalie|ccamstel)\.nl|activetickets\.[\w-]+\.nl)$"), read_activetickets)]
 FOLLOW = {"tolhuistuin": link_paradiso, "garagenoord": link_weticket, "desering": link_weticket,
           "skatecafe": link_weticket, "volkshotel": link_weticket, "cinetol": link_stager, "radion": link_stager,
-          "debalie": link_activetickets, "ccamstel": link_activetickets}
-RENDER_HOSTS = {"garagenoord.weticket.io", "skatecafe.weticket.io", "tickets.paradiso.nl", "cinetol.stager.co", "radionamsterdam.stager.co"}    # ticket shop hosts that need a real browser (all others: plain HTTP)
+          "debalie": link_activetickets, "ccamstel": link_activetickets, "splendor": link_stager}
+RENDER_HOSTS = {"splendor.stager.co", "garagenoord.weticket.io", "skatecafe.weticket.io", "tickets.paradiso.nl", "cinetol.stager.co", "radionamsterdam.stager.co"}    # ticket shop hosts that need a real browser (all others: plain HTTP)
 
 
 def read_ticket_page(ticket_url, text, title=None, date=None):
@@ -395,7 +395,7 @@ READERS = {
     "radar": read_radar, "amsterdammuseum": read_amsterdammuseum, "verzetsmuseum": read_verzetsmuseum,
     "verbroederij": read_verbroederij, "xr": read_xr, "iisg": read_iisg, "marineterrein": read_marineterrein,
     "offbeat": read_offbeat, "odessa": read_odessa, "dezwijger": read_dezwijger,
-    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "vrankrijk": read_vrankrijk, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
+    "radion": _nothing, "garagenoord": _nothing, "debalie": _nothing, "ccamstel": _nothing, "vrankrijk": read_vrankrijk, "splendor": _nothing, "desering": _nothing, "skatecafe": _nothing, "volkshotel": _nothing,
 }
 
 
