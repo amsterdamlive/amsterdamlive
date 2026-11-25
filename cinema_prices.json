@@ -60,5 +60,72 @@
   },
   "src": "https://depijp.rialtofilm.nl/nl/informatie/ticketverkoop",
   "checked": "2026-11-26"
+ },
+ "Filmhallen": {
+  "p": "€13,50",
+  "pd": {
+   "cjp": "€9",
+   "student": "€9",
+   "stadspas": "€8"
+  },
+  "src": "https://filmhallen.nl/informatie/kaartverkoop/",
+  "checked": "2026-11-26",
+  "note": "discounts at the box office only"
+ },
+ "Studio/K": {
+  "p": "€13,50",
+  "pd": {
+   "cjp": "€9",
+   "student": "€9",
+   "stadspas": "€7"
+  },
+  "src": "https://kassa.studio-k.nu/",
+  "checked": "2026-11-26"
+ },
+ "FC Hyena": {
+  "p": "€12,50",
+  "pd": {
+   "cjp": "€10",
+   "student": "€10",
+   "stadspas": "€10"
+  },
+  "src": "https://tickets.fchyena.nl/",
+  "checked": "2026-11-26"
+ },
+ "Kriterion": {
+  "p": "€12",
+  "pd": {
+   "cjp": "€8,50",
+   "student": "€8,50"
+  },
+  "src": "https://tickets.kriterion.nl/",
+  "checked": "2026-11-26"
+ },
+ "Cinema The Pulse": {
+  "p": "€13,50",
+  "pd": {
+   "cjp": "€9,50",
+   "student": "€9,50"
+  },
+  "src": "https://cinemathepulse.com/",
+  "checked": "2026-11-26"
+ },
+ "Cinema Amstelveen": {
+  "p": "€11,50",
+  "pd": {
+   "cjp": "€10"
+  },
+  "src": "https://apps.ticketmatic.com/widgets/schouwburg_amstelveen/",
+  "checked": "2026-11-26",
+  "note": "includes the €1 booking fee"
+ },
+ "De Omval": {
+  "p": "€11,50",
+  "pd": {
+   "stadspas": "€2"
+  },
+  "src": "https://www.theaterdeomval.nl/kassa-en-kaartverkoop-sb2l",
+  "checked": "2026-11-26",
+  "note": "youth films €7,50"
  }
 }
