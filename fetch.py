@@ -291,6 +291,12 @@ def fetch_extras(status, today, want):
         except Exception as ex:
             status["nieuweliefde"] = f"error {str(ex)[:60]}"
             shutil.rmtree(os.path.join(DATA, "nieuweliefde"), ignore_errors=True)
+    if not want or "pllek" in want:
+        import pllek, shutil
+        try: status["pllek"] = f"ok ({pllek.fetch(os.path.join(DATA, 'pllek'))} events)"
+        except Exception as ex:
+            status["pllek"] = f"error {str(ex)[:60]}"
+            shutil.rmtree(os.path.join(DATA, "pllek"), ignore_errors=True)
     if not want or "paradiso" in want:
         import paradiso, shutil
         try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"
