@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>About What's on A'dam</title>
+<title>About Amsterdam Out</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:light;--bg:#CEC9C2;--sheet:#DFDBD5;--card:#FDFCFA;--card2:#F6F2EB;--ink:#151213;--hred:#C23A35;--yel:#FFD500;--bw:1.5px;--display:Anton,Impact,sans-serif;--body:Archivo,system-ui,sans-serif}
@@ -131,7 +131,7 @@ details.a .in h4:first-child{margin-top:0}
 .hint{border-left-color:var(--ink)}
 .next{margin:0 0 10px;padding-left:18px}.next li{margin:4px 0}
 </style></head><body><div class="wrap">
-<div class="flag"><div class="rs"></div><div class="bs"><h1><a href="index.html">What's on <em>A'dam</em></a></h1><span style="display:flex;align-items:center;gap:18px"><b style="color:#fff;font:800 15px Archivo,sans-serif;border-bottom:2px solid #fff;padding-bottom:1px">About</b><svg width="86" height="26" viewBox="0 0 86 26" aria-hidden="true"><path d="M3 3L23 23M23 3L3 23M33 3L53 23M53 3L33 23M63 3L83 23M83 3L63 23" stroke="#fff" stroke-width="5" fill="none"/></svg></span></div><div class="rs"></div></div>
+<div class="flag"><div class="rs"></div><div class="bs"><h1><a href="index.html"><em>Amsterdam</em> Out</a></h1><span style="display:flex;align-items:center;gap:18px"><b style="color:#fff;font:800 15px Archivo,sans-serif;border-bottom:2px solid #fff;padding-bottom:1px">About</b><svg width="86" height="26" viewBox="0 0 86 26" aria-hidden="true"><path d="M3 3L23 23M23 3L3 23M33 3L53 23M53 3L33 23M63 3L83 23M83 3L63 23" stroke="#fff" stroke-width="5" fill="none"/></svg></span></div><div class="rs"></div></div>
 <div class="tabsrow"><a href="index.html">Agenda</a><a href="index.html">Cinema</a><a href="index.html">Exhibitions</a></div>
 <div class="col">
 <section class="hero"><h2>Everything on in Amsterdam, in one place.</h2><p>Gigs, films, exhibitions, talks, protests and small weird things from <span class="nsrc">70</span> places. Updated twice a day. Free, no ads, no tracking.</p></section>
@@ -219,7 +219,7 @@ document.getElementById('ff').onsubmit=async e=>{e.preventDefault();const f=e.ta
  if(!f.message.value.trim()){err.textContent='Please write a message first.';err.style.display='block';return}
  if(kind==='r'&&!f.email.value.trim()){err.textContent='Please add your email so I can check it is you.';err.style.display='block';return}
  const b=document.getElementById('sendb');b.disabled=true;b.textContent='Sending...';
- const body={access_key:f.access_key.value,subject:names[kind]+" (What's on A'dam)",from_name:f.from_name.value,botcheck:f.botcheck.checked,kind:names[kind],message:f.message.value,link:f.link.value,connection:kind==='r'?f.connection.value:'',email:f.email.value};
+ const body={access_key:f.access_key.value,subject:names[kind]+" (Amsterdam Out)",from_name:f.from_name.value,botcheck:f.botcheck.checked,kind:names[kind],message:f.message.value,link:f.link.value,connection:kind==='r'?f.connection.value:'',email:f.email.value};
  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});const j=await r.json();
   if(j.success){f.style.display='none';document.querySelector('.kinds').style.display='none';document.querySelector('.sent').style.display='block'}
   else throw new Error(j.message||'failed')}

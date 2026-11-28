@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>What's on A'dam</title>
+<title>Amsterdam Out</title>
 <meta name="description" content="Everything on in Amsterdam today, from squats to concert halls, in one agenda. Updated twice a day.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -394,6 +394,7 @@ nav.tabs button.ade{transform:none;margin-left:6px}
 #wel .wc{position:relative;background:#fff;border:3px solid #111;box-shadow:8px 8px 0 #111;max-width:440px;width:100%;padding:22px 22px 16px;animation:wu .35s ease;background-image:radial-gradient(#0000000d 1px,transparent 1px);background-size:4px 4px}
 #wel .wx{position:absolute;top:6px;right:10px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:#111}
 #wel .wk{font:800 12px Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C23A35}
+#wel h2 em{font-style:normal;color:#C23A35}
 #wel h2{margin:2px 0 8px;font:400 clamp(34px,9vw,48px)/.92 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
 #wel .wl{margin:0 0 16px;font:500 15px/1.4 Archivo,sans-serif}
 #wel .wg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
@@ -536,9 +537,9 @@ nav.tabs .abouttabx{margin-left:auto;background:var(--card);color:var(--ink);pad
 </head>
 <body>
 <div class="wrap">
-  <header class="flag" aria-label="What's on Amsterdam">
+  <header class="flag" aria-label="Amsterdam Out">
     <div class="rs"></div>
-    <div class="bs"><h1>What's on <em>A'dam</em></h1>
+    <div class="bs"><h1><em>Amsterdam</em> Out</h1>
       <span class="xs" aria-hidden="true">
         <svg viewBox="0 0 40 40"><path d="M5 5L35 35M35 5L5 35" stroke="#fff" stroke-width="8" fill="none"/></svg>
         <svg viewBox="0 0 40 40"><path d="M5 5L35 35M35 5L5 35" stroke="#fff" stroke-width="8" fill="none"/></svg>
@@ -1483,7 +1484,7 @@ $("#stamp").textContent=`Updated twice a day, last ${age<=0?"today":age===1?"yes
 if(age>=3) $("#stamp").classList.add("old");
 if(CONTACT_EMAIL && !CONTACT_EMAIL.startsWith("__")){
   $("#contact").innerHTML=`Venue or organiser and want something changed or removed? Email <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`;
-  const s=$("#suggest"); s.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("What's on A'dam: suggestion")}`; s.hidden=false;
+  const s=$("#suggest"); s.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Amsterdam Out: suggestion")}`; s.hidden=false;
 }
 updateWantCount();
 if(ADEV.length){ $("#tab-ade").hidden=false; }
@@ -1639,7 +1640,7 @@ function welcome(){
   if(document.getElementById('wel')) return;
   const w=document.createElement('div'); w.id='wel'; w.setAttribute('role','dialog'); w.setAttribute('aria-label','Welcome');
   w.innerHTML='<div class="wc"><button class="wx" aria-label="Close">&times;</button>'+
-   '<div class="wk">Welcome to</div><h2>What&rsquo;s on A&rsquo;dam</h2>'+
+   '<div class="wk">Welcome to</div><h2><em>Amsterdam</em> Out</h2>'+
    '<p class="wl">Everything on in Amsterdam, from the big venues to the small community spots. Free, no ads.</p>'+
    '<div class="wg"><div><i class="w1"><b>WED</b><b class="on">THU</b><b>FRI</b></i><span>Pick a day</span></div>'+
    '<div><i class="w2"><b style="background:#A8504B">Music</b><b style="background:#775A8E">Talk</b></i><span>Filter it</span></div>'+

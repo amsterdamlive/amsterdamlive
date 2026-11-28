@@ -1,4 +1,4 @@
-# What's on A'dam
+# Amsterdam Out
 
 A free, non-commercial agenda that puts events from Amsterdam venues and agendas in one place.
 Every event links back to its original listing. No ads, no tickets, no tracking.

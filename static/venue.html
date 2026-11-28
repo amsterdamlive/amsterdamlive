@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Venue, What's on A'dam</title>
+<title>Venue, Amsterdam Out</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:light;--bg:#CEC9C2;--sheet:#DFDBD5;--card:#FDFCFA;--card2:#F6F2EB;--ink:#151213;--hred:#C23A35;--yel:#FFD500;--bw:1.5px;--display:Anton,Impact,sans-serif;--body:Archivo,system-ui,sans-serif}
@@ -31,14 +31,14 @@ ul{margin:0;padding-left:18px;display:grid;gap:4px}
 .ev .t{font:400 24px/1.05 var(--display);color:var(--hred)}.ev .t small{display:block;font:800 10px var(--body);text-transform:uppercase;color:#555}
 .ev .tt{font-weight:800;font-size:16px;text-decoration:none;color:var(--ink)}.ev p{font-size:13px;color:#444}
 @media(max-width:700px){body{padding:8px 6px 40px}.wrap{padding:12px}}</style></head><body><div class="wrap">
-<header class="flag"><div class="rs"></div><div class="bs"><h1><a href="index.html">What's on <em>A'dam</em></a></h1></div><div class="rs"></div></header>
+<header class="flag"><div class="rs"></div><div class="bs"><h1><a href="index.html"><em>Amsterdam</em> Out</a></h1></div><div class="rs"></div></header>
 <a class="back" href="index.html">&larr; Back to the agenda</a>
 <div class="sec" id="vh"><h2 id="vn" style="margin:0">Venue</h2><p id="vm"></p><p id="vd"></p></div>
 <button class="btn" id="showonly" onclick="try{sessionStorage.setItem('pickVenue',v)}catch(e){};location.href='index.html'">Show only this venue in the agenda</button>
 <h2>Coming up here</h2><div id="vl" class="evl"></div>
 <script>
 let v=decodeURIComponent((location.hash||'').slice(1))||'Paradiso';
-document.getElementById('vn').textContent=v; document.title=v+", What's on A'dam";
+document.getElementById('vn').textContent=v; document.title=v+", Amsterdam Out";
 fetch('events.json').then(r=>r.json()).then(D=>{
  const ev=D.events||D; const t=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
  const mine=ev.filter(e=>e.c!=='film'&&e.v&&(e.v===v||e.v.split(' · ')[0]===v)&&(e.ed||e.d)>=t).sort((a,b)=>(a.d+(a.h||'')).localeCompare(b.d+(b.h||''))).slice(0,30);
