@@ -167,7 +167,7 @@ def fetch_radar(status):
             json.load(open(out)); status["radar"] = "ok"; return
         except Exception:
             status["radar"] = f"error {code} (not valid data)"; time.sleep(5)
-    os.remove(out)                                # build.py then keeps the previous radar events
+    if os.path.exists(out): os.remove(out)        # build.py then keeps the previous radar events
 
 def fetch_ade(status, today, max_pages=80):
     """ADE's public programme listing (JSON, 40 per page). Politely: one page per second, stops at the first empty page."""
