@@ -46,7 +46,8 @@ def _events(html):
 
 
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "paradiso_cache.json")
-MAX_NEW = 300
+MAX_NEW = 80        # pages per run; the cache fills up over a few runs
+BUDGET = 240        # seconds per run for the sitemap pages, so the refresh stays inside its time limit
 
 
 def _get(url):
@@ -82,8 +83,9 @@ def fetch_sitemap(skip_ids, today):
             c = cache.get(eid)
             if c is None or (c.get("d", "") <= soon and c.get("chk") != today.isoformat()): todo.append((url, eid))
         time.sleep(1)
-    n = 0
+    n = 0; t0 = time.time()
     for url, eid in todo[:MAX_NEW]:
+        if time.time() - t0 > BUDGET: break
         html = _get(url); time.sleep(1)
         ld = _ld(html)
         if not ld or not ld.get("startDate"):

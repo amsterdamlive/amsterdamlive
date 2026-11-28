@@ -20,7 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,7 +68,7 @@ jobs:
         if: steps.mode.outputs.fast != 'true'
         env:
           TZ: Europe/Amsterdam
-        run: python fetch.py
+        run: python -u fetch.py
 
       - name: Build site
         env:
