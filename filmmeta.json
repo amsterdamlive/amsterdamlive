@@ -2545,6 +2545,24 @@
 "v": 4,
 "yr": 2026
 },
+"chronovisor 2026": {
+"dr": "Kevin Walker, Jack Auen",
+"du": 99,
+"gn": [
+"Mystery",
+"Science Fiction",
+"Thriller"
+],
+"lg": [
+"en"
+],
+"sy": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
+"v": 4,
+"yr": 2026
+},
 "cine of the times presents magic mike xxl 2015 incl pre show": {
 "dr": "Gregory Jacobs",
 "du": 115,
@@ -10958,6 +10976,24 @@
 "v": 4,
 "yr": 2011
 },
+"love letter 1995": {
+"dr": "Shunji Iwai",
+"du": 117,
+"gn": [
+"Drama",
+"Romance"
+],
+"lg": [
+"ja"
+],
+"rt": 7.8,
+"sy": "After losing her fiance in a fatal accident, Hiroko was devastated. She comes across his old school address and decides to write to him. But what happens when she receives a reply for her letter?",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
+"v": 4,
+"yr": 1995
+},
 "loveless": {
 "dr": "Andrey Zvyagintsev",
 "du": 127,
@@ -14592,6 +14628,24 @@
 "tried": "2026-11-11",
 "v": 4
 },
+"scarred hearts": {
+"dr": "Radu Jude",
+"du": 141,
+"gn": [
+"Drama"
+],
+"lg": [
+"de",
+"ro"
+],
+"rt": 6.4,
+"sy": "During the summer of 1937, Emanuel, a young man in his early twenties, is committed to a sanatorium on the Black Sea coast for treatment of his bone tuberculosis. The treatment consists of painful spine…",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
+"v": 4,
+"yr": 2016
+},
 "scenes from a marriage": {
 "dr": "Ingmar Bergman",
 "du": 169,
@@ -15239,6 +15293,24 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2016
+},
+"smoke": {
+"dr": "Wayne Wang",
+"du": 112,
+"gn": [
+"Comedy",
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.2,
+"sy": "Writer Paul Benjamin is nearly hit by a bus when he leaves Auggie Wren's smoke shop. Stranger Rashid Cole saves his life, and soon middle-aged Paul tells homeless Rashid that he wouldn't mind a short-term…",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
+"v": 4,
+"yr": 1995
 },
 "sneak preview": {
 "dr": "",
@@ -17359,6 +17431,25 @@
 "tried": "2026-11-10",
 "v": 4,
 "yr": 2026
+},
+"the incident": {
+"dr": "Larry Peerce",
+"du": 99,
+"gn": [
+"Thriller",
+"Crime",
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.4,
+"sy": "Two hoodlums terrorize the passengers of a late-night New York City subway train.",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
+"v": 4,
+"yr": 1967
 },
 "the incomer": {
 "dr": "Louis Paxton",
@@ -20340,6 +20431,12 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-19",
+"v": 4
+},
+"wtf queer wednesday film night the 4th turning": {
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-28",
 "v": 4
 },
 "x the man with the x ray eyes": {
