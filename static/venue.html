@@ -8,7 +8,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);margin:0;p
 .wrap{max-width:860px;margin:0 auto;background:var(--sheet);padding:18px 22px 30px;display:grid;gap:14px}
 .flag{background:#111;display:grid;grid-template-rows:8px auto 8px}.flag .rs{background:var(--hred)}
 .flag .bs{padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
-.flag h1{margin:0;font:400 clamp(34px,6vw,54px)/.95 var(--display);text-transform:uppercase;color:#fff}.flag em{font-style:normal;color:var(--hred)}
+.flag h1{margin:0;font:400 clamp(34px,6vw,54px)/.95 var(--display);text-transform:none;color:#fff}.flag em{font-style:normal;color:var(--hred)}
 .flag a{color:inherit;text-decoration:none}
 a.back{font:800 13px var(--body);color:var(--ink)}
 h2{font:400 30px/1 var(--display);text-transform:uppercase;margin:10px 0 0}
@@ -31,7 +31,7 @@ ul{margin:0;padding-left:18px;display:grid;gap:4px}
 .ev .t{font:400 24px/1.05 var(--display);color:var(--hred)}.ev .t small{display:block;font:800 10px var(--body);text-transform:uppercase;color:#555}
 .ev .tt{font-weight:800;font-size:16px;text-decoration:none;color:var(--ink)}.ev p{font-size:13px;color:#444}
 @media(max-width:700px){body{padding:8px 6px 40px}.wrap{padding:12px}}</style></head><body><div class="wrap">
-<header class="flag"><div class="rs"></div><div class="bs"><h1><a href="index.html"><em>Amsterdam</em> Out</a></h1></div><div class="rs"></div></header>
+<header class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Out"><a href="index.html"><em>amsterdam</em>out</a></h1></div><div class="rs"></div></header>
 <a class="back" href="index.html">&larr; Back to the agenda</a>
 <div class="sec" id="vh"><h2 id="vn" style="margin:0">Venue</h2><p id="vm"></p><p id="vd"></p></div>
 <button class="btn" id="showonly" onclick="try{sessionStorage.setItem('pickVenue',v)}catch(e){};location.href='index.html'">Show only this venue in the agenda</button>
