@@ -151,7 +151,8 @@ a{color:inherit}
 .ev .mid{min-width:0}
 .ev.soldout{opacity:.55}
 .sold{display:inline-block;margin-left:8px;font:800 10px var(--body);text-transform:uppercase;letter-spacing:.06em;border:var(--bw) solid var(--ink);padding:0 5px;vertical-align:middle}
-.fest{display:inline-block;margin-left:8px;font:700 10px var(--body);text-transform:uppercase;letter-spacing:.05em;color:#6b6760;border:1px solid #b3ada5;padding:0 5px;vertical-align:middle}
+.fest{all:unset;display:inline-flex;gap:4px;align-items:center;margin-left:8px;font:700 12px var(--body);color:var(--fc);cursor:pointer;border-bottom:1.5px dotted var(--fc)}.fest i{width:8px;height:8px;background:var(--fc);display:inline-block}.fest:focus-visible{outline:2px solid var(--fc);outline-offset:2px}
+.fnow{margin:0 0 10px;font-size:13.5px;background:#fff;border:1.5px solid #151213;border-left:6px solid var(--fc);padding:8px 11px}.fnow b{color:var(--fc)}.fnowx{all:unset;cursor:pointer;text-decoration:underline;font-weight:700}
 .nl{font:700 10px var(--body);border:1px solid #888;padding:0 4px;color:#666;margin-left:6px}
 .lbl{display:inline-block;font:800 11px var(--body);padding:0 6px;border:1.5px solid var(--ink);color:var(--ink);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;margin-left:4px}
 .tag{display:inline-block;color:#fff;font:800 11px var(--body);padding:2px 7px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
@@ -620,7 +621,7 @@ const TYPES = [
   ["live","Live music","#A8504B"],["classical","Classical","#8C3F5E"],["club","Club night","#A06A32"],["stage","Stage","#46698F"],
   ["comedy","Comedy","#9A7B00"],["talk","Talk","#775A8E"],["class","Workshop","#4F7A68"],["community","Community","#7A6A3F"]
 ];
-const LABELS = [["queer","Queer","#8E4C8A"],["food","Food","#45808A"],["protest","Protest","#5E6B2F"]];
+const LABELS = [["queer","Queer","#8E4C8A"],["food","Food","#45808A"],["protest","Protest","#B3261E"]];
 const KIDS = ["Kids","#6B5B95"];
 const CATS = [...TYPES,...LABELS];
 const CLASSICAL_VENUES = /concertgebouw|muziekgebouw|nationale opera|orgelpark|waalse kerk|geelvinck|westerkerk|oude kerk/i;
@@ -753,7 +754,7 @@ const state = {
   cats: new Set(okCats.length ? okCats : CATS.map(c=>c[0])),
   areas: new Set((store.areas||[]).filter(a=>AREAS.includes(a))),     // empty means every area
   venues: new Set((store.venues||[]).filter(v=>ALLVEN.includes(v))),  // empty means every venue
-  pick:false, tod: "all", view: "list", q:"", en:!!store.en, price:(Number.isInteger(store.price)&&store.price>=0&&store.price<=50)?store.price:(store.free?0:null), panel:""
+  pick:false, fest:"", tod: "all", view: "list", q:"", en:!!store.en, price:(Number.isInteger(store.price)&&store.price>=0&&store.price<=50)?store.price:(store.free?0:null), panel:""
 };
 const span = e => e.ed && (parse(e.ed)-parse(e.d))/864e5 >= 2;
 const onDay = (e,d) => span(e) ? (e.d<=d && e.ed>=d) : e.d===d;
@@ -793,6 +794,7 @@ function typeOk(e){
   return keysOf(e).every(k=>state.cats.has(k));                                                                   // otherwise an event is hidden when any of its chips is off
 }
 function passes(e){
+  if(state.fest && e.fest!==state.fest) return false;   // tapped a festival label: only that festival
   if(!typeOk(e) && !(XM && isXmas(e))) return false;   // the Christmas chip adds its events to whatever types are on
   if(e.q && !state.q && !(state.cats.has("community") && state.cats.size<CATS.length)) return false;   // quiet city sessions: only with Community filtered on, or in search
   if(state.en && e.nl) return false;
@@ -812,7 +814,7 @@ const tagsH = e => {
   if(e.exs||e.ak||e.c==="exhibition") return tagH(tagFor(e));
   const out=[], L=labelsOf(e);
   if(!L.includes("protest")) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
-  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([c[1],c[2],k==="protest"?" ty":""]); });
+  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
   if(e.c==="kids") out.push(KIDS);
   return `<span class="tags">${out.map(([l,c,cls])=>tagH([l,c],cls||"")).join("")}</span>`;
 };
@@ -875,23 +877,27 @@ function calUrl(e){
 let VISIBLE=[];
 document.addEventListener("click",ev=>{
   const a=ev.target.closest("a.cal"); if(a){ const e=VISIBLE[+a.dataset.i]; if(e) a.href=calUrl(e); return; }
+  const fb=ev.target.closest("button.fest"); if(fb){ ev.preventDefault(); ev.stopPropagation(); state.fest=fb.dataset.fest; render(); $("#view-agenda").scrollIntoView({block:"start"}); return; }
+  const fx=ev.target.closest("button.fnowx"); if(fx){ ev.stopPropagation(); state.fest=""; render(); return; }
   const w=ev.target.closest("button.want"); if(w){ const e=VISIBLE[+w.dataset.i]; if(!e) return; toggleWant(e); const on=wantSet().has(keyOf(e)); w.classList.toggle("saved",on); w.textContent=wantLabel(on); }
 }, true);
 const CAL_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>';
 const wantLabel = on => on ? "✓ On my list" : "+ Want to see";
 
 /* ---------- Event rows ---------- */
+const FEST_COLS=["#B5522E","#2F5DA8","#7B3F9E","#2E7D57","#A3891F","#1F7A8C","#46698F","#8E4C8A"];
+function festCol(n){ let h=0; for(const ch of n) h=(h*31+ch.charCodeAt(0))>>>0; return FEST_COLS[h%FEST_COLS.length]; }
 function metaLine(e){
   const [mp,who]=myPrice(e);
   const bits=[e.v, e.ar, mp?(who?mp+" with "+PASSES.find(x=>x[0]===who)[1]:mp):(state.price!==null?"No price":"")].filter(Boolean).map(esc);
-  return bits.join(" · ") + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<span class="fest">Part of ${esc(e.fest)}</span>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
+  return bits.join(" · ") + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
 }
 function rowEv(e){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s];
   let tm = e.h ? `${e.h}${e.eh&&!span(e)?`<small>– ${e.eh}</small>`:""}` : (e.ad ? `<small>All day</small>` : `<small>TBC</small>`);
   if(span(e) && !e.h) tm=`<small>until</small>${fmt(e.ed)}`;
   else if(span(e)) tm+=`<small>until ${fmt(e.ed)}</small>`;
-  const pr=labelsOf(e).includes("protest"), [tl,tc]=pr?LABELS.find(x=>x[0]==="protest").slice(1):tagFor(e);   // protests show as Protest, like their tag
+  const pr=labelsOf(e).includes("protest"), [tl,tc]=pr?["! Protest",LABELS.find(x=>x[0]==="protest")[2]]:tagFor(e);   // protests show as Protest, like their tag
   return `<div class="ev st${e.so?" soldout":""}" style="--tc:${tc}"><div class="t${span(e)&&!e.h?" sp":""}">${tm}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a>${e.so?'<span class="sold">Sold out</span>':""}<p><span class="tw" style="color:${tc}">${esc(tl)}</span>${metaLine(e)}${e.lb?` <span class="lbl">${esc(e.lb)}</span>`:""}</p>${e.b?`<p class="bl">${esc(e.b)}</p>`:""}</div>${tagsH(e)}<a class="ib cal" href="#" data-i="${i}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${CAL_ICON}</a></div>`;
 }
 const daysLeft = (endIso) => Math.round((parse(endIso)-parse(todayIso))/864e5);
@@ -935,16 +941,16 @@ function renderList(){
   evs.sort((a,b)=>key(a).localeCompare(key(b))||(a.h||"99").localeCompare(b.h||"99"));
   $("#agtitle").textContent="Coming up";
   $("#agcount").textContent=`${evs.length} events`;
-  drawAgFilters();
+  drawAgFilters(); const fbar=festBar();
   if(state.view==="map"){
-    $("#aglist").innerHTML=`<div id="map"></div><div class="maphint">${evs.filter(e=>e.la).length} of ${evs.length} events have a known location. Tap a pin for what's on there.</div>`;
+    $("#aglist").innerHTML=fbar+`<div id="map"></div><div class="maphint">${evs.filter(e=>e.la).length} of ${evs.length} events have a known location. Tap a pin for what's on there.</div>`;
     drawMap(evs); return;
   }
   const by={}; evs.forEach(e=>(by[key(e)]=by[key(e)]||[]).push(e));
   let html="";
   for(const k of Object.keys(by).sort()){ const d=parse(k); html+=grpH(`${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`,by[k].length)+`<div class="evl">${by[k].map(rowEv).join("")}</div>`; }
   if(!evs.length) html=`<div class="empty">Nothing coming up in the next 4 weeks. Try clearing the search or switching some filters back on.${clrS("ag")}</div>`;
-  $("#aglist").innerHTML=html;
+  $("#aglist").innerHTML=fbar+html;
 }
 let sliding=false;
 function drawAgFilters(){
@@ -962,6 +968,13 @@ function drawAgFilters(){
   <div class="viewsw" role="group" aria-label="View"><button data-a="ag.view" data-v="list" class="${state.view==="list"?"on":""}" aria-pressed="${state.view==="list"}">${VIEW_ICONS.list}List</button><button data-a="ag.view" data-v="map" class="${state.view==="map"?"on":""}" aria-pressed="${state.view==="map"}">${VIEW_ICONS.map}Map</button></div>`);
 }
 const upcoming = () => state.cats.size===1 && state.cats.has("protest");
+function festBar(){
+  if(!state.fest) return "";
+  const all=EVENTS.filter(e=>e.fest===state.fest), ven=new Set(all.map(e=>e.v));
+  const today=EVENTS.some(e=>e.fest===state.fest&&onDay(e,state.day));
+  const nx=all.filter(e=>e.d>state.day).map(e=>e.d).sort()[0], nd=nx?parse(nx):null;
+  return `<div class="fnow" style="--fc:${festCol(state.fest)}">Showing only <b>${esc(state.fest)}</b> · ${all.length} event${all.length===1?"":"s"} across ${ven.size} venue${ven.size===1?"":"s"}${!today&&nd?` · next on ${DW[nd.getDay()]} ${nd.getDate()} ${MON[nd.getMonth()]}`:""} · <button type="button" class="fnowx">Show everything</button></div>`;
+}
 function render(){
   VISIBLE=[];
   const up=upcoming(), sec=$("#view-agenda");
@@ -983,16 +996,16 @@ function render(){
     $("#agtitle").innerHTML=`<span class="${eggFresh?"mp":"mps"}">The gay agenda</span> <small class="eggd">${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}</small>`; eggFresh=false;
   } else { egg=false; $("#agtitle").textContent=`${DWL[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`; }
   $("#agcount").innerHTML=`${single.length} events${running.length?` · <button class="linkbtn" data-a="go.exh">${running.length} exhibitions running</button>`:""}`;
-  drawAgFilters();
+  drawAgFilters(); const fbar=festBar();
   if(state.view==="map"){
-    $("#aglist").innerHTML=`<div id="map"></div><div class="maphint">${shown.filter(e=>e.la).length} of ${shown.length} events have a known location. Tap a pin for what's on there.</div>`;
+    $("#aglist").innerHTML=fbar+`<div id="map"></div><div class="maphint">${shown.filter(e=>e.la).length} of ${shown.length} events have a known location. Tap a pin for what's on there.</div>`;
     drawMap(shown); return;
   }
   const by={}; shown.forEach(e=>(by[todOf(e)]=by[todOf(e)]||[]).push(e));
   let html="";
   for(const [k,label,hours] of GROUPS){ const list=by[k]; if(list?.length) html+=grpH(label,hours,list.length)+`<div class="evl">${list.map(rowEv).join("")}</div>`; }
   if(!shown.length) html=`<div class="empty">Nothing matches on this day. Try clearing the search or switching some filters back on.${clrS("ag")}</div>`;
-  $("#aglist").innerHTML=html;
+  $("#aglist").innerHTML=fbar+html;
 }
 let qTimer; $("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{state.q=e.target.value.trim();render();},150);});
 
@@ -1501,7 +1514,7 @@ if(location.hash==="#sources") showTab("src");
 const $=s=>document.querySelector(s);
 // favicon: the slab
 const fav=document.querySelector('link[rel=icon]')||document.createElement('link');fav.rel='icon';
-fav.href="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='#151213'/><rect width='32' height='5' fill='#C23A35'/><rect y='27' width='32' height='5' fill='#C23A35'/><text x='16' y='23' text-anchor='middle' font-size='17' font-family='Arial Black,Impact,sans-serif' font-weight='900' fill='#fff'>A'</text></svg>");
+fav.href="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='#151213'/><rect width='32' height='5' fill='#C23A35'/><rect y='27' width='32' height='5' fill='#C23A35'/><text x='16' y='24' text-anchor='middle' font-size='24' font-family='Anton,Impact,Arial Narrow,sans-serif' fill='#C23A35'>a</text></svg>");
 document.head.appendChild(fav);
 // phone filter bar
 const af=$('#agfilters');
