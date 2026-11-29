@@ -304,6 +304,10 @@ def fetch_extras(status, today, want):
         except Exception as ex:
             status["delamar"] = f"error {str(ex)[:60]}"
             import shutil; shutil.rmtree(os.path.join(DATA, "delamar"), ignore_errors=True)   # build.py then keeps the previous events
+    if not want or {"bigvenues", "ziggodome", "afaslive", "arena", "carre"} & want:
+        import bigvenues          # Ziggo Dome, AFAS Live, Johan Cruijff ArenA, Carré (a failed venue keeps its previous events)
+        bw = None if not want or "bigvenues" in want else want
+        status.update(bigvenues.fetch(os.path.join(DATA, "bigvenues"), bw))
     if not want or "offlineclub" in want:
         import offlineclub
         out = os.path.join(DATA, "offlineclub.html")

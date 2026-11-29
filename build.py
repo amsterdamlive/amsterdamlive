@@ -37,6 +37,10 @@ SOURCES = {
     "deceuvel": ("De Ceuvel", "https://deceuvel.nl/en/events/"),
     "radar": ("radar.squat.net", "https://radar.squat.net/en/events/city/Amsterdam"),
     "delamar": ("DeLaMar", "https://delamar.nl/en/"),
+    "ziggodome": ("Ziggo Dome", "https://www.ziggodome.nl/agenda/"),
+    "afaslive": ("AFAS Live", "https://www.afaslive.nl/agenda"),
+    "arena": ("Johan Cruijff ArenA", "https://www.johancruijffarena.nl/kalender/"),
+    "carre": ("Koninklijk Theater Carré", "https://carre.nl/agenda"),
     "nieuweanita": ("De Nieuwe Anita", "https://denieuweanita.nl/agenda/"),
     "verzetsmuseum": ("Verzetsmuseum", "https://www.verzetsmuseum.org/"),
     "wereldmuseum": ("Wereldmuseum", "https://amsterdam.wereldmuseum.nl/"),
@@ -230,6 +234,9 @@ def collect(today):
     dl = [("https://delamar.nl/voorstellingen/" + os.path.basename(p)[:-5] + "/", open(p, errors="ignore").read())
           for p in sorted(glob.glob(os.path.join(DATA, "delamar", "*.html")))]
     per["delamar"] = run("delamar", importlib.import_module("delamar").parse_pages, dl, today)
+    _bv = importlib.import_module("bigvenues")
+    for _k in _bv.KEYS:
+        per[_k] = run(_k, _bv.load_and_parse, os.path.join(DATA, "bigvenues"), _k, today)
     f = os.path.join(DATA, "offlineclub.html")
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
@@ -535,13 +542,19 @@ def main():
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
             kept.append(k)
     # Venues read from their own site: drop the I amsterdam / RA copies for the dates that site covers
-    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo"), ("bellevue", "Theater Bellevue"), ("kleinekomedie", "De Kleine Komedie"), ("splendor", "Splendor"), ("orgelpark", "Orgelpark")):
+    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo"), ("bellevue", "Theater Bellevue"), ("kleinekomedie", "De Kleine Komedie"), ("splendor", "Splendor"), ("orgelpark", "Orgelpark"),
+                       ("ziggodome", "Ziggo Dome"), ("afaslive", "AFAS Live"), ("arena", "Johan Cruijff ArenA"), ("carre", "Koninklijk Theater Carré")):
         own = per.get(src) or []
         if not own: continue
         last = max(e["d"] for e in own)
         for agg in ("iamsterdam", "ra"):
             if per.get(agg):
-                per[agg] = [e for e in per[agg] if not (e.get("v", "").startswith(vname) and e["d"] <= last and e.get("c") != "film" and not e.get("ed"))]
+                drop = lambda e: e.get("v", "").lower().startswith(vname.lower()) and e["d"] <= last and e.get("c") != "film" and not e.get("ed")
+                for e in per[agg]:          # keep a price the venue's own site does not give (Ziggo Dome sells via Ticketmaster)
+                    if e.get("p") and drop(e):
+                        hit = next((x for x in own if x["d"] == e["d"] and not x.get("p") and same_event(x["t"], e["t"])), None)
+                        if hit: hit["p"] = e["p"]
+                per[agg] = [e for e in per[agg] if not drop(e)]
     events = merge(per)
     try:
         import translate
