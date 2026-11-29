@@ -5561,7 +5561,7 @@
 "feestelijk plezier met peppa de bioscoopbelevenis": {
 "tm5": true,
 "tmdb": true,
-"tried": "2026-11-15",
+"tried": "2026-11-29",
 "v": 4
 },
 "felice felice": {
@@ -11442,7 +11442,7 @@
 "meet the parents focker in law": {
 "tm5": true,
 "tmdb": true,
-"tried": "2026-11-15",
+"tried": "2026-11-29",
 "v": 4
 },
 "memorias del subdesarrollo": {
@@ -13369,6 +13369,26 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-19",
+"v": 4,
+"yr": 2013
+},
+"passion shin dejima japan film festival": {
+"dr": "Brian De Palma",
+"du": 101,
+"gn": [
+"Thriller",
+"Drama",
+"Crime"
+],
+"lg": [
+"en",
+"de"
+],
+"rt": 5.2,
+"sy": "The rivalry between the manipulative boss of an advertising agency and her talented protégée escalates from stealing credit to public humiliation to murder.",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2013
 },

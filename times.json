@@ -2128,6 +2128,11 @@
 "eh": "22:45",
 "chk": "2026-10-18"
 },
+"https://www.amsterdammuseum.nl/en/public-program/de-conservator-vertelt/290099": {
+"h": "15:00",
+"eh": "16:00",
+"chk": "2026-11-29"
+},
 "https://www.amsterdammuseum.nl/en/public-program/de-sint-nikolaasavond/291626": {
 "h": "17:00",
 "chk": "2026-10-18"
@@ -2166,7 +2171,7 @@
 },
 "https://www.amsterdammuseum.nl/en/public-program/oktober-co-creatie/281432": {
 "none": true,
-"chk": "2026-11-22"
+"chk": "2026-11-29"
 },
 "https://www.amsterdammuseum.nl/en/public-program/open-huis-verjaardag/290118": {
 "none": true,
@@ -2183,8 +2188,9 @@
 "chk": "2026-10-18"
 },
 "https://www.amsterdammuseum.nl/en/public-program/slot-symposium/292122": {
-"none": true,
-"chk": "2026-11-22"
+"h": "09:30",
+"eh": "12:30",
+"chk": "2026-11-29"
 },
 "https://www.amsterdammuseum.nl/en/public-program/stadswandeling-museumstukken-in-de-stad/281754": {
 "h": "15:00",
@@ -2578,6 +2584,18 @@
 "eh": "12:15",
 "chk": "2026-10-20"
 },
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-311": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-312": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-313": {
+"none": true,
+"chk": "2026-11-29"
+},
 "https://www.dehallen-amsterdam.nl/en/agenda/denim-city-future-heroes": {
 "none": true,
 "chk": "2026-10-25"
@@ -2595,6 +2613,10 @@
 "https://www.dehallen-amsterdam.nl/en/agenda/halloween": {
 "none": true,
 "chk": "2026-10-29"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/haydn-op-zondag": {
+"none": true,
+"chk": "2026-11-29"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/het-danspaleis-okt": {
 "h": "14:00",
@@ -2665,6 +2687,10 @@
 "h": "11:00",
 "eh": "15:00",
 "chk": "2026-10-23"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/stad-in-bloei": {
+"none": true,
+"chk": "2026-11-29"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/the-maker-market-nov-zat": {
 "h": "11:00",

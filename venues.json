@@ -1413,6 +1413,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Café de Ceuvel": {
+"lat": 52.39315,
+"lon": 4.91076,
+"q": "name",
+"area": "Noord"
+},
 "Café de Jaren": {
 "skip": true,
 "q": "not found"
@@ -1736,6 +1742,12 @@
 "area": "Zuidoost"
 },
 "Comedy Cafe Amsterdam": {
+"lat": 52.38442,
+"lon": 4.89488,
+"q": "name",
+"area": "Centrum"
+},
+"Comedy Café Amsterdam": {
 "lat": 52.38442,
 "lon": 4.89488,
 "q": "name",
@@ -5645,6 +5657,10 @@
 "skip": true,
 "q": "not found"
 },
+"Southend Comedy Club": {
+"skip": true,
+"q": "not found"
+},
 "SpareKey Bar&Cafe": {
 "lat": 52.37827,
 "lon": 4.89534,
@@ -7227,6 +7243,12 @@
 "lon": 4.89289,
 "q": "name",
 "area": "Zuid"
+},
+"Zonnehuis": {
+"lat": 52.41345,
+"lon": 4.89133,
+"q": "name",
+"area": "Noord"
 },
 "Zuideinde 369": {
 "skip": true,
