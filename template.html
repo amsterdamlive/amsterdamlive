@@ -975,6 +975,15 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 .ddp .prbig{display:none}
 .amap .nm{font-size:8.5px}.amap text.n{font-size:14px}
 
+/* area: map and list side by side */
+.ddp.on:has(.amap){width:min(100%,560px)}
+.aside{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:center}
+.aside .amap{height:200px}
+.aside .achips{grid-template-columns:1fr;border-top:0;padding-top:0;gap:0}
+.aside .achips button{height:27px}
+@media(max-width:560px){.aside{grid-template-columns:1fr}.aside .achips{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}}
+
+.amap .lb.on text.n{fill:#fff;paint-order:stroke;stroke:var(--hred);stroke-width:4px}
 </style>
 </head>
 <body>
@@ -1147,7 +1156,7 @@ function areaPanelH(open,counts){
     ${shown.map(a=>{ const n=counts[a]||0; return `<g class="ar ${cls(a)}" data-a="ag.area" data-v="${esc(a)}" role="checkbox" aria-checked="${sel.has(a)}" tabindex="0" aria-label="${esc(a)}, ${n} events"><path d="${AREA_MAP.p[a]}"/></g>`; }).join("")}
     <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0, c=cls(a); return `<g class="lb ${c}"><text class="nm" x="${x}" y="${y-2}">${esc(a)}</text><text class="n" x="${x}" y="${y+12}">${n}</text></g>`; }).join("")}</g></svg>`;
   const chips=`<div class="achips">${AREAS.map(a=>{ const n=counts[a]||0; return `<button type="button" class="${sel.has(a)?"on":""}${n?"":" z"}" data-a="ag.area" data-v="${esc(a)}" aria-pressed="${sel.has(a)}">${esc(a)}<em>${n}</em></button>`; }).join("")}</div>`;
-  return pnH("Area", any?`${sel.size} chosen`:"", any?"ag.clrarea":"", svg+chips);
+  return pnH("Area", any?`${sel.size} chosen`:"", any?"ag.clrarea":"", `<div class="aside">${svg}${chips}</div>`);
 }
 let VQ="";
 function venuePanelH(open,counts){
