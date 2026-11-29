@@ -8,7 +8,7 @@ load_and_parse(out_dir, key, today) turns one venue's files into events.
 - AFAS Live: the agenda page lists every show; each show page has the start time per date and "Entree vanaf",
   a consumer price including fees and VAT.
 - Johan Cruijff ArenA: the /kalender/ page with date, time and type per event. Ajax home matches are left out
-  unless INCLUDE_SPORT is on (the site has no sport type yet).
+  get type "sport", shown without a type word until the site has a Sport type.
 - Carré: the JSON the site itself renders its agenda from. Every performance with start and end time, the
   status (last tickets, waiting list) and ticket prices per rank. Prices are consumer prices; the service
   charge is added so "from" is what you pay.
@@ -17,7 +17,7 @@ import concurrent.futures as cf, datetime, html, json, os, re, subprocess, time
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
 KEYS = ["ziggodome", "afaslive", "arena", "carre"]
-INCLUDE_SPORT = False
+INCLUDE_SPORT = True     # matches get c="sport": no type word on the site until a Sport type exists
 VENUE = {"ziggodome": "Ziggo Dome", "afaslive": "AFAS Live", "arena": "Johan Cruijff ArenA", "carre": "Koninklijk Theater Carré"}
 
 
@@ -190,7 +190,7 @@ def parse_arena(d, today):
         kind = _txt(kind.group(1)) if kind else ""
         sport = bool(re.search(r"eredivisie|beker|league|cup|uefa|knvb|voetbal|football|interland", kind, re.I)) or bool(re.match(r"Ajax\b", _txt(title.group(1))))
         if sport and not INCLUDE_SPORT: continue
-        ev = {"t": _txt(title.group(1)), "d": dt.group(1), "v": VENUE["arena"], "u": url, "s": "arena", "c": "other" if sport else "music"}
+        ev = {"t": _txt(title.group(1)), "d": dt.group(1), "v": VENUE["arena"], "u": url, "s": "arena", "c": "sport" if sport else "music"}
         if dt.group(2) != "00:00": ev["h"] = dt.group(2)
         if kind and kind.lower() != "concert": ev["b"] = kind
         out.append(ev)

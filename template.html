@@ -1329,12 +1329,13 @@ const tagFor = e => {
   if(e.exs) return [e.exs, (EX_SUBJ.find(x=>x[0]===e.exs)||[])[1]||"#8A857F"];
   if(e.ak) return [e.ak, ADE_KIND_COL[e.ak]||"#55524F"];
   if(e.c==="exhibition") return ["Exhibition", CATS.find(c=>c[0]==="community")[2]];
+  if(e.c==="sport") return ["", "#8A857F"];   // matches: no type of their own yet, so no type word (grey stripe)
   const c=CATS.find(c=>c[0]===typeOf(e)); return [c[1],c[2]];
 };
 const tagsH = e => {
   if(e.exs||e.ak||e.c==="exhibition") return tagH(tagFor(e));
   const out=[], L=labelsOf(e);
-  if(!L.includes("protest")) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
+  if(!L.includes("protest") && tagFor(e)[0]) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
   L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
   if(e.c==="kids") out.push(KIDS);
   return `<span class="tags">${out.map(([l,c,cls])=>tagH([l,c],cls||"")).join("")}</span>`;
@@ -1617,7 +1618,7 @@ function drawMap(list,id="map"){
   const past=e=>e.d===todayISO&&e.h&&e.h<nowHM&&!e.ed&&!isNow(e);
   const hasToday=list.some(e=>e.d===todayISO&&e.h&&!e.ed);
   if(!hasToday) MAPV.now=false;
-  const types=[...new Map(list.filter(e=>e.la).map(e=>{const t=tagFor(e);return [t[0],t[1]];})).entries()];
+  const types=[...new Map(list.filter(e=>e.la&&tagFor(e)[0]).map(e=>{const t=tagFor(e);return [t[0],t[1]];})).entries()];
   const layer=(L.markerClusterGroup?L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:42,spiderfyOnMaxZoom:true,
       iconCreateFunction:c=>{ /* the ring shows the mix of types inside, like a tiny pie chart */
         const cnt={}; let n=0; c.getAllChildMarkers().forEach(m=>{const k=m.options.col, w=m.options.n||1; cnt[k]=(cnt[k]||0)+w; n+=w;});
