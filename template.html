@@ -1035,6 +1035,7 @@ nav.tabs{margin-top:-18px}
 .chip.on,.row.allon .chip.on{background:color-mix(in srgb,var(--c) 78%,#DFDBD5);border-color:transparent;color:#fff}
 .chip.xmas.on,.row.allon .chip.xmas.on{background:color-mix(in srgb,#7E3040 78%,#DFDBD5);border-color:transparent}
 
+.ev .ty+.lb2{margin-left:10px}.ev .lb2+.lb2{margin-left:8px}.ev .lb2{font-weight:800;letter-spacing:.07em}
 </style>
 </head>
 <body>
@@ -1452,9 +1453,11 @@ const areaLink = a => a ? `<button type="button" class="alink" data-a="ag.pickar
 function metaLine(e,tl,tc){
   const [,who]=myPrice(e);
   const sep='<span class="sep">·</span>';
-  const bits=[tl?`<span class="ty" style="color:${tc}">${esc(tl)}</span>`:"", venueLink(e.v), areaLink(e.ar)].filter(Boolean);
+  // type and labels always sit together at the start: WORKSHOP ■ QUEER · Venue · Area
   const labels=labelsOf(e).filter(k=>k!=="protest"&&k!=="xmas").map(k=>{ const c=LABELS.find(x=>x[0]===k); return `<span class="lb2${k==="queer"?" tq":""}" style="--lc:${c[2]}"><i></i>${esc(c[1])}</span>`; }).join("") + (e.c==="kids"?`<span class="lb2" style="--lc:${KIDS[1]}"><i></i>Kids</span>`:"");
-  return bits.join(sep) + labels + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
+  const head=(tl?`<span class="ty" style="color:${tc}">${esc(tl)}</span>`:"")+labels+(e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
+  const bits=[head, venueLink(e.v), areaLink(e.ar)].filter(Boolean);
+  return bits.join(sep) + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"");
 }
 function rowEv(e){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s];
