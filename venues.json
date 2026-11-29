@@ -3967,6 +3967,12 @@
 "skip": true,
 "q": "not found"
 },
+"Maagd van Amsterdam": {
+"lat": 52.39304,
+"lon": 4.91313,
+"q": "name",
+"area": "Noord"
+},
 "Madam": {
 "lat": 52.3746,
 "lon": 4.88877,
