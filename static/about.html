@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>About Amsterdam Out</title>
+<title>About Amsterdam Live</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:light;--bg:#CEC9C2;--sheet:#DFDBD5;--card:#FDFCFA;--card2:#F6F2EB;--ink:#151213;--hred:#C23A35;--yel:#FFD500;--bw:1.5px;--display:Anton,Impact,sans-serif;--body:Archivo,system-ui,sans-serif}
@@ -9,6 +9,7 @@ body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);margin:0;p
 .flag{background:#111;display:grid;grid-template-rows:8px auto 8px}.flag .rs{background:var(--hred)}
 .flag .bs{padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
 .flag h1{margin:0;font:400 clamp(34px,6vw,54px)/.95 var(--display);text-transform:none;color:#fff}.flag em{font-style:normal;color:var(--hred)}
+.flag h1{white-space:nowrap}@media(max-width:480px){.flag h1{font-size:30px}.flag .bs>span{gap:10px!important}.flag .bs>span svg{width:58px;height:18px}}@media(max-width:360px){.flag h1{font-size:25px}}@media(max-width:340px){.flag h1{font-size:21px}.flag .bs>span svg{width:42px;height:14px}.flag .bs>span{gap:7px!important}}
 .flag a{color:inherit;text-decoration:none}
 a.back{font:800 13px var(--body);color:var(--ink)}
 h2{font:400 30px/1 var(--display);text-transform:uppercase;margin:10px 0 0}
@@ -131,7 +132,7 @@ details.a .in h4:first-child{margin-top:0}
 .hint{border-left-color:var(--ink)}
 .next{margin:0 0 10px;padding-left:18px}.next li{margin:4px 0}
 </style></head><body><div class="wrap">
-<div class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Out"><a href="index.html"><em>amsterdam</em>out</a></h1><span style="display:flex;align-items:center;gap:18px"><b style="color:#fff;font:800 15px Archivo,sans-serif;border-bottom:2px solid #fff;padding-bottom:1px">About</b><svg width="86" height="26" viewBox="0 0 86 26" aria-hidden="true"><path d="M3 3L23 23M23 3L3 23M33 3L53 23M53 3L33 23M63 3L83 23M83 3L63 23" stroke="#fff" stroke-width="5" fill="none"/></svg></span></div><div class="rs"></div></div>
+<div class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Live"><a href="index.html"><em>amsterdam</em> live</a></h1><span style="display:flex;align-items:center;gap:18px"><b style="color:#fff;font:800 15px Archivo,sans-serif;border-bottom:2px solid #fff;padding-bottom:1px">About</b><svg width="86" height="26" viewBox="0 0 86 26" aria-hidden="true"><path d="M3 3L23 23M23 3L3 23M33 3L53 23M53 3L33 23M63 3L83 23M83 3L63 23" stroke="#fff" stroke-width="5" fill="none"/></svg></span></div><div class="rs"></div></div>
 <div class="tabsrow"><a href="index.html">Agenda</a><a href="index.html">Cinema</a><a href="index.html">Exhibitions</a></div>
 <div class="col">
 <section class="hero"><h2>Everything on in Amsterdam, in one place.</h2><p>Gigs, films, exhibitions, talks, protests and small weird things from <span class="nsrc">70</span> places. Updated twice a day. Free, no ads, no tracking.</p></section>
@@ -153,7 +154,7 @@ details.a .in h4:first-child{margin-top:0}
 <label><input type="radio" name="k" value="w"><b>Something is wrong</b><span>Wrong time, price or link, or a duplicate</span></label>
 <label><input type="radio" name="k" value="r"><b>Take something down</b><span>I run the page or venue and want it off</span></label>
 <label><input type="radio" name="k" value="i"><b>Idea or feedback</b><span>The site, accessibility, new features, AI use</span></label></div>
-<form class="f" id="ff" novalidate><input type="hidden" name="access_key" value="8b9ec27a-98d1-4dd5-a9d3-956972eb4dd4"><input type="hidden" name="from_name" value="Amsterdam Out form"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+<form class="f" id="ff" novalidate><input type="hidden" name="access_key" value="8b9ec27a-98d1-4dd5-a9d3-956972eb4dd4"><input type="hidden" name="from_name" value="Amsterdam Live form"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
 <label class="l"><span id="lm">What should I add?</span><textarea id="tm" name="message" required placeholder=""></textarea></label>
 <label class="l"><span>Link <small>optional</small></span><input type="text" name="link" placeholder="https://"></label>
 <label class="l" id="fc" style="display:none"><span>Your connection to it</span><select name="connection"><option>I run the venue or organisation</option><option>I am the event organiser</option><option>Someone else, with a concern</option></select></label>
@@ -219,7 +220,7 @@ document.getElementById('ff').onsubmit=async e=>{e.preventDefault();const f=e.ta
  if(!f.message.value.trim()){err.textContent='Please write a message first.';err.style.display='block';return}
  if(kind==='r'&&!f.email.value.trim()){err.textContent='Please add your email so I can check it is you.';err.style.display='block';return}
  const b=document.getElementById('sendb');b.disabled=true;b.textContent='Sending...';
- const body={access_key:f.access_key.value,subject:names[kind]+" (Amsterdam Out)",from_name:f.from_name.value,botcheck:f.botcheck.checked,kind:names[kind],message:f.message.value,link:f.link.value,connection:kind==='r'?f.connection.value:'',email:f.email.value};
+ const body={access_key:f.access_key.value,subject:names[kind]+" (Amsterdam Live)",from_name:f.from_name.value,botcheck:f.botcheck.checked,kind:names[kind],message:f.message.value,link:f.link.value,connection:kind==='r'?f.connection.value:'',email:f.email.value};
  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});const j=await r.json();
   if(j.success){f.style.display='none';document.querySelector('.kinds').style.display='none';document.querySelector('.sent').style.display='block'}
   else throw new Error(j.message||'failed')}

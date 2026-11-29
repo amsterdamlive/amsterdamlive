@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Amsterdam Out</title>
+<title>Amsterdam Live</title>
 <meta name="description" content="Everything on in Amsterdam today, from squats to concert halls, in one agenda. Updated twice a day.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -345,8 +345,8 @@ body{background:#CBC4BB;padding-top:12px}
 .wrap{max-width:1400px}
 /* header: bigger title, tabs hang from the bottom stripe */
 .flag{grid-template-rows:8px auto 8px}.flag .bs{padding:12px 20px}
-.flag h1{font-size:clamp(36px,6vw,58px)}
-.xs svg{width:18px;height:18px}
+.flag h1{font-size:clamp(30px,8vw,58px);white-space:nowrap}
+.xs svg{width:18px;height:18px}@media (max-width:380px){.xs{gap:3px}.xs svg{width:13px;height:13px}.flag h1{font-size:28px}}@media (max-width:340px){.flag h1{font-size:23px}.flag .bs{padding:10px 12px}}
 nav.tabs{margin-top:-12px;padding-left:16px;gap:0;flex-wrap:nowrap;overflow-x:auto}
 nav.tabs button{font:800 13px var(--body);padding:6px 14px 7px;border-top:0;margin-right:-1.5px}
 nav.tabs button.ade{transform:none;margin-left:6px}
@@ -538,9 +538,9 @@ nav.tabs .abouttabx{margin-left:auto;background:var(--card);color:var(--ink);pad
 </head>
 <body>
 <div class="wrap">
-  <header class="flag" aria-label="Amsterdam Out">
+  <header class="flag" aria-label="Amsterdam Live">
     <div class="rs"></div>
-    <div class="bs"><h1 aria-label="Amsterdam Out"><em>amsterdam</em>out</h1>
+    <div class="bs"><h1 aria-label="Amsterdam Live"><em>amsterdam</em> live</h1>
       <span class="xs" aria-hidden="true">
         <svg viewBox="0 0 40 40"><path d="M5 5L35 35M35 5L5 35" stroke="#fff" stroke-width="8" fill="none"/></svg>
         <svg viewBox="0 0 40 40"><path d="M5 5L35 35M35 5L5 35" stroke="#fff" stroke-width="8" fill="none"/></svg>
@@ -1497,7 +1497,7 @@ $("#stamp").textContent=`Updated twice a day, last ${age<=0?"today":age===1?"yes
 if(age>=3) $("#stamp").classList.add("old");
 if(CONTACT_EMAIL && !CONTACT_EMAIL.startsWith("__")){
   $("#contact").innerHTML=`Venue or organiser and want something changed or removed? Email <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`;
-  const s=$("#suggest"); s.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Amsterdam Out: suggestion")}`; s.hidden=false;
+  const s=$("#suggest"); s.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Amsterdam Live: suggestion")}`; s.hidden=false;
 }
 updateWantCount();
 if(ADEV.length){ $("#tab-ade").hidden=false; }
@@ -1653,7 +1653,7 @@ function welcome(){
   if(document.getElementById('wel')) return;
   const w=document.createElement('div'); w.id='wel'; w.setAttribute('role','dialog'); w.setAttribute('aria-label','Welcome');
   w.innerHTML='<div class="wc"><button class="wx" aria-label="Close">&times;</button>'+
-   '<div class="wk">Welcome to</div><h2 aria-label="Amsterdam Out"><em>amsterdam</em>out</h2>'+
+   '<div class="wk">Welcome to</div><h2 aria-label="Amsterdam Live"><em>amsterdam</em> live</h2>'+
    '<p class="wl">Everything on in Amsterdam, from the big venues to the small community spots. Free, no ads.</p>'+
    '<div class="wg"><div><i class="w1"><b>WED</b><b class="on">THU</b><b>FRI</b></i><span>Pick a day</span></div>'+
    '<div><i class="w2"><b style="background:#A8504B">Music</b><b style="background:#775A8E">Talk</b></i><span>Filter it</span></div>'+

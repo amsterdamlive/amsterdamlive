@@ -37,7 +37,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ] && [ -n "${{ github.event.before }}" ] && git cat-file -e "${{ github.event.before }}^{commit}" 2>/dev/null; then
             changed=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}")
             echo "$changed"
-            if [ -n "$changed" ] && ! echo "$changed" | grep -qvE '^(template\.html|README\.md)$'; then fast=true; fi
+            if [ -n "$changed" ] && ! echo "$changed" | grep -qvE '^(template\.html|README\.md|static/[^/]+\.html)$'; then fast=true; fi
           fi
           echo "fast=$fast" >> "$GITHUB_OUTPUT"
           echo "Quick path: $fast"
