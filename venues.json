@@ -1015,6 +1015,10 @@
 "skip": true,
 "q": "not found"
 },
+"BounceSpace | Coworking Space & Meeting Rooms in Amsterdam": {
+"skip": true,
+"q": "not found"
+},
 "Boven de A10 op de Jan van Galenstraat, vlakbij OLVG West": {
 "skip": true,
 "q": "not found"
@@ -2989,6 +2993,10 @@
 "q": "name",
 "area": "Nieuw-West"
 },
+"Hannie Dankbaarpassage 14": {
+"skip": true,
+"q": "not found"
+},
 "Hard Rock Cafe Amsterdam": {
 "lat": 52.36219,
 "lon": 4.88331,
@@ -4909,6 +4917,10 @@
 "q": "name",
 "area": "West"
 },
+"Piet Heinkade 99": {
+"skip": true,
+"q": "not found"
+},
 "Plantage": {
 "lat": 52.3683,
 "lon": 4.91117,
@@ -5658,6 +5670,10 @@
 "q": "not found"
 },
 "Southend Comedy Club": {
+"skip": true,
+"q": "not found"
+},
+"Spaklerweg 51-55, Amsterdam": {
 "skip": true,
 "q": "not found"
 },

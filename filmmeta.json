@@ -1263,6 +1263,12 @@
 "v": 4,
 "yr": 2025
 },
+"ando shin dejima japan film festival": {
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4
+},
 "anomalisa 2015 strings of imagination": {
 "tm4": true,
 "tmdb": true,
@@ -20523,6 +20529,22 @@
 "tried": "2026-11-19",
 "v": 4,
 "yr": 2010
+},
+"yellow kid shin dejima japan film festival": {
+"dr": "Tetsuya Mariko",
+"du": 120,
+"gn": [
+"Drama"
+],
+"lg": [
+"ja"
+],
+"sy": "Fired from his part-time job in a restaurant kitchen for absenteeism, rookie boxer Tamura has a lot to be angry and frustrated about in his life. But things start to change when he’s approached at the gym by…",
+"tm5": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2009
 },
 "yellow letters": {
 "dr": "Ilker Çatak",

@@ -12,6 +12,71 @@
 "t": "Bettie Serveert",
 "u": "https://www.paradiso.nl/en/program/bettie-serveert/2867165"
 },
+"2867810": {
+"chk": "2026-11-29",
+"d": "2027-04-03",
+"en": "2027-04-03T17:00:00+02:00",
+"loc": "Paradiso",
+"p": "€24,20 + membership",
+"room": "Main Hall",
+"so": 1,
+"st": "2027-04-03T15:00:00+02:00",
+"status": "EventScheduled",
+"t": "10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!",
+"u": "https://www.paradiso.nl/en/program/smartlappen-karaoke-10-jaar/2867810"
+},
+"2867814": {
+"chk": "2026-11-29",
+"d": "2027-04-04",
+"en": "2027-04-04T17:00:00+02:00",
+"loc": "Paradiso",
+"p": "€24,20 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-04T15:00:00+02:00",
+"status": "EventScheduled",
+"t": "10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!",
+"u": "https://www.paradiso.nl/en/program/10-jaar-smartlappen-karaoke/2867814"
+},
+"2886901": {
+"chk": "2026-11-29",
+"d": "2027-04-09",
+"en": "2027-04-09T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€19,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-09T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "The Lilacs",
+"u": "https://www.paradiso.nl/en/program/the-lilacs/2886901"
+},
+"2895335": {
+"chk": "2026-11-29",
+"d": "2027-04-14",
+"en": "2027-04-14T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€34,30 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-14T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Rodrigo y Gabriela",
+"u": "https://www.paradiso.nl/en/program/rodrigo-y-gabriela/2895335"
+},
+"2896215": {
+"chk": "2026-11-29",
+"d": "2027-04-09",
+"en": "2027-04-09T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-09T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Ruben Hillen",
+"u": "https://www.paradiso.nl/en/program/ruben-hillen/2896215"
+},
 "2900616": {
 "chk": "2026-11-29",
 "d": "2027-05-19",
@@ -24,6 +89,19 @@
 "status": "EventScheduled",
 "t": "Nederlands Blazers Ensemble- Raga & Rasa - van guru tot shishya",
 "u": "https://www.paradiso.nl/en/program/nederlands-blazers-ensemble-raga-rasa-van-guru-tot-shishya/2900616"
+},
+"2905516": {
+"chk": "2026-11-29",
+"d": "2027-04-15",
+"en": "2027-04-15T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€31,30 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-15T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Thomas Azier",
+"u": "https://www.paradiso.nl/en/program/thomas-azier/2905516"
 },
 "2907771": {
 "chk": "2026-11-29",
@@ -51,6 +129,19 @@
 "t": "Kandace Springs",
 "u": "https://www.paradiso.nl/en/program/kandace-springs/2908455"
 },
+"2908586": {
+"chk": "2026-11-29",
+"d": "2027-04-05",
+"en": "2027-04-05T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€26,20 + membership",
+"room": "Main Hall",
+"so": 1,
+"st": "2027-04-05T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Buffalo Traffic Jam - Across The Pond Tour ‘27",
+"u": "https://www.paradiso.nl/en/program/buffalo-traffic-jam-across-the-pond-27/2908586"
+},
 "2909713": {
 "chk": "2026-11-29",
 "d": "2027-09-24",
@@ -77,6 +168,71 @@
 "t": "Luminosity 20 Years Anniversary",
 "u": "https://www.paradiso.nl/en/program/luminosity-20-years-anniversary/2915396"
 },
+"2915729": {
+"chk": "2026-11-29",
+"d": "2027-04-16",
+"en": "2027-04-16T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€23,70",
+"room": null,
+"so": 0,
+"st": "2027-04-16T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Say Yes Dog",
+"u": "https://www.paradiso.nl/en/program/say-yes-dog/2915729"
+},
+"2916591": {
+"chk": "2026-11-29",
+"d": "2027-04-06",
+"en": "2027-04-06T20:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€22,70",
+"room": null,
+"so": 0,
+"st": "2027-04-06T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Darren Kiely",
+"u": "https://www.paradiso.nl/en/program/darren-kiely/2916591"
+},
+"2921715": {
+"chk": "2026-11-29",
+"d": "2027-03-27",
+"en": "2027-03-27T23:00:00+01:00",
+"loc": "Bitterzoet",
+"p": "€16 + membership",
+"room": null,
+"so": 0,
+"st": "2027-03-27T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Ash Grunwald",
+"u": "https://www.paradiso.nl/en/program/ash-grunwald/2921715"
+},
+"2921821": {
+"chk": "2026-11-29",
+"d": "2027-04-09",
+"en": "2027-04-09T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€42,90 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-09T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Jools Holland and his Rhythm and Blues Orchestra",
+"u": "https://www.paradiso.nl/en/program/jools-holland-and-his-rhythm-and-blues-orchestra-with-giuest-star-pauline-black-the-selecter-guest-vocalists-ruby-turne/2921821"
+},
+"2921825": {
+"chk": "2026-11-29",
+"d": "2027-04-09",
+"en": "2027-04-09T22:00:00+02:00",
+"loc": "Paradiso",
+"p": "€23,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-09T20:00:00+02:00",
+"status": "EventScheduled",
+"t": "Laura Veirs",
+"u": "https://www.paradiso.nl/en/program/laura-veirs/2921825"
+},
 "2924230": {
 "chk": "2026-11-29",
 "d": "2027-05-29",
@@ -89,6 +245,45 @@
 "status": "EventScheduled",
 "t": "Elmer",
 "u": "https://www.paradiso.nl/en/program/elmer/2924230"
+},
+"2924600": {
+"chk": "2026-11-29",
+"d": "2027-03-27",
+"en": "2027-03-27T20:00:00+01:00",
+"loc": "Paradiso",
+"p": "€31,30 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-03-27T18:00:00+01:00",
+"status": "EventScheduled",
+"t": "Kalandra + Finnegan Tui",
+"u": "https://www.paradiso.nl/en/program/kalandra/2924600"
+},
+"2924678": {
+"chk": "2026-11-29",
+"d": "2027-04-18",
+"en": "2027-04-18T19:00:00+02:00",
+"loc": "Paradiso",
+"p": "€21,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-18T17:00:00+02:00",
+"status": "EventScheduled",
+"t": "Ibibio Sound Machine",
+"u": "https://www.paradiso.nl/en/program/ibibio-sound-machine/2924678"
+},
+"2925151": {
+"chk": "2026-11-29",
+"d": "2027-04-14",
+"en": "2027-04-14T19:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-14T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Air Traffic + Goldheart Assembly",
+"u": "https://www.paradiso.nl/en/program/air-traffic/2925151"
 },
 "2926163": {
 "chk": "2026-11-29",
@@ -115,6 +310,19 @@
 "status": "EventScheduled",
 "t": "The Mission",
 "u": "https://www.paradiso.nl/en/program/the-mission/2926788"
+},
+"2927385": {
+"chk": "2026-11-29",
+"d": "2027-04-17",
+"en": "2027-04-17T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€23,70",
+"room": null,
+"so": 0,
+"st": "2027-04-17T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Moss",
+"u": "https://www.paradiso.nl/en/program/moss/2927385"
 },
 "2927459": {
 "chk": "2026-11-29",
@@ -168,6 +376,19 @@
 "t": "Zoë Livay",
 "u": "https://www.paradiso.nl/en/program/zoe-livay/2931186"
 },
+"2931268": {
+"chk": "2026-11-29",
+"d": "2027-04-16",
+"en": "2027-04-16T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€19,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-16T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Josua Peter",
+"u": "https://www.paradiso.nl/en/program/josua-peter/2931268"
+},
 "2931706": {
 "chk": "2026-11-29",
 "d": "2027-05-07",
@@ -180,6 +401,19 @@
 "status": "EventScheduled",
 "t": "This Is the Kit",
 "u": "https://www.paradiso.nl/en/program/this-is-the-kit/2931706"
+},
+"2932816": {
+"chk": "2026-11-29",
+"d": "2027-03-30",
+"en": "2027-03-30T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€25,70 + membership",
+"room": "Main Hall",
+"so": 1,
+"st": "2027-03-30T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Westside Cowboy",
+"u": "https://www.paradiso.nl/en/program/westside-cowboy/2932816"
 },
 "2933865": {
 "chk": "2026-11-29",
@@ -207,6 +441,32 @@
 "t": "Florence Road",
 "u": "https://www.paradiso.nl/en/program/florence-road/2933871"
 },
+"2935092": {
+"chk": "2026-11-29",
+"d": "2027-03-30",
+"en": "2027-03-30T20:30:00+02:00",
+"loc": "Cinetol",
+"p": "€21,20",
+"room": null,
+"so": 0,
+"st": "2027-03-30T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Another Country $$$$",
+"u": "https://www.paradiso.nl/en/program/another-country/2935092"
+},
+"2936822": {
+"chk": "2026-11-29",
+"d": "2027-04-15",
+"en": "2027-04-15T20:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€17,50",
+"room": null,
+"so": 0,
+"st": "2027-04-15T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Jim Gardner",
+"u": "https://www.paradiso.nl/en/program/jim-gardner/2936822"
+},
 "2938613": {
 "chk": "2026-11-29",
 "d": "2027-05-20",
@@ -219,6 +479,19 @@
 "status": "EventScheduled",
 "t": "Bleech 9:3",
 "u": "https://www.paradiso.nl/en/program/bleech-93/2938613"
+},
+"2938675": {
+"chk": "2026-11-29",
+"d": "2027-04-18",
+"en": "2027-04-18T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€28,20 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-18T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Joy Oladokun",
+"u": "https://www.paradiso.nl/en/program/joy-oladokun/2938675"
 },
 "2938872": {
 "chk": "2026-11-29",
@@ -259,6 +532,19 @@
 "t": "Tröckener Kecks",
 "u": "https://www.paradiso.nl/en/program/trockener-kecks/2940733"
 },
+"2940795": {
+"chk": "2026-11-29",
+"d": "2027-04-11",
+"en": "2027-04-11T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€10,50 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-11T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Fright Years",
+"u": "https://www.paradiso.nl/en/program/fright-years/2940795"
+},
 "2940810": {
 "chk": "2026-11-29",
 "d": "2027-12-20",
@@ -298,6 +584,19 @@
 "t": "Osees + DMBQ",
 "u": "https://www.paradiso.nl/en/program/osees/2942205"
 },
+"2942861": {
+"chk": "2026-11-29",
+"d": "2027-04-17",
+"en": "2027-04-17T20:00:00+02:00",
+"loc": "Paradiso",
+"p": "€31,30 + membership",
+"room": "Main Hall",
+"so": 1,
+"st": "2027-04-17T18:00:00+02:00",
+"status": "EventScheduled",
+"t": "Thijs Boontjes",
+"u": "https://www.paradiso.nl/en/program/thijs-boontjes/2942861"
+},
 "2942879": {
 "chk": "2026-11-29",
 "d": "2027-04-21",
@@ -323,6 +622,84 @@
 "status": "EventScheduled",
 "t": "35 Jaar DJ Isis",
 "u": "https://www.paradiso.nl/en/program/35-jaar-isis/2943286"
+},
+"2943760": {
+"chk": "2026-11-29",
+"d": "2027-04-16",
+"en": "2027-04-16T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€19,70",
+"room": null,
+"so": 0,
+"st": "2027-04-16T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Alice Faye",
+"u": "https://www.paradiso.nl/en/program/alice-faye/2943760"
+},
+"2944115": {
+"chk": "2026-11-29",
+"d": "2027-04-15",
+"en": "2027-04-15T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€27,70",
+"room": null,
+"so": 0,
+"st": "2027-04-15T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Pigeon",
+"u": "https://www.paradiso.nl/en/program/pigeon/2944115"
+},
+"2944208": {
+"chk": "2026-11-29",
+"d": "2027-04-13",
+"en": "2027-04-13T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€31,80",
+"room": null,
+"so": 0,
+"st": "2027-04-13T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Charlotte Sands: Satellite Tour UK & EUROPE 2027",
+"u": "https://www.paradiso.nl/en/program/charlotte-sands/2944208"
+},
+"2944421": {
+"chk": "2026-11-29",
+"d": "2027-04-02",
+"en": "2027-04-02T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-02T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "The Academic",
+"u": "https://www.paradiso.nl/en/program/the-academic/2944421"
+},
+"2944633": {
+"chk": "2026-11-29",
+"d": "2027-04-12",
+"en": "2027-04-12T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€15",
+"room": null,
+"so": 0,
+"st": "2027-04-12T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "June McDoom",
+"u": "https://www.paradiso.nl/en/program/june-mcdoom/2944633"
+},
+"2944726": {
+"chk": "2026-11-29",
+"d": "2027-04-19",
+"en": "2027-04-19T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€42,10 + membership",
+"room": "Main Hall",
+"so": 1,
+"st": "2027-04-19T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Yves Berendse",
+"u": "https://www.paradiso.nl/en/program/yves-berendse/2944726"
 },
 "2944842": {
 "chk": "2026-11-29",
@@ -389,6 +766,19 @@
 "t": "Frans Kalf",
 "u": "https://www.paradiso.nl/en/program/frans-kalf/2945374"
 },
+"2945509": {
+"chk": "2026-11-29",
+"d": "2027-04-16",
+"en": "2027-04-16T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€36,80 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-16T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "The Cinematic Orchestra + Elliot Skinner",
+"u": "https://www.paradiso.nl/en/program/the-cinematic-orchestra/2945509"
+},
 "2945514": {
 "chk": "2026-11-29",
 "d": "2027-10-05",
@@ -441,6 +831,19 @@
 "t": "Pongo",
 "u": "https://www.paradiso.nl/en/program/pongo/2946589"
 },
+"2946675": {
+"chk": "2026-11-29",
+"d": "2027-03-27",
+"en": "2027-03-27T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-03-27T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "The Meffs",
+"u": "https://www.paradiso.nl/en/program/the-meffs/2946675"
+},
 "2946739": {
 "chk": "2026-11-29",
 "d": "2027-05-01",
@@ -480,6 +883,32 @@
 "t": "Penelope Road",
 "u": "https://www.paradiso.nl/en/program/penelope-road/2947355"
 },
+"2947626": {
+"chk": "2026-11-29",
+"d": "2027-04-01",
+"en": "2027-04-01T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€36,30 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-01T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Ocie Elliott + The National Forest",
+"u": "https://www.paradiso.nl/en/program/ocie-elliot/2947626"
+},
+"2948118": {
+"chk": "2026-11-29",
+"d": "2027-04-11",
+"en": "2027-04-11T18:30:00+02:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-11T16:30:00+02:00",
+"status": "EventScheduled",
+"t": "Eskalatie, ALLUS, Fietsband - Ska’s Fest",
+"u": "https://www.paradiso.nl/en/program/eskalatie-allus-fietsband-skas-fest/2948118"
+},
 "2948122": {
 "chk": "2026-11-29",
 "d": "2027-05-13",
@@ -492,6 +921,32 @@
 "status": "EventScheduled",
 "t": "Jake Isaac",
 "u": "https://www.paradiso.nl/en/program/jake-isaac/2948122"
+},
+"2948136": {
+"chk": "2026-11-29",
+"d": "2027-04-10",
+"en": "2027-04-10T20:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€22,70",
+"room": null,
+"so": 0,
+"st": "2027-04-10T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Absynthe Minded",
+"u": "https://www.paradiso.nl/en/program/absynthe-minded/2948136"
+},
+"2948185": {
+"chk": "2026-11-29",
+"d": "2027-04-06",
+"en": "2027-04-06T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€16,50",
+"room": null,
+"so": 0,
+"st": "2027-04-06T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Katherine Li",
+"u": "https://www.paradiso.nl/en/program/katherine-li/2948185"
 },
 "2949060": {
 "chk": "2026-11-29",
@@ -506,6 +961,32 @@
 "t": "Berre",
 "u": "https://www.paradiso.nl/en/program/berre/2949060"
 },
+"2949285": {
+"chk": "2026-11-29",
+"d": "2027-04-13",
+"en": "2027-04-13T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€20,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-13T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Florrie",
+"u": "https://www.paradiso.nl/en/program/florrie/2949285"
+},
+"2949421": {
+"chk": "2026-11-29",
+"d": "2027-04-16",
+"en": "2027-04-16T22:00:00+02:00",
+"loc": "Paradiso",
+"p": "€14 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-16T20:00:00+02:00",
+"status": "EventScheduled",
+"t": "uwase",
+"u": "https://www.paradiso.nl/en/program/uwase/2949421"
+},
 "2949586": {
 "chk": "2026-11-29",
 "d": "2027-04-21",
@@ -518,6 +999,45 @@
 "status": "EventScheduled",
 "t": "Kin'Gongolo Kiniata",
 "u": "https://www.paradiso.nl/en/program/kingongolo-kiniata/2949586"
+},
+"2949902": {
+"chk": "2026-11-29",
+"d": "2027-04-12",
+"en": "2027-04-12T19:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€23,70",
+"room": null,
+"so": 0,
+"st": "2027-04-12T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "IDER - Looking Gorgeous, Expecting Everything Tour",
+"u": "https://www.paradiso.nl/en/program/ider/2949902"
+},
+"2950057": {
+"chk": "2026-11-29",
+"d": "2027-03-30",
+"en": "2027-03-30T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€41,90",
+"room": null,
+"so": 0,
+"st": "2027-03-30T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Nik West",
+"u": "https://www.paradiso.nl/en/program/nik-west/2950057"
+},
+"2950066": {
+"chk": "2026-11-29",
+"d": "2027-04-07",
+"en": "2027-04-07T20:15:00+02:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2027-04-07T18:15:00+02:00",
+"status": "EventPostponed",
+"t": "Arp Frique & The Perpetual Singers",
+"u": "https://www.paradiso.nl/en/program/arp-frique/2950066"
 },
 "2950383": {
 "chk": "2026-11-29",
@@ -544,6 +1064,58 @@
 "status": "EventScheduled",
 "t": "Bombino",
 "u": "https://www.paradiso.nl/en/program/bombino/2950432"
+},
+"2950670": {
+"chk": "2026-11-29",
+"d": "2027-04-07",
+"en": "2027-04-07T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€34,30 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-04-07T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Modeselektor",
+"u": "https://www.paradiso.nl/en/program/modeselektor/2950670"
+},
+"2950734": {
+"chk": "2026-11-29",
+"d": "2027-04-18",
+"en": "2027-04-18T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-18T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Islandman",
+"u": "https://www.paradiso.nl/en/program/islandman/2950734"
+},
+"2951039": {
+"chk": "2026-11-29",
+"d": "2027-03-29",
+"en": "2027-03-29T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€25,70 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-03-29T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Westside Cowboy",
+"u": "https://www.paradiso.nl/en/program/westside-cowboy/2951039"
+},
+"2951116": {
+"chk": "2026-11-29",
+"d": "2027-04-08",
+"en": "2027-04-08T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-08T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Danielle Ponder",
+"u": "https://www.paradiso.nl/en/program/danielle-ponder/2951116"
 },
 "2951158": {
 "chk": "2026-11-29",
@@ -623,6 +1195,32 @@
 "t": "Yves Berendse",
 "u": "https://www.paradiso.nl/en/program/yves-berendse/2952764"
 },
+"2953105": {
+"chk": "2026-11-29",
+"d": "2027-04-04",
+"en": "2027-04-04T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-04T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Fata Morgana",
+"u": "https://www.paradiso.nl/en/program/fata-morgana/2953105"
+},
+"2953143": {
+"chk": "2026-11-29",
+"d": "2027-04-14",
+"en": "2027-04-14T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2027-04-14T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Cowboy Hunters",
+"u": "https://www.paradiso.nl/en/program/cowboy-hunters/2953143"
+},
 "2953194": {
 "chk": "2026-11-29",
 "d": "2027-06-09",
@@ -635,6 +1233,32 @@
 "status": "EventScheduled",
 "t": "Wolf Parade",
 "u": "https://www.paradiso.nl/en/program/wolf-parade/2953194"
+},
+"2953232": {
+"chk": "2026-11-29",
+"d": "2027-03-31",
+"en": "2027-03-31T20:30:00+02:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2027-03-31T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "paris jackson",
+"u": "https://www.paradiso.nl/en/program/paris-jackson/2953232"
+},
+"2953286": {
+"chk": "2026-11-29",
+"d": "2027-04-12",
+"en": "2027-04-12T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€20,70 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-12T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Jonah Yano",
+"u": "https://www.paradiso.nl/en/program/jonah-yano/2953286"
 },
 "2953331": {
 "chk": "2026-11-29",
@@ -675,6 +1299,19 @@
 "t": "Pond",
 "u": "https://www.paradiso.nl/en/program/pond/2953783"
 },
+"2954035": {
+"chk": "2026-11-29",
+"d": "2027-03-30",
+"en": "2027-03-30T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-03-30T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "SOFY",
+"u": "https://www.paradiso.nl/en/program/sofy/2954035"
+},
 "2954039": {
 "chk": "2026-11-29",
 "d": "2027-06-15",
@@ -700,6 +1337,19 @@
 "status": "EventScheduled",
 "t": "BRONKA RUINING PARADISO",
 "u": "https://www.paradiso.nl/en/program/bronka-ruining-paradiso/2954239"
+},
+"2954256": {
+"chk": "2026-11-29",
+"d": "2027-04-19",
+"en": "2027-04-19T20:30:00+02:00",
+"loc": "Zonnehuis",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-04-19T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "∑tella",
+"u": "https://www.paradiso.nl/en/program/tella/2954256"
 },
 "2954434": {
 "chk": "2026-11-29",
@@ -753,6 +1403,19 @@
 "t": "Science & Cocktails: Fungal networks and the wave nature of life",
 "u": "https://www.paradiso.nl/en/program/science-cocktails-fungal-networks-and-the-wave-nature-of-life/2954540"
 },
+"2954636": {
+"chk": "2026-11-29",
+"d": "2027-04-10",
+"en": "2027-04-10T23:59:00+02:00",
+"loc": "Paradiso",
+"p": "€21,20",
+"room": null,
+"so": 0,
+"st": "2027-04-10T21:59:00+02:00",
+"status": "EventScheduled",
+"t": "NewTone All Night Long",
+"u": "https://www.paradiso.nl/en/program/newtone-all-night-long/2954636"
+},
 "2954653": {
 "chk": "2026-11-29",
 "d": "2027-04-22",
@@ -805,6 +1468,32 @@
 "t": "Kaya + Maartje",
 "u": "https://www.paradiso.nl/en/program/kaya-maartje/2955146"
 },
+"2955171": {
+"chk": "2026-11-29",
+"d": "2027-03-27",
+"en": "2027-03-27T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": "€23,70",
+"room": null,
+"so": 0,
+"st": "2027-03-27T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "AWKWARD i",
+"u": "https://www.paradiso.nl/en/program/awkward-i/2955171"
+},
+"2955218": {
+"chk": "2026-11-29",
+"d": "2027-03-28",
+"en": "2027-03-28T13:00:00+02:00",
+"loc": "Paradiso",
+"p": "€23,50",
+"room": null,
+"so": 0,
+"st": "2027-03-28T11:00:00+02:00",
+"status": "EventScheduled",
+"t": "ZERØBPM",
+"u": "https://www.paradiso.nl/en/program/zerobpm/2955218"
+},
 "2955610": {
 "chk": "2026-11-29",
 "d": "2027-05-12",
@@ -818,6 +1507,19 @@
 "t": "Joshua Milo",
 "u": "https://www.paradiso.nl/en/program/joshua-milo/2955610"
 },
+"2956088": {
+"chk": "2026-11-29",
+"d": "2027-03-31",
+"en": "2027-03-31T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€28,70",
+"room": null,
+"so": 0,
+"st": "2027-03-31T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "TIF",
+"u": "https://www.paradiso.nl/en/program/tif/2956088"
+},
 "2956235": {
 "chk": "2026-11-29",
 "d": "2027-06-04",
@@ -830,6 +1532,19 @@
 "status": "EventScheduled",
 "t": "The Robert Cray Band",
 "u": "https://www.paradiso.nl/en/program/the-robert-cray-band/2956235"
+},
+"2956258": {
+"chk": "2026-11-29",
+"d": "2027-04-08",
+"en": "2027-04-08T20:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€22,70",
+"room": null,
+"so": 0,
+"st": "2027-04-08T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Priya Ragu MADRAS Tour",
+"u": "https://www.paradiso.nl/en/program/priya-ragu-madras-tour/2956258"
 },
 "2956522": {
 "chk": "2026-11-29",
