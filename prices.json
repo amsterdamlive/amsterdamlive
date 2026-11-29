@@ -1735,6 +1735,10 @@
 "p": null,
 "t": "2026-10-23"
 },
+"https://offbeat.amsterdam/event/a-storytelling-night-on-neurodivergence-or-souls-in-between-x-cinetol-present": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/aaah-anarchist-action-assistance-hour-78": {
 "p": null,
 "t": "2026-10-20"
@@ -2303,6 +2307,10 @@
 "p": null,
 "t": "2026-11-22"
 },
+"https://offbeat.amsterdam/event/arab-spring-class-20": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/arcadie-trio-plays-russian-works": {
 "p": null,
 "t": "2026-11-20"
@@ -2466,6 +2474,10 @@
 "https://offbeat.amsterdam/event/bauhaus-of-horrors": {
 "p": null,
 "t": "2026-10-31"
+},
+"https://offbeat.amsterdam/event/bbase-a-body-based-space-6": {
+"p": null,
+"t": "2026-11-29"
 },
 "https://offbeat.amsterdam/event/beats-on-a-boat-10-year-anniversary": {
 "p": null,
@@ -3815,6 +3827,10 @@
 "p": null,
 "t": "2026-11-22"
 },
+"https://offbeat.amsterdam/event/early-wednesday-mkz-5": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/east-halloween": {
 "p": null,
 "t": "2026-10-31"
@@ -5090,6 +5106,10 @@
 "https://offbeat.amsterdam/event/joes-salon-44": {
 "p": null,
 "t": "2026-11-22"
+},
+"https://offbeat.amsterdam/event/joes-salon-45": {
+"p": null,
+"t": "2026-11-29"
 },
 "https://offbeat.amsterdam/event/john-craigie": {
 "p": null,
@@ -6559,6 +6579,10 @@
 "p": null,
 "t": "2026-11-12"
 },
+"https://offbeat.amsterdam/event/nia-archives": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/nick-hakim": {
 "p": null,
 "t": "2026-11-08"
@@ -7267,6 +7291,10 @@
 "p": null,
 "t": "2026-10-24"
 },
+"https://offbeat.amsterdam/event/productiehuis-de-haard-de-eeuw-waarin-alles-kan": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/project-escape": {
 "p": null,
 "t": "2026-11-24"
@@ -7546,6 +7574,14 @@
 "https://offbeat.amsterdam/event/restaurant-yayang-27": {
 "p": null,
 "t": "2026-11-23"
+},
+"https://offbeat.amsterdam/event/restaurant-yayang-28": {
+"p": null,
+"t": "2026-11-29"
+},
+"https://offbeat.amsterdam/event/reuniao-aberta-midia-ninja-amsterdam": {
+"p": null,
+"t": "2026-11-29"
 },
 "https://offbeat.amsterdam/event/rijck-1": {
 "p": null,
@@ -8583,6 +8619,10 @@
 "p": null,
 "t": "2026-11-29"
 },
+"https://offbeat.amsterdam/event/the-space-choir-55": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/the-space-choir-56": {
 "p": null,
 "t": "2026-11-29"
@@ -9023,6 +9063,10 @@
 "p": null,
 "t": "2026-11-22"
 },
+"https://offbeat.amsterdam/event/vrijplaats-voor-verschil": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/waar-zijn-de-rijken-als-de-wereld-ze-nodig-heeft": {
 "p": null,
 "t": "2026-11-29"
@@ -9423,6 +9467,10 @@
 "p": null,
 "t": "2026-11-28"
 },
+"https://offbeat.amsterdam/event/yoga-all-levels-all-welcome-170": {
+"p": null,
+"t": "2026-11-29"
+},
 "https://offbeat.amsterdam/event/yoga-class-amsterdam-with-a-view-or-vinyasa-flow-10": {
 "p": null,
 "t": "2026-11-14"
@@ -9558,6 +9606,10 @@
 "https://offbeat.amsterdam/event/zine-nites-amsterdam-come-make-zines-2": {
 "p": null,
 "t": "2026-11-15"
+},
+"https://offbeat.amsterdam/event/zine-nites-amsterdam-come-make-zines-3": {
+"p": null,
+"t": "2026-11-29"
 },
 "https://offbeat.amsterdam/event/zinekamp-1": {
 "p": null,
@@ -10109,6 +10161,30 @@
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-30/joes-salon": {
 "p": null,
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-06/joes-salon": {
+"p": "Free",
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-13/joes-salon": {
+"p": "Free",
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-20/joes-salon": {
+"p": "Free",
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-27/joes-salon": {
+"p": "Free",
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-02-03/joes-salon": {
+"p": "Free",
+"t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-02-10/joes-salon": {
+"p": "Free",
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/knoccii-sportivo-anti-authoritarian-martial-arts/2026-10-18/knoccii-sportivo-anti": {

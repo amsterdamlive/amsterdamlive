@@ -536,28 +536,66 @@
 "v": 4
 },
 "aff 2026 barber westchester": {
+"dr": "Jonni Pepper-GoLions",
+"du": 90,
+"gn": [
+"Animation",
+"Comedy",
+"Music"
+],
+"lg": [
+"en"
+],
+"sy": "Getting an internship at NASA just to find out that space is fake on the first day, Barber has to navigate their family life, a cult preacher dad and complicated friendships in search of meaning and belonging.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2022
 },
 "aff 2026 castration movie anthology ⅗ year of the hyaena": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "aff 2026 dandy dust": {
+"dr": "A. Hans Scheirl",
+"du": 94,
+"gn": [
+"Science Fiction",
+"Animation"
+],
+"lg": [
+"en"
+],
+"qr": 1,
+"sy": "Dust, a split-personality cyborg of fluid gender, zooms through time and space in search of their own memories and a sense of understanding. They travel from the Planet of White Dust where war is constant, to…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1998
 },
 "aff 2026 love and revolution l amour et la révolution": {
+"dr": "Serkan Acar",
+"du": 100,
+"gn": [
+"Drama"
+],
+"lg": [
+"tr"
+],
+"sy": "Love and Revolution is a story that puts the years of youth at its center. These are the years in which humankind feels the sense of belonging, the urge to take root in life in the strongest way. This is a…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2011
 },
 "aff 2026 luciano": {
 "tm5": true,
@@ -567,21 +605,43 @@
 },
 "aff 2026 lucio": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "aff 2026 tonratun": {
+"dr": "Inna Mkhitaryan",
+"du": 84,
+"gn": [
+"Documentary"
+],
+"sy": "In an Armenian village, five women - who are daughters, mothers and grandmothers - from several generations debate together about life and war while they prepare lavash the Armenian traditional bread.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2022
 },
 "aff 2026 unrest unrueh": {
+"dr": "Jennifer Brea",
+"du": 97,
+"gn": [
+"Horror",
+"Mystery"
+],
+"lg": [
+"en"
+],
+"rt": 5.7,
+"sy": "A young pathology med student suspects that the spirit of a dead cadaver in the hospital morgue where she works is killing off all those who handle or desecrate the body.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2017
 },
 "aff 2026 up against the wall motherfuckers breaking the spell": {
 "tm5": true,
@@ -1978,10 +2038,23 @@
 "yr": 2026
 },
 "boom chicago special the debut": {
+"dr": "Jesse Eisenberg",
+"du": 106,
+"gn": [
+"Music",
+"Comedy",
+"Drama"
+],
+"lg": [
+"en"
+],
+"sy": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "boyhood": {
 "dr": "Richard Linklater",
@@ -2454,10 +2527,26 @@
 "v": 4
 },
 "caravaggio 1986 mediaevalia": {
+"dr": "Derek Jarman",
+"du": 93,
+"gn": [
+"Drama",
+"History",
+"Romance"
+],
+"lg": [
+"en",
+"it"
+],
+"qr": 1,
+"rt": 6.2,
+"sy": "A retelling of the life of the celebrated 17th-century Baroque painter Michelangelo Merisi da Caravaggio through his brilliant, nearly blasphemous paintings and his flirtations with the underworld.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1986
 },
 "career talk kiyoshi kurosawa": {
 "tm5": true,
@@ -2490,8 +2579,9 @@
 },
 "castration movie anthology ⅗ year of the hyaena 2026": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "cat people": {
@@ -2781,10 +2871,24 @@
 "v": 4
 },
 "cinema mythologica her 2013": {
+"dr": "Spike Jonze",
+"du": 126,
+"gn": [
+"Romance",
+"Science Fiction",
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.8,
+"sy": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-28",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2014
 },
 "cinema mythologica oedipus rex 1967": {
 "tm5": true,
@@ -3711,8 +3815,9 @@
 },
 "dagen met blue i don t want to be just a memory": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "daisies": {
@@ -3984,8 +4089,9 @@
 },
 "de kerst van ernest célestine": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4
 },
 "de manager": {
@@ -4693,8 +4799,9 @@
 },
 "dyke march x filmhuis cavia reel dykes 1 the activist screening": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tried": "2026-11-29",
 "v": 4
 },
 "dykemarch x filmhuis cavia 1": {
@@ -5423,10 +5530,24 @@
 "v": 4
 },
 "expat meetup fjord": {
+"dr": "Christian Mungiu",
+"du": 146,
+"gn": [
+"Drama"
+],
+"lg": [
+"en",
+"no",
+"ro"
+],
+"rt": 7.2,
+"sy": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "expat meetup minotaur": {
 "tm5": true,
@@ -5687,8 +5808,9 @@
 },
 "faust 1926 olga pashchenko jed wentz": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "faust 1994 strings of imagination": {
@@ -5811,10 +5933,23 @@
 "v": 4
 },
 "fiction science i m still here": {
+"dr": "Walter Salles",
+"du": 137,
+"gn": [
+"Drama",
+"History"
+],
+"lg": [
+"pt"
+],
+"rt": 7.9,
+"sy": "A woman married to a former politician during the 1971 military dictatorship in Brazil is forced to reinvent herself and chart a new course for her family after a violent and arbitrary act.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2024
 },
 "fiction science psycho": {
 "tm5": true,
@@ -5928,10 +6063,22 @@
 "v": 4
 },
 "film food tampopo incl ramen": {
+"dr": "Jūzō Itami",
+"du": 115,
+"gn": [
+"Comedy"
+],
+"lg": [
+"ja"
+],
+"rt": 7.8,
+"sy": "In this humorous paean to the joys of food, a pair of truck drivers happen onto a decrepit roadside shop selling ramen noodles. The widowed owner, Tampopo, begs them to help her turn her establishment into a…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1985
 },
 "film funk 2026": {
 "tm5": true,
@@ -5958,10 +6105,24 @@
 "v": 4
 },
 "filmclub sunset boelelaan the death of stalin": {
+"dr": "Armando Ianucci",
+"du": 106,
+"gn": [
+"Comedy",
+"Drama",
+"History"
+],
+"lg": [
+"en"
+],
+"rt": 7.0,
+"sy": "When dictator Joseph Stalin dies, his parasitic cronies square off in a frantic power struggle to become the next Soviet leader. As they bumble, brawl and back-stab their way to the top, the question remains —…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2017
 },
 "filmcollege in de omval diemen": {
 "tm5": true,
@@ -9224,6 +9385,23 @@
 "v": 4,
 "yr": 2023
 },
+"inch forward shin dejima japan film festival": {
+"dr": "Su Yu-Chun",
+"du": 82,
+"gn": [
+"Drama"
+],
+"lg": [
+"ja"
+],
+"sy": "A film about making films, we follow the exploits of Kiriko, an indie film director who is struggling to make a road movie that ends on a beach. Why do so many independent films have to have a beach scene?…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2023
+},
 "indigenous women keepers of knowledge": {
 "dr": "",
 "du": 125,
@@ -9259,8 +9437,9 @@
 },
 "interstella 5555 2003": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4
 },
 "interstellar": {
@@ -9376,10 +9555,23 @@
 "v": 4
 },
 "iqmf drunken noodles": {
+"dr": "Lucio Castro",
+"du": 82,
+"gn": [
+"Drama",
+"Romance"
+],
+"lg": [
+"es"
+],
+"qr": 1,
+"sy": "Over two summers, between city streets and forest paths, young art student Adnan has a series of unexpected intimate encounters.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2025
 },
 "iqmf movement song": {
 "dr": "Mayıs Rukel",
@@ -9401,8 +9593,9 @@
 },
 "iqmf my house is your house dance workshop by kim tawjoeram": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "iqmf prosecution": {
@@ -9456,8 +9649,9 @@
 },
 "iqmf ten s across the borders": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "iqmf two mountains weighing down my chest": {
@@ -9624,8 +9818,9 @@
 },
 "juf braaksel en het meesterbrein": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "just look up": {
@@ -9884,10 +10079,21 @@
 "yr": 2026
 },
 "kinotalk sugar": {
+"dr": "Amira Duynhouwer",
+"du": 89,
+"gn": [
+"Drama"
+],
+"lg": [
+"nl"
+],
+"sy": "A hard-working mom Mi-ra's 9-year-old son Dong-myeong collapses out of the blue due to Type-1 diabetes. Realizing Dong-myeong now has to painfully take blood tests 365 days, her heart drops. Mi-ra desperately…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "kissable screens looking back": {
 "tm4": true,
@@ -10909,8 +11115,9 @@
 "du": 120,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2024
 },
@@ -11325,8 +11532,9 @@
 },
 "lucio 2007": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "lyrical vengeance": {
@@ -12299,6 +12507,13 @@
 "tried": "2026-11-29",
 "v": 4
 },
+"movie night the thing john carpenter 1982": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4
+},
 "movie quiz": {
 "tm5": true,
 "tmdb": true,
@@ -13199,8 +13414,9 @@
 },
 "ontwikkeling alles op zijn tijd": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4
 },
 "openingsfilm congo boy with director rafiki fariala q a en tapis rouge 2026": {
@@ -14053,10 +14269,22 @@
 "v": 4
 },
 "preview you can see everything": {
+"dr": "Nathan Fielder, Lance Oppenheim",
+"du": 175,
+"gn": [
+"Documentary"
+],
+"lg": [
+"en"
+],
+"rt": 8.5,
+"sy": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "preview youri": {
 "tm4": true,
@@ -14300,8 +14528,9 @@
 },
 "radio isteria": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "radioman": {
@@ -14457,8 +14686,9 @@
 },
 "reel dykes 1 the activist screening": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-21",
+"tried": "2026-11-29",
 "v": 4
 },
 "regarding memory and neglect": {
@@ -14585,8 +14815,9 @@
 },
 "rialto for short seizoen 8 de finale": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "right now wrong then": {
@@ -14803,12 +15034,19 @@
 "royal ballet opera carmen": {
 "dr": "Damiano Michieletto",
 "du": 215,
+"gn": [
+"Music",
+"Drama"
+],
 "lg": [
 "fr"
 ],
+"rt": 6.9,
+"sy": "In the early 19th century, in Seville and the surrounding area, Carmen seduces the sergeant Don José, who deserts the army to be with her. But the beautiful gypsy falls in love with the bullfighter Escamillo…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-04",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -15701,8 +15939,9 @@
 },
 "sneak preview 7 december": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-29",
 "v": 4
 },
 "soirée ciné amelie 20th anniversary": {
@@ -16325,8 +16564,9 @@
 "teken je eigen filmstrook": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "tempestad": {
@@ -17111,8 +17351,9 @@
 },
 "the debut ontbijt film": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "the decameron 1971": {
@@ -17271,8 +17512,9 @@
 },
 "the disintegration loops 2001": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-22",
+"tried": "2026-11-29",
 "v": 4
 },
 "the dome sessions": {
@@ -19889,8 +20131,9 @@
 },
 "unrest unrueh 2022": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "uomini anni vita": {
@@ -20765,8 +21008,9 @@
 },
 "women of the l a rebellion short films": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "wood street": {
@@ -20829,8 +21073,9 @@
 },
 "wtf queer wednesday film night the 4th turning": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-28",
+"tried": "2026-11-29",
 "v": 4
 },
 "x the man with the x ray eyes": {

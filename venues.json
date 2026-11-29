@@ -6538,6 +6538,12 @@
 "skip": true,
 "q": "not found"
 },
+"Theater de Omval": {
+"lat": 52.34501,
+"lon": 4.9164,
+"q": "name",
+"area": "Oost"
+},
 "Theater de Richel": {
 "lat": 52.37114,
 "lon": 4.89009,
