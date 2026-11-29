@@ -921,6 +921,60 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 #wel .wb button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 #wel .wb button:focus:not(:focus-visible){outline:none}
 
+/* round 3: calmer panels, filters in one frame, header About and crosses */
+#agfilters .fpanel,#cinfilters .fpanel,#exfilters .fpanel,#adefilters .fpanel{background:var(--card);border:1.5px solid var(--ink);padding:2px 16px}
+#agfilters .fpanel>.row,#cinfilters .fpanel>.row,#exfilters .fpanel>.row,#adefilters .fpanel>.row{border-top:1px solid var(--line)}
+#agfilters .fpanel>.row:first-child,#cinfilters .fpanel>.row:first-child,#exfilters .fpanel>.row:first-child,#adefilters .fpanel>.row:first-child{border-top:0}
+#agfilters .viewsw,#exsw .viewsw{margin-top:10px}
+.ddp.on,.ddp.vn.on,.ddp.pr.on{box-shadow:none;border:1px solid var(--ink);margin:0 0 12px 104px}
+.pnh{padding:10px 12px 8px}.pnh b{font-size:19px}
+.pnb{padding:10px 12px 12px;gap:8px}
+/* area: lines and numbers only */
+.ddp.on:has(.amap){width:min(100%,460px)}
+.amap{height:min(230px,52vw);margin:0}
+.amap .ar path{fill:var(--card);stroke:#8a847c;stroke-width:1}
+.amap .ar:hover path{fill:#F1ECE4}
+.amap .ar.on path{fill:var(--hred);stroke:var(--hred)}
+.amap .ar.dim path,.amap .ar.z path{fill:var(--card);stroke:#C9C2B8}
+.amap .nm{font:700 8px var(--body);letter-spacing:.08em;fill:var(--soft);stroke:var(--card);stroke-width:3px}
+.amap text.n{font:400 13px var(--display);fill:var(--ink)}
+.amap .lb.on .nm{fill:#fff;stroke:var(--hred)}.amap .lb.on text.n{fill:#fff}
+.amap .lb.dim .nm,.amap .lb.z .nm{fill:#a39c93;stroke:var(--card)}.amap .lb.dim text.n,.amap .lb.z text.n{fill:#a39c93}
+.achips{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 14px;border-top:1px solid var(--line);padding-top:6px}
+.achips button{height:30px;border:0;border-bottom:1px solid var(--line);padding:0 2px;background:none;font:600 12.5px var(--body)}
+.achips button em{font:600 11.5px var(--body);color:var(--soft)}
+.achips button:hover{border-color:var(--ink);background:none}
+.achips button.on{background:none;color:var(--hred);border-bottom:2px solid var(--hred)}.achips button.on em{color:var(--hred)}
+/* venue: smaller and calmer */
+.ddp.on:has(.vlist){width:min(100%,380px)}
+.vlist{max-height:248px;overflow:auto;margin:0 -12px;padding:0 12px}
+.pnb:has(.vlist){max-height:none;overflow:visible}
+.pq{height:32px;font-size:13.5px;border:1px solid var(--ctlb,#BDB6AC)}
+.pq:focus{border-color:var(--ink);outline:none}
+.opt{grid-template-columns:14px 1fr auto;gap:10px;padding:6px 0;font:600 13px var(--body)}
+.opt input{width:14px;height:14px;border-width:1.3px}
+.opt input:checked{background-size:10px}
+.opt:hover{background:none;color:var(--hred)}
+/* passes explanation: three quiet lines */
+#pinfo{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;background:none;border:0;border-top:1px solid var(--line);padding:8px 0 0;font:500 12px/1.4 var(--body);color:var(--soft)}
+#pinfo[hidden]{display:none}
+#pinfo span:nth-child(3n+1){font-weight:700;color:var(--ink)}
+#pinfo a{color:var(--soft);font-weight:600;text-decoration:underline;text-decoration-color:#CFC8BD;text-underline-offset:2px}
+#pinfo a:hover{color:var(--ink)}
+#cvinfo{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:8px 0 0;font:500 12px/1.4 var(--body);color:var(--soft);text-align:left}
+#cvinfo[hidden]{display:none}#cvinfo span:first-child{font-weight:700;color:var(--ink)}#cvinfo a{color:var(--soft);text-decoration:underline;text-decoration-color:#CFC8BD}
+/* header: About in the tab font, the three crosses smaller and red, one group */
+.flag .bsr{gap:16px;align-items:center}
+.flag .abt{font:400 22px/1 var(--display);text-transform:uppercase;letter-spacing:.03em;color:#cfc9c1;border:0;padding:0}
+.flag .abt:hover{color:#fff;border:0}
+.flag .xs{gap:3px;padding-left:16px;border-left:1px solid #3a3536}
+.flag .xs svg{width:15px;height:15px}
+.flag .xs path{stroke:var(--hred)}
+@media(max-width:700px){.flag .abt{font-size:17px}.ddp.on,.ddp.vn.on,.ddp.pr.on{margin-left:0}.achips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.ddp .prbig{display:none}
+.amap .nm{font-size:8.5px}.amap text.n{font-size:14px}
+
 </style>
 </head>
 <body>
@@ -954,14 +1008,14 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 
   <section id="view-cin" hidden>
     <div class="daybar"><button class="arr" data-a="day.prev" data-for="cindays" aria-label="Earlier days">‹</button><div class="days" id="cindays" role="listbox" aria-label="Pick a day"></div><button class="arr" data-a="day.next" data-for="cindays" aria-label="Later days">›</button></div>
-    <div class="dayhead"><h2>Cinema</h2><span class="hr"><span class="n" id="cincount"></span><button type="button" class="clr" id="cinclr" data-a="clr.cin" hidden>Clear filters</button><input type="search" id="cinq" placeholder="Search" aria-label="Search films"></span></div>
+    <div class="dayhead"><h2 id="cintitle">Cinema</h2><span class="hr"><span class="n" id="cincount"></span><button type="button" class="clr" id="cinclr" data-a="clr.cin" hidden>Clear filters</button><input type="search" id="cinq" placeholder="Search" aria-label="Search films"></span></div>
     <div id="cinfilters"></div>
     <div id="cinpicks"></div>
     <div id="cinlist"></div>
   </section>
 
   <section id="view-exh" hidden>
-    <div class="dayhead"><h2>Exhibitions</h2><span class="hr"><span class="n" id="excount"></span><button type="button" class="clr" id="exclr" data-a="clr.ex" hidden>Clear filters</button><input type="search" id="exq" placeholder="Search" aria-label="Search exhibitions"></span></div>
+    <div class="dayhead"><h2 id="extitle">On now</h2><span class="hr"><span class="n" id="excount"></span><button type="button" class="clr" id="exclr" data-a="clr.ex" hidden>Clear filters</button><input type="search" id="exq" placeholder="Search" aria-label="Search exhibitions"></span></div>
     <div id="exfilters"></div>
     <div id="exsw"></div>
     <div id="exlist"></div>
@@ -1090,9 +1144,8 @@ function areaPanelH(open,counts){
   const lab=a=>{ const [x,y]=AREA_MAP.c[a], [dx,dy]=nudge[a]||[0,0]; return [x+dx,y+dy]; };
   const cls=a=>(sel.has(a)?"on":any?"dim":"")+((counts[a]||0)?"":" z");
   const svg=`<svg class="amap" viewBox="-6 -6 ${AREA_MAP.w+14} ${AREA_MAP.h+14}" role="group" aria-label="Map of Amsterdam's areas">
-    <g class="shadow" aria-hidden="true" transform="translate(4 4)">${shown.map(a=>`<path d="${AREA_MAP.p[a]}"/>`).join("")}</g>
     ${shown.map(a=>{ const n=counts[a]||0; return `<g class="ar ${cls(a)}" data-a="ag.area" data-v="${esc(a)}" role="checkbox" aria-checked="${sel.has(a)}" tabindex="0" aria-label="${esc(a)}, ${n} events"><path d="${AREA_MAP.p[a]}"/></g>`; }).join("")}
-    <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0, c=cls(a); return `<g class="lb ${c}"><text class="nm" x="${x}" y="${y-8}">${esc(a)}</text><circle cx="${x}" cy="${y+6}" r="10.5"/><text class="n" x="${x}" y="${y+10.5}">${n}</text></g>`; }).join("")}</g></svg>`;
+    <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0, c=cls(a); return `<g class="lb ${c}"><text class="nm" x="${x}" y="${y-2}">${esc(a)}</text><text class="n" x="${x}" y="${y+12}">${n}</text></g>`; }).join("")}</g></svg>`;
   const chips=`<div class="achips">${AREAS.map(a=>{ const n=counts[a]||0; return `<button type="button" class="${sel.has(a)?"on":""}${n?"":" z"}" data-a="ag.area" data-v="${esc(a)}" aria-pressed="${sel.has(a)}">${esc(a)}<em>${n}</em></button>`; }).join("")}</div>`;
   return pnH("Area", any?`${sel.size} chosen`:"", any?"ag.clrarea":"", svg+chips);
 }
@@ -1157,7 +1210,7 @@ const save = () => put("agenda-prefs-v6",{cats:[...state.cats],areas:[...state.a
 const ALLVEN = [...new Set(EVENTS.map(e=>e.v).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
 const okCats = (store.cats||[]).filter(k=>CATS.some(c=>c[0]===k));
 const first = SNAP, last = EVENTS.reduce((m,e)=>e.d>m?e.d:m, SNAP);
-const PASSES = [["cjp","CJP","A discount card for culture, for people up to 30.","https://www.cjp.nl"],["stadspas","Stadspas","The City of Amsterdam's pass for residents on a low income.","https://www.amsterdam.nl/stadspas/"],["student","Student","Student rates, with a valid student card."]];
+const PASSES = [["cjp","CJP","Culture card for people up to 30","https://www.cjp.nl"],["stadspas","Stadspas","City pass for residents on a low income","https://www.amsterdam.nl/stadspas/"],["student","Student","With a valid student card"]];
 let MYPASS = new Set((()=>{ try{ return JSON.parse(localStorage.getItem("agenda-passes")||"[]"); }catch(e){ return []; } })());
 const savePass = () => { try{ localStorage.setItem("agenda-passes",JSON.stringify([...MYPASS])); }catch(e){} };
 /* Price this visitor pays: the lowest discount tier they hold, when the ticket shop lists one. */
@@ -1762,6 +1815,7 @@ function renderCin(){
   const end=parse(cinState.day); end.setDate(end.getDate()+6); const endIso=iso(end);
   const weekCount=new Map(); CIN.filter(e=>e.d>=cinState.day&&e.d<=endIso&&cinOk(e)).forEach(e=>weekCount.set(fk(e),(weekCount.get(fk(e))||0)+1));
   const d0=parse(cinState.day);
+  $("#cintitle").textContent=`${DWL[d0.getDay()]} ${d0.getDate()} ${MON[d0.getMonth()]}`;
   $("#cincount").textContent=`${arr.length} films · ${list.length} screenings on ${DW[d0.getDay()]} ${d0.getDate()} ${MON[d0.getMonth()]}`;
   $("#cindays").innerHTML=dayStripHtml(countsBy(dayList),cinState.day,"cin.day");
   const custom = cinState.tfrom && !CIN_STARTS.some(([m])=>m===cinState.tfrom);
@@ -1770,7 +1824,7 @@ function renderCin(){
     ${genres.length?`<div class="row"><span class="lab">Genre</span>${genres.map(g=>chipH(g,gOn.has(g),"cin.genre",g,GCOL[g]||"#55524F")).join("")}${allNoneH("cin.genreall",genres.every(g=>gOn.has(g)))}</div>`:""}
     <div class="row"><span class="lab">Cinemas</span><span class="kind-wrap"><div class="kind" id="cinkind" data-v="${cinState.kind}">${[["all","All"],["independent","Independent"],["mainstream","Mainstream"]].map(([k,l])=>`<button data-a="cin.kind" data-v="${k}" class="${cinState.kind===k?"on":""}">${l}</button>`).join("")}<span class="thumb"></span></div>${ddH("cin.panel","venue","Choose cinemas",cinState.venues.size,cinState.panel==="venue")}</span></div>
     ${panelH("cin.venue","cin.clrvenue",cinVenueGroups(),cinState.venues,cinState.panel==="venue","Cinemas",cinVenueCounts())}
-    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${swH("cin.cv","Cineville only",cinState.cv,"yel")}<button type="button" class="qlink" data-a="cin.cvinfo">What is Cineville?</button></div><div class="pinfo" id="cvinfo" hidden><b>Cineville</b> A monthly pass for unlimited films at independent cinemas, including most in Amsterdam. <a href="https://www.cineville.nl" target="_blank" rel="noopener">cineville.nl &#8599;</a></div>
+    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${swH("cin.cv","Cineville only",cinState.cv,"yel")}<button type="button" class="qlink" data-a="cin.cvinfo">What is Cineville?</button></div><div class="pinfo" id="cvinfo" hidden><span>Cineville</span><span>Monthly pass for unlimited films at independent cinemas</span><span><a href="https://www.cineville.nl" target="_blank" rel="noopener">cineville.nl</a></span></div>
   </div>`);
   lastFilms=new Map(arr.map(f=>[f.k,f]));
   const picks=cinPicks(arr,weekCount);
@@ -1822,7 +1876,7 @@ function renderExh(){
   const opening=st==="any"||st==="opening" ? ex.filter(e=>e.d>todayIso).sort((a,b)=>a.d.localeCompare(b.d)) : [];
   const grp=(title,list,opens)=>list.length?grpH(title,"",list.length)+`<div class="evl">${list.map(e=>rowX(e,ws,opens)).join("")}</div>`:"";
   const n=ending.length+later.length+opening.length;
-  $("#excount").textContent=`${n} on now or opening soon`;
+  $("#extitle").textContent="On now"; $("#excount").textContent=`${n} exhibitions`;
   if(exState.map){
     const all=[...ending,...later,...opening];
     $("#exlist").innerHTML=mapHtml("exmap");
@@ -1840,7 +1894,7 @@ function renderMine(){
   };
   const grp=(title,list)=>list.length?grpH(title,"",list.length)+`<div class="evl">${list.map(row).join("")}</div>`:"";
   const closing=items.filter(w=>w.end>=t0&&w.end<=soon), later=items.filter(w=>w.end>soon), past=items.filter(w=>w.end<t0);
-  $("#excount").textContent=`${WANT.length} saved · soonest closing first`;
+  $("#extitle").textContent="My list"; $("#excount").textContent=`${WANT.length} saved`;
   $("#exlist").innerHTML=(items.length ? grp("Closing within two weeks",closing)+grp("Later",later)+grp("Already closed",past)
       : `<div class="empty">${WANT.length?"Nothing on your list matches.":"Nothing saved yet. Tap + Want to see on an exhibition and it shows up here, soonest closing first."}</div>`)
     + `<div class="box2"><b>Using another phone or laptop?</b> Your list is saved in this browser only. Copy the code here and paste it on the other device.
@@ -1923,9 +1977,9 @@ const ACT = {
   "ag.clrprice":()=>{ state.price=null; save(); render(); },
   "ag.clrvenue":()=>{ state.venues.clear(); save(); render(); },
   "ag.en":(v,el)=>{ state.en=el.checked; save(); render(); },
-  "cin.cvinfo":()=>{ const b=document.getElementById("cvinfo"); if(b) b.hidden=!b.hidden; },
+  "cin.cvinfo":(v,el)=>{ const b=document.getElementById("cvinfo"); if(b){ b.hidden=!b.hidden; if(el) el.setAttribute("aria-expanded",String(!b.hidden)); } },
   "ag.pass":v=>{ MYPASS.has(v)?MYPASS.delete(v):MYPASS.add(v); savePass(); render(); },
-  "ag.passinfo":(v,el)=>{ const box=document.getElementById("pinfo"); if(!box) return; const open=box.hidden; box.hidden=!open; if(el) el.setAttribute("aria-expanded",String(open)); box.innerHTML=PASSES.map(([k,l,info,url])=>`<p><b>${l}</b> ${esc(info)}${url?` <a href="${url}" target="_blank" rel="noopener">${url.replace(/^https:\/\/(www\.)?/,"").replace(/\/$/,"")}&nbsp;&#8599;</a>`:""}</p>`).join(""); },
+  "ag.passinfo":(v,el)=>{ const box=document.getElementById("pinfo"); if(!box) return; const open=box.hidden; box.hidden=!open; if(el) el.setAttribute("aria-expanded",String(open)); box.innerHTML=PASSES.map(([k,l,info,url])=>`<span>${l}</span><span>${esc(info.replace(/\.$/,""))}</span><span>${url?`<a href="${url}" target="_blank" rel="noopener">${url.replace(/^https:\/\/(www\.)?/,"").replace(/\/$/,"")}</a>`:""}</span>`).join(""); },
   "ag.view":v=>{ state.view=v; render(); route(false); },
 
   "ade.day":v=>{ adeState.day=v; renderAde(); route(false); },
