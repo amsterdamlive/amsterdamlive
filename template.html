@@ -1036,6 +1036,7 @@ nav.tabs{margin-top:-18px}
 .chip.xmas.on,.row.allon .chip.xmas.on{background:color-mix(in srgb,#7E3040 78%,#DFDBD5);border-color:transparent}
 
 .ev .ty+.lb2{margin-left:10px}.ev .lb2+.lb2{margin-left:8px}.ev .lb2{font-weight:800;letter-spacing:.07em}
+.ev .lb2.xm b{color:#B8923A;font-size:11px;line-height:1}
 </style>
 </head>
 <body>
@@ -1334,7 +1335,7 @@ const tagsH = e => {
   if(e.exs||e.ak||e.c==="exhibition") return tagH(tagFor(e));
   const out=[], L=labelsOf(e);
   if(!L.includes("protest")) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
-  L.filter(k=>k!=="xmas").forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
+  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
   if(e.c==="kids") out.push(KIDS);
   return `<span class="tags">${out.map(([l,c,cls])=>tagH([l,c],cls||"")).join("")}</span>`;
 };
@@ -1454,7 +1455,7 @@ function metaLine(e,tl,tc){
   const [,who]=myPrice(e);
   const sep='<span class="sep">·</span>';
   // type and labels always sit together at the start: WORKSHOP ■ QUEER · Venue · Area
-  const labels=labelsOf(e).filter(k=>k!=="protest"&&k!=="xmas").map(k=>{ const c=LABELS.find(x=>x[0]===k); return `<span class="lb2${k==="queer"?" tq":""}" style="--lc:${c[2]}"><i></i>${esc(c[1])}</span>`; }).join("") + (e.c==="kids"?`<span class="lb2" style="--lc:${KIDS[1]}"><i></i>Kids</span>`:"");
+  const labels=labelsOf(e).filter(k=>k!=="protest").map(k=>{ const c=LABELS.find(x=>x[0]===k); return `<span class="lb2${k==="queer"?" tq":k==="xmas"?" xm":""}" style="--lc:${c[2]}">${k==="xmas"?"<b>&#10052;</b>":"<i></i>"}${esc(c[1])}</span>`; }).join("") + (e.c==="kids"?`<span class="lb2" style="--lc:${KIDS[1]}"><i></i>Kids</span>`:"");
   const head=(tl?`<span class="ty" style="color:${tc}">${esc(tl)}</span>`:"")+labels+(e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
   const bits=[head, venueLink(e.v), areaLink(e.ar)].filter(Boolean);
   return bits.join(sep) + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"");
