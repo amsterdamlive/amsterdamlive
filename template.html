@@ -1096,7 +1096,7 @@ const TYPES = [
   ["live","Live music","#A8504B"],["classical","Classical","#8C3F5E"],["club","Club night","#A06A32"],["stage","Stage","#46698F"],
   ["comedy","Comedy","#9A7B00"],["talk","Talk","#775A8E"],["class","Workshop","#4F7A68"],["community","Community","#7A6A3F"]
 ];
-const LABELS = [["queer","Queer","#8E4C8A"],["food","Food","#45808A"],["protest","Protest","#B3261E"]];
+const LABELS = [["xmas","Christmas","#7E3040"],["queer","Queer","#8E4C8A"],["food","Food","#45808A"],["protest","Protest","#B3261E"]];
 const KIDS = ["Kids","#6B5B95"];
 const CATS = [...TYPES,...LABELS];
 const CLASSICAL_VENUES = /concertgebouw|muziekgebouw|nationale opera|orgelpark|waalse kerk|geelvinck|westerkerk|oude kerk/i;
@@ -1105,6 +1105,8 @@ const NOT_CLASSICAL = /\bADE\b|jazz|coltrane|ben folds|jamie duffy|joss stone|me
 const STAGE_DANCE = /delamar|nationale opera|frascati|cc amstel|theater|meervaart|kleine komedie|lab111|schouwburg|bellevue/i;
 const QUEER_RX = /queer|lgbt|lhbt|hbtq|\bgay\b|lesbi|\bpride\b|\bdrag\b|\broze\b|pink dance|dyke|sapphic|transgender|\btrans (rights|pride|day|women|people)|non-?binary/i;
 const QUEER_VENUES = /prik|queen.s head|de trut|club nyx|^exit\b/i;
+const XM_RX=/christmas|kerst|xmas|sinterklaas|nutcracker|notenkraker|carol|advent|santa|oud en nieuw|oudejaar|new year|winter ?market|wintermarkt|light festival|lichtfestival|ice skat|schaatsen/i;
+const isXmas = e => XM_RX.test(e.t+" "+(e.b||"")+" "+(e.lb||""));
 const isQueer = e => QUEER_RX.test((e.t||"")+" "+(e.b||"")) || QUEER_VENUES.test(e.v||"");
 function typeOf(e){
   const v=e.v||"";
@@ -1120,7 +1122,7 @@ function typeOf(e){
     default: return "community";   // community, food, protest, other, exhibition, leftover film
   }
 }
-const labelsOf = e => { const L=[]; if(e.c!=="film" && isQueer(e)) L.push("queer"); if(e.c==="food") L.push("food"); if(e.c==="protest") L.push("protest"); return L; };
+const labelsOf = e => { const L=[]; if(isXmas(e)) L.push("xmas"); if(e.c!=="film" && isQueer(e)) L.push("queer"); if(e.c==="food") L.push("food"); if(e.c==="protest") L.push("protest"); return L; };
 const alsoOf = e => (e.c==="dance" && /nationale opera/i.test(e.v||"")) ? ["classical"] : [];   // ballet: Stage, but also found under Classical when Classical is the only chip on
 function keysOf(e){ return e._k || (e._k=[typeOf(e),...labelsOf(e)]); }
 const TODS = [["all","Any"],["morning","Morning"],["afternoon","Afternoon"],["evening","Evening"],["late","Late"]];
@@ -1161,7 +1163,7 @@ const EVENTS = EVENTS0.filter(e=>!HIDDEN.has(e) && !(isRun(e) && e.c!=="exhibiti
 const PRES = new Set(EVENTS.flatMap(keysOf));
 
 /* ---------- small UI pieces ---------- */
-const chipH = (label,on,a,v,color,none) => none ? `<button class="chip none" style="--c:${color}" disabled aria-disabled="true" title="Nothing with this tag on this day">${esc(label)}</button>` : `<button class="chip${on?" on":""}" style="--c:${color}" data-a="${a}" data-v="${esc(v)}" aria-pressed="${on}">${esc(label)}</button>`;
+const chipH = (label,on,a,v,color,none) => v==="xmas" ? `<button class="chip xmas${on?" on":""}${none?" none":""}" style="--c:${color}" data-a="${a}" data-v="xmas" aria-pressed="${on}"${none?' disabled title="Nothing Christmassy on this day"':""}><b>&#10052;</b>Christmas</button>` : none ? `<button class="chip none" style="--c:${color}" disabled aria-disabled="true" title="Nothing with this tag on this day">${esc(label)}</button>` : `<button class="chip${on?" on":""}" style="--c:${color}" data-a="${a}" data-v="${esc(v)}" aria-pressed="${on}">${esc(label)}</button>`;
 const allNoneH = (a,allOn) => `<button class="mini tg" data-a="${a}">${allOn?"None":"All"}</button>`;
 const segH = (a,items,cur) => `<div class="seg">${items.map(([v,l,dis])=>`<button data-a="${a}" data-v="${esc(v)}" aria-pressed="${cur===v}"${dis?" disabled":""}>${esc(l)}</button>`).join("")}</div>`;
 const swH = (a,label,on,cls="") => `<label class="sw ${cls}"><input type="checkbox" data-a="${a}"${on?" checked":""}><span class="trk"><i></i></span>${label}</label>`;
@@ -1240,9 +1242,9 @@ const countsBy = list => { const c={}; list.forEach(e=>{ if(!span(e)) c[e.d]=(c[
 
 /* ---------- Agenda state ---------- */
 const store = load("agenda-prefs-v6", {});
-const save = () => put("agenda-prefs-v6",{cats:[...state.cats],areas:[...state.areas],venues:[...state.venues],en:state.en,price:state.price});
+const save = () => put("agenda-prefs-v6",{xm2:1,cats:[...state.cats],areas:[...state.areas],venues:[...state.venues],en:state.en,price:state.price});
 const ALLVEN = [...new Set(EVENTS.map(e=>e.v).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
-const okCats = (store.cats||[]).filter(k=>CATS.some(c=>c[0]===k));
+const okCats = (store.cats||[]).filter(k=>CATS.some(c=>c[0]===k)); if(okCats.length && !store.xm2) okCats.push("xmas");   // Christmas became a normal chip on 29 Nov: on for everyone once
 const first = SNAP, last = EVENTS.reduce((m,e)=>e.d>m?e.d:m, SNAP);
 const PASSES = [["cjp","CJP","Culture card for people up to 30","https://www.cjp.nl"],["stadspas","Stadspas","City pass for residents on a low income","https://www.amsterdam.nl/stadspas/"],["student","Student","With a valid student card"]];
 let MYPASS = new Set((()=>{ try{ return JSON.parse(localStorage.getItem("agenda-passes")||"[]"); }catch(e){ return []; } })());
@@ -1279,15 +1281,6 @@ function lowPrice(p){
   return Math.min(...n);
 }
 /* Christmas chip: adds Christmassy events to the types that are on. Saved in this browser. */
-const XM_RX=/christmas|kerst|xmas|sinterklaas|nutcracker|notenkraker|carol|advent|santa|oud en nieuw|oudejaar|new year|winter ?market|wintermarkt|light festival|lichtfestival|ice skat|schaatsen/i;
-let XM=false; try{XM=localStorage.getItem('xm')==='1'}catch(e){}
-let xmLt=0, xmBefore=null;
-window.__xm={ on:()=>XM, tap:()=>{ const now=Date.now();
-  if(now-xmLt<350 && xmBefore){ // double tap: Christmas only, again brings everything back, like the type chips
-    const solo=xmBefore.xm && !xmBefore.cats.size; XM=!solo; state.cats=solo?new Set(CATS.map(c=>c[0])):new Set(); xmLt=0; xmBefore=null;
-  } else { xmBefore={xm:XM,cats:new Set(state.cats)}; xmLt=now; XM=!XM; }   // single tap: adds or removes Christmas events, nothing else changes
-  try{localStorage.setItem('xm',XM?'1':'0')}catch(x){} save(); render(); } };
-const isXmas = e => XM_RX.test(e.t+" "+(e.b||"")+" "+(e.lb||""));
 function typeOk(e){
   if(!state.cats.size) return false;
   if(state.cats.size===1){ const k=[...state.cats][0]; return keysOf(e).includes(k) || alsoOf(e).includes(k); }   // one chip on: show everything that carries it
@@ -1295,7 +1288,7 @@ function typeOk(e){
 }
 function passes(e){
   if(state.fest && e.fest!==state.fest) return false;   // tapped a festival label: only that festival
-  if(!typeOk(e) && !(XM && isXmas(e))) return false;   // the Christmas chip adds its events to whatever types are on
+  if(!typeOk(e)) return false;
   if(e.q && !state.q && !(state.cats.has("community") && state.cats.size<CATS.length)) return false;   // quiet city sessions: only with Community filtered on, or in search
   if(state.en && e.nl) return false;
   if(state.price!==null){ const lo=lowPrice(myPrice(e)[0]); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
@@ -1314,7 +1307,7 @@ const tagsH = e => {
   if(e.exs||e.ak||e.c==="exhibition") return tagH(tagFor(e));
   const out=[], L=labelsOf(e);
   if(!L.includes("protest")) out.push([...tagFor(e)," ty"]);   // the type tag; on phones the stripe and a coloured word replace it
-  L.forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
+  L.filter(k=>k!=="xmas").forEach(k=>{ const c=LABELS.find(x=>x[0]===k); out.push([k==="protest"?"! Protest":c[1],c[2],k==="protest"?" ty":""]); });
   if(e.c==="kids") out.push(KIDS);
   return `<span class="tags">${out.map(([l,c,cls])=>tagH([l,c],cls||"")).join("")}</span>`;
 };
@@ -1434,7 +1427,7 @@ function metaLine(e,tl,tc){
   const [,who]=myPrice(e);
   const sep='<span class="sep">·</span>';
   const bits=[tl?`<span class="ty" style="color:${tc}">${esc(tl)}</span>`:"", venueLink(e.v), areaLink(e.ar)].filter(Boolean);
-  const labels=labelsOf(e).filter(k=>k!=="protest").map(k=>{ const c=LABELS.find(x=>x[0]===k); return `<span class="lb2${k==="queer"?" tq":""}" style="--lc:${c[2]}"><i></i>${esc(c[1])}</span>`; }).join("") + (e.c==="kids"?`<span class="lb2" style="--lc:${KIDS[1]}"><i></i>Kids</span>`:"");
+  const labels=labelsOf(e).filter(k=>k!=="protest"&&k!=="xmas").map(k=>{ const c=LABELS.find(x=>x[0]===k); return `<span class="lb2${k==="queer"?" tq":""}" style="--lc:${c[2]}"><i></i>${esc(c[1])}</span>`; }).join("") + (e.c==="kids"?`<span class="lb2" style="--lc:${KIDS[1]}"><i></i>Kids</span>`:"");
   return bits.join(sep) + labels + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"") + (e.nl?'<span class="nl" title="Looks Dutch-language">NL</span>':"");
 }
 function rowEv(e){
@@ -1511,7 +1504,7 @@ let sliding=false;
 function drawAgFilters(){
   updateClr("ag");
   if(sliding) return;
-  const shown=CATS.filter(c=>PRES.has(c[0])), allOn=shown.every(c=>state.cats.has(c[0]));
+  const shown=CATS.filter(c=>PRES.has(c[0])).sort((a,b)=>(b[0]==="xmas")-(a[0]==="xmas")), allOn=shown.every(c=>state.cats.has(c[0]));
   setFilters("#agfilters",`<div class="fpanel">
     ${upcoming()&&!state.pick?"":`<div class="row"><span class="lab">Time of day</span>${segH("ag.tod",TODS.map(([k,l])=>[k,l,k!=="all"&&!lastTc[k]]),state.tod)}</div>`}
     <div class="row"><span class="lab">Type</span>${shown.map(c=>chipH(c[1],state.cats.has(c[0]),"ag.cat",c[0],c[2],lastKc&&!lastKc[c[0]])).join("")}${allNoneH("ag.catall",allOn)}</div>
@@ -1974,7 +1967,6 @@ let lastTap=null, skipTap=false;
 function soloCat(v,before){
   const wasSolo=before.size===1 && before.has(v);
   state.cats = wasSolo ? new Set(CATS.map(c=>c[0])) : new Set([v]);
-  if(!wasSolo && XM){ XM=false; try{localStorage.setItem('xm','0')}catch(x){} }
   egg=eggFresh=state.cats.size===1 && state.cats.has("queer"); save(); render();
 }
 let lpTimer=null;
@@ -2123,7 +2115,6 @@ const totals={};
 function calm(){
   obs.disconnect();
   try{
-    xmas();
     const title=($('#agtitle')||{}).textContent||'';
     const firstDay=document.querySelector('#days .e'), dayOn=document.querySelector('#days .e.on');
     const isToday=!!(dayOn&&/today/i.test(dayOn.textContent));
@@ -2143,12 +2134,12 @@ function calm(){
     } else if(cEl&&/·/.test(cEl.textContent)){ const t=cEl.textContent.split('·')[0].trim(); cEl.textContent=t; }
     // cinema count: drop the day
     const cc=$('#cincount'); if(cc&&/ on [A-Z][a-z]{2} \d+ [A-Z][a-z]{2}$/.test(cc.textContent)) cc.textContent=cc.textContent.replace(/ on [A-Z][a-z]{2} \d+ [A-Z][a-z]{2}$/,'');
-    document.querySelectorAll('.fpanel .row').forEach(row=>{const ch=[...row.querySelectorAll('.chip:not(.xmas):not(.none)')]; if(ch.length>2) row.classList.toggle('allon',ch.every(c=>c.classList.contains('on')));});
+    document.querySelectorAll('.fpanel .row').forEach(row=>{const ch=[...row.querySelectorAll('.chip:not(.none)')]; if(ch.length>2) row.classList.toggle('allon',ch.every(c=>c.classList.contains('on')));});
     foot(); xcal(); pendingPick();
     const parts=[]; let n=0;
     const tod=af.querySelector('.seg button[aria-pressed="true"]');
     if(tod&&!/^any$/i.test(tod.textContent.trim())){parts.push(tod.textContent.trim());n++;} else parts.push('Any time');
-    const chips=[...af.querySelectorAll('.chip:not(.xmas):not(.none)')]; const on=chips.filter(c=>c.classList.contains('on'));
+    const chips=[...af.querySelectorAll('.chip:not(.none)')]; const on=chips.filter(c=>c.classList.contains('on'));
     if(chips.length&&on.length<chips.length){n++;parts.push(on.length<=2?on.map(c=>c.textContent.trim()).join(', '):on.length+' types');} else parts.push('all types');
     ['area','venue'].forEach(k=>{ const on=[...af.querySelectorAll('input[data-a="ag.'+k+'"]:checked')].map(i=>i.dataset.v); if(on.length){n++;parts.push(on.length<=2?on.join(', '):on.length+(k==='area'?' areas':' venues'));} });
     const pr=af.querySelector('.ddb[data-v="price"]'); if(pr&&/€|free/i.test(pr.textContent)&&!/^price/i.test(pr.textContent.trim())){n++;parts.push(pr.textContent.replace('▾','').trim());}
