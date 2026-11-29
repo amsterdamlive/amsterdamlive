@@ -996,6 +996,19 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 .viewsw{height:auto}.viewsw button{height:27px;background:transparent;padding:0 12px}
 .viewsw button.on{background:var(--ink);color:#fff}
 
+/* filters, compact (Gil's pick, 29 Nov): type chips on top, every other control on one row after it; no labels, no lines */
+.fpanel{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding:2px 0 0}
+.fpanel>.row{border:0!important;padding:5px 0!important}
+.fpanel>.row .lab{display:none}
+.fpanel>.row:has(.chip){order:-1;width:100%}
+.fpanel>.ddp{order:5;width:100%}
+.fpanel>.ddp.on,.fpanel>.ddp.vn.on,.fpanel>.ddp.pr.on{margin:6px 0 10px 0}
+.fpanel>.row:not(:has(.chip)){width:auto}
+/* more air around the day heading */
+.dayhead{margin:14px 0 8px}
+#agfilters .viewsw,#exsw .viewsw{margin-top:12px}
+@media(max-width:700px){.dayhead{margin:10px 0 6px}.fpanel{gap:0 10px}.seg button{padding:0 7px;font-size:11px}}
+
 </style>
 </head>
 <body>
