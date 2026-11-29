@@ -12,7 +12,8 @@ import datetime, html as _html, json, os, re, subprocess, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "times.json")
 UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
-SOURCES = ("tolhuistuin", "cinetol", "iamsterdam", "odessa", "marineterrein", "amsterdammuseum", "parallel", "radion", "dehallen")
+SOURCES = ("tolhuistuin", "cinetol", "iamsterdam", "odessa", "marineterrein", "amsterdammuseum", "parallel", "radion", "dehallen",
+           "vrankrijk", "likeminds", "westergas", "orgelpark")
 # sources whose event pages also give an end time: events that already have a start time are read for the end time too
 END_SOURCES = ("radion", "parallel", "cinetol", "tolhuistuin", "dehallen")
 MAX_FETCH = int(os.environ.get("PAGE_TIMES_MAX", "300"))
@@ -179,17 +180,60 @@ def read_radion(page, today):
 
 
 def read_dehallen(page, today):
-    for l in _lines(page):
+    lines = _lines(page)
+    for l in lines:
         if len(l) < 90 and re.search(r"\d{1,2}[:.]\d{2}", l):
             got = _range_in(l)
             if got:
                 return got
+    t = _labelled(lines, r"(?:tijd|time)$")    # 'Tijd' / '17:00' on the next line
+    return {"h": t} if t else None
+
+
+def read_vrankrijk(page, today):
+    """'Friday, Dec 11, 2026 | 19:00 til 00:00 | ...'"""
+    for l in _lines(page):
+        m = re.search(r"\b20\d\d\s*\|\s*(\d{1,2}:\d{2})(?:\s*(?:til|tot|-|–)\s*(\d{1,2}:\d{2}))?", l)
+        if m:
+            return {"h": _hm(m.group(1)), **({"eh": _hm(m.group(2))} if m.group(2) else {})}
+    return None
+
+
+def read_likeminds(page, today):
+    """'Donderdag 03 december, 19.30 uur'"""
+    for l in _lines(page):
+        m = re.search(r"\b\d{1,2} [a-z]+,?\s+(\d{1,2})[.:](\d{2})\s*uur", l, re.I)
+        if m:
+            return {"h": f"{int(m.group(1)):02d}:{m.group(2)}"}
+    return None
+
+
+def read_westergas(page, today):
+    """Gashouder: 'DO 3 DEC '26' / '19:00' / 'Deuren open' / '20:00' / first act. The first act's time is the start."""
+    lines = _lines(page)
+    for i, l in enumerate(lines):
+        if re.fullmatch(r"(?:ma|di|wo|do|vr|za|zo) \d{1,2} [a-z]{3} '\d\d", l, re.I):
+            seg = lines[i + 1:i + 6]
+            if len(seg) >= 3 and re.fullmatch(r"\d{1,2}:\d{2}", seg[0]) and seg[1].lower().startswith("deuren"):
+                return {"h": _hm(seg[2]) or _hm(seg[0])}
+            if seg and re.fullmatch(r"\d{1,2}:\d{2}", seg[0]):
+                return {"h": _hm(seg[0])}
+    return None
+
+
+def read_orgelpark(page, today):
+    """'Friday, 4 December 2026 13:13'"""
+    for l in _lines(page):
+        m = re.fullmatch(r"[A-Z][a-z]+day, \d{1,2} [A-Z][a-z]+ 20\d\d (\d{1,2}:\d{2})", l)
+        if m:
+            return {"h": _hm(m.group(1))}
     return None
 
 
 READERS = {"tolhuistuin": read_tolhuistuin, "cinetol": read_cinetol, "iamsterdam": read_iamsterdam, "odessa": read_odessa,
            "marineterrein": read_marineterrein, "amsterdammuseum": read_amsterdammuseum, "parallel": read_parallel,
-           "radion": read_radion, "dehallen": read_dehallen}
+           "radion": read_radion, "dehallen": read_dehallen, "vrankrijk": read_vrankrijk, "likeminds": read_likeminds,
+           "westergas": read_westergas, "orgelpark": read_orgelpark}
 
 
 def _fetch(url):
@@ -241,7 +285,8 @@ def enrich(per, today):
             if not _need(key, e):
                 continue
             ent = cache.get(e["u"])
-            if ent is None or ("none" in ent and not _fresh_miss(ent, today)):
+            stale_dates = ent is not None and "dates" in ent and e["d"] not in ent["dates"] and not _fresh_miss({"chk": ent.get("chk")}, today - datetime.timedelta(days=RETRY_AFTER_DAYS - 2))
+            if ent is None or stale_dates or ("none" in ent and not _fresh_miss(ent, today)):
                 if e["u"] not in todo:
                     todo.append(e["u"])
     fetched = failed = 0
