@@ -1,49 +1,185 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Venue, Amsterdam Live</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
-:root{color-scheme:light;--bg:#CEC9C2;--sheet:#DFDBD5;--card:#FDFCFA;--card2:#F6F2EB;--ink:#151213;--hred:#C23A35;--yel:#FFD500;--bw:1.5px;--display:Anton,Impact,sans-serif;--body:Archivo,system-ui,sans-serif}
+/* Venue page, same design system as the main page (V2, 29 Nov 2026) */
+:root{color-scheme:light;--bg:#CEC9C2;--paper:#DFDBD5;--card:#FDFCFA;--card2:#F6F2EB;--line:#DCD6CC;--ink:#151213;--mute:#4a4642;--soft:#77726B;--ctl:#6b6760;--hred:#C23A35;--display:Anton,Impact,"Arial Narrow",sans-serif;--body:Archivo,system-ui,sans-serif}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);margin:0;padding:12px 16px 56px}
-.wrap{max-width:860px;margin:0 auto;background:var(--sheet);padding:18px 22px 30px;display:grid;gap:14px}
-.flag{background:#111;display:grid;grid-template-rows:8px auto 8px}.flag .rs{background:var(--hred)}
-.flag .bs{padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
-.flag h1{margin:0;font:400 clamp(34px,6vw,54px)/.95 var(--display);text-transform:none;color:#fff}.flag em{font-style:normal;color:var(--hred)}
-.flag a{color:inherit;text-decoration:none}
-a.back{font:800 13px var(--body);color:var(--ink)}
-h2{font:400 30px/1 var(--display);text-transform:uppercase;margin:10px 0 0}
-h3{font:800 16px var(--body);margin:0}
-p{margin:0;max-width:68ch}
-.sec{background:var(--card);border:var(--bw) solid var(--ink);padding:14px 16px;display:grid;gap:8px}
-.ph{background:#EFE9C7;border-left:4px solid var(--yel);padding:6px 10px;font-style:italic;max-width:68ch}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
-.steps div{border:var(--bw) solid var(--ink);background:#fff;padding:10px;display:grid;gap:4px}.steps b{font:400 26px var(--display);color:var(--hred)}
-ul{margin:0;padding-left:18px;display:grid;gap:4px}
-.dec{display:grid;grid-template-columns:1fr auto;gap:2px 12px;border-top:1px solid #bdb6ad;padding:6px 0}.dec b{font-weight:800}.dec span{font-size:12px;color:#555;text-align:right}.dec p{grid-column:1/-1;font-size:13px;color:#444}
-.open{background:#F2D7D4}
-.form{display:grid;gap:8px;max-width:520px}
-.form select,.form textarea,.form input{font:inherit;border:var(--bw) solid var(--ink);padding:8px 10px;background:#fff;border-radius:0}
-.form textarea{min-height:90px}
-.btn{justify-self:start;border:var(--bw) solid var(--ink);background:var(--ink);color:#fff;padding:9px 16px;font:800 14px var(--body);cursor:pointer;border-radius:0}
-.jm{display:flex;gap:6px;flex-wrap:wrap}.jm a{border:var(--bw) solid var(--ink);background:var(--card);padding:5px 10px;font:800 12px var(--body);text-decoration:none;color:var(--ink)}
-.evl{border:var(--bw) solid var(--ink);background:var(--card)}
-.ev{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:10px 14px;border-top:var(--bw) solid var(--ink);align-items:center}.ev:first-child{border-top:0}.ev:nth-child(even){background:var(--card2)}
-.ev .t{font:400 24px/1.05 var(--display);color:var(--hred)}.ev .t small{display:block;font:800 10px var(--body);text-transform:uppercase;color:#555}
-.ev .tt{font-weight:800;font-size:16px;text-decoration:none;color:var(--ink)}.ev p{font-size:13px;color:#444}
-@media(max-width:700px){body{padding:8px 6px 40px}.wrap{padding:12px}}</style></head><body><div class="wrap">
-<header class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Live"><a href="index.html"><em>amsterdam</em> live</a></h1></div><div class="rs"></div></header>
-<a class="back" href="index.html">&larr; Back to the agenda</a>
-<div class="sec" id="vh"><h2 id="vn" style="margin:0">Venue</h2><p id="vm"></p><p id="vd"></p></div>
-<button class="btn" id="showonly" onclick="try{sessionStorage.setItem('pickVenue',v)}catch(e){};location.href='index.html'">Show only this venue in the agenda</button>
-<h2>Coming up here</h2><div id="vl" class="evl"></div>
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);margin:0;padding:12px 16px 56px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hred);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;background:var(--paper);padding:18px 22px 30px;display:grid;gap:14px;box-shadow:0 2px 0 rgba(0,0,0,.14)}
+.flag{background:#111;color:#fff;display:grid;grid-template-rows:8px auto 8px}.flag .rs{background:var(--hred)}
+.flag .bs{padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.flag h1{margin:0;font:400 clamp(30px,6vw,54px)/.95 var(--display);white-space:nowrap}.flag em{font-style:normal;color:var(--hred)}
+.flag a{text-decoration:none}.flag .abt{font:800 15px var(--body)}
+nav.tabs{margin-top:-14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--ink);border-top:0;background:var(--card)}
+nav.tabs a{display:block;padding:10px 18px 9px;font:400 22px/1 var(--display);text-transform:uppercase;text-decoration:none;border-left:1.5px solid var(--ink)}
+nav.tabs a:first-child{border-left:0}nav.tabs a:hover{background:var(--card2)}
+.crumb{font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.crumb a{text-decoration:none;color:var(--ink);border-bottom:1px solid #CFC8BD}
+.hero{background:var(--card);border:1.5px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) 340px}
+.hero .hl{padding:18px 20px 18px;display:grid;gap:10px;align-content:start;border-left:6px solid var(--hred)}
+.hero h2{margin:0;font:400 clamp(36px,6vw,60px)/.95 var(--display);text-transform:uppercase;text-wrap:balance}
+.vm{font:700 13px var(--body);color:var(--soft);display:flex;gap:6px 14px;flex-wrap:wrap}
+.vm b{color:var(--ink)}
+.vd{margin:0;max-width:62ch;color:var(--mute);font:500 14.5px/1.55 var(--body)}
+.vd a{color:var(--ink);font-weight:800}
+.mix{display:flex;height:8px;background:#EDE8E0;max-width:420px}.mix i{display:block;height:100%}
+.mixk{display:flex;gap:12px;flex-wrap:wrap;font:700 11px var(--body);letter-spacing:.06em;text-transform:uppercase}
+.mixk span{display:inline-flex;align-items:center;gap:5px}.mixk i{width:8px;height:8px;display:inline-block}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.btns a,.btns button{all:unset;cursor:pointer;height:36px;display:inline-flex;align-items:center;padding:0 14px;border:1.5px solid var(--ink);background:var(--card);font:800 12.5px var(--body)}
+.btns .pri{background:var(--ink);color:#fff}
+.btns a:hover,.btns button:hover{background:var(--hred);border-color:var(--hred);color:#fff}
+#vmap{min-height:260px;border-left:1.5px solid var(--ink);background:#E6E2D8}
+#vmap .leaflet-tile-pane{filter:grayscale(1) contrast(1.1) brightness(1.04)}
+.pin{width:26px;height:26px;border-radius:50%;background:var(--hred);box-shadow:0 0 0 3px var(--card),0 0 0 4.5px var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:14px;align-items:start}
+h3.sh{margin:6px 0 0;font:400 26px/1 var(--display);text-transform:uppercase;display:flex;gap:10px;align-items:baseline}
+h3.sh small{font:700 12px var(--body);text-transform:none;color:var(--soft)}
+.seg{display:inline-flex;border:1.5px solid var(--ctl);background:var(--card)}
+.seg button{all:unset;cursor:pointer;height:31px;padding:0 12px;font:700 13px var(--body);border-left:1px solid #CFC9BF}.seg button:first-child{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.dh{font:400 20px/1 var(--display);text-transform:uppercase;margin:14px 0 6px;display:flex;gap:8px;align-items:baseline}
+.dh small{font:700 12px var(--body);text-transform:none;color:var(--soft)}
+.evl{border:1.5px solid var(--ink);background:var(--card)}
+.ev{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:3px 16px;align-items:center;padding:11px 14px 11px 20px;border-top:1px solid var(--line)}
+.ev:first-child{border-top:0}
+.ev::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--tc)}
+.ev .t{font:400 22px/1 var(--display);color:var(--hred);align-self:start;padding-top:2px}
+.ev .t small{display:block;font:700 10px/1.3 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+.ev .tt{font:800 16px/1.3 var(--body);text-decoration:none}.ev .tt:hover{text-decoration:underline}
+.ev p{margin:3px 0 0;font:500 13px/1.45 var(--body);color:var(--mute)}
+.ty{font:800 11px var(--body);letter-spacing:.07em;text-transform:uppercase}
+.sep{color:#aaa39a;margin:0 5px}
+.pr{font:700 14px var(--body);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.pr.fr0{color:#2E6B45}
+.film{padding:11px 14px 12px 20px;border-top:1px solid var(--line);position:relative}
+.film:first-child{border-top:0}
+.film::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#46698F}
+.film b{font:800 16px/1.3 var(--body);display:block}
+.film .fm{font:500 12.5px var(--body);color:var(--soft)}
+.shows{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.shows a{display:inline-flex;flex-direction:column;align-items:center;min-width:58px;padding:4px 8px 3px;border:1.5px solid var(--ink);background:#fff;font:700 13px/1.15 var(--body);text-decoration:none}
+.shows a span{font:600 10.5px var(--body);color:var(--soft)}
+.shows a:hover{background:var(--ink);color:#fff}.shows a:hover span{color:#ddd}
+.side{display:grid;gap:14px}
+.box{background:var(--card);border:1.5px solid var(--ink);padding:14px 16px;display:grid;gap:8px}
+.box h4{margin:0;font:400 20px/1 var(--display);text-transform:uppercase}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font:600 13px var(--body)}
+.hrs .on{color:var(--hred);font-weight:800}
+.hrs span:nth-child(odd){color:var(--soft);font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:.07em;padding-top:2px}
+.near{list-style:none;margin:0;padding:0}
+.near li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);font:600 13.5px var(--body)}
+.near li:first-child{border-top:0}
+.near a{text-decoration:none;font-weight:800}.near a:hover{text-decoration:underline}
+.near small{color:var(--soft);font:700 11px var(--body);white-space:nowrap}
+.note{font:500 12px/1.45 var(--body);color:var(--soft)}
+.empty{padding:22px;text-align:center;background:var(--card);border:1.5px dashed var(--ink)}
+.more{all:unset;cursor:pointer;display:block;margin:10px auto 0;font:800 12px var(--body);letter-spacing:.06em;text-transform:uppercase;border-bottom:1.5px solid var(--ink)}
+.foot{margin-top:10px;border-top:3px solid var(--ink);padding-top:12px;font:500 13px var(--body);color:#3b3835;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.foot a{font-weight:800}
+@media(max-width:820px){.hero{grid-template-columns:1fr}#vmap{border-left:0;border-top:1.5px solid var(--ink);min-height:200px}.cols{grid-template-columns:1fr}}
+@media(max-width:600px){body{padding:8px 6px 40px}.wrap{padding:12px}nav.tabs a{font-size:17px;padding:9px 10px 8px}.ev{grid-template-columns:54px minmax(0,1fr);padding:11px 10px 11px 15px}.ev .pr{grid-column:2;text-align:left}.flag .bs{padding:10px 14px}}
+</style></head><body><div class="wrap">
+<header class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Live"><a href="index.html"><em>amsterdam</em> live</a></h1><a class="abt" href="about.html">About</a></div><div class="rs"></div></header>
+<nav class="tabs" aria-label="Sections"><a href="index.html#agenda">Agenda</a><a href="index.html#cinema">Cinema</a><a href="index.html#exhibitions">Exhibitions</a></nav>
+<div class="crumb"><a href="index.html">Agenda</a> &rsaquo; Venues &rsaquo; <span id="crumbv"></span></div>
+<section class="hero"><div class="hl">
+  <h2 id="vn">Venue</h2>
+  <div class="vm" id="vm"></div>
+  <p class="vd" id="vd" hidden></p>
+  <div class="mix" id="mix"></div><div class="mixk" id="mixk"></div>
+  <div class="btns" id="btns"></div>
+</div><div id="vmap" aria-label="Map"></div></section>
+<div class="cols"><main id="main"></main><aside class="side" id="side"></aside></div>
+<footer class="foot"><span>Listings come from the venue's own pages and public agendas. Check the venue before you go.</span><span><a href="about.html">About</a> &middot; <a href="index.html#sources">Sources</a></span></footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
-let v=decodeURIComponent((location.hash||'').slice(1))||'Paradiso';
-document.getElementById('vn').textContent=v; document.title=v+", Amsterdam Live";
-fetch('events.json').then(r=>r.json()).then(D=>{
- const ev=D.events||D; const t=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
- const mine=ev.filter(e=>e.c!=='film'&&e.v&&(e.v===v||e.v.split(' · ')[0]===v)&&(e.ed||e.d)>=t).sort((a,b)=>(a.d+(a.h||'')).localeCompare(b.d+(b.h||''))).slice(0,30);
- const ar=(mine.find(e=>e.ar)||{}).ar; document.getElementById('vm').textContent=(ar?ar+' · ':'')+mine.length+' events coming up';
- fetch('venues_info.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(I=>{const base=v.split(' · ')[0]; const i=I[v]||I[base]||I[Object.keys(I).find(k=>k.split(' · ')[0]===base)]; const el=document.getElementById('vd'); if(i&&i.text){el.innerHTML=''; el.append(document.createTextNode(i.text+' ')); if(i.url){const a=document.createElement('a');a.href=i.url;a.target='_blank';a.rel='noopener';a.style.cssText='color:var(--ink);font-weight:800';a.textContent='From the venue\'s own website'+(i.tr?' (translated from Dutch)':'');el.append(a);}} else el.remove();});
- document.getElementById('vl').innerHTML=mine.map(e=>{const dt=new Date(e.d+'T12:00');return '<div class="ev"><div class="t">'+(e.h||'TBC')+'<small>'+dt.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+'</small></div><div><a class="tt" href="'+(e.u||'#')+'" target="_blank" rel="noopener">'+e.t.replace(/</g,'&lt;')+'</a>'+(e.p?'<p>'+e.p+'</p>':'')+'</div></div>';}).join('')||'<div class="ev"><div></div><p>Nothing coming up.</p></div>';
+(function(){
+const V=decodeURIComponent((location.hash||'').slice(1))||'Paradiso', BASE=V.split(' · ')[0];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pad=n=>String(n).padStart(2,'0'), iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=iso(new Date()), in28=iso(new Date(Date.now()+28*864e5));
+const DW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], DWL=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}, fmt=s=>{const d=pd(s);return d.getDate()+' '+MON[d.getMonth()]};
+const dayLabel=s=>{ if(s===today) return 'Today'; const t=new Date(Date.now()+864e5); if(s===iso(t)) return 'Tomorrow'; const d=pd(s); return DWL[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]; };
+// the same type colours as the main page
+const TY={music:['Live music','#A8504B'],live:['Live music','#A8504B'],classical:['Classical','#8C3F5E'],club:['Club night','#A06A32'],theatre:['Stage','#46698F'],stage:['Stage','#46698F'],dance:['Stage','#46698F'],comedy:['Comedy','#9A7B00'],talk:['Talk','#775A8E'],workshop:['Workshop','#4F7A68'],class:['Workshop','#4F7A68'],community:['Community','#7A6A3F'],food:['Community','#7A6A3F'],kids:['Community','#7A6A3F'],other:['Community','#7A6A3F'],protest:['! Protest','#B3261E'],exhibition:['Exhibition','#7A6A3F'],film:['Film','#46698F'],queer:['Community','#7A6A3F']};
+const ty=e=>TY[e.c]||TY.other;
+const free=p=>/^\s*(free|gratis)\b/i.test(p||'');
+const span=e=>e.ed&&(pd(e.ed)-pd(e.d))/864e5>=2;
+const mine=e=>e.v&&(e.v===V||e.v.split(' · ')[0]===BASE);
+document.title=BASE+', Amsterdam Live'; $('#vn').textContent=BASE; $('#crumbv').textContent=BASE;
+Promise.all([fetch('events.json').then(r=>r.json()),fetch('venues_info.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('venue_hours.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([D,I,H])=>{
+  const ev=(D.events||D).filter(e=>/[\p{L}\p{N}]/u.test(e.t||''));
+  const here=ev.filter(mine).filter(e=>(e.ed||e.d)>=today);
+  const films=here.filter(e=>e.c==='film'&&!span(e)).sort((a,b)=>(a.d+(a.h||'99')).localeCompare(b.d+(b.h||'99')));
+  const exh=here.filter(e=>span(e)&&(e.c==='exhibition'||e.c==='film')).sort((a,b)=>a.ed.localeCompare(b.ed));
+  const events=here.filter(e=>e.c!=='film'&&!(span(e)&&e.c==='exhibition')).sort((a,b)=>(a.d+(a.h||'99')).localeCompare(b.d+(b.h||'99')));
+  const any=here[0]||ev.find(mine)||{};
+  const n28=here.filter(e=>e.d<=in28).length, subs=[...new Set(here.map(e=>e.v).filter(v=>v!==BASE&&v.startsWith(BASE+' · ')).map(v=>v.split(' · ')[1]))];
+  // meta line
+  $('#vm').innerHTML=[any.ar?`<b>${esc(any.ar)}</b>`:'',`<span><b>${n28}</b> coming up in the next 4 weeks</span>`,subs.length?`<span>Rooms: ${subs.slice(0,5).map(esc).join(', ')}${subs.length>5?'…':''}</span>`:''].filter(Boolean).join('');
+  // description from the venue's own site
+  const i=I[V]||I[BASE]||I[Object.keys(I).find(k=>k.split(' · ')[0]===BASE)];
+  if(i&&i.text){ const d=$('#vd'); d.hidden=false; d.innerHTML=esc(i.text)+(i.url?` <a href="${esc(i.url)}" target="_blank" rel="noopener">From the venue's own website${i.tr?' (translated from Dutch)':''}</a>`:''); }
+  // what kind of place: a bar with the mix of types
+  const mix={}; here.forEach(e=>{ const [l,c]=ty(e); mix[l]=mix[l]||[c,0]; mix[l][1]++; });
+  const tot=here.length||1, mx=Object.entries(mix).sort((a,b)=>b[1][1]-a[1][1]);
+  $('#mix').innerHTML=mx.map(([l,[c,n]])=>`<i title="${esc(l)} ${n}" style="width:${n/tot*100}%;background:${c}"></i>`).join('');
+  $('#mixk').innerHTML=mx.slice(0,5).map(([l,[c,n]])=>`<span style="color:${c}"><i style="background:${c}"></i>${esc(l)} ${n}</span>`).join('');
+  if(!mx.length){ $('#mix').remove(); $('#mixk').remove(); }
+  // buttons
+  const site=(i&&i.url)||((D.sources||{})[any.s]||{}).url||'';
+  const route=any.la?`https://www.google.com/maps/dir/?api=1&destination=${any.la},${any.lo}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BASE+' Amsterdam')}`;
+  $('#btns').innerHTML=(events.length?`<button type="button" class="pri" id="only">Show only this venue in the agenda</button>`:'')+(films.length?`<a class="pri" href="index.html#cinema">Open Cinema</a>`:'')+`<a href="${route}" target="_blank" rel="noopener">Directions &#8599;</a>`+(site?`<a href="${esc(site)}" target="_blank" rel="noopener">Website &#8599;</a>`:'');
+  const only=$('#only'); if(only) only.onclick=()=>{ try{sessionStorage.setItem('pickVenue',events[0].v)}catch(e){} location.href='index.html'; };
+  // map
+  if(any.la&&window.L){ const m=L.map('vmap',{zoomControl:false,scrollWheelZoom:false,attributionControl:true}).setView([any.la,any.lo],15);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+    L.marker([any.la,any.lo],{icon:L.divIcon({className:'',html:'<div class="pin"></div>',iconSize:[26,26]})}).addTo(m); }
+  else $('#vmap').remove();
+  // main column
+  const main=$('#main'); let html='';
+  const row=e=>{ const [l,c]=ty(e); const t=e.h?e.h+(e.eh&&!span(e)?`<small>to ${e.eh}</small>`:''):(span(e)?`<small>until</small>${fmt(e.ed)}`:'<small>Time not listed</small>');
+    const sub=e.v!==BASE&&e.v.includes(' · ')?e.v.split(' · ')[1]:'';
+    return `<div class="ev" style="--tc:${c}"><div class="t">${t}</div><div><a class="tt" href="${esc(e.u||'#')}" target="_blank" rel="noopener">${esc(e.t)}</a><p><span class="ty" style="color:${c}">${esc(l)}</span>${sub?`<span class="sep">·</span>${esc(sub)}`:''}${e.so?'<span class="sep">·</span><b style="color:var(--hred)">Sold out</b>':''}</p></div><div class="pr${free(e.p)?' fr0':''}">${esc(e.p||'')}</div></div>`; };
+  if(events.length){
+    const by={}; events.forEach(e=>{ const k=span(e)&&e.d<today?today:e.d; (by[k]=by[k]||[]).push(e); });
+    const days=Object.keys(by).sort(); let shown=0;
+    html+=`<h3 class="sh">Coming up <small>${events.length} ${events.length===1?'event':'events'}</small></h3>`;
+    html+=days.map((d,j)=>{ const part=`<div class="dgrp${j>=10?' later':''}"${j>=10?' hidden':''}><div class="dh">${dayLabel(d)}<small>${by[d].length}</small></div><div class="evl">${by[d].map(row).join('')}</div></div>`; return part; }).join('');
+    if(days.length>10) html+=`<button class="more" id="morebtn" type="button">Show ${days.length-10} more days</button>`;
+  }
+  if(films.length){
+    const fd=[...new Set(films.map(e=>e.d))].slice(0,7);
+    html+=`<h3 class="sh">Films here <small>${films.length} screenings</small></h3><div class="seg" id="fseg" role="group" aria-label="Day">${fd.map((d,j)=>`<button type="button" data-d="${d}" aria-pressed="${j===0}">${d===today?'Today':DW[pd(d).getDay()]+' '+pd(d).getDate()}</button>`).join('')}</div><div class="evl" id="flist" style="margin-top:8px"></div>`;
+  }
+  if(exh.length) html+=`<h3 class="sh">Exhibitions <small>${exh.length} on now or soon</small></h3><div class="evl">${exh.map(e=>`<div class="ev" style="--tc:#7A6A3F"><div class="t"><small>${e.d>today?'from':'until'}</small>${fmt(e.d>today?e.d:e.ed)}</div><div><a class="tt" href="${esc(e.u||'#')}" target="_blank" rel="noopener">${esc(e.t)}</a><p><span class="ty" style="color:#7A6A3F">Exhibition</span></p></div><div class="pr${free(e.p)?' fr0':''}">${esc(e.p||'')}</div></div>`).join('')}</div>`;
+  if(!html) html=`<div class="empty">Nothing coming up here in our sources right now. ${site?`<a href="${esc(site)}" target="_blank" rel="noopener" style="font-weight:800">Check the venue's own site</a>.`:''}</div>`;
+  main.innerHTML=html;
+  const mb=$('#morebtn'); if(mb) mb.onclick=()=>{ main.querySelectorAll('.dgrp.later').forEach(x=>x.hidden=false); mb.remove(); };
+  const drawFilms=d=>{ const list=films.filter(e=>e.d===d), by=new Map(); list.forEach(e=>{ const k=e.t; if(!by.has(k)) by.set(k,[]); by.get(k).push(e); });
+    $('#flist').innerHTML=[...by.entries()].map(([t,s])=>{ const f=s[0], m=[f.yr,f.du?f.du+' min':'',f.dr].filter(Boolean).join(' · ');
+      return `<div class="film"><b>${esc(t)}</b>${m?`<div class="fm">${esc(m)}</div>`:''}<div class="shows">${s.map(e=>`<a href="${esc(e.u||'#')}" target="_blank" rel="noopener">${e.h||'Time?'}${e.p?`<span>${esc(e.p.replace(/^from /i,''))}</span>`:''}</a>`).join('')}</div></div>`; }).join(''); };
+  const seg=$('#fseg'); if(seg){ drawFilms(seg.querySelector('button').dataset.d); seg.onclick=ev=>{ const b=ev.target.closest('button'); if(!b) return; seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b)); drawFilms(b.dataset.d); }; }
+  // side column: opening hours and nearby venues
+  const side=$('#side'); let sh='';
+  const h=H[V]||H[BASE];
+  if(h){ const keys=['mon','tue','wed','thu','fri','sat','sun'], names=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], wd=(new Date().getDay()+6)%7;
+    sh+=`<div class="box"><h4>Opening hours</h4><div class="hrs">${keys.map((k,j)=>`<span>${names[j]}</span><span class="${j===wd?'on':''}">${h[k]?(h[k]==='closed'?'Closed':h[k].replace('-',' to ')):'–'}</span>`).join('')}</div>${h.note?`<div class="note">${esc(h.note)}</div>`:''}${h.src?`<a class="note" href="${esc(h.src)}" target="_blank" rel="noopener">From the venue's site &#8599;</a>`:''}</div>`; }
+  if(any.la){
+    const cnt={}, pos={}; ev.forEach(e=>{ if(!e.la||!e.v||(e.ed||e.d)<today||e.d>in28) return; const b=e.v.split(' · ')[0]; if(b===BASE) return; cnt[b]=(cnt[b]||0)+1; pos[b]=pos[b]||[e.la,e.lo]; });
+    const dist=([a,b])=>{ const dx=(b-any.lo)*Math.cos(any.la*Math.PI/180)*111.3, dy=(a-any.la)*111.3; return Math.sqrt(dx*dx+dy*dy); };
+    const near=Object.keys(pos).map(v=>[v,dist(pos[v]),cnt[v]]).filter(x=>x[1]>0.03).sort((a,b)=>a[1]-b[1]).slice(0,6);
+    if(near.length) sh+=`<div class="box"><h4>Also nearby</h4><ul class="near">${near.map(([v,d,n])=>`<li><a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a><small>${d<1?Math.round(d*1000/50)*50+' m':d.toFixed(1)+' km'} · ${n}</small></li>`).join('')}</ul><div class="note">Distance as the crow flies, and how much is on there in the next 4 weeks.</div></div>`;
+  }
+  side.innerHTML=sh; if(!sh) side.remove();
 });
-</script></div></body></html>
+addEventListener('hashchange',()=>location.reload());
+})();
+</script></body></html>

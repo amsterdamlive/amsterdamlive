@@ -12,6 +12,7 @@ import datetime, json, os, re, subprocess, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "filmmeta.json")
 MAX_LOOKUPS = int(os.environ.get("FILMMETA_MAX", "500"))
+REGEN_MAX = 40   # second looks for old titles still without a genre, per run (keeps the refresh short)
 RETRY_AFTER_DAYS = 14
 CINEVILLE = "https://api.cineville.nl/productions/search"
 UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
@@ -32,6 +33,16 @@ def variants(t):
     v.append(t3)
     t4 = re.sub(r"(?i)^(eng(lish)? subs?|ov)\s*:\s*", "", t3)
     v.append(t4)
+    # programme and festival prefixes, chain spellings and screening extras that hide the film's own title
+    t5 = re.sub(r"^[A-Z]{2,6} 20\d\d\]\s*", "", t)                                   # 'AFF 2026] Xala'
+    t5 = re.sub(r"\s*\[[^\]]*$", "", t5)                                                # unclosed '[35MM'
+    t5 = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", t5)
+    t5 = re.sub(r"(?i)^(?:disney|pixar)['’]s\s+", "", t5)
+    t5 = re.sub(r"(?i)^(?:[A-Z]{2,6}|preview|sneak preview|cinema \w+|film & food|cinemini|nt live|royal ballet (?:&|and) opera|expat meetup|"
+                r"filmclub [^:]+|fiction & science|kinotalk|soirée ciné|filmvertoning|cavia in concert|boom chicago special|schmutz cinema)\s*[:|]\s*", "", t5)
+    t5 = re.split(r"\s+[|•–—]\s+|\s+-\s+|\s+x\s+|\s+X\s+|\s+\+\s+", t5)[0].strip()
+    t5 = re.sub(r"(?i)\s+(?:incl\.|\(incl).*$", "", t5)
+    v.append(t5)
     v.append(re.sub(r"(?i)\s+incl\..*$", "", re.sub(r"(?i)^.*?\bpresents\s+", "", t4)))
     if ": " in t4 and re.match(r"(?i)(imagine film festival|cine of the times|aade|ade|cinemini|cinebaby|ff)\b", t4):
         v.append(t4.split(": ", 1)[1])
@@ -113,13 +124,15 @@ def enrich(events, today):
     except Exception: cache = {}
     key = os.environ.get("TMDB_API_KEY", "").strip()
     now = today.isoformat()
-    todo, seen = [], set()
+    todo, seen, nregen = [], set(), 0
     for e in events:
         if e.get("c") != "film": continue
         k = norm(e["t"])
         if k in seen: continue
         c = cache.get(k)
-        if c and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
+        regen = (key and not c.get("gn") and not c.get("tm6") and nregen < REGEN_MAX) if c else False   # cleaner title guesses (tm6): look again for films still without a genre, a few per run
+        nregen += 1 if regen else 0
+        if c and not regen and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
             if c.get("yr") or (today - datetime.date.fromisoformat(c.get("tried", now))).days < RETRY_AFTER_DAYS: continue
         seen.add(k); todo.append((k, e["t"]))
     done = 0
@@ -128,13 +141,13 @@ def enrich(events, today):
         if not c.get("yr"):
             c.update(from_cineville(title) or {})
             time.sleep(0.25)
-        if key and not c.get("tm5"):
+        if key and (not c.get("tm5") or (not c.get("gn") and not c.get("tm6"))):
             m = from_tmdb(title, key)
             if m:
                 for f in FIELDS:
                     if m.get(f) and not c.get(f): c[f] = m[f]
         c.update({"tried": now, "tmdb": bool(key), "v": 4})
-        if key: c["tm5"] = True
+        if key: c["tm5"] = c["tm6"] = True
         cache[k] = c
         done += 1
     for e in events:
