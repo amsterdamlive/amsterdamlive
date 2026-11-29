@@ -96,8 +96,9 @@
 "du": 90,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2011
 },
@@ -517,15 +518,21 @@
 "yr": 2026
 },
 "aff 2026 5 broken cameras": {
+"dr": "Emad Burnat, Guy Davidi",
+"du": 90,
+"lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2011
 },
 "aff 2026 anarchist film festival amsterdam 2026": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "aff 2026 barber westchester": {
@@ -578,21 +585,46 @@
 },
 "aff 2026 up against the wall motherfuckers breaking the spell": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "aff 2026 where russia ends a small digression": {
+"dr": "Oleksiy Radynski",
+"du": 25,
+"gn": [
+"Documentary"
+],
+"lg": [
+"uk"
+],
+"sy": "In the late 1980s, a team of Ukrainian filmmakers made several expeditions to the remote corners of Siberia. In 2022, during Russia's ongoing invasion of Ukraine, previously unknown footage from these trips…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2024
 },
 "aff 2026 xala": {
+"dr": "Ousmane Sembène",
+"du": 121,
+"gn": [
+"Comedy"
+],
+"lg": [
+"fr",
+"wo"
+],
+"rt": 6.8,
+"sy": "A rich businessman in Senegal is cursed with crippling erectile dysfunction upon the day of his marriage to his third wife; the only cure is brutal public humiliation.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1975
 },
 "affacts emotions and bodies in journalism and documentary work": {
 "tm5": true,
@@ -997,8 +1029,9 @@
 },
 "amelie film soep": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "american beauty": {
@@ -1224,8 +1257,9 @@
 },
 "anarchist film festival": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tried": "2026-11-29",
 "v": 4
 },
 "anarchist film festival day 1": {
@@ -1880,10 +1914,22 @@
 "v": 4
 },
 "black narcissus 35mm": {
+"dr": "Emeric Pressburger, Michael Latham Powell",
+"du": 100,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.5,
+"sy": "A group of Anglican nuns, led by Sister Clodagh, are sent to a mountain in the Himalayas. The climate in the region is hostile and the nuns are housed in an odd old palace. They work to establish a school and…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-22",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1947
 },
 "bless their little hearts": {
 "dr": "Billy Woodberry",
@@ -1904,12 +1950,17 @@
 "blue": {
 "dr": "Karina Holden",
 "du": 70,
+"gn": [
+"Drama"
+],
 "lg": [
 "nl"
 ],
+"sy": "Luce, a bright young student from a good family, falls for Loris, a reckless boy whose debts put them both in danger. She turns to Vittoria, a once-familiar friend now living in luxury, who convinces her to…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2018
 },
@@ -2009,8 +2060,9 @@
 "brazil unfiltered piripkura": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tried": "2026-11-29",
 "v": 4
 },
 "brazil unfiltered the territory": {
@@ -2521,8 +2573,9 @@
 },
 "charles burnett short films 1969 2007": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "charlie harper": {
@@ -2740,10 +2793,22 @@
 "v": 4
 },
 "cinema mythologica synecdoche new york 2008": {
+"dr": "Charlie Kaufman",
+"du": 124,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.5,
+"sy": "A theater director struggles with his work, and the women in his life, as he attempts to create a life-size replica of New York inside a warehouse as part of his new play.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-28",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2008
 },
 "cinema mythologica vertigo 1958": {
 "tm5": true,
@@ -3957,8 +4022,9 @@
 },
 "de notenkraker": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "de roode looper het nieuwe rijksmuseum de film": {
@@ -4278,8 +4344,9 @@
 },
 "documentaire naza": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4
 },
 "dolores guapa noche de amor desesperada incl director talk": {
@@ -5811,10 +5878,24 @@
 "v": 4
 },
 "film food back to the future incl burger": {
+"dr": "Robert Zemeckis",
+"du": 116,
+"gn": [
+"Adventure",
+"Comedy",
+"Science Fiction"
+],
+"lg": [
+"en"
+],
+"rt": 8.3,
+"sy": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest. Marty must repair the damage to…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1985
 },
 "film food back to the future incl hamburger": {
 "tm5": true,
@@ -5933,8 +6014,9 @@
 },
 "filmvertoning het atelier": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "filmvertoning verlies niet de moed": {
@@ -6048,8 +6130,9 @@
 "fr"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -7105,8 +7188,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -7531,8 +7616,9 @@
 },
 "howling humongous interface": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4
 },
 "human de publieke tribune": {
@@ -9261,15 +9347,27 @@
 },
 "iqmf 100 gado gado parts of heart tribute to john badalu": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "iqmf animol": {
+"dr": "Ashley Walters",
+"du": 90,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"sy": "Behind the walls of a young offender institution, Troy is thrust into a brutal world of gangs, loyalty and violence from the moment he arrives. When an unspoken bond develops with a fellow inmate, it becomes a…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "iqmf dagen met blue i don t want to be just a memory": {
 "tm5": true,
@@ -9284,10 +9382,22 @@
 "v": 4
 },
 "iqmf movement song": {
+"dr": "Mayıs Rukel",
+"du": 120,
+"gn": [
+"Drama",
+"Documentary"
+],
+"lg": [
+"en"
+],
+"sy": "After a painful break-up, Amsterdam-based researcher Noa is in mourning. She keeps dreaming about meeting her ex-lover Anna in the dunes by the sea, and about a mysterious glass hammer. When Noa tries to…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2025
 },
 "iqmf my house is your house dance workshop by kim tawjoeram": {
 "tm5": true,
@@ -9296,25 +9406,40 @@
 "v": 4
 },
 "iqmf prosecution": {
+"dr": "Faraz Shariat",
+"du": 113,
+"gn": [
+"Thriller",
+"Drama"
+],
+"lg": [
+"de",
+"ko"
+],
+"sy": "After surviving a racist attack, state prosecutor Seyo Kim takes her own case to court – confronting both the perpetrators and a justice system that turns a blind eye to right-wing extremism.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "iqmf queer shorts": {
 "dr": "",
 "du": 94,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2025
 },
 "iqmf special queer short selection": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "iqmf special short selection": {
@@ -9336,10 +9461,23 @@
 "v": 4
 },
 "iqmf two mountains weighing down my chest": {
+"dr": "Viv Li",
+"du": 85,
+"gn": [
+"Documentary"
+],
+"lg": [
+"de",
+"en",
+"zh"
+],
+"sy": "A Chinese misfit ricochets between Berlin’s alternative frenzy and Beijing’s family order, transforming cultural whiplash into an offbeat search for identity and a playful quest for belonging.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "iqmfx 100 gado gado parts of heart tribute to john badalu": {
 "tm5": true,
@@ -9723,8 +9861,9 @@
 },
 "king boxer rumble in hong kong": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-29",
 "v": 4
 },
 "kings and extras digging for a palestinian image": {
@@ -11032,8 +11171,9 @@
 },
 "lord of the rings the fellowship of the ring": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4
 },
 "los silencios": {
@@ -11298,8 +11438,9 @@
 "du": 99,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -11308,8 +11449,9 @@
 "du": 137,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -11329,8 +11471,9 @@
 "du": 91,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -11339,8 +11482,9 @@
 "du": 105,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2025
 },
@@ -15325,10 +15469,22 @@
 "v": 4
 },
 "showgirls 1995 x sokol": {
+"dr": "Paul Verhoeven",
+"du": 131,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 5.6,
+"sy": "Fresh to Las Vegas with no connections, Nomi Malone takes a job as an exotic dancer. Her talents are quickly noticed by Cristal, a headlining dancer who senses an opportunity to bolster her own act. But Nomi…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 1995
 },
 "si tu penses bien tapis rouge 2026": {
 "dr": "Géraldine Nakache",
@@ -15536,8 +15692,10 @@
 "du": 100,
 "lg": [],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2013
 },
@@ -15549,8 +15707,9 @@
 },
 "soirée ciné amelie 20th anniversary": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "soirée ciné la vie d une femme": {
@@ -19397,8 +19556,9 @@
 },
 "trippel trappel dierensinterklaas": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "tristan forever": {
@@ -19751,8 +19911,9 @@
 },
 "up against the wall motherfuckers 2013 breaking the spell 1999": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4
 },
 "up in the air": {
@@ -20291,10 +20452,21 @@
 "yr": 2014
 },
 "where russia ends 2024 a small digression 2025": {
+"dr": "Oleksiy Radynski",
+"du": 25,
+"gn": [
+"Documentary"
+],
+"lg": [
+"uk"
+],
+"sy": "In the late 1980s, a team of Ukrainian filmmakers made several expeditions to the remote corners of Siberia. In 2022, during Russia's ongoing invasion of Ukraine, previously unknown footage from these trips…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2024
 },
 "where the sun is born": {
 "dr": "Laura Bermúdez, Jorge García",
@@ -20949,8 +21121,9 @@
 ],
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-28",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2002
 },
