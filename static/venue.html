@@ -24,7 +24,7 @@ nav.tabs a:first-child{border-left:0}nav.tabs a:hover{background:var(--card2)}
 .hero h2{margin:0;font:400 clamp(36px,6vw,60px)/.95 var(--display);text-transform:uppercase;text-wrap:balance}
 .vm{font:700 13px var(--body);color:var(--soft);display:flex;gap:6px 14px;flex-wrap:wrap}
 .vm b{color:var(--ink)}
-.vd{margin:0;max-width:62ch;color:var(--mute);font:500 14.5px/1.55 var(--body)}
+.vd{margin:0;max-width:62ch;color:var(--mute);font:500 14.5px/1.55 var(--body);text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .vd a{color:var(--ink);font-weight:800}
 .mix{display:flex;height:8px;background:#EDE8E0;max-width:420px}.mix i{display:block;height:100%}
 .mixk{display:flex;gap:12px;flex-wrap:wrap;font:700 11px var(--body);letter-spacing:.06em;text-transform:uppercase}
@@ -126,7 +126,9 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('venues_info.json').th
   $('#vm').innerHTML=[any.ar?`<b>${esc(any.ar)}</b>`:'',`<span><b>${n28}</b> coming up in the next 4 weeks</span>`,subs.length?`<span>Rooms: ${subs.slice(0,5).map(esc).join(', ')}${subs.length>5?'…':''}</span>`:''].filter(Boolean).join('');
   // description from the venue's own site
   const i=I[V]||I[BASE]||I[Object.keys(I).find(k=>k.split(' · ')[0]===BASE)];
-  if(i&&i.text){ const d=$('#vd'); d.hidden=false; d.innerHTML=esc(i.text)+(i.url?` <a href="${esc(i.url)}" target="_blank" rel="noopener">From the venue's own website${i.tr?' (translated from Dutch)':''}</a>`:''); }
+  if(i&&i.text){ const d=$('#vd'); d.hidden=false; let tx=i.text.trim(); const cut=/(\.\.\.|…)$/.test(tx)||!/[.!?]$/.test(tx);   // venue blurbs are often cut off mid-sentence: end at the last full sentence
+  if(cut){ const k=Math.max(tx.lastIndexOf('. '),tx.lastIndexOf('! '),tx.lastIndexOf('? ')); tx=k>40?tx.slice(0,k+1):tx.replace(/(\.\.\.|…)$/,'').replace(/[\s,;:]+(and|en|with|met|of|or)?\s*$/i,'')+'.'; }
+  d.textContent=tx; }
   // what kind of place: a bar with the mix of types
   const mix={}; here.forEach(e=>{ const [l,c]=ty(e); mix[l]=mix[l]||[c,0]; mix[l][1]++; });
   const tot=here.length||1, mx=Object.entries(mix).sort((a,b)=>b[1][1]-a[1][1]);
@@ -171,12 +173,12 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('venues_info.json').th
   const side=$('#side'); let sh='';
   const h=H[V]||H[BASE];
   if(h){ const keys=['mon','tue','wed','thu','fri','sat','sun'], names=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], wd=(new Date().getDay()+6)%7;
-    sh+=`<div class="box"><h4>Opening hours</h4><div class="hrs">${keys.map((k,j)=>`<span>${names[j]}</span><span class="${j===wd?'on':''}">${h[k]?(h[k]==='closed'?'Closed':h[k].replace('-',' to ')):'–'}</span>`).join('')}</div>${h.note?`<div class="note">${esc(h.note)}</div>`:''}${h.src?`<a class="note" href="${esc(h.src)}" target="_blank" rel="noopener">From the venue's site &#8599;</a>`:''}</div>`; }
+    sh+=`<div class="box"><h4>Opening hours</h4><div class="hrs">${keys.map((k,j)=>`<span>${names[j]}</span><span class="${j===wd?'on':''}">${h[k]?(h[k]==='closed'?'Closed':h[k].replace('-',' to ')):'–'}</span>`).join('')}</div>${h.note?`<div class="note">${esc(h.note)}</div>`:''}</div>`; }
   if(any.la){
     const cnt={}, pos={}; ev.forEach(e=>{ if(!e.la||!e.v||(e.ed||e.d)<today||e.d>in28) return; const b=e.v.split(' · ')[0]; if(b===BASE) return; cnt[b]=(cnt[b]||0)+1; pos[b]=pos[b]||[e.la,e.lo]; });
     const dist=([a,b])=>{ const dx=(b-any.lo)*Math.cos(any.la*Math.PI/180)*111.3, dy=(a-any.la)*111.3; return Math.sqrt(dx*dx+dy*dy); };
     const near=Object.keys(pos).map(v=>[v,dist(pos[v]),cnt[v]]).filter(x=>x[1]>0.03).sort((a,b)=>a[1]-b[1]).slice(0,6);
-    if(near.length) sh+=`<div class="box"><h4>Also nearby</h4><ul class="near">${near.map(([v,d,n])=>`<li><a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a><small>${d<1?Math.round(d*1000/50)*50+' m':d.toFixed(1)+' km'} · ${n}</small></li>`).join('')}</ul><div class="note">Distance as the crow flies, and how much is on there in the next 4 weeks.</div></div>`;
+    if(near.length) sh+=`<div class="box"><h4>Also nearby</h4><ul class="near">${near.map(([v,d,n])=>`<li><a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a><small>${d<1?Math.round(d*1000/50)*50+' m':d.toFixed(1)+' km'} · ${n}</small></li>`).join('')}</ul></div>`;
   }
   side.innerHTML=sh; if(!sh) side.remove();
 });
