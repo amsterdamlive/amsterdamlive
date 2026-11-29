@@ -871,15 +871,15 @@ nav.tabs button .tl{font-size:23px}
 #guide .gx{height:auto;border:0!important;background:none!important;font-size:24px!important;padding:0!important}
 @media(max-width:700px){#guide{left:10px;right:10px;width:auto}#wel .wf li{grid-template-columns:1fr;gap:2px}#wel h2{font-size:40px}}
 
-/* tabs, round 2: part of the header. Dark tabs hang from the black slab; the open one takes the page colour, like a folder tab */
+/* tabs, round 2: part of the header. Dark tabs hang from the black slab; the open one is black with a red line under it */
 nav.tabs{background:#151213;border:0;margin-top:-12px;padding:0 0 0 0;gap:0}
 nav.tabs button{background:#2a2627;color:#cfc9c1;border-left:1px solid #151213;padding:12px 18px 11px;justify-content:center}
 nav.tabs button:first-child{border-left:0}
 nav.tabs button:hover{background:#383334;color:#fff}
 nav.tabs button .tl{font-size:24px;letter-spacing:.02em}
-nav.tabs button[aria-selected="true"]{background:var(--paper);color:var(--ink);box-shadow:inset 0 4px 0 var(--hred)}
+nav.tabs button[aria-selected="true"]{background:#151213;color:#fff;box-shadow:inset 0 -5px 0 var(--hred)}
 nav.tabs button.ade{background:var(--yel);color:#111}
-nav.tabs button.ade[aria-selected="true"]{background:var(--paper);color:var(--ink)}
+nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 @media(max-width:700px){nav.tabs button{padding:10px 8px 9px}nav.tabs button .tl{font-size:18px}}
 
 /* "What are these?": a quiet text link instead of a ? box */
