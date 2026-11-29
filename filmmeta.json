@@ -1123,8 +1123,10 @@
 ],
 "sy": "The follow-up to audience favourite Amsterdam Wildlife. Martin Melchers and Merel Westrik train their cameras on night-time Amsterdam filming the oh so secretive pine marten, moths and owls. Upbeat nature…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -1247,8 +1249,9 @@
 "andiamo a bere l ultima": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "ando": {
@@ -1258,13 +1261,15 @@
 "ja"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2025
 },
 "ando shin dejima japan film festival": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
 "tried": "2026-11-29",
 "v": 4
@@ -1337,10 +1342,32 @@
 "v": 4,
 "yr": 1979
 },
+"arthur christmas": {
+"dr": "Sarah Smith",
+"du": 97,
+"gn": [
+"Drama",
+"Animation",
+"Family"
+],
+"lg": [
+"en",
+"es"
+],
+"rt": 6.8,
+"sy": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2011
+},
 "artist talk charles burnett killer of sheep": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "ascenseur pour l échafaud": {
@@ -1474,8 +1501,9 @@
 "tr"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -2307,6 +2335,19 @@
 "v": 4,
 "yr": 2025
 },
+"camembert": {
+"dr": "Matthieu Rumani, Nicolas Slomka",
+"du": 85,
+"lg": [
+"fr"
+],
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
+},
 "camembert film soep": {
 "dr": "Matthieu Rumani, Nicolas Slomka",
 "du": 85,
@@ -2381,10 +2422,17 @@
 "carnaval": {
 "dr": "Flip van der Kuil",
 "du": 89,
-"lg": [],
+"gn": [
+"Documentary"
+],
+"lg": [
+"fr"
+],
+"sy": "Once a year, people from different marginalized communities meet together in the woods to delve into the art of circus and have this discipline become a common way to express themselves, away from the city.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-05",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -2711,8 +2759,9 @@
 },
 "cinemanita": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "cinemanita fiber factory": {
@@ -2763,8 +2812,9 @@
 "du": 27,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2011
 },
@@ -3272,10 +3322,17 @@
 "yr": 2013
 },
 "country spy": {
+"dr": "Arnauld Mercadier",
+"du": 139,
+"lg": [
+"fr"
+],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "coward": {
 "dr": "Lukas Dhont",
@@ -3748,8 +3805,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -3845,11 +3904,18 @@
 "yr": 2005
 },
 "de grote sinterklaasfilm en de vliegende pieten": {
+"dr": "Lucio Messercola",
+"du": 79,
+"lg": [
+"nl"
+],
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "de kerst van ernest célestine": {
 "tm5": true,
@@ -3908,8 +3974,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -4095,20 +4163,42 @@
 "disney s hexed nl": {
 "dr": "Jason Hand, Fawn Veerasunthorn",
 "du": 109,
+"gn": [
+"Animation",
+"Fantasy",
+"Family"
+],
 "lg": [
 "nl"
 ],
+"rt": 6.4,
+"sy": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
 "disney s hexed ov": {
+"dr": "Jason Hand, Fawn Veerasunthorn",
+"du": 103,
+"gn": [
+"Animation",
+"Fantasy",
+"Family"
+],
+"lg": [
+"en"
+],
+"rt": 6.4,
+"sy": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "ditte s filmclub in soul station": {
 "tm5": true,
@@ -5200,8 +5290,9 @@
 },
 "everyday blues de films van charles burnett": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "ex tempore": {
@@ -5566,6 +5657,7 @@
 },
 "feestelijk plezier met peppa de bioscoopbelevenis": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
 "tried": "2026-11-29",
 "v": 4
@@ -5646,8 +5738,9 @@
 },
 "fiber factory": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "fiction science i m still here": {
@@ -6707,12 +6800,19 @@
 "hadoota": {
 "dr": "Mazen Ashraf",
 "du": 120,
+"gn": [
+"Crime",
+"Comedy",
+"Drama"
+],
 "lg": [
 "ar"
 ],
+"sy": "Hadoota, a 40-year-old thug, can’t remember the hiding place of an International artist he kidnapped. He resorts to hypnotherapy to retrieve this missing information. But in order to restore his memory, he…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -7140,8 +7240,9 @@
 },
 "hoff animation a new look": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-29",
 "v": 4
 },
 "hoff animation short films": {
@@ -7157,10 +7258,21 @@
 "v": 4
 },
 "hoff iluminada 2026": {
+"dr": "Nicolás Rincón Gille",
+"du": 120,
+"gn": [
+"Romance"
+],
+"lg": [
+"es"
+],
+"sy": "Iluminada has visions. She tries to understand them by writing in private journals. Her writings are poetry that no one else hears. Her life in the peripheral neighbourhoods of Bogotá, riddled with hardships…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "hoff lovers in the blue night 2026": {
 "tm5": true,
@@ -7462,8 +7574,9 @@
 },
 "humans of film festival": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "humans of film festival i built a rocket imagining your arrival 2026": {
@@ -8891,8 +9004,9 @@
 "du": 90,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -9441,11 +9555,26 @@
 "yr": 1982
 },
 "kaboom x melkweg cinema": {
+"dr": "Gregg Araki",
+"du": 86,
+"gn": [
+"Comedy",
+"Science Fiction",
+"Mystery"
+],
+"lg": [
+"en"
+],
+"qr": 1,
+"rt": 5.6,
+"sy": "Smith, a typical young college student who likes partying and engaging in acts of random sex and debauchery, has been having some interesting dreams revolving around two gorgeous women -- and is shocked when…",
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2010
 },
 "kain nagesprek": {
 "tm4": true,
@@ -10204,8 +10333,9 @@
 "nl"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-05",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -11114,8 +11244,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2025
 },
@@ -11186,8 +11318,9 @@
 "du": 102,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2025
 },
@@ -11447,6 +11580,7 @@
 },
 "meet the parents focker in law": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
 "tried": "2026-11-29",
 "v": 4
@@ -11955,8 +12089,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -12011,6 +12147,13 @@
 "tried": "2026-11-12",
 "v": 4,
 "yr": 2026
+},
+"movie night i hired a contract killer aki kaurismäki 1990": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4
 },
 "movie quiz": {
 "tm5": true,
@@ -12241,8 +12384,9 @@
 },
 "nagi notes_": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "naked": {
@@ -12800,6 +12944,26 @@
 "v": 4,
 "yr": 2018
 },
+"on the sea": {
+"dr": "Helen Walsh",
+"du": 111,
+"gn": [
+"Drama",
+"Romance"
+],
+"lg": [
+"en"
+],
+"qr": 1,
+"rt": 7.2,
+"sy": "In a rural town in North Wales, mussel harvester Jack has been married to his wife Maggie for over half of his life. He is troubled by his son Tom, who has little interest in the family trade. When Jack…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2025
+},
 "on the waterfront": {
 "dr": "Elia Kazan",
 "du": 106,
@@ -13214,8 +13378,9 @@
 },
 "paper tiger scream": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-29",
 "v": 4
 },
 "paradies glaube": {
@@ -13433,8 +13598,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -13718,10 +13885,21 @@
 "v": 4
 },
 "preview violette": {
+"dr": "Jean-Pierre Jeunet",
+"du": 138,
+"gn": [
+"Drama"
+],
+"lg": [
+"fr"
+],
+"sy": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
-"v": 4
+"tried": "2026-11-29",
+"v": 4,
+"yr": 2026
 },
 "preview wild horse nine": {
 "tm4": true,
@@ -14035,8 +14213,9 @@
 "hi"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -14458,10 +14637,22 @@
 "royal ballet and opera manon": {
 "dr": "[object Object]",
 "du": 190,
-"lg": [],
+"gn": [
+"Drama",
+"Adventure",
+"Thriller"
+],
+"lg": [
+"ar",
+"en",
+"fr"
+],
+"rt": 6.8,
+"sy": "Port of Marseille, France, recently liberated from the German yoke. Caught as stowaways aboard a ship, Manon, a young woman who was accused of collaborating with the Nazis, and Robert, a freedom fighter who…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -15018,8 +15209,9 @@
 "shaun het schaap het beest van de boerderij": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "she was not alone": {
@@ -15041,8 +15233,9 @@
 "short": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-29",
 "v": 4
 },
 "shorts a house of memories": {
@@ -15492,8 +15685,9 @@
 "nl"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4,
 "yr": 2026
 },
@@ -19433,8 +19627,9 @@
 },
 "un doing justice the law in these parts": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-29",
 "v": 4
 },
 "uncle boonmee who can recall his past lives": {
@@ -20455,8 +20650,9 @@
 },
 "world s appreciated kitsch screening time jawbreaker a film about anti cimex": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-29",
 "v": 4
 },
 "wtf queer wednesday film night the 4th turning": {

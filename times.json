@@ -1,4 +1,12 @@
 {
+"https://gashouder.nl/programma/kingfishr": {
+"h": "20:00",
+"chk": "2026-11-29"
+},
+"https://gashouder.nl/programma/ziggy-alberts": {
+"none": true,
+"chk": "2026-11-29"
+},
 "https://hipsy.nl/event/225976-ecstatic-dance-ci-teaser-yarun-dee-alon-ritter": {
 "h": "17:00",
 "eh": "22:00",
@@ -233,6 +241,10 @@
 "h": "16:00",
 "eh": "18:30",
 "chk": "2026-11-28"
+},
+"https://likeminds.nl/voorstellingen/likeminded/": {
+"h": "19:30",
+"chk": "2026-11-29"
 },
 "https://marineterrein.nl/agenda/afrogrooves": {
 "h": "20:00",
@@ -543,6 +555,11 @@
 "h": "23:00",
 "eh": "07:00",
 "chk": "2026-10-31"
+},
+"https://radion.amsterdam/program/radion-x-acta-new-years-gathering/": {
+"h": "22:00",
+"eh": "05:00",
+"chk": "2026-11-29"
 },
 "https://radion.amsterdam/program/radion-x-vault-slpfnk-aura-labyrinth/": {
 "h": "23:00",
@@ -2095,6 +2112,36 @@
 "eh": null,
 "chk": "2026-10-26"
 },
+"https://vrankrijk.org/events/amsterdam-street-medics-10/": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/amsterdam-street-medics-11/": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/amsterdam-street-medics-12/": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/amsterdam-street-medics-9/": {
+"none": true,
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/bands-holocausts-akrabut-benefit-for-abolish-borders-collective-ceuta/": {
+"h": "19:00",
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/friday-punk-night-188/": {
+"h": "19:00",
+"eh": "00:00",
+"chk": "2026-11-29"
+},
+"https://vrankrijk.org/events/friday-punk-night-190/": {
+"h": "19:00",
+"eh": "00:00",
+"chk": "2026-11-29"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
@@ -2734,7 +2781,7 @@
 "eh": "11:00"
 }
 },
-"chk": "2026-11-16"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/workshop-parfum-maken": {
 "dates": {
@@ -2804,18 +2851,18 @@
 "dates": {
 "2026-12-22": {
 "h": "19:30",
-"eh": "21:45"
+"eh": "21:50"
 },
 "2026-12-26": {
 "h": "19:30",
-"eh": "21:45"
+"eh": "21:50"
 },
 "2026-12-27": {
 "h": "14:15",
-"eh": "16:30"
+"eh": "16:35"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-het-concertgebouworkest": {
 "dates": {
@@ -2933,7 +2980,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-11-10"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4": {
 "dates": {
@@ -3234,7 +3281,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lucky-fonz-iii": {
 "dates": {
@@ -3267,7 +3314,7 @@
 "eh": "17:00"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mietze-conte": {
 "dates": {
@@ -3404,7 +3451,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sinterklaasconcert-4": {
 "dates": {
@@ -3426,7 +3473,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/slift": {
 "dates": {
@@ -3460,12 +3507,12 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sven-ross-every-decision-leads-to-a-song": {
 "dates": {
-"2026-11-25": {
+"2026-11-29": {
 "h": "19:00",
 "eh": "19:20"
 }
 },
-"chk": "2026-10-15"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tank-and-the-bangas": {
 "dates": {
@@ -3612,7 +3659,7 @@
 "eh": "18:00"
 }
 },
-"chk": "2026-10-23"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/idfa-in-carre-2026": {
 "dates": {
@@ -4109,16 +4156,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-manager": {
 "dates": {
-"2026-10-13": {
-"h": "10:15",
-"eh": "11:31"
+"2026-11-30": {
+"h": "12:15",
+"eh": "13:31"
 },
-"2026-10-14": {
-"h": "12:45",
-"eh": "14:01"
+"2026-12-02": {
+"h": "11:00",
+"eh": "12:16"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-musical-zonder-billen": {
 "dates": {
@@ -4185,15 +4232,13 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/dolf-jansen-schaamteloos-oudejaars-2026": {
 "dates": {
 "2026-12-26": {
-"h": "20:15",
-"eh": "21:45"
+"h": "20:15"
 },
 "2026-12-27": {
-"h": "15:00",
-"eh": "21:45"
+"h": "15:00"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/efteling-vertelt-baron-1898": {
 "dates": {
@@ -4249,29 +4294,33 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/eternal-sunshine-of-the-spotless-mind": {
 "dates": {
-"2026-11-18": {
-"h": "12:00",
-"eh": "13:48"
+"2026-11-30": {
+"h": "10:00",
+"eh": "11:48"
 },
-"2026-11-19": {
-"h": "12:45",
-"eh": "14:33"
+"2026-12-04": {
+"h": "10:05",
+"eh": "11:53"
 }
 },
-"chk": "2026-11-12"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/fatherland": {
 "dates": {
-"2026-11-23": {
-"h": "12:00",
-"eh": "13:22"
+"2026-12-03": {
+"h": "12:10",
+"eh": "13:32"
 },
-"2026-11-25": {
-"h": "12:05",
-"eh": "13:27"
+"2026-12-04": {
+"h": "10:30",
+"eh": "11:52"
+},
+"2026-12-09": {
+"h": "12:45",
+"eh": "14:07"
 }
 },
-"chk": "2026-11-12"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/fay-toxopeus-flash": {
 "dates": {
@@ -4385,16 +4434,20 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/ida": {
 "dates": {
-"2026-11-23": {
-"h": "12:25",
-"eh": "13:47"
+"2026-12-02": {
+"h": "12:45",
+"eh": "14:07"
 },
-"2026-11-24": {
-"h": "10:05",
-"eh": "11:27"
+"2026-12-08": {
+"h": "10:00",
+"eh": "11:22"
+},
+"2026-12-09": {
+"h": "10:20",
+"eh": "11:42"
 }
 },
-"chk": "2026-11-17"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/imago": {
 "dates": {
@@ -4428,12 +4481,12 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/joep-vermolen-nou-was-leuk": {
 "dates": {
-"2026-11-25": {
+"2026-11-29": {
 "h": "19:30",
 "eh": "19:50"
 }
 },
-"chk": "2026-10-15"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/juf-braaksel-de-musical": {
 "dates": {
@@ -4533,20 +4586,12 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/matthew-bournes-the-car-man": {
 "dates": {
-"2026-11-25": {
-"h": "20:00",
-"eh": "22:00"
-},
-"2026-11-26": {
-"h": "20:00",
-"eh": "22:00"
-},
-"2026-11-27": {
-"h": "20:00",
-"eh": "22:00"
+"2026-11-29": {
+"h": "14:00",
+"eh": "16:00"
 }
 },
-"chk": "2026-10-11"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/maxtak-pan-8": {
 "dates": {
@@ -4559,16 +4604,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/mirror": {
 "dates": {
-"2026-11-17": {
-"h": "12:10",
-"eh": "13:57"
+"2026-12-04": {
+"h": "12:20",
+"eh": "14:07"
 },
-"2026-11-23": {
-"h": "10:05",
-"eh": "11:52"
+"2026-12-07": {
+"h": "10:00",
+"eh": "11:47"
 }
 },
-"chk": "2026-11-12"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/muziek-voor-babys-en-peuters": {
 "dates": {
@@ -5087,7 +5132,7 @@
 "eh": "23:05"
 }
 },
-"chk": "2026-11-13"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/we-zijn-toch-familie": {
 "dates": {
@@ -5123,18 +5168,18 @@
 "dates": {
 "2026-12-09": {
 "h": "20:30",
-"eh": "22:30"
+"eh": "22:55"
 },
 "2026-12-10": {
 "h": "20:30",
-"eh": "22:30"
+"eh": "22:55"
 },
 "2026-12-11": {
 "h": "20:30",
-"eh": "22:30"
+"eh": "22:55"
 }
 },
-"chk": "2026-10-23"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/woezel-and-pip-de-musical": {
 "dates": {
@@ -5186,7 +5231,7 @@
 "eh": "17:00"
 }
 },
-"chk": "2026-11-09"
+"chk": "2026-11-29"
 },
 "https://www.iamsterdam.com/uit/agenda/winkelen/markten/winter-sale-retort-ateliers": {
 "dates": {
@@ -5200,5 +5245,13 @@
 }
 },
 "chk": "2026-11-19"
+},
+"https://www.orgelpark.nl/en/agenda/bachs-triosonates": {
+"h": "13:13",
+"chk": "2026-11-29"
+},
+"https://www.winternights.nl/": {
+"none": true,
+"chk": "2026-11-29"
 }
 }

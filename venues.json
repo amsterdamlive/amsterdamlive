@@ -2723,6 +2723,12 @@
 "q": "addr",
 "area": "West"
 },
+"Foundation Amsterdam": {
+"lat": 52.31426,
+"lon": 4.95374,
+"q": "name",
+"area": "Zuidoost"
+},
 "Foundation Amsterdam Hip Hop Centre": {
 "skip": true,
 "q": "not found"
