@@ -11,7 +11,7 @@ import datetime, html as _html, json, os, re, subprocess, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "times.json")
-UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
+UA = "amsterdamlive-agenda (non-commercial hobby site; github.com/amsterdamlive/amsterdamlive)"
 SOURCES = ("tolhuistuin", "cinetol", "iamsterdam", "odessa", "marineterrein", "amsterdammuseum", "parallel", "radion", "dehallen",
            "vrankrijk", "likeminds", "westergas", "orgelpark")
 # sources whose event pages also give an end time: events that already have a start time are read for the end time too

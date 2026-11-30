@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "_data", "probe", "tickets")
-LIVE = "https://whatsonadam.github.io/whats-on-adam/events.json"
+LIVE = "https://amsterdamlive.github.io/amsterdamlive/events.json"
 SOURCES = ["cinetol", "ccamstel", "parallel", "radion", "opsolder", "skatecafe", "nieuweanita", "prik", "tanker",
            "dehallen", "likeminds", "wereldmuseum", "grachten", "brecht", "socialisme", "watkanikdoen", "garagenoord",
            "desering", "tolhuistuin", "amsterdammuseum", "verzetsmuseum", "offbeat", "mezrab", "odessa", "dezwijger",

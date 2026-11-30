@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "translations.json")
 MAX_CHARS = int(os.environ.get("TRANSLATE_MAX_CHARS", "30000"))   # per run, far below the free 500,000 a month
 BATCH = 40
-UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
+UA = "amsterdamlive-agenda (non-commercial hobby site; github.com/amsterdamlive/amsterdamlive)"
 
 
 def _load():

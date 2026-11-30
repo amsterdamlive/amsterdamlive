@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import pageprices as pp
 
-raw = subprocess.run(["curl", "-sS", "-m", "90", "https://whatsonadam.github.io/whats-on-adam/events.json"], capture_output=True, text=True).stdout
+raw = subprocess.run(["curl", "-sS", "-m", "90", "https://amsterdamlive.github.io/amsterdamlive/events.json"], capture_output=True, text=True).stdout
 events = json.loads(raw)["events"]
 t = time.time()
 st = pp.fill(events, datetime.date.today())

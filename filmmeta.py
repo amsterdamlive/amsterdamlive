@@ -15,7 +15,7 @@ MAX_LOOKUPS = int(os.environ.get("FILMMETA_MAX", "500"))
 REGEN_MAX = 40   # second looks for old titles still without a genre, per run (keeps the refresh short)
 RETRY_AFTER_DAYS = 14
 CINEVILLE = "https://api.cineville.nl/productions/search"
-UA = "whatsonadam-agenda (non-commercial hobby site; github.com/whatsonadam/whats-on-adam)"
+UA = "amsterdamlive-agenda (non-commercial hobby site; github.com/amsterdamlive/amsterdamlive)"
 
 
 def norm(t):

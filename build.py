@@ -122,7 +122,7 @@ SOURCES = {
     "prik": ("Prik", "https://www.prikamsterdam.nl"),
     "theaternl": ("Theater.nl (Nationale Opera & Ballet)", "https://www.theater.nl/voorstellingen/opera/amsterdam"),
     "iamsterdamballet": ("I amsterdam (Dutch National Ballet nights)", "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/dutch-national-opera-and-ballet"),
-    "weekly": ("Weekly nights (entered by hand)", "https://github.com/whatsonadam/whats-on-adam/blob/main/parsers/weekly.py"),
+    "weekly": ("Weekly nights (entered by hand)", "https://github.com/amsterdamlive/amsterdamlive/blob/main/parsers/weekly.py"),
     "watkanikdoen": ("Wat kan ik doen?", "https://watkanikdoen.nl/acties"),
     "rightsforum": ("The Rights Forum", "https://rightsforum.org/agenda/"),
     "xr": ("Extinction Rebellion NL", "https://extinctionrebellion.nl/events/"),

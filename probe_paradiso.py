@@ -7,7 +7,7 @@ from fetch import to_md, UA
 
 async def main():
     from playwright.async_api import async_playwright
-    raw = subprocess.run(["curl", "-sS", "-m", "90", "https://whatsonadam.github.io/whats-on-adam/events.json"], capture_output=True, text=True).stdout
+    raw = subprocess.run(["curl", "-sS", "-m", "90", "https://amsterdamlive.github.io/amsterdamlive/events.json"], capture_output=True, text=True).stdout
     ev = sorted([e for e in json.loads(raw)["events"] if e["s"] == "tolhuistuin" and e["c"] != "film" and not e.get("p")], key=lambda e: e["d"])
     urls = list(dict.fromkeys(e["u"] for e in ev))[:8]
     pages = pp._fetch_http(urls, time.monotonic() + 120)

@@ -15,7 +15,7 @@ OUT = os.path.join(HERE, "_data", "probe")
 
 
 def main():
-    raw = subprocess.run(["curl", "-sS", "-m", "90", "https://whatsonadam.github.io/whats-on-adam/events.json"], capture_output=True, text=True).stdout
+    raw = subprocess.run(["curl", "-sS", "-m", "90", "https://amsterdamlive.github.io/amsterdamlive/events.json"], capture_output=True, text=True).stdout
     ev = [e for e in json.loads(raw)["events"] if e["s"] in pp.READERS and e["c"] != "film" and not e.get("p") and e.get("u", "").startswith("http")]
     by = collections.defaultdict(list)
     for e in sorted(ev, key=lambda e: e["d"]):

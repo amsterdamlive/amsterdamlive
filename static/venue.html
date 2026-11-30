@@ -82,6 +82,17 @@ h3.sh small{font:700 12px var(--body);text-transform:none;color:var(--soft)}
 .foot a{font-weight:800}
 @media(max-width:820px){.hero{grid-template-columns:1fr}#vmap{border-left:0;border-top:1.5px solid var(--ink);min-height:200px}.cols{grid-template-columns:1fr}}
 @media(max-width:600px){body{padding:8px 6px 40px}.wrap{padding:12px}nav.tabs a{font-size:17px;padding:9px 10px 8px}.ev{grid-template-columns:54px minmax(0,1fr);padding:11px 10px 11px 15px}.ev .pr{grid-column:2;text-align:left}.flag .bs{padding:10px 14px}}
+
+/* header and tabs: exactly the main page's sizes, so nothing jumps between pages */
+.flag h1{font-size:clamp(30px,8vw,58px)}
+.flag .bs{padding:24px 30px}
+@media(max-width:700px){.flag .bs{padding:16px 18px}}
+@media(max-width:480px){.flag h1{font-size:clamp(28px,10vw,40px)}}
+@media(max-width:600px){nav.tabs a{font-size:18px;padding:10px 8px 9px}}
+/* About link: same as the main page */
+.flag .abt{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;color:#cfc9c1;text-decoration:none;border:0;padding:0}
+.flag .abt:hover,.flag .abt.on{color:#fff}
+@media(max-width:700px){.flag .abt{font-size:17px}}
 </style></head><body><div class="wrap">
 <header class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Live"><a href="index.html"><em>amsterdam</em>live</a></h1><a class="abt" href="about.html">About</a></div><div class="rs"></div></header>
 <nav class="tabs" aria-label="Sections"><a href="index.html#agenda">Agenda</a><a href="index.html#cinema">Cinema</a><a href="index.html#exhibitions">Exhibitions</a></nav>
@@ -103,6 +114,10 @@ const V=decodeURIComponent((location.hash||'').slice(1))||'Paradiso', BASE=V.spl
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad=n=>String(n).padStart(2,'0'), iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+/* same rule as the agenda: today, an event drops out once it has ended (no end time: 2 hours), a film once it has started */
+const gone=e=>{ if(!e.h||(e.ed&&e.ed!==e.d)) return false; const n=new Date(); if(e.d!==iso(n)) return false;
+  const m=h=>{const [a,b]=h.split(':').map(Number);return a*60+b;}, now=n.getHours()*60+n.getMinutes(), st=m(e.h);
+  if(e.c==='film') return st<now; let en=e.eh?m(e.eh):st+120; if(en<=st) en+=1440; return now>=en; };
 const today=iso(new Date()), in28=iso(new Date(Date.now()+28*864e5));
 const DW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], DWL=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'], MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}, fmt=s=>{const d=pd(s);return d.getDate()+' '+MON[d.getMonth()]};
@@ -117,7 +132,7 @@ const mine=e=>e.v&&(e.v===V||e.v.split(' · ')[0]===BASE);
 document.title=BASE+', Amsterdam Live'; $('#vn').textContent=BASE; $('#crumbv').textContent=BASE;
 Promise.all([fetch('events.json').then(r=>r.json()),fetch('venues_info.json').then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('venue_hours.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([D,I,H])=>{
   const ev=(D.events||D).filter(e=>/[\p{L}\p{N}]/u.test(e.t||''));
-  const here=ev.filter(mine).filter(e=>(e.ed||e.d)>=today);
+  const here=ev.filter(mine).filter(e=>(e.ed||e.d)>=today && !gone(e));
   const films=here.filter(e=>e.c==='film'&&!span(e)).sort((a,b)=>(a.d+(a.h||'99')).localeCompare(b.d+(b.h||'99')));
   const exh=here.filter(e=>span(e)&&(e.c==='exhibition'||e.c==='film')).sort((a,b)=>a.ed.localeCompare(b.ed));
   const events=here.filter(e=>e.c!=='film'&&!(span(e)&&e.c==='exhibition')).sort((a,b)=>(a.d+(a.h||'99')).localeCompare(b.d+(b.h||'99')));
