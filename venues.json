@@ -1115,6 +1115,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Buurtcentrum Mansvelt / Amsterdam-West": {
+"lat": 52.35965,
+"lon": 4.85825,
+"q": "name",
+"area": "West"
+},
 "Buurtcultuurhuis De Rietwijker": {
 "skip": true,
 "q": "not found"
@@ -2471,6 +2477,12 @@
 "skip": true,
 "q": "not found"
 },
+"Ed Pelsterpark": {
+"lat": 52.3568,
+"lon": 4.99601,
+"q": "name",
+"area": "Oost"
+},
 "Eetcafe ADM Noord": {
 "lat": 52.4106,
 "lon": 4.93393,
@@ -2990,6 +3002,10 @@
 "lon": 4.92693,
 "q": "name",
 "area": "Oost"
+},
+"Haarlemmerweg 8": {
+"skip": true,
+"q": "not found"
 },
 "Hachi": {
 "lat": 52.35447,
@@ -4586,6 +4602,12 @@
 "OBA Spaarndammerbuurt": {
 "lat": 52.38891,
 "lon": 4.88,
+"q": "name",
+"area": "West"
+},
+"OBA Staatsliedenbuurt": {
+"lat": 52.37967,
+"lon": 4.87204,
 "q": "name",
 "area": "West"
 },
@@ -6924,6 +6946,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"Vondelpark Openluchttheater": {
+"lat": 52.35843,
+"lon": 4.87112,
+"q": "name",
+"area": "Zuid"
+},
 "Vrachtwagenbioscoop + plaza Tuinstadhuis": {
 "skip": true,
 "q": "not found"
@@ -7112,6 +7140,12 @@
 "q": "name",
 "area": "West"
 },
+"WestWeelde - De Club": {
+"lat": 52.35359,
+"lon": 4.92385,
+"q": "name",
+"area": "Oost"
+},
 "Westergasfabriek": {
 "lat": 52.38663,
 "lon": 4.87098,
@@ -7187,6 +7221,12 @@
 "lon": 4.85774,
 "q": "name",
 "area": "Zuid"
+},
+"Wijnkamer (NH Hotels)": {
+"lat": 52.37617,
+"lon": 4.89451,
+"q": "name",
+"area": "Centrum"
 },
 "Willem de Zwijgerkerk": {
 "lat": 52.34955,

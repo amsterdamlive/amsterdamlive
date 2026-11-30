@@ -1298,6 +1298,26 @@
 "v": 4,
 "yr": 2001
 },
+"amélie 25th anniversary eng subs": {
+"dr": "Jean-Pierre Jeunet",
+"du": 122,
+"gn": [
+"Comedy",
+"Romance"
+],
+"lg": [
+"fr",
+"ru"
+],
+"rt": 7.9,
+"sy": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2001
+},
 "amélie cinebaby": {
 "dr": "Jean-Pierre Jeunet",
 "du": 122,
@@ -1889,14 +1909,16 @@
 },
 "best of idfa on tour 2026": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "best of idfa on tour 2027": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
 },
 "best of kaboom animation festival": {
@@ -2965,10 +2987,23 @@
 "v": 4
 },
 "cinema mythologica ex machina 2014": {
+"dr": "Alex Garland",
+"du": 108,
+"gn": [
+"Drama",
+"Science Fiction"
+],
+"lg": [
+"en"
+],
+"rt": 7.6,
+"sy": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2015
 },
 "cinema mythologica her 2013": {
 "dr": "Spike Jonze",
@@ -3909,8 +3944,9 @@
 },
 "dag van de korte film": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tried": "2026-11-30",
 "v": 4
 },
 "dag van de korte film europees kinderprogramma 4 daar zit muziek in": {
@@ -3922,14 +3958,16 @@
 },
 "dag van de korte film nederlands kinderprogramma 7": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-30",
 "v": 4
 },
 "dag van de korte film nederlands programma met q a": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "dag van de korte film voor kinderen 7": {
@@ -6199,10 +6237,24 @@
 "v": 4
 },
 "film food gremlins incl burger": {
+"dr": "Joe Dante",
+"du": 106,
+"gn": [
+"Fantasy",
+"Horror",
+"Comedy"
+],
+"lg": [
+"en"
+],
+"rt": 7.1,
+"sy": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1984
 },
 "film food gremlins incl hamburger": {
 "tm5": true,
@@ -6620,6 +6672,13 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-10-17",
+"v": 4
+},
+"freubelclub angry birds": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
 "v": 4
 },
 "from dawn to dawn": {
@@ -7190,10 +7249,21 @@
 "yr": 2026
 },
 "götterdämmerung": {
+"dr": "Gary Halvorson, Robert Lepage",
+"du": 350,
+"gn": [
+"Music"
+],
+"lg": [
+"de"
+],
+"sy": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2012
 },
 "hadoota": {
 "dr": "Mazen Ashraf",
@@ -7431,8 +7501,9 @@
 },
 "het beste van het slechtste": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "het compromis": {
@@ -7622,8 +7693,9 @@
 },
 "hoe lees ik een film save the date voor januari": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "hoe lees ik een film the beloved": {
@@ -7634,8 +7706,9 @@
 },
 "hoe lees ik film lidewijde paris": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-30",
 "v": 4
 },
 "hoff animation a new look": {
@@ -7788,12 +7861,19 @@
 "home alone": {
 "dr": "Chris Columbus",
 "du": 103,
+"gn": [
+"Comedy",
+"Family"
+],
 "lg": [
 "en"
 ],
+"rt": 7.5,
+"sy": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 1990
 },
@@ -7821,8 +7901,9 @@
 "nl"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-06",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2025
 },
@@ -9583,6 +9664,24 @@
 "v": 4,
 "yr": 2026
 },
+"interface": {
+"dr": "Aya Kawazoe",
+"du": 50,
+"gn": [
+"Animation",
+"Science Fiction"
+],
+"lg": [
+"ja"
+],
+"sy": "Weary, elderly Henry and his enigmatic, shape-shifting companion Mischief navigate a desolate, glitching version of 1940s/50s Canada. Born from the aftermath of a fictionalized Philadelphia Experiment, this…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2025
+},
 "international art talent festival": {
 "tm5": true,
 "tmdb": true,
@@ -10064,11 +10163,18 @@
 "yr": 2010
 },
 "kain nagesprek": {
+"dr": "Gabriel Bauer",
+"du": 88,
+"lg": [
+"nl"
+],
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2025
 },
 "kanehsatake 270 years of resistance": {
 "dr": "Alanis Obomsawin",
@@ -10399,8 +10505,10 @@
 "nl"
 ],
 "tm4": true,
+"tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2026
 },
@@ -10658,6 +10766,26 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-23",
+"v": 4,
+"yr": 2016
+},
+"la la land re release": {
+"dr": "Damien Chazelle",
+"du": 122,
+"gn": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"lg": [
+"en"
+],
+"rt": 7.9,
+"sy": "Mia, an aspiring actress, serves lattes to movie stars in between auditions and Sebastian, a jazz musician, scrapes by playing cocktail party gigs in dingy bars, but as success mounts they are faced with…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2016
 },
@@ -11006,12 +11134,22 @@
 "yr": 2026
 },
 "le départ": {
-"dr": "",
+"dr": "Jerzy Skolimowski",
 "du": 90,
-"lg": [],
+"gn": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"lg": [
+"fr"
+],
+"rt": 6.6,
+"sy": "A young Belgian car nut and hairdresser's apprentice attempts to get a Porsche by all means for his nearing debut race and meets a girl in the same time.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 1967
 },
@@ -11736,8 +11874,9 @@
 },
 "maak je eigen flipboek daar zit muziek in": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-30",
 "v": 4
 },
 "maak je eigen flipboek magische dromen": {
@@ -12725,8 +12864,9 @@
 },
 "mtm on tour 80 angry journalists": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tried": "2026-11-30",
 "v": 4
 },
 "mtm on tour molly vs the machines": {
@@ -15289,10 +15429,21 @@
 "yr": 2026
 },
 "royal ballet opera götterdämmerung": {
+"dr": "Gary Halvorson, Robert Lepage",
+"du": 350,
+"gn": [
+"Music"
+],
+"lg": [
+"de"
+],
+"sy": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2012
 },
 "royal opera house manon": {
 "dr": "Geen",
@@ -15306,8 +15457,9 @@
 },
 "roze filmdagen": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tried": "2026-11-30",
 "v": 4
 },
 "récréations tropic of cancer": {
@@ -16613,6 +16765,25 @@
 "v": 4,
 "yr": 2026
 },
+"supermarket woman": {
+"dr": "Jūzō Itami",
+"du": 127,
+"gn": [
+"Comedy",
+"Drama"
+],
+"lg": [
+"ja"
+],
+"rt": 6.7,
+"sy": "A struggling Japanese neighborhood supermarket manager chances upon an old classmate, who has plenty of ideas for revitalizing his business.",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1996
+},
 "surprise screening 2": {
 "tm5": true,
 "tmdb": true,
@@ -17824,8 +17995,9 @@
 },
 "the eight diagram pole fighter rumble in hong kong": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-30",
 "v": 4
 },
 "the end of times": {
@@ -18077,10 +18249,24 @@
 "v": 4
 },
 "the green knight 2021 mediaevalia": {
+"dr": "David Lowery",
+"du": 130,
+"gn": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"lg": [
+"en"
+],
+"rt": 6.6,
+"sy": "An epic fantasy adventure based on the timeless Arthurian legend, The Green Knight tells the story of Sir Gawain, King Arthur's reckless and headstrong nephew, who embarks on a daring quest to confront the…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-22",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2020
 },
 "the hawks and the sparrows 1966": {
 "dr": "Pier Paolo Pasolini",
@@ -18454,8 +18640,9 @@
 },
 "the lord of the rings the complete extended journey": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-30",
 "v": 4
 },
 "the lord of the rings the fellowship of the ring": {
@@ -20557,8 +20744,9 @@
 "verhalen uit de magische tuin": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-30",
 "v": 4
 },
 "verity": {
@@ -20934,8 +21122,9 @@
 },
 "wes craven night": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "whalefall": {
@@ -21426,8 +21615,9 @@
 },
 "yellow fever with kiriko mechanicus": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "yellow kid": {
