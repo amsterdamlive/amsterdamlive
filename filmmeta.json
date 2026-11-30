@@ -86,10 +86,17 @@
 "yr": 1995
 },
 "3x3 eyes 1991": {
+"dr": "Daisuke Nishio",
+"du": 110,
+"lg": [
+"ja"
+],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1991
 },
 "5 broken cameras 2011": {
 "dr": "Emad Burnat, Guy Davidi",
@@ -138,8 +145,9 @@
 },
 "98 12 28 otokotachi no wakare 2005": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-30",
 "v": 4
 },
 "a day of connection for burnout prevention recovery": {
@@ -225,10 +233,24 @@
 "yr": 1992
 },
 "a knight s tale 2001 mediaevalia": {
+"dr": "Brian Helgeland",
+"du": 133,
+"gn": [
+"Adventure",
+"Drama",
+"Romance"
+],
+"lg": [
+"en"
+],
+"rt": 6.9,
+"sy": "William Thatcher, a knight's peasant apprentice, gets a chance at glory when the knight dies suddenly mid-tournament. Posing as a knight himself, William won't stop until he's crowned tournament…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2001
 },
 "a little gray wolf will come": {
 "dr": "Zhanna Agalakova",
@@ -285,8 +307,9 @@
 },
 "a night at the mortuary": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-30",
 "v": 4
 },
 "a night of knowing nothing": {
@@ -749,9 +772,23 @@
 },
 "agile bodies in post socialist china": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
+},
+"aile arasında 2": {
+"dr": "Ozan Açıktan",
+"du": 138,
+"lg": [
+"tr"
+],
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "akira": {
 "dr": "Katsuhiro Otomo",
@@ -2220,15 +2257,27 @@
 },
 "bsff black soil short visionaries": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
 },
 "bsff blknws terms conditions": {
+"dr": "Kahlil Joseph",
+"du": 114,
+"gn": [
+"Documentary"
+],
+"lg": [
+"en"
+],
+"sy": "Adapted from Kahlil Joseph’s renowned video art installation, BLKNWS: Terms & Conditions is a distinctive cinematic experience that mirrors the sonic textures of a record album, weaving fiction and history in…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2025
 },
 "bsff my father s sadow": {
 "tm5": true,
@@ -2237,22 +2286,45 @@
 "v": 4
 },
 "bsff my father s shadow": {
+"dr": "Akinola Davies",
+"du": 91,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"rt": 7.2,
+"sy": "Two young brothers explore Lagos with their estranged father during the 1993 Nigerian election crisis, witnessing both the city's magnitude and their father's daily struggles as political unrest threatens…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2023
 },
 "bsff peter tosh town origin of a rebel wailer beach inna bondage": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "bsff peven everett voice of a generation": {
+"dr": "Denholm Hewlett",
+"du": 100,
+"gn": [
+"Documentary",
+"Animation",
+"Music"
+],
+"sy": "The incredible untold story of Peven Everett — a prolific Chicago musician, multi-instrumentalist, and the voice of dance music, featuring exclusive in-depth interviews, rare archival material and live…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "bsff the great north": {
 "tm5": true,
@@ -2262,15 +2334,27 @@
 },
 "bsff the politics of belonging oema foe sranan strijd op 16mm": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "bsff vibrations the cypher hosted by vanguard": {
+"dr": "Michael Paseornek",
+"du": 104,
+"gn": [
+"Drama"
+],
+"lg": [
+"en"
+],
+"sy": "A musician who lost his hands falls for a woman whose technologically adept friends help him make a comeback.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1996
 },
 "buddy": {
 "dr": "Heddy Honigmann",
@@ -2480,8 +2564,9 @@
 "fr"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-27",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2026
 },
@@ -2628,8 +2713,9 @@
 },
 "cavia in concert the cabinet of dr caligari with live score by bjørk semey carlos ayuso and marcus wärnheim at nassaukerk": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "cedla film screening un día soleado": {
@@ -2841,10 +2927,24 @@
 "v": 4
 },
 "cinema aperitivo about time incl drink and antipasti platter": {
+"dr": "Richard Curtis",
+"du": 123,
+"gn": [
+"Drama",
+"Romance",
+"Fantasy"
+],
+"lg": [
+"en"
+],
+"rt": 7.9,
+"sy": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2013
 },
 "cinema aperitivo cold war incl drink and antipasti platter": {
 "tm5": true,
@@ -2989,8 +3089,9 @@
 },
 "cinemini mannetje tak": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tried": "2026-11-30",
 "v": 4
 },
 "cinemini zoek zoek zoek": {
@@ -3088,10 +3189,24 @@
 "yr": 2026
 },
 "clearcut 1991 this is not your garden 2025": {
+"dr": "Ryszard Bugajski",
+"du": 98,
+"gn": [
+"Thriller",
+"Drama",
+"Horror"
+],
+"lg": [
+"en"
+],
+"rt": 6.9,
+"sy": "A white lawyer finds his values shaken when he is paired with an angry Indigenous activist who insists on kidnapping the head of a logging company to teach him the price of his destruction.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1991
 },
 "clerks": {
 "dr": "Kevin Smith",
@@ -3449,10 +3564,19 @@
 "conte d hiver": {
 "dr": "Mateo Porasso",
 "du": 10,
+"gn": [
+"Drama",
+"Romance"
+],
+"lg": [
+"fr"
+],
+"rt": 7.0,
 "sy": "A winter evening",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2023
 },
@@ -3791,8 +3915,9 @@
 },
 "dag van de korte film europees kinderprogramma 4 daar zit muziek in": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "dag van de korte film nederlands kinderprogramma 7": {
@@ -3809,8 +3934,9 @@
 },
 "dag van de korte film voor kinderen 7": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-18",
+"tried": "2026-11-30",
 "v": 4
 },
 "dagen met blue i don t want to be just a memory": {
@@ -4456,10 +4582,22 @@
 "v": 4
 },
 "dolores guapa noche de amor desesperada incl director talk": {
+"dr": "Jesús Pascual",
+"du": 109,
+"gn": [
+"Documentary"
+],
+"lg": [
+"es"
+],
+"qr": 1,
+"sy": "Religious-based images and traditions permeate the lives of all the people who inhabit Seville. Historically, the city's mariquitas (\"sissies\") have also assimilated them in their childhood and, through them…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2022
 },
 "donnie darko": {
 "dr": "Richard Kelly",
@@ -4722,8 +4860,9 @@
 },
 "dune double bill part one two": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-30",
 "v": 4
 },
 "dune part one 2021": {
@@ -4733,15 +4872,17 @@
 "en"
 ],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2020
 },
 "dune part one two double bill incl lunch": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
 },
 "dune part three": {
@@ -5494,10 +5635,23 @@
 "yr": 1981
 },
 "excalibur 1981 mediaevalia": {
+"dr": "John Boorman",
+"du": 140,
+"gn": [
+"Adventure",
+"Fantasy"
+],
+"lg": [
+"en"
+],
+"rt": 7.0,
+"sy": "Arthur fulfills his fate by bringing together the Knights of the Round Table at Camelot and unifying the country. However, this flawed monarch faces greater tests ahead in pursuit of love, the Holy Grail, and…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1981
 },
 "exotica": {
 "dr": "Atom Egoyan",
@@ -10686,8 +10840,9 @@
 },
 "lab111 10th anniversary party alone in the dark together": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tried": "2026-11-30",
 "v": 4
 },
 "labyrinth sing along": {
@@ -10766,6 +10921,19 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2026
+},
+"land voor het leven": {
+"dr": "Rik van der Linden",
+"du": 54,
+"lg": [
+"nl"
+],
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2024
 },
 "last movies": {
 "dr": "Stanley Schtinter",
@@ -11574,8 +11742,9 @@
 },
 "maak je eigen flipboek magische dromen": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-11-30",
 "v": 4
 },
 "maak je eigen flipboek technische snufjes": {
@@ -11630,10 +11799,17 @@
 "v": 4
 },
 "magische jungle": {
+"dr": "Edmunds Jansons",
+"du": 72,
+"lg": [
+"nl"
+],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-23",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "maite hontelé la novia la novia 2026": {
 "tm5": true,
@@ -12056,8 +12232,9 @@
 },
 "minnie s romance danger cinema": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
 },
 "minotaur": {
@@ -12267,8 +12444,9 @@
 },
 "missie muizenjacht": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "mit verlust ist zu rechnen": {
@@ -12559,8 +12737,9 @@
 },
 "mtm on tour muganga": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4
 },
 "mtm on tour sentient": {
@@ -13180,6 +13359,25 @@
 "v": 4,
 "yr": 1959
 },
+"nostalgia for the light": {
+"dr": "Patricio Guzmán",
+"du": 93,
+"gn": [
+"Documentary"
+],
+"lg": [
+"en",
+"es"
+],
+"rt": 7.4,
+"sy": "In Chile's Atacama Desert, astronomers peer deep into the cosmos in search for answers concerning the origins of life. Nearby, a group of women sift through the sand searching for body parts of loved ones…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2010
+},
 "notes from a besieged city": {
 "dr": "Mateusz Mularski",
 "du": 76,
@@ -13216,8 +13414,9 @@
 },
 "nt live 2026 fleabag": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tried": "2026-11-30",
 "v": 4
 },
 "nt live 2026 the misanthrope": {
@@ -13228,8 +13427,9 @@
 },
 "nt live fleabag": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tried": "2026-11-30",
 "v": 4
 },
 "nuisance bear": {
@@ -13946,8 +14146,9 @@
 "du": 90,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-02",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2024
 },
@@ -14191,10 +14392,22 @@
 "v": 4
 },
 "preview dune part three": {
+"dr": "Denis Villeneuve",
+"du": 150,
+"gn": [
+"Science Fiction",
+"Adventure"
+],
+"lg": [
+"en"
+],
+"sy": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "preview fatherland": {
 "tm5": true,
@@ -14610,10 +14823,24 @@
 "yr": 2026
 },
 "ran 1985 mediaevalia": {
+"dr": "Akira Kurosawa",
+"du": 160,
+"gn": [
+"Action",
+"Drama",
+"History"
+],
+"lg": [
+"ja"
+],
+"rt": 8.0,
+"sy": "Shakespeare's King Lear is reimagined as a singular historical epic set in sixteenth-century Japan where an aging warlord divides his kingdom between his three sons.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1985
 },
 "ratcatcher": {
 "dr": "Lynne Ramsay",
@@ -15055,8 +15282,9 @@
 "du": 130,
 "lg": [],
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tried": "2026-11-30",
 "v": 4,
 "yr": 2026
 },
@@ -15298,10 +15526,19 @@
 "yr": 2026
 },
 "schmutz cinema butt stuff": {
+"dr": "Ricki Romano",
+"du": 7,
+"gn": [
+"Comedy",
+"Drama"
+],
+"sy": "Two anxious roommates fight over the most hallowed of queer spaces… the bathroom.",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-27",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "science fiction fantasy marxism with jelle klaas": {
 "tm4": true,
@@ -15952,10 +16189,23 @@
 "v": 4
 },
 "soirée ciné la vie d une femme": {
+"dr": "Charline Bourgeois-Tacquet",
+"du": 98,
+"gn": [
+"Drama",
+"Comedy"
+],
+"lg": [
+"fr"
+],
+"rt": 6.4,
+"sy": "Gabrielle, a dedicated surgeon and head of a hospital department, is stretched thin by the weight of responsibility. There is little time left for her private life: a loving husband and a mother who depends on…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2026
 },
 "somos el futuro nowruz make a kid happy niños del futuro": {
 "tm4": true,
@@ -16131,8 +16381,9 @@
 },
 "sprouts film festival x filmhuis cavia clearcut this is not your garden": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
 "v": 4
 },
 "stand up": {
@@ -17150,8 +17401,9 @@
 },
 "the color wheel 2011": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-22",
+"tried": "2026-11-30",
 "v": 4
 },
 "the commitments 1991": {
@@ -18396,10 +18648,24 @@
 "yr": 2026
 },
 "the name of the rose 1986 mediaevalia": {
+"dr": "Jean-Jacques Annaud",
+"du": 131,
+"gn": [
+"Drama",
+"Thriller",
+"Mystery"
+],
+"lg": [
+"en"
+],
+"rt": 7.5,
+"sy": "14th-century Franciscan monk William of Baskerville and his young novice arrive at a conference to find that several monks have been murdered under mysterious circumstances. To solve the crimes, William must…",
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-16",
-"v": 4
+"tried": "2026-11-30",
+"v": 4,
+"yr": 1986
 },
 "the nightmare before christmas": {
 "dr": "Henry Selick",
@@ -19411,8 +19677,23 @@
 },
 "three by atom egoyan calendar": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-11-30",
+"v": 4
+},
+"three by atom egoyan speaking parts": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4
+},
+"three by atom egoyan speaking parts 1989": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
 "v": 4
 },
 "through a glass darkly": {
@@ -20313,6 +20594,28 @@
 "tried": "2026-10-28",
 "v": 4,
 "yr": 2026
+},
+"victoria": {
+"dr": "Sebastian Schipper",
+"du": 140,
+"gn": [
+"Crime",
+"Thriller",
+"Romance"
+],
+"lg": [
+"de",
+"es",
+"en"
+],
+"rt": 7.6,
+"sy": "A young Spanish woman who has newly moved to Berlin finds her flirtation with a local guy turn potentially deadly as their night out with his friends reveals a dangerous secret.",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-11-30",
+"v": 4,
+"yr": 2015
 },
 "victorian psycho": {
 "dr": "Zachary Wigon",

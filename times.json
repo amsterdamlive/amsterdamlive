@@ -2266,6 +2266,10 @@
 "h": "20:00",
 "chk": "2026-10-11"
 },
+"https://www.cinetol.nl/events/another-country": {
+"h": "20:30",
+"chk": "2026-11-30"
+},
 "https://www.cinetol.nl/events/automatic-noise-festival-vii": {
 "h": "19:00",
 "chk": "2026-10-13"
@@ -2508,7 +2512,7 @@
 },
 "https://www.cinetol.nl/events/rightaboutnow-festival": {
 "none": true,
-"chk": "2026-11-23"
+"chk": "2026-11-30"
 },
 "https://www.cinetol.nl/events/rightaboutnow-festival-donderdag": {
 "h": "19:30",

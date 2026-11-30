@@ -2095,11 +2095,21 @@
 "q": "name",
 "area": "Centrum"
 },
+"De Klinker": {
+"skip": true,
+"q": "not found"
+},
 "De Koffieschenkerij": {
 "lat": 52.37412,
 "lon": 4.89835,
 "q": "name",
 "area": "Centrum"
+},
+"De Koperen Knoop": {
+"lat": 52.38382,
+"lon": 4.8772,
+"q": "name",
+"area": "West"
 },
 "De Kromhouthal": {
 "lat": 52.3833,
@@ -4768,6 +4778,14 @@
 "area": "Centrum"
 },
 "PIATTINI": {
+"skip": true,
+"q": "not found"
+},
+"PLAYERSHOME 2": {
+"skip": true,
+"q": "not found"
+},
+"PLAYERSHOME 2 / Amsterdam-West": {
 "skip": true,
 "q": "not found"
 },
