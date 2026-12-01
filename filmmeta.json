@@ -2417,8 +2417,9 @@
 "bumba het circusorkest": {
 "tm4": true,
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-11",
+"tried": "2026-12-01",
 "v": 4
 },
 "bush mama": {
@@ -4316,6 +4317,23 @@
 "tried": "2026-11-29",
 "v": 4,
 "yr": 2026
+},
+"de verloedering van de swieps": {
+"dr": "Erik Terpstra",
+"du": 80,
+"gn": [
+"Comedy"
+],
+"lg": [
+"nl"
+],
+"sy": "In this debut comedy by director Erik Terpstra, an ordinary middle-class gentleman picks up a colorful but degenerate and no-good beatnik/hippie hitchhiker and inexplicably invites him home to meet the wife…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-01",
+"v": 4,
+"yr": 1967
 },
 "dead man": {
 "dr": "Jim Jarmusch",
@@ -6467,6 +6485,26 @@
 "v": 4,
 "yr": 2026
 },
+"fjord eng subs": {
+"dr": "Christian Mungiu",
+"du": 146,
+"gn": [
+"Drama"
+],
+"lg": [
+"en",
+"no",
+"ro"
+],
+"rt": 7.2,
+"sy": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-01",
+"v": 4,
+"yr": 2026
+},
 "flamenco sketches": {
 "tm5": true,
 "tmdb": true,
@@ -8486,6 +8524,23 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-19",
+"v": 4,
+"yr": 2024
+},
+"imaginary line shin dejima japan film festival": {
+"dr": "Kensho Sakamoto",
+"du": 90,
+"gn": [
+"Drama"
+],
+"lg": [
+"ja"
+],
+"sy": "Fumiko is a film director who hasn't been able to lay her mother's ashes to rest. At her friend Yume's suggestion, she decides to scatter the ashes into the ocean. They head off to her mother's hometown of…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-01",
 "v": 4,
 "yr": 2024
 },
@@ -15229,6 +15284,13 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2022
+},
+"rivals of amziah king": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-01",
+"v": 4
 },
 "rivers of memory": {
 "dr": "Shishir Jha",

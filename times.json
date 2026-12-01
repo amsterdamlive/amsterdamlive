@@ -395,7 +395,7 @@
 },
 "https://parallel.am/programme/riria": {
 "none": true,
-"chk": "2026-11-24"
+"chk": "2026-12-01"
 },
 "https://parallel.am/programme/rooted-x-striptopia": {
 "none": true,
@@ -411,7 +411,7 @@
 },
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
 "none": true,
-"chk": "2026-11-24"
+"chk": "2026-12-01"
 },
 "https://parallel.am/programme/theta-session": {
 "h": "07:00",
@@ -2879,7 +2879,7 @@
 "eh": "14:20"
 }
 },
-"chk": "2026-11-19"
+"chk": "2026-12-01"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-nederlands-kamerorkest": {
 "dates": {
@@ -4222,16 +4222,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/documentaire-naza": {
 "dates": {
-"2026-11-19": {
-"h": "12:15",
-"eh": "13:45"
+"2026-12-01": {
+"h": "10:45",
+"eh": "12:15"
 },
-"2026-11-23": {
-"h": "12:00",
-"eh": "13:30"
+"2026-12-02": {
+"h": "12:30",
+"eh": "14:00"
 }
 },
-"chk": "2026-11-19"
+"chk": "2026-12-01"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/dolf-jansen-schaamteloos-oudejaars-2026": {
 "dates": {
@@ -4417,11 +4417,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-meisje-dat-de-wereld-schreef-cezanne-tegelberg-and-company-6": {
 "dates": {
 "2026-12-29": {
-"h": "18:50",
-"eh": "19:35"
+"h": "19:50"
 }
 },
-"chk": "2026-11-19"
+"chk": "2026-12-01"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-verhaal-van-sint-baba-3": {
 "dates": {

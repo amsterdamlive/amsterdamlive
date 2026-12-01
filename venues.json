@@ -1831,6 +1831,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Contactweg 47": {
+"skip": true,
+"q": "not found"
+},
 "Contra": {
 "skip": true,
 "q": "not found"
@@ -2859,6 +2863,10 @@
 "skip": true,
 "q": "not found"
 },
+"Gasfabriek": {
+"skip": true,
+"q": "not found"
+},
 "Gashouder": {
 "lat": 52.38681,
 "lon": 4.86895,
@@ -3433,6 +3441,10 @@
 "q": "not found"
 },
 "If I can’t dance, I don’t want to be part of your revolution": {
+"skip": true,
+"q": "not found"
+},
+"Ijcatcher": {
 "skip": true,
 "q": "not found"
 },
@@ -5897,6 +5909,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Station Holendrecht (nabij AMC)": {
+"skip": true,
+"q": "not found"
+},
 "Station Wildeman": {
 "lat": 52.36281,
 "lon": 4.79905,
@@ -7233,6 +7249,10 @@
 "lon": 4.86293,
 "q": "name",
 "area": "Zuid"
+},
+"Willemsstraat 63": {
+"skip": true,
+"q": "not found"
 },
 "Winternights Maastricht": {
 "skip": true,
