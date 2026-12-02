@@ -1047,18 +1047,106 @@ nav.tabs{margin-top:-18px}
 .ev .ty+.lb2{margin-left:10px}.ev .lb2+.lb2{margin-left:8px}.ev .lb2{font-weight:800;letter-spacing:.07em}
 .ev .lb2.xm b{color:#B8923A;font-size:11px;line-height:1}
 
-/* near me: help when the phone says no */
-.mapwrap{position:relative}
-.lochelp{position:absolute;z-index:1000;left:10px;top:52px;width:min(320px,calc(100% - 20px));background:var(--card);border:1.5px solid var(--ink);box-shadow:4px 4px 0 rgba(21,18,19,.3);padding:12px 14px 12px;font:500 13.5px/1.45 var(--body);color:var(--ink)}
-.lochelp h4{margin:0 26px 6px 0;font:400 20px/1.05 var(--display);text-transform:uppercase;letter-spacing:.01em}
-.lochelp p{margin:0}
-.lochelp ol{margin:6px 0 0;padding-left:18px}.lochelp li{margin:2px 0}
-.lochelp b{font-weight:800}
-.lochelp .lx{position:absolute;top:6px;right:8px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:var(--ink);padding:2px 4px}
-.lochelp .lr{margin-top:10px;font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;border:0;height:34px;padding:0 14px;cursor:pointer}
-/* ===== IDEAS PREVIEW (mockup only, not for the live site) ===== */
+
+/* ===== Getting around (2 Dec): back to top, slim day bar (phones), filter sheet (phones), swipe between days ===== */
+#totop{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:140;width:46px;height:46px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 rgba(21,18,19,.3);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s;padding:0}
+#totop svg{width:20px;height:20px}
+html.scrolled #totop{opacity:1;transform:none;pointer-events:auto}
+body.mapopen #totop{display:none}
+@media(max-width:700px){html.agbar #totop{bottom:calc(var(--barh,46px) + 14px)}}
+@media(min-width:701px){#totop{right:28px;bottom:28px}}
+
+#slim{display:none}
+@media(max-width:700px){
+  #slim{position:absolute;left:-1.5px;right:-1.5px;top:100%;height:44px;display:flex;align-items:stretch;background:var(--card);border:1.5px solid var(--ink);border-top:0;box-shadow:0 3px 0 rgba(21,18,19,.12);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .16s,transform .16s}
+  html.slimon #slim{opacity:1;transform:none;pointer-events:auto}
+  html.slimon #view-agenda .grp{top:calc(var(--tabh) + 43px)}
+}
+#slim button{flex-direction:row;gap:6px;border:0;background:none;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;font:800 12px var(--body);letter-spacing:.06em;text-transform:uppercase}
+#slim .ar{width:46px;font:800 26px/1 var(--body)}
+#slim .ar:disabled{color:#c9c2b8;cursor:default}
+#slim .d{flex:1;flex-direction:column;gap:1px;font:400 21px/1 var(--display);letter-spacing:.02em}
+#slim .d small{font:800 10px var(--body);letter-spacing:.08em;color:var(--hred)}
+#slim .fi{padding:0 14px;gap:6px;border-left:1.5px solid var(--line)}
+#slim .fi em{font-style:normal;background:var(--hred);color:#fff;padding:1px 5px;font-size:11px}
+#slim.nodays .ar{display:none}
+#slim.nodays .d{align-items:flex-start;padding-left:14px}
+
+.swl{animation:swl .26s ease-out}.swr{animation:swr .26s ease-out}
+@keyframes swl{from{transform:translateX(46px);opacity:.25}}
+@keyframes swr{from{transform:translateX(-46px);opacity:.25}}
+#daytoast{position:fixed;left:50%;top:calc(var(--tabh,0px) + 60px);transform:translate(-50%,-8px);z-index:470;background:var(--ink);color:#fff;font:400 22px/1 var(--display);text-transform:uppercase;letter-spacing:.03em;padding:10px 16px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;white-space:nowrap}
+#daytoast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.swl,.swr{animation:none}#totop,#slim{transition:none}}
+
+/* filter sheet (phones): the filters slide up from the bottom */
+#fsh-head,#fsh-foot,#fsh-back{display:none}
+@media(max-width:700px){
+  html.fsopen{overflow:hidden}
+  html.fsopen #agfilters.open .fpanel{position:fixed;left:0;right:0;top:calc(12dvh + 64px);bottom:0;z-index:420;overflow:auto;margin:0;border:0;overscroll-behavior:contain;align-content:flex-start;gap:0;padding:6px 16px calc(92px + env(safe-area-inset-bottom,0px))!important}
+  html.fsopen #agfilters.open .fpanel>.row{flex:0 0 100%;padding:14px 0!important;margin:0}
+  html.fsopen #agfilters.open .fpanel>.row .lab{display:block;flex:0 0 100%;margin-bottom:4px}
+  html.fsopen #agfilters.open .fpanel .seg{display:flex;width:100%}
+  html.fsopen #agfilters.open .fpanel .seg button{flex:1 1 auto;padding:0 5px;min-height:42px;justify-content:center;text-align:center;font-size:10.5px;letter-spacing:.03em}
+  html.fsopen #agfilters.open .fpanel .chip{min-height:34px}
+  html.fsopen #fsh-back{display:block;position:fixed;inset:0;z-index:415;background:rgba(21,18,19,.5)}
+  html.fsopen #fsh-head{display:flex;position:fixed;left:0;right:0;top:12dvh;z-index:425;height:64px;align-items:center;gap:10px;padding:0 8px 0 16px}
+  html.fsopen #fsh-foot{display:block;position:fixed;left:0;right:0;bottom:0;z-index:425;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+  #fsh-head b{flex:1;display:flex;flex-direction:column;gap:3px}
+  #fsh-head b span{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+  #fsh-head b small{font:700 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase}
+  #fsh-head .cl{font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;height:34px;padding:0 12px;cursor:pointer;background:none}
+  #fsh-head .x{border:0;background:none;font-size:32px;line-height:1;cursor:pointer;padding:0 8px}
+  #fsh-foot button{width:100%;height:52px;border:0;font:800 14px var(--body);letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
+  html.fsin #agfilters.open .fpanel,html.fsin #fsh-head{animation:fsu .24s ease-out}
+  html.fsin #fsh-foot{animation:fsu .24s ease-out}
+  html.fsin #fsh-back{animation:fsf .24s ease-out}
+}
+@keyframes fsu{from{transform:translateY(70px);opacity:.3}}
+@keyframes fsf{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){html.fsin #agfilters.open .fpanel,html.fsin #fsh-head,html.fsin #fsh-foot,html.fsin #fsh-back{animation:none}}
+
+/* look A: black slab with red rules, like the welcome box; Area, Venue, Price as full rows */
+@media(max-width:700px){
+  html.fsA #fsh-head{background:var(--ink);color:#fff;border-top:8px solid var(--hred);border-bottom:8px solid var(--hred);height:72px}
+  html.fsA.fsopen #agfilters.open .fpanel{top:calc(12dvh + 72px);background:var(--card)}
+  html.fsA #fsh-head b small{color:#cfc9c1}
+  html.fsA #fsh-head .cl{border:1.5px solid #fff;color:#fff}
+  html.fsA #fsh-head .x{color:#fff}
+  html.fsA.fsopen #agfilters.open .fpanel>.row{border-bottom:2px solid var(--ink)!important}
+  html.fsA.fsopen #agfilters.open .fpanel>.row:last-of-type{border-bottom:0!important}
+  html.fsA.fsopen #agfilters.open .fpanel>.row .lab{font:400 19px/1 var(--display);letter-spacing:.02em;text-transform:uppercase;color:var(--ink)}
+  html.fsA.fsopen #agfilters.open .fpanel>.row:has(.ddb){flex-direction:column;align-items:stretch;gap:0}
+  html.fsA.fsopen #agfilters.open .fpanel .ddb{width:100%;min-height:50px;display:flex;justify-content:space-between;align-items:center;padding:0 2px;border:0;border-bottom:1px solid var(--line);background:none;font:800 13px var(--body);letter-spacing:.06em;text-transform:uppercase}
+  html.fsA.fsopen #agfilters.open .fpanel .ddb::after{content:"›";font:800 24px/1 var(--body);transform:none;border:0;width:auto;height:auto;margin:0}
+  html.fsA.fsopen #agfilters.open .fpanel .ddb[aria-expanded="true"]{color:var(--hred);background:none}
+  html.fsA.fsopen #agfilters.open .fpanel .ddb[aria-expanded="true"]::after{transform:rotate(90deg)}
+  html.fsA.fsopen #agfilters.open .fpanel .sw{min-height:50px;width:100%}
+  html.fsA #fsh-foot{background:var(--ink)}
+  html.fsA #fsh-foot button{background:var(--hred);color:#fff}
+}
+
+/* look B: calm paper sheet, small labels, Area, Venue, Price side by side */
+@media(max-width:700px){
+  html.fsB #fsh-head{background:var(--card);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+  html.fsB #fsh-head::before{content:"";position:absolute;left:50%;top:6px;width:40px;height:4px;margin-left:-20px;background:#cfc8bd}
+  html.fsB #fsh-head b span{font:800 20px/1 var(--body);text-transform:none;letter-spacing:0}
+  html.fsB #fsh-head b small{color:var(--soft);text-transform:none;letter-spacing:0;font-weight:600}
+  html.fsB #fsh-head .cl{border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-size:14px}
+  html.fsB #fsh-head .x{color:var(--ink)}
+  html.fsB.fsopen #agfilters.open .fpanel{background:var(--card)}
+  html.fsB.fsopen #agfilters.open .fpanel>.row{border-bottom:1px solid var(--line)!important}
+  html.fsB.fsopen #agfilters.open .fpanel>.row .lab{font:700 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+  html.fsB.fsopen #agfilters.open .fpanel>.row:has(.ddb){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  html.fsB.fsopen #agfilters.open .fpanel>.row:has(.ddb) .lab,html.fsB.fsopen #agfilters.open .fpanel>.row:has(.ddb) .sw{grid-column:1/-1}
+  html.fsB.fsopen #agfilters.open .fpanel .ddb{width:100%;min-height:44px;justify-content:center}
+  html.fsB.fsopen #agfilters.open .fpanel .sw{min-height:44px;margin-top:4px}
+  html.fsB #fsh-foot{background:var(--card);border-top:1px solid var(--line)}
+  html.fsB #fsh-foot button{background:var(--ink);color:#fff}
+}
+/* ===== PREVIEW ONLY ===== */
 #xtab{position:fixed;left:0;top:50%;z-index:480;transform:translateY(-50%);writing-mode:vertical-rl;background:var(--hred);color:#fff;border:1.5px solid var(--ink);border-left:0;font:400 17px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;padding:14px 7px;cursor:pointer;box-shadow:3px 3px 0 rgba(21,18,19,.35)}
-html.xsheeton #xtab{display:none}
+html.fsopen #xtab{display:none}
 #xtab span{display:inline-block;transform:rotate(180deg)}
 #xtab b{display:block;writing-mode:horizontal-tb;font:800 11px var(--body);background:#fff;color:var(--hred);margin:0 auto 8px;min-width:18px;padding:2px 0;text-align:center}
 #xpanel{position:fixed;left:0;top:0;bottom:0;z-index:490;width:min(380px,92vw);background:var(--card);border-right:1.5px solid var(--ink);box-shadow:6px 0 0 rgba(21,18,19,.25);overflow:auto;transform:translateX(-105%);transition:transform .22s ease;font:500 14px/1.4 var(--body);color:var(--ink);-webkit-overflow-scrolling:touch}
@@ -1087,121 +1175,15 @@ html.xsheeton #xtab{display:none}
 #xpanel .xn{font:500 12.5px/1.45 var(--body);color:var(--soft);margin:12px 0 0}
 #xback{position:fixed;inset:0;z-index:485;background:rgba(21,18,19,.35);display:none}
 #xpanel.open~#xback{display:block}
-#xtoast{position:fixed;left:50%;top:calc(var(--tabh,0px) + 60px);transform:translate(-50%,-8px);z-index:470;background:var(--ink);color:#fff;font:400 22px/1 var(--display);text-transform:uppercase;letter-spacing:.03em;padding:10px 16px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;white-space:nowrap}
-#xtoast.on{opacity:1;transform:translate(-50%,0)}
 
-/* 1. floating up button */
-#xup{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:140;width:46px;height:46px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;display:none;place-items:center;cursor:pointer;box-shadow:3px 3px 0 rgba(21,18,19,.3);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
-#xup svg,#xbar svg,#xslim .up svg{width:20px;height:20px}
-html.x-fab #xup{display:grid}
-html.x-fab.xscrolled #xup{opacity:1;transform:none;pointer-events:auto}
-@media(max-width:700px){html.x-fab.xag #xup{bottom:calc(var(--xbarh,46px) + 14px)}}
-@media(min-width:701px){#xup{right:28px;bottom:28px}}
-@media(min-width:1101px){html.x-split.xspl #xup{right:auto;left:28px}}
-
-/* 3. up button in the bottom bar */
-#xbar{display:none}
-@media(max-width:700px){
-  html.x-barup.xag #view-agenda .viewsw{right:58px}
-  html.x-barup.xag #xbar{display:grid;position:fixed;right:0;bottom:0;width:58px;height:var(--xbarh,46px);box-sizing:border-box;z-index:151;place-items:center;background:var(--card);color:var(--ink);border:0;border-top:2px solid var(--ink);border-left:1.5px solid var(--ink);padding:0 0 env(safe-area-inset-bottom,0px);cursor:pointer}
-  html.x-barup.xag:not(.xscrolled) #xbar{color:#b9b2a8}
-  body.mapopen #xbar{display:none!important}
-}
-
-/* 4. slim day bar under the tabs */
-#xslim{position:absolute;left:-1.5px;right:-1.5px;top:100%;height:44px;display:none;align-items:stretch;background:var(--card);border:1.5px solid var(--ink);border-top:0;box-shadow:0 3px 0 rgba(21,18,19,.12);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .16s,transform .16s}
-html.x-slim #xslim{display:flex}
-html.x-slim.xslimon #xslim{opacity:1;transform:none;pointer-events:auto}
-#xslim button{flex-direction:row;gap:6px;border:0;background:none;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;font:800 12px var(--body);letter-spacing:.06em;text-transform:uppercase}
-#xslim .ar{width:42px;font:800 26px/1 var(--body)}
-#xslim .ar:disabled{color:#c9c2b8;cursor:default}
-#xslim .d{flex:1;flex-direction:column;gap:1px;font:400 21px/1 var(--display);letter-spacing:.02em}
-#xslim .d small{font:800 10px var(--body);letter-spacing:.08em;color:var(--hred)}
-#xslim .fi{padding:0 12px;gap:6px;border-left:1.5px solid var(--line)}
-#xslim .fi em{font-style:normal;background:var(--hred);color:#fff;padding:1px 5px;font-size:11px}
-#xslim .up{width:46px;border-left:1.5px solid var(--line)}
-#xslim.nodays .ar{display:none}
-#xslim.nodays .d{justify-content:flex-start;padding-left:14px}
-@media(max-width:700px){html.x-slim.xslimon #view-agenda .grp{top:calc(var(--tabh) + 43px)}}
-
-/* 5. filters as a bottom sheet (phones) */
-#xsh-head,#xsh-foot,#xsh-back{display:none}
-@media(max-width:700px){
-  html.x-sheet.xsheeton{overflow:hidden}
-  html.x-sheet #agfilters.open .fpanel{position:fixed;left:0;right:0;top:16dvh;bottom:0;z-index:420;overflow:auto;background:var(--card);border-top:2px solid var(--ink);margin:0;padding:62px 16px calc(86px + env(safe-area-inset-bottom,0px))!important;border-bottom:0;overscroll-behavior:contain;align-content:flex-start;gap:0}
-  html.x-sheet #agfilters.open .fpanel>.row{flex:0 0 100%;padding:0 0 16px!important}
-  html.x-sheet #agfilters.open .fpanel>.row .lab{display:block;flex:0 0 100%;font:800 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
-  html.x-sheet.xsheeton #xsh-back{display:block;position:fixed;inset:0;z-index:415;background:rgba(21,18,19,.45)}
-  html.x-sheet.xsheeton #xsh-head{display:flex;position:fixed;left:0;right:0;top:16dvh;z-index:425;height:54px;align-items:center;gap:10px;padding:0 10px 0 16px;background:var(--card);border-top:2px solid var(--ink);border-bottom:1.5px solid var(--line)}
-  #xsh-head::before{content:"";position:absolute;left:50%;top:6px;width:40px;height:4px;margin-left:-20px;background:#cfc8bd}
-  #xsh-head b{flex:1;font:400 26px/1 var(--display);text-transform:uppercase}
-  #xsh-head .cl{font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);background:var(--card);height:32px;padding:0 10px;cursor:pointer;color:var(--ink)}
-  #xsh-head .x{border:0;background:none;font-size:30px;line-height:1;cursor:pointer;padding:0 6px;color:var(--ink)}
-  html.x-sheet.xsheeton #xsh-foot{display:block;position:fixed;left:0;right:0;bottom:0;z-index:425;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1.5px solid var(--line)}
-  #xsh-foot button{width:100%;height:50px;border:0;background:var(--hred);color:#fff;font:800 14px var(--body);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-  html.xsheetin #agfilters.open .fpanel,html.xsheetin #xsh-head{animation:xsu .24s ease-out}
-  html.xsheetin #xsh-back{animation:xfi .24s ease-out}
-}
-@keyframes xsu{from{transform:translateY(60px);opacity:.3}}
-@keyframes xfi{from{opacity:0}}
-
-/* 6. swipe: the list slides in */
-.xsl-l{animation:xsll .26s ease-out}.xsl-r{animation:xslr .26s ease-out}
-@keyframes xsll{from{transform:translateX(46px);opacity:.25}}
-@keyframes xslr{from{transform:translateX(-46px);opacity:.25}}
-
-/* 7. compact list */
-html.x-compact .ev,html.x-compact .ev.st{padding-top:7px;padding-bottom:7px;align-items:center;gap:0 12px}
-html.x-compact .ev .t{font-size:18px;padding-top:0;align-self:center}
-html.x-compact .ev .t small,html.x-compact .ev .t .pp,html.x-compact .ev p.bl,html.x-compact .ev .lbl,html.x-compact .ev .lb2{display:none}
-html.x-compact .ev .t.sp small{display:block}
-html.x-compact .ev .tt{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
-html.x-compact .ev .mid>p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
-html.x-compact .ev .ib{align-self:center}
-html.x-compact .ev .sold{margin-left:0}
-html.x-compact .grp{margin-top:18px}
-
-/* 8. bigger tap targets */
-html.x-tap .ev .ib{width:44px;height:44px;display:grid;place-items:center}
-@media(max-width:700px){html.x-tap .ev,html.x-tap .ev.st{grid-template-columns:54px minmax(0,1fr) 44px;padding-right:4px}}
-html.x-tap .ev .vlink,html.x-tap .ev .tt{padding:5px 0}
-html.x-tap .chip{min-height:38px;padding-left:12px;padding-right:12px}
-html.x-tap .seg button{min-height:40px}
-html.x-tap .ddb{min-height:40px}
-html.x-tap .fbar{height:50px}
-html.x-tap .mapbtn{height:40px}
-html.x-tap .mapbtn.sq{width:40px}
-html.x-tap .arr{min-width:40px}
-html.x-tap .want{min-height:44px}
-
-/* 9 and 10. laptop: map beside the list, filters in a column */
-#xsplit{display:none}
-@media(min-width:1101px){
-  html.x-split .wrap,html.x-sidefil .wrap{max-width:1440px}
-  #view-agenda.xsp,#view-agenda.xsf{display:grid;column-gap:24px;row-gap:0;align-items:start}
-  #view-agenda.xsp{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}
-  #view-agenda.xsf{grid-template-columns:270px minmax(0,1fr)}
-  #view-agenda.xsf.xsp{grid-template-columns:260px minmax(0,1fr) minmax(0,.8fr)}
-  #view-agenda.xsp>.upbar,#view-agenda.xsf>.upbar{grid-column:1/-1;grid-row:1}
-  #view-agenda.xsp>.daybar,#view-agenda.xsf>.daybar{grid-column:1/-1;grid-row:2}
-  #view-agenda.xsp>.dayhead{grid-column:1/-1;grid-row:3}
-  #view-agenda.xsp>#agfilters{grid-column:1;grid-row:4}
-  #view-agenda.xsp>#aglist{grid-column:1;grid-row:5}
-  #view-agenda.xsp>#xsplit{display:block;grid-column:2;grid-row:4/6;position:sticky;top:calc(var(--tabh,0px) + 14px);height:calc(100vh - var(--tabh,0px) - 28px);margin-top:16px;border:1.5px solid var(--ink);background:var(--card)}
-  #view-agenda.xsf>.dayhead{grid-column:2/-1;grid-row:3}
-  #view-agenda.xsf>#agfilters{grid-column:1;grid-row:3/5;position:sticky;top:calc(var(--tabh,0px) + 14px);max-height:calc(100vh - var(--tabh,0px) - 28px);overflow:auto;background:var(--card);border:1.5px solid var(--ink);padding:14px 14px 16px;margin-top:16px}
-  #view-agenda.xsf>#aglist{grid-column:2;grid-row:4}
-  #view-agenda.xsf.xsp>#xsplit{grid-column:3;grid-row:4/5}
-  #view-agenda.xsf>#agfilters .fpanel{border-bottom:0;padding-bottom:0;display:block}
-  #view-agenda.xsf>#agfilters .fpanel>.row{display:flex;flex-wrap:wrap;padding:0 0 14px!important;margin:0 0 14px;border-bottom:1px solid var(--line)}
-  #view-agenda.xsf>#agfilters .fpanel .lab{display:block;flex:0 0 100%;width:100%;font:800 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
-  #view-agenda.xsf>#agfilters .seg{flex-wrap:wrap}
-  #view-agenda.xsf>#agfilters .viewsw{margin-top:4px}
-  #xsplit .leaflet-tile-pane{filter:grayscale(1) contrast(1.18) brightness(1.06)}
-  .ev.xhot{box-shadow:inset 0 0 0 2px var(--ink)}
-  .ev.xflash{animation:xfl 1.2s ease}
-}
-@keyframes xfl{0%,40%{background:#F2D06B}}
+#vpop{position:fixed;z-index:470;width:260px;background:var(--card);border:1.5px solid var(--ink);box-shadow:4px 4px 0 rgba(21,18,19,.3);display:none;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;pointer-events:none}
+#vpop.on{opacity:1;transform:none}
+#vpop .vm{height:150px;border-bottom:1.5px solid var(--ink);background:#EEE9E1}
+#vpop .vm .leaflet-tile-pane{filter:grayscale(1) contrast(1.18) brightness(1.06)}
+#vpop .vt{padding:8px 10px 9px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+#vpop .vt b{font:800 13.5px/1.25 var(--body)}
+#vpop .vt span{font:700 11px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--soft);white-space:nowrap}
+.vpin{width:16px;height:16px;background:var(--hred);border:2.5px solid var(--ink);transform:rotate(45deg);box-shadow:2px 2px 0 rgba(21,18,19,.3)}
 </style>
 </head>
 <body>
@@ -1766,26 +1748,6 @@ function render(){
 }
 let qTimer; $("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{state.q=e.target.value.trim();render();},150);});
 
-/* Near me: when the phone or browser says no, explain how to allow it (a page cannot force the permission pop-up) */
-function locHelp(wrap,err,retry){
-  if(!wrap) return; const old=wrap.querySelector(".lochelp"); if(old) old.remove();
-  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1), and=/Android/.test(ua);
-  const inapp=/Instagram|FBAN|FBAV|FB_IAB|Line\/|LinkedInApp|Snapchat|TikTok|musical_ly/i.test(ua);
-  const app=/CriOS/.test(ua)?"Chrome":/FxiOS/.test(ua)?"Firefox":/EdgiOS/.test(ua)?"Edge":"Safari";
-  let h, t;
-  if(err&&err.code!==1){ h="Couldn't find you"; t=`<p>Check that location is switched on for your ${ios||and?"phone":"computer"}, then try again.</p>`; }
-  else if(inapp){ h="This app blocks location"; t=`<p>You opened the site inside another app. Open it in ${ios?"Safari":"Chrome"} to use Near me.</p>`; }
-  else if(ios&&app==="Safari"){ h="Your iPhone said no"; t=`<p>It doesn't ask again once location was blocked. To allow it:</p><ol><li>Settings › Privacy &amp; Security › Location Services › <b>Safari Websites</b> › While Using the App</li><li>In Safari, tap <b>aA</b> › Website Settings › Location › Ask</li></ol>`; }
-  else if(ios){ h="Your iPhone said no"; t=`<p>Settings › Privacy &amp; Security › Location Services › <b>${app}</b> › While Using the App. Then try again.</p>`; }
-  else if(and){ h="Your phone said no"; t=`<p>It doesn't ask again once location was blocked. Tap the icon left of the web address › <b>Permissions</b> › Location › Allow. Check that your phone's location is on too.</p>`; }
-  else { h="Your browser said no"; t=`<p>Click the icon left of the web address and allow <b>Location</b>, then try again.</p>`; }
-  const d=document.createElement("div"); d.className="lochelp"; d.setAttribute("role","alertdialog"); d.setAttribute("aria-label",h);
-  d.innerHTML=`<button type="button" class="lx" aria-label="Close">&times;</button><h4>${h}</h4>${t}${retry?'<button type="button" class="lr">Try again</button>':""}`;
-  L.DomEvent.disableClickPropagation(d); L.DomEvent.disableScrollPropagation(d);
-  d.addEventListener("click",ev=>{ ev.stopPropagation(); if(ev.target.closest(".lx")) d.remove(); else if(ev.target.closest(".lr")){ d.remove(); retry&&retry(); } });
-  wrap.appendChild(d);
-}
-window.__locHelp=locHelp;
 let MAP=null, ME=null;
 const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null };
 /* ---------- Map: map on the left, a list on the right that follows it. Tap a venue for its card. ----------
@@ -1896,9 +1858,9 @@ function drawMap(list,id="map"){
       :`<div class="mlh"><small>${MAPV.now?"Nothing on right now in this part of the map.":"Nothing in this part of the map. Zoom out or move it."}</small></div>`);
   };
   const onBtn=ev=>{ const b=ev.target.closest("button[data-m]"); if(!b) return; const k=b.dataset.m;
-    if(k==="near"){ const oh=wrap.querySelector(".lochelp"); if(oh) oh.remove(); if(!navigator.geolocation){locHelp(wrap,{code:2},null);return;} b.textContent="Finding you…";
+    if(k==="near"){ if(!navigator.geolocation){b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);return;} b.textContent="Finding you…";
       navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); b.innerHTML='<i class="ico me"></i>Near me';},
-        err=>{ b.innerHTML='<i class="ico me"></i>Near me'; locHelp(wrap,err,()=>b.click()); },{timeout:8000,maximumAge:60000}); }
+        ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);},{timeout:8000,maximumAge:60000}); }
     if(k==="now"){ MAPV.now=!MAPV.now; b.classList.toggle("on",MAPV.now); build(); if(focus) back();
       if(MAPV.now&&marks.length) MAP.fitBounds(marks.map(x=>[x.la,x.lo]),{padding:[60,60],maxZoom:15}); follow(); }
     if(k==="full") setFull(!MAPV.full);
@@ -2328,214 +2290,197 @@ applyHash();
 /* the time-of-day headings stick just under the tabs: --tabh is the tabs' height */
 const setTabH=()=>{ const n=document.querySelector("nav.tabs"); if(n) document.documentElement.style.setProperty("--tabh",n.offsetHeight+"px"); };
 setTabH(); addEventListener("resize",setTabH); document.fonts?.ready.then(setTabH);
-/* ===== IDEAS PREVIEW (mockup only, not for the live site) ===== */
+/* ===== PREVIEW ONLY: pick the filter sheet look, try the venue hover map ===== */
 {
 const H=document.documentElement;
-const IDEAS=[
-  ["Back to top on the phone",[
-    ["x-fab","Floating ↑ button","Shows bottom right once you scroll down. Tap it to go to the top."],
-    ["x-tabtop","Tap the tab = top","Scroll down, then tap Agenda, Cinema or Exhibitions again."],
-    ["x-barup","↑ in the bottom bar","A third button next to List and Map. The bar is only on the Agenda."],
-    ["x-slim","Slim day bar","Once you scroll past the days, a thin bar under the tabs lets you change day, open Filters or go up."],
-  ]],
-  ["Phone",[
-    ["x-sheet","Filters slide up","Tap Filters: they slide up from the bottom, with a button that shows the result."],
-    ["x-swipe","Swipe to change day","Swipe the Agenda or Cinema list left or right."],
-    ["x-compact","Compact list","Two short lines per event, so a busy day is about half as long. On the real site this would be your own switch."],
-    ["x-tap","Bigger tap targets","More room around the calendar icon, chips, buttons and small links."],
-  ]],
-  ["Laptop",[
-    ["x-split","List and map side by side","The map follows the events you scroll past. Hover an event to find it, click a dot to jump to it.",true],
-    ["x-sidefil","Filters stay in view","Filters move to a column on the left that stays put while you scroll.",true],
-  ]],
-];
-let on; try{ on=new Set(JSON.parse(localStorage.getItem("xideas")||"[]")); }catch(e){ on=new Set(); }
-const apply=()=>{ IDEAS.forEach(([,l])=>l.forEach(([k])=>H.classList.toggle(k,on.has(k)))); try{localStorage.setItem("xideas",JSON.stringify([...on]))}catch(e){} };
+let o; try{ o=JSON.parse(localStorage.getItem("xprev2")||"{}"); }catch(e){ o={}; }
+o.fs=o.fs||"A"; if(o.vh===undefined) o.vh=true;
+const save=()=>{ try{localStorage.setItem("xprev2",JSON.stringify(o))}catch(e){} };
+const apply=()=>{ H.classList.toggle("fsA",o.fs==="A"); H.classList.toggle("fsB",o.fs==="B"); H.classList.toggle("vhov",!!o.vh); };
 apply();
-const wide=()=>innerWidth>1100, phone=()=>innerWidth<=700;
-const UP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>';
-const goTop=()=>scrollTo({top:0,behavior:"smooth"});
-
-/* panel */
-const tab=document.createElement("button"); tab.id="xtab"; tab.type="button";
-const panel=document.createElement("aside"); panel.id="xpanel"; panel.setAttribute("aria-label","Ideas to try");
+const tab=document.createElement("button"); tab.id="xtab"; tab.type="button"; tab.innerHTML="<span>Try ideas</span>";
+const panel=document.createElement("aside"); panel.id="xpanel";
 const back=document.createElement("div"); back.id="xback";
 document.body.append(tab,panel,back);
-const count=()=>{ tab.innerHTML=`${on.size?`<b>${on.size}</b>`:""}<span>Try ideas</span>`; };
-function drawPanel(){
-  panel.innerHTML=`<div class="xh"><small>Preview only</small><h3>Try the ideas</h3><button type="button" class="xc" aria-label="Close">&times;</button></div><div class="xb">`+
-   IDEAS.map(([g,l])=>`<h4>${g}</h4>`+l.map(([k,t,d,w])=>`<button type="button" class="xi" data-k="${k}" aria-pressed="${on.has(k)}"${w&&!wide()?" disabled":""}><i>${on.has(k)?"✓":""}</i><span><b>${t}</b><span>${d}</span></span></button>`).join("")).join("")+
-   `<div class="xa"><button type="button" class="dk" data-x="all">All on</button><button type="button" data-x="none">All off</button></div>
-   <h4>Already fixed in this preview</h4>
-   <ul class="xf"><li>Morning, Afternoon and Evening headings now stay visible under the tabs while you scroll (phone).</li><li>The welcome box is no longer cut off at the bottom.</li><li>Near me: when the phone blocks location, a box explains how to allow it, instead of a 2 second flash.</li></ul>
-   <div class="xa"><button type="button" data-x="loc">See the location box</button><button type="button" data-x="wel">See the welcome box</button></div>
-   <p class="xn">Switches are remembered on this device. Nothing here changes the live site.</p></div>`;
-  count();
+function draw(){
+  const it=(k,v,t,d)=>`<button type="button" class="xi" data-k="${k}" data-v="${v}" aria-pressed="${o[k]===v}"><i>${o[k]===v?"✓":""}</i><span><b>${t}</b><span>${d}</span></span></button>`;
+  panel.innerHTML=`<div class="xh"><small>Preview only</small><h3>Round 2</h3><button type="button" class="xc" aria-label="Close">&times;</button></div><div class="xb">
+   <h4>Filter sheet look (phone)</h4>
+   ${it("fs","A","A. Black slab","Black header with the red rule, like the welcome box. Area, Venue and Price as full rows.")}
+   ${it("fs","B","B. Calm paper","Light sheet with small labels. Area, Venue and Price side by side.")}
+   <p class="xn">Tap Filters on the Agenda to see it.</p>
+   <h4>Laptop</h4>
+   ${it("vh",true,"Venue hover map","Rest the mouse on a venue name and a small map with its spot pops up.")}
+   <h4>Built in, as you picked</h4>
+   <ul class="xf"><li>Floating ↑ on phone and laptop</li><li>Tap the open tab to go to the top</li><li>Slim day bar on phones (no ↑)</li><li>Swipe the list to change day</li><li>Near me says "Location off" on the button when blocked</li><li>Headings stick under the tabs, welcome box fixed</li></ul>
+   <p class="xn">Nothing here changes the live site.</p></div>`;
 }
-drawPanel();
-const open=v=>{ panel.classList.toggle("open",v); };
-tab.onclick=()=>{ drawPanel(); open(true); };
-back.onclick=()=>open(false);
+draw();
+tab.onclick=()=>{ draw(); panel.classList.add("open"); };
+back.onclick=()=>panel.classList.remove("open");
 panel.addEventListener("click",ev=>{
-  if(ev.target.closest(".xc")) return open(false);
-  const b=ev.target.closest(".xi"); if(b&&!b.disabled){ const k=b.dataset.k; on.has(k)?on.delete(k):on.add(k); apply(); drawPanel(); refresh(); if(k==="x-swipe"&&on.has(k)) toast("Swipe the list left or right",1800); return; }
-  const x=ev.target.closest("[data-x]"); if(!x) return;
-  if(x.dataset.x==="all"){ IDEAS.forEach(([,l])=>l.forEach(([k,,,w])=>{ if(!w||wide()) on.add(k); })); apply(); drawPanel(); refresh(); }
-  if(x.dataset.x==="none"){ on.clear(); apply(); drawPanel(); refresh(); }
-  if(x.dataset.x==="loc"){ open(false); showTab("agenda"); const m=document.querySelector('#agfilters [data-a="ag.view"][data-v="map"]'); if(m) m.click();
-    setTimeout(()=>{ const w=document.querySelector("#map-wrap"); if(w){ w.scrollIntoView({block:"center"}); window.__locHelp(w,{code:1},()=>w.querySelector('[data-m="near"]').click()); } },500); }
-  if(x.dataset.x==="wel"){ open(false); try{localStorage.removeItem("tour1")}catch(e){} location.reload(); }
+  if(ev.target.closest(".xc")) return panel.classList.remove("open");
+  const b=ev.target.closest(".xi"); if(!b) return;
+  if(b.dataset.k==="fs") o.fs=b.dataset.v; else o.vh=!o.vh;
+  save(); apply(); draw();
 });
 
-/* toast */
-const tt=document.createElement("div"); tt.id="xtoast"; document.body.appendChild(tt); let tto;
-function toast(t,ms=900){ tt.textContent=t; tt.classList.add("on"); clearTimeout(tto); tto=setTimeout(()=>tt.classList.remove("on"),ms); }
+/* venue hover map (laptops and other mouse devices) */
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&window.L){
+  const pop=document.createElement("div"); pop.id="vpop"; pop.innerHTML='<div class="vm"></div><div class="vt"><b></b><span></span></div>'; document.body.appendChild(pop);
+  let VM=null, VK=null, t=null, hide=null, cur=null, C=null;
+  const coords=name=>{ if(!C){ C=new Map(); EVENTS.forEach(e=>{ if(e.v&&e.la&&!C.has(e.v)) C.set(e.v,[e.la,e.lo,e.ar||""]); }); } return C.get(name); };
+  const nameOf=a=>{ const h=(a.getAttribute("href")||"").split("#")[1]; try{ return h?decodeURIComponent(h):a.textContent.trim(); }catch(e){ return a.textContent.trim(); } };
+  function show(a){
+    const c=coords(nameOf(a)); if(!c) return;
+    pop.querySelector("b").textContent=a.textContent.trim(); pop.querySelector("span").textContent=c[2];
+    pop.style.display="block";
+    const r=a.getBoundingClientRect(), W=pop.offsetWidth, Hh=pop.offsetHeight;
+    let x=Math.min(Math.max(8,r.left), innerWidth-W-8), y=r.bottom+8; if(y+Hh>innerHeight-8) y=r.top-Hh-8;
+    pop.style.left=x+"px"; pop.style.top=y+"px";
+    if(!VM){ VM=L.map(pop.querySelector(".vm"),{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false});
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19}).addTo(VM);
+      VK=L.marker([c[0],c[1]],{interactive:false,keyboard:false,icon:L.divIcon({className:"",html:'<div class="vpin"></div>',iconSize:[18,18],iconAnchor:[9,9]})}).addTo(VM); }
+    VM.invalidateSize(); VM.setView([c[0],c[1]],15,{animate:false}); VK.setLatLng([c[0],c[1]]);
+    requestAnimationFrame(()=>pop.classList.add("on"));
+  }
+  const close=()=>{ pop.classList.remove("on"); pop.style.display="none"; cur=null; };
+  document.addEventListener("mouseover",ev=>{
+    if(!H.classList.contains("vhov")) return;
+    const a=ev.target.closest('a.vlink,a[href^="venue.html#"]');
+    if(!a){ return; }
+    clearTimeout(hide); if(a===cur) return; cur=a; clearTimeout(t); t=setTimeout(()=>{ if(cur===a) show(a); },300);
+  });
+  document.addEventListener("mouseout",ev=>{
+    const a=ev.target.closest('a.vlink,a[href^="venue.html#"]'); if(!a||a.contains(ev.relatedTarget)) return;
+    clearTimeout(t); hide=setTimeout(close,150);
+  });
+  addEventListener("scroll",()=>{ if(cur) close(); },{passive:true});
+}
+}
 
-/* 1. floating up */
-const up=document.createElement("button"); up.id="xup"; up.type="button"; up.setAttribute("aria-label","Back to top"); up.innerHTML=UP; up.onclick=goTop; document.body.appendChild(up);
-/* 3. up in the bottom bar */
-const bar=document.createElement("button"); bar.id="xbar"; bar.type="button"; bar.setAttribute("aria-label","Back to top"); bar.innerHTML=UP; bar.onclick=goTop; document.body.appendChild(bar);
-/* 2. tap the open tab to go to the top */
+/* ===== Getting around (2 Dec): back to top, slim day bar (phones), filter sheet (phones), swipe between days ===== */
+{
+const H=document.documentElement, phone=()=>innerWidth<=700;
+const tabH=()=>parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0;
+const UP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>';
+const goTop=()=>scrollTo({top:0,behavior:"smooth"});
+/* the look of the filter sheet: A (black slab) or B (calm paper); the preview page can switch it */
+if(!H.classList.contains("fsB")) H.classList.add("fsA");
+
+/* back to top: shows once you have scrolled down */
+const up=document.createElement("button"); up.id="totop"; up.type="button"; up.setAttribute("aria-label","Back to top"); up.innerHTML=UP; up.onclick=goTop; document.body.appendChild(up);
+/* tap the open tab again to go back to the top */
 document.querySelector("nav.tabs").addEventListener("click",ev=>{
-  if(!on.has("x-tabtop")) return; const b=ev.target.closest('button[role="tab"]');
+  const b=ev.target.closest('button[role="tab"]');
   if(b&&b.getAttribute("aria-selected")==="true"&&scrollY>40){ ev.stopPropagation(); goTop(); }
 },true);
 
-/* day stepping, shared by the slim bar and swipe */
+/* a short label in the middle of the screen when the day changes */
+const tt=document.createElement("div"); tt.id="daytoast"; tt.setAttribute("aria-live","polite"); document.body.appendChild(tt); let tto;
+function toast(t){ tt.textContent=t; tt.classList.add("on"); clearTimeout(tto); tto=setTimeout(()=>tt.classList.remove("on"),900); }
+
+/* stepping one day, shared by the slim bar and swiping */
 const viewOf=()=>CUR==="cin"?"cin":CUR==="agenda"?"agenda":null;
 function sib(dir){ const v=viewOf(); if(!v) return null; const cur=document.querySelector(`#view-${v} .days .e.on`); if(!cur) return null;
   let n=dir>0?cur.nextElementSibling:cur.previousElementSibling; while(n&&!n.classList.contains("e")) n=dir>0?n.nextElementSibling:n.previousElementSibling; return n; }
-const listOf=()=>document.querySelector(CUR==="cin"?"#cinlist":"#aglist");
-function stepDay(dir,how){
+function dayLabel(){ const v=viewOf(); const k=v==="cin"?cinState.day:state.day; if(!k) return "";
+  const d=parse(k); return (k===todayIso?"Today · ":"")+`${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`; }
+function stepDay(dir,swipe){
   const n=sib(dir); if(!n){ toast(dir>0?"No later days":"No earlier days"); return; }
-  n.click();
-  const lab=dayLabel(); toast(lab);
+  n.click(); toast(dayLabel());
   const head=document.querySelector(`#view-${viewOf()} .dayhead`);
-  if(head){ const y=head.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0)-8; if(scrollY>y) scrollTo({top:y,behavior:how==="swipe"?"auto":"smooth"}); }
-  if(how==="swipe"){ const l=listOf(); if(l){ l.classList.remove("xsl-l","xsl-r"); void l.offsetWidth; l.classList.add(dir>0?"xsl-l":"xsl-r"); } }
-}
-function dayLabel(){
-  const v=viewOf(); const k=v==="cin"?cinState.day:state.day; if(!k) return "";
-  const d=parse(k); return (k===todayIso?"Today · ":"")+`${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`;
+  if(head){ const y=head.getBoundingClientRect().top+scrollY-tabH()-8; if(scrollY>y) scrollTo({top:y,behavior:swipe?"auto":"smooth"}); }
+  if(swipe){ const l=document.querySelector(CUR==="cin"?"#cinlist":"#aglist"); if(l){ l.classList.remove("swl","swr"); void l.offsetWidth; l.classList.add(dir>0?"swl":"swr"); } }
 }
 
-/* 4. slim day bar */
-const slim=document.createElement("div"); slim.id="xslim";
-document.querySelector("nav.tabs").appendChild(slim);
+/* slim day bar under the tabs (phones), once the day strip has scrolled away */
+const slim=document.createElement("div"); slim.id="slim"; document.querySelector("nav.tabs").appendChild(slim);
 function drawSlim(){
   const v=viewOf(), fb=document.querySelector(".fbar"), n=fb&&fb.querySelector(".ct")?fb.querySelector(".ct").textContent:"";
   slim.classList.toggle("nodays",!v);
   const lab=v?dayLabel():(CUR==="exh"?"On now":"");
-  const html=`<button type="button" class="ar" data-s="prev" aria-label="Previous day"${v&&!sib(-1)?" disabled":""}>‹</button><button type="button" class="d" data-s="day">${esc(lab).replace("Today · ","<small>Today</small>")}</button><button type="button" class="ar" data-s="next" aria-label="Next day"${v&&!sib(1)?" disabled":""}>›</button><button type="button" class="fi" data-s="fil">Filters${n?`<em>${n}</em>`:""}</button><button type="button" class="up" data-s="up" aria-label="Back to top">${UP}</button>`;
+  const html=`<button type="button" class="ar" data-s="prev" aria-label="Previous day"${v&&!sib(-1)?" disabled":""}>‹</button><button type="button" class="d" data-s="day">${esc(lab).replace("Today · ","<small>Today</small>")}</button><button type="button" class="ar" data-s="next" aria-label="Next day"${v&&!sib(1)?" disabled":""}>›</button><button type="button" class="fi" data-s="fil">Filters${n?`<em>${n}</em>`:""}</button>`;
   if(slim.innerHTML!==html) slim.innerHTML=html;
 }
 slim.addEventListener("click",ev=>{
   const b=ev.target.closest("[data-s]"); if(!b) return; ev.stopPropagation();
   const s=b.dataset.s;
   if(s==="prev") stepDay(-1); if(s==="next") stepDay(1);
-  if(s==="up"||s==="day") goTop();
+  if(s==="day"){ const h=document.querySelector(`#view-${CUR} .dayhead`); if(h) scrollTo({top:h.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); }
   if(s==="fil"){
     const fb=document.querySelector(".fbar"), af=document.querySelector("#agfilters");
-    if(CUR==="agenda"&&phone()&&fb){
-      if(on.has("x-sheet")){ if(!af.classList.contains("open")) fb.click(); }
-      else { if(!af.classList.contains("open")) fb.click(); const y=fb.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0)-10; scrollTo({top:y,behavior:"smooth"}); }
-    } else { const f=document.querySelector(`#view-${CUR} .dayhead`); if(f) scrollTo({top:f.getBoundingClientRect().top+scrollY-60,behavior:"smooth"}); }
+    if(CUR==="agenda"&&fb){ if(!af.classList.contains("open")) fb.click(); }
+    else { const f=document.querySelector(`#view-${CUR} .dayhead`); if(f) scrollTo({top:f.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); }
   }
 });
 
-/* 5. filters as a sheet */
-const sh=document.createElement("div"); sh.id="xsh-head"; sh.innerHTML='<b>Filters</b><button type="button" class="cl">Clear</button><button type="button" class="x" aria-label="Close">&times;</button>';
-const sf=document.createElement("div"); sf.id="xsh-foot"; sf.innerHTML='<button type="button">Show events</button>';
-const sb=document.createElement("div"); sb.id="xsh-back";
-document.body.append(sb,sh,sf);
+/* filter sheet (phones): Filters slide up from the bottom, with a button that shows the result */
 const af=document.querySelector("#agfilters");
+const sh=document.createElement("div"); sh.id="fsh-head"; sh.innerHTML='<b><span>Filters</span><small></small></b><button type="button" class="cl">Clear</button><button type="button" class="x" aria-label="Close">&times;</button>';
+const sf=document.createElement("div"); sf.id="fsh-foot"; sf.innerHTML='<button type="button">Show events</button>';
+const sb=document.createElement("div"); sb.id="fsh-back";
+document.body.append(sb,sh,sf);
 const closeSheet=()=>{ const fb=document.querySelector(".fbar"); if(af.classList.contains("open")&&fb) fb.click(); };
 sh.querySelector(".x").onclick=closeSheet; sb.onclick=closeSheet;
 sh.querySelector(".cl").onclick=()=>{ const c=document.querySelector("#agclr"); if(c&&!c.hidden) c.click(); };
-sf.querySelector("button").onclick=()=>{ closeSheet(); const h=document.querySelector("#view-agenda .dayhead"); if(h) scrollTo({top:h.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0)-8,behavior:"smooth"}); };
+sf.querySelector("button").onclick=()=>{ closeSheet(); const h=document.querySelector("#view-agenda .dayhead"); if(h) scrollTo({top:h.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); };
 let shScroll=0, wasOpen=false;
 function syncSheet(){
-  const o=on.has("x-sheet")&&phone()&&af.classList.contains("open")&&CUR==="agenda";
-  if(o&&!wasOpen){ H.classList.add("xsheetin"); setTimeout(()=>H.classList.remove("xsheetin"),260); shScroll=0; }
-  wasOpen=o; H.classList.toggle("xsheeton",o);
-  if(o){ const c=(document.querySelector("#agcount")||{}).textContent||""; const m=c.match(/^(\d+)/); sf.querySelector("button").textContent=m?`Show ${m[1]} event${m[1]==="1"?"":"s"}`:"Show events";
-    const cl=document.querySelector("#agclr"); sh.querySelector(".cl").style.visibility=cl&&!cl.hidden?"visible":"hidden";
-    const p=af.querySelector(".fpanel"); if(p&&!p.__x){ p.__x=1; p.scrollTop=shScroll; p.addEventListener("scroll",()=>{ shScroll=p.scrollTop; },{passive:true}); } }
+  const o=phone()&&af.classList.contains("open")&&CUR==="agenda";
+  if(o&&!wasOpen){ H.classList.add("fsin"); setTimeout(()=>H.classList.remove("fsin"),260); shScroll=0; }
+  wasOpen=o; H.classList.toggle("fsopen",o);
+  if(!o) return;
+  const c=(document.querySelector("#agcount")||{}).textContent||"", m=c.match(/^(\d+)(?: of (\d+))?/);
+  sf.querySelector("button").textContent=m?`Show ${m[1]} event${m[1]==="1"?"":"s"}`:"Show events";
+  sh.querySelector("small").textContent=m?(m[2]?`${m[1]} of ${m[2]} events`:`${m[1]} events`):"";
+  const cl=document.querySelector("#agclr"); sh.querySelector(".cl").style.visibility=cl&&!cl.hidden?"visible":"hidden";
+  const p=af.querySelector(".fpanel"); if(p&&!p.__fs){ p.__fs=1; p.scrollTop=shScroll; p.addEventListener("scroll",()=>{ shScroll=p.scrollTop; },{passive:true}); }
+  /* an Area, Venue or Price list that just opened scrolls into view inside the sheet */
+  const dd=af.querySelector(".ddp.on"), k=dd?(af.querySelector('.ddb[aria-expanded="true"]')||{}).dataset?.v:"";
+  if(k&&k!==lastDd&&p){ const top=dd.offsetTop-60; if(top>p.scrollTop) p.scrollTo({top,behavior:"smooth"}); }
+  lastDd=k||"";
 }
+let lastDd="";
 new MutationObserver(syncSheet).observe(af,{attributes:true,attributeFilter:["class"],childList:true});
 new MutationObserver(syncSheet).observe(document.querySelector("#agcount"),{childList:true,characterData:true,subtree:true});
+addEventListener("keydown",e=>{ if(e.key==="Escape"&&H.classList.contains("fsopen")) closeSheet(); });
 
-/* 6. swipe to change day */
+/* swipe the Agenda or Cinema list left or right to change day (phones and tablets) */
 let sx=null, sy=0, st=0;
 document.addEventListener("touchstart",ev=>{
-  sx=null; if(!on.has("x-swipe")||ev.touches.length!==1) return;
-  const t=ev.target; if(t.closest(".mapwrap,.days,.ddp,input,#xpanel,.fpanel,.leaflet-container")) return;
+  sx=null; if(ev.touches.length!==1) return;
+  const t=ev.target; if(t.closest(".mapwrap,.days,.ddp,input,.fpanel,.leaflet-container,#guide,#wel")) return;
   if(!t.closest("#aglist,#cinlist")) return;
   sx=ev.touches[0].clientX; sy=ev.touches[0].clientY; st=Date.now();
 },{passive:true});
 document.addEventListener("touchend",ev=>{
   if(sx==null) return; const t=ev.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy; sx=null;
-  if(Math.abs(dx)>70&&Math.abs(dy)<50&&Date.now()-st<800) stepDay(dx<0?1:-1,"swipe");
+  if(Math.abs(dx)>70&&Math.abs(dy)<50&&Date.now()-st<800) stepDay(dx<0?1:-1,true);
 },{passive:true});
 
-/* 9. map beside the list (laptop) */
-let XM=null, XL=null, pins=[], fitT=null, hot=null;
-const sec=document.querySelector("#view-agenda");
-const box=document.createElement("div"); box.id="xsplit"; sec.appendChild(box);
-function splitOn(){ return on.has("x-split")&&wide()&&CUR==="agenda"&&state.view!=="map"; }
-function drawSplit(){
-  sec.classList.toggle("xsp",splitOn()); H.classList.toggle("xspl",splitOn()); sec.classList.toggle("xsf",on.has("x-sidefil")&&wide());
-  if(!splitOn()||!window.L){ return; }
-  if(!XM){ XM=L.map(box,{scrollWheelZoom:false,zoomControl:true}).setView([52.3676,4.9041],13);
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(XM);
-    box.addEventListener("click",()=>XM.scrollWheelZoom.enable(),{once:true}); XL=L.layerGroup().addTo(XM); }
-  setTimeout(()=>XM.invalidateSize(),30);
-  XL.clearLayers(); pins=[];
-  document.querySelectorAll("#aglist .ev").forEach(row=>{
-    const a=row.querySelector("a.cal"); const e=a&&VISIBLE[+a.dataset.i]; if(!e||!e.la) return;
-    const c=tagFor(e)[1]||"#151213";
-    const m=L.circleMarker([e.la,e.lo],{radius:6,color:"#151213",weight:1.5,fillColor:c,fillOpacity:.9}).addTo(XL);
-    m.bindTooltip(`<b>${esc(e.h||"")}</b> ${esc(e.t)}`,{direction:"top",offset:[0,-6]});
-    m.on("click",()=>{ row.scrollIntoView({block:"center",behavior:"smooth"}); row.classList.remove("xflash"); void row.offsetWidth; row.classList.add("xflash"); });
-    row.onmouseenter=()=>{ hot=m; m.setStyle({radius:12,weight:3}); m.bringToFront(); m.openTooltip(); };
-    row.onmouseleave=()=>{ hot=null; m.closeTooltip(); follow(false); };
-    pins.push({row,m});
-  });
-  if(pins.length) XM.fitBounds(pins.map(p=>p.m.getLatLng()),{padding:[30,30],maxZoom:14});
-  follow(true);
-}
-function follow(pan){
-  if(!splitOn()||!pins.length) return;
-  const top=(parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0), vis=[];
-  pins.forEach(p=>{ const r=p.row.getBoundingClientRect(), inv=r.bottom>top&&r.top<innerHeight; if(p.m===hot) return;
-    p.m.setStyle(inv?{radius:8,weight:2,fillOpacity:1,opacity:1}:{radius:5,weight:1,fillOpacity:.25,opacity:.35}); if(inv){ p.m.bringToFront(); vis.push(p.m.getLatLng()); } });
-  if(pan&&vis.length){ clearTimeout(fitT); fitT=setTimeout(()=>XM.flyToBounds(vis,{padding:[50,50],maxZoom:15,duration:.6}),220); }
-}
-
-/* scroll state */
+/* keep the floating button above the List/Map bar, and show the slim bar once the days have scrolled away */
 let raf=0;
 function onScroll(){
   raf=0;
-  H.classList.toggle("xscrolled",scrollY>innerHeight*1.1);
-  const v=document.querySelector(`#view-${CUR}`), ref=v&&(v.querySelector(".daybar:not([hidden])")||v.querySelector(".dayhead"));
-  const tabh=parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0;
-  const past=ref&&ref.getBoundingClientRect().bottom<tabh+2&&(CUR==="agenda"||CUR==="cin"||CUR==="exh");
-  H.classList.toggle("xslimon",!!(on.has("x-slim")&&past)); if(on.has("x-slim")&&past) drawSlim();
-  follow(true);
+  H.classList.toggle("scrolled",scrollY>innerHeight*1.1);
+  const v=document.querySelector(`#view-${CUR}`), ref=v&&(v.querySelector(".daybar")||v.querySelector(".dayhead"));
+  const past=!!(phone()&&ref&&ref.offsetParent&&ref.getBoundingClientRect().bottom<tabH()+2&&["agenda","cin","exh"].includes(CUR));
+  H.classList.toggle("slimon",past); if(past) drawSlim();
 }
 addEventListener("scroll",()=>{ if(!raf) raf=requestAnimationFrame(onScroll); },{passive:true});
 function refresh(){
   const vs=document.querySelector("#view-agenda .viewsw");
-  H.classList.toggle("xag",CUR==="agenda"&&phone()&&!!vs);
-  if(vs&&phone()) H.style.setProperty("--xbarh",vs.offsetHeight+"px");
-  drawSplit(); syncSheet(); onScroll(); drawSlim();
+  H.classList.toggle("agbar",CUR==="agenda"&&phone()&&!!vs);
+  if(vs&&phone()) H.style.setProperty("--barh",vs.offsetHeight+"px");
+  syncSheet(); onScroll(); drawSlim();
 }
 let rt=0; const later=()=>{ clearTimeout(rt); rt=setTimeout(refresh,40); };
 new MutationObserver(later).observe(document.querySelector("#aglist"),{childList:true});
 new MutationObserver(later).observe(document.querySelector("#cinlist"),{childList:true});
 document.querySelectorAll('nav.tabs button[role="tab"]').forEach(b=>new MutationObserver(later).observe(b,{attributes:true,attributeFilter:["aria-selected"]}));
-addEventListener("resize",()=>{ drawPanel(); later(); });
-count(); setTimeout(refresh,300);
+addEventListener("resize",later);
+setTimeout(refresh,300);
 }
 
 </script>
