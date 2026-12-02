@@ -968,21 +968,31 @@
 "yr": 1972
 },
 "all of a sudden": {
+"bd": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+"ca": "Virginie Efira, Tao Okamoto, Kyōzō Nagatsuka, Kodai Kurosaki",
 "dr": "Ryusuke Hamaguchi",
 "du": 196,
 "gn": [
 "Drama"
 ],
+"im": "tt36834996",
 "lg": [
 "fr",
 "ja",
 "en"
 ],
+"ol": "ja",
+"pp": "/8G7NkGFbUzsdngfDTYU3tlgKkVp.jpg",
 "rt": 8.0,
+"sf": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
 "sy": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1476614,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -1080,21 +1090,30 @@
 "yr": 2026
 },
 "amarga navidad": {
+"bd": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
+"ca": "Bárbara Lennie, Leonardo Sbaraglia, Aitana Sánchez-Gijón, Victoria Luengo",
 "dr": "Pedro Almodóvar",
 "du": 111,
 "gn": [
 "Drama",
 "Comedy"
 ],
+"im": "tt28088049",
 "lg": [
 "es"
 ],
+"ol": "es",
+"pp": "/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
 "qr": 1,
 "rt": 6.2,
+"sf": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
 "sy": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-02",
+"tmid": 1088548,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -1145,8 +1164,9 @@
 "amelie film soep": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "american beauty": {
@@ -1264,55 +1284,79 @@
 "v": 4
 },
 "amsterdam wildlife by night": {
+"ca": "Martin Melchers, Merel Westrik",
 "dr": "Merel Westrik, Martin Melchers",
 "du": 60,
 "lg": [
 "nl"
 ],
+"ol": "en",
+"pp": "/sn2CciFJlN2Xzckmpf6D8ym9WRR.jpg",
+"sf": "The follow-up to audience favourite Amsterdam Wildlife. Martin Melchers and Merel Westrik train their cameras on night-time Amsterdam filming the oh so secretive pine marten, moths and owls. Upbeat nature documentary with a healthy dose of Amsterdam humour.",
 "sy": "The follow-up to audience favourite Amsterdam Wildlife. Martin Melchers and Merel Westrik train their cameras on night-time Amsterdam filming the oh so secretive pine marten, moths and owls. Upbeat nature…",
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1710570,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "amélie": {
+"bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+"ca": "Audrey Tautou, Mathieu Kassovitz, Rufus, Serge Merlin",
 "dr": "Jean-Pierre Jeunet",
 "du": 122,
 "gn": [
 "Comedy",
 "Romance"
 ],
+"im": "tt0211915",
 "lg": [
 "fr",
 "ru"
 ],
+"ol": "fr",
+"pp": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
 "rt": 7.9,
+"sf": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
 "sy": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tmid": 194,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
 "amélie 25th anniversary": {
+"bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+"ca": "Audrey Tautou, Mathieu Kassovitz, Rufus, Serge Merlin",
 "dr": "Jean-Pierre Jeunet",
 "du": 122,
 "gn": [
 "Comedy",
 "Romance"
 ],
+"im": "tt0211915",
 "lg": [
 "fr",
 "ru"
 ],
+"ol": "fr",
+"pp": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
 "rt": 7.9,
+"sf": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
 "sy": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 194,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
@@ -1419,8 +1463,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "ando": {
@@ -1512,6 +1557,8 @@
 "yr": 1979
 },
 "arthur christmas": {
+"bd": "/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
+"ca": "James McAvoy, Hugh Laurie, Bill Nighy, Jim Broadbent",
 "dr": "Sarah Smith",
 "du": 97,
 "gn": [
@@ -1519,16 +1566,22 @@
 "Animation",
 "Family"
 ],
+"im": "tt1430607",
 "lg": [
 "en",
 "es"
 ],
+"ol": "en",
+"pp": "/yF7SNheAGWavNnjbAronedwjC1N.jpg",
 "rt": 6.8,
+"sf": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves produce gifts and distribute them around the world in a one-night high-tech operation. However, when one of 600 million children to receive a gift from Santa on Christmas Eve is missed, it is deemed ‘acceptable’ to all but one—Arthur Claus, the current Santa’s misfit son deemed ineligible for the title, who executes an unauthorised rookie mission to get the last present halfway around the globe before dawn on Christmas morning.",
 "sy": "For hundreds of years, the Claus family has delegated the title \"Santa\" to a chosen few of its members, which can be passed down upon retirement. Each Christmas, Santa and his vast army of highly trained elves…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 51052,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2011
 },
@@ -1690,8 +1743,9 @@
 ],
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -1713,6 +1767,8 @@
 "yr": 2026
 },
 "babyteeth": {
+"bd": "/n4NKnzaLwGhBMNjYQTLhPVpE8je.jpg",
+"ca": "Eliza Scanlen, Toby Wallace, Essie Davis, Ben Mendelsohn",
 "dr": "Shannon Murphy",
 "du": 120,
 "gn": [
@@ -1720,14 +1776,21 @@
 "Comedy",
 "Romance"
 ],
+"im": "tt8399664",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/aINpljdt3VVMrCLtJW4BektwYOp.jpg",
 "rt": 6.9,
+"sf": "A terminally ill teen upsets her parents when she falls in love with a small-time drug dealer.",
 "sy": "A terminally ill teen upsets her parents when she falls in love with a small-time drug dealer.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 522098,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2019
 },
@@ -1883,19 +1946,28 @@
 "v": 4
 },
 "behemoth": {
+"bd": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+"ca": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett",
 "dr": "Tony Gilroy",
 "du": 124,
 "gn": [
 "Music",
 "Drama"
 ],
+"im": "tt36415529",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+"sf": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
 "sy": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 1452168,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -2153,19 +2225,28 @@
 "yr": 2026
 },
 "boyhood": {
+"bd": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
+"ca": "Ellar Coltrane, Patricia Arquette, Ethan Hawke, Lorelei Linklater",
 "dr": "Richard Linklater",
 "du": 166,
 "gn": [
 "Drama"
 ],
+"im": "tt1065073",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/2BvtvDUyxiMJ4dmKfiQf4qdOHQN.jpg",
 "rt": 7.5,
+"sf": "The film tells a story of a divorced couple trying to raise their young son. The story follows the boy for twelve years, from first grade at age 6 through 12th grade at age 17-18, and examines his relationship with his parents as he grows.",
 "sy": "The film tells a story of a divorced couple trying to raise their young son. The story follows the boy for twelve years, from first grade at age 6 through 12th grade at age 17-18, and examines his relationship…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-08",
+"tmid": 85350,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2014
 },
@@ -2429,8 +2510,10 @@
 "rt": 7.8,
 "sy": "A magical, singing orange unicorn holds his cast hostage in a surreal TV-show dimension, as he becomes more and more demented.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2018
 },
@@ -2455,8 +2538,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-12-01",
+"tried": "2026-12-02",
 "v": 4
 },
 "bush mama": {
@@ -2717,8 +2801,9 @@
 "sy": "Once a year, people from different marginalized communities meet together in the woods to delve into the art of circus and have this discipline become a common way to express themselves, away from the city.",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -3070,20 +3155,28 @@
 "v": 4
 },
 "cinema mythologica synecdoche new york 2008": {
+"bd": "/insPcjOIWFf6Uc9DR0ORgXATqSM.jpg",
+"ca": "Philip Seymour Hoffman, Samantha Morton, Michelle Williams, Catherine Keener",
 "dr": "Charlie Kaufman",
 "du": 124,
 "gn": [
 "Drama"
 ],
+"im": "tt0383028",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/5UwdhrjXhUgsiDhe1dpS9z4yj7q.jpg",
 "rt": 7.5,
+"sf": "A theater director struggles with his work, and the women in his life, as he attempts to create a life-size replica of New York inside a warehouse as part of his new play.",
 "sy": "A theater director struggles with his work, and the women in his life, as he attempts to create a life-size replica of New York inside a warehouse as part of his new play.",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 4960,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2008
 },
@@ -3251,6 +3344,8 @@
 "yr": 2002
 },
 "clayface": {
+"bd": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+"ca": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella",
 "dr": "James Watkins",
 "du": 108,
 "gn": [
@@ -3258,13 +3353,21 @@
 "Thriller",
 "Science Fiction"
 ],
+"im": "tt34890576",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+"rt": 7.4,
+"sf": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
 "sy": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-16",
+"tmid": 1400940,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -3341,20 +3444,30 @@
 "yr": 2026
 },
 "club kid": {
+"bd": "/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+"ca": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva",
 "dr": "Jordan Firstman",
 "du": 126,
 "gn": [
 "Comedy",
 "Drama"
 ],
+"im": "tt38058097",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
 "qr": 1,
+"rt": 8.0,
+"sf": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
 "sy": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1585239,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -3484,6 +3597,8 @@
 "yr": 2003
 },
 "cold war": {
+"bd": "/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
+"ca": "Joanna Kulig, Tomasz Kot, Borys Szyc, Agata Kulesza",
 "dr": "Pawel Pawlikowski",
 "du": 84,
 "gn": [
@@ -3491,14 +3606,21 @@
 "Music",
 "Drama"
 ],
+"im": "tt6543652",
 "lg": [
 "pl"
 ],
+"ol": "pl",
+"pp": "/6rbS8oPIgUMhQgIX8oGVTtlNgLR.jpg",
 "rt": 7.4,
+"sf": "A man and a woman meet in the ruins of post-war Poland. With vastly different backgrounds and temperaments, they are fatally mismatched and yet drawn to each other.",
 "sy": "A man and a woman meet in the ruins of post-war Poland. With vastly different backgrounds and temperaments, they are fatally mismatched and yet drawn to each other.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 440298,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2018
 },
@@ -3519,6 +3641,8 @@
 "yr": 2026
 },
 "colony": {
+"bd": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+"ca": "Gianna Jun, Koo Kyo-hwan, Ji Chang-wook, Kim Shin-rock",
 "dr": "Yeon Sang-ho",
 "du": 122,
 "gn": [
@@ -3526,14 +3650,22 @@
 "Action",
 "Science Fiction"
 ],
+"im": "tt34385135",
 "lg": [
 "ko"
 ],
+"ol": "ko",
+"pp": "/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
 "rt": 8.1,
+"sf": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
 "sy": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1375646,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -3715,6 +3847,8 @@
 "yr": 2026
 },
 "coward": {
+"bd": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+"ca": "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver",
 "dr": "Lukas Dhont",
 "du": 120,
 "gn": [
@@ -3722,14 +3856,24 @@
 "Romance",
 "War"
 ],
+"im": "tt39328391",
 "lg": [
 "fr",
 "nl"
 ],
+"ol": "fr",
+"pp": "/zNXWZSpkcPIfhVuLcRFq9Pe1JU0.jpg",
+"qr": 1,
+"rt": 7.5,
+"sf": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
 "sy": "Pierre, a young Belgian soldier, wants to prove himself on the battlefield during the First World War. Behind the frontlines, he meets Francis, who is asked to find a way to boost morale.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1437981,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4213,8 +4357,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4318,8 +4463,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4331,18 +4477,27 @@
 "v": 4
 },
 "de manager": {
+"bd": "/lOwWGAbUAxev8KXw17ApiLceJTN.jpg",
 "dr": "Maartje Bakers",
 "du": 71,
 "gn": [
 "Documentary"
 ],
+"im": "tt32033744",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/ng8HpSyhIcbxEfpdyJwTU6jfs7j.jpg",
+"sf": "The Manager reveals the hidden, awkward, and sometimes bizarre rituals surrounding performance reviews.",
 "sy": "The Manager reveals the hidden, awkward, and sometimes bizarre rituals surrounding performance reviews.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1715593,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4384,8 +4539,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4550,20 +4706,30 @@
 "yr": 1990
 },
 "digger": {
+"bd": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+"ca": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller",
 "dr": "Alejandro González Iñárritu",
 "du": 126,
 "gn": [
 "Comedy",
 "Drama"
 ],
+"im": "tt31450459",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
 "rt": 7.5,
+"sf": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
 "sy": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1248832,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4586,6 +4752,8 @@
 "yr": 2026
 },
 "disney s hexed nl": {
+"bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+"ca": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins",
 "dr": "Jason Hand, Fawn Veerasunthorn",
 "du": 109,
 "gn": [
@@ -4593,19 +4761,27 @@
 "Fantasy",
 "Family"
 ],
+"im": "tt38077943",
 "lg": [
 "nl"
 ],
+"ol": "en",
+"pp": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
 "rt": 6.4,
+"sf": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
 "sy": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1538497,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "disney s hexed ov": {
+"bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+"ca": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins",
 "dr": "Jason Hand, Fawn Veerasunthorn",
 "du": 103,
 "gn": [
@@ -4613,15 +4789,21 @@
 "Fantasy",
 "Family"
 ],
+"im": "tt38077943",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
 "rt": 6.4,
+"sf": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
 "sy": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1538497,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -4704,8 +4886,9 @@
 "documentaire naza": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "dolores guapa noche de amor desesperada incl director talk": {
@@ -4745,6 +4928,8 @@
 "yr": 2026
 },
 "donnie darko": {
+"bd": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+"ca": "Jake Gyllenhaal, Jena Malone, James Duval, Drew Barrymore",
 "dr": "Richard Kelly",
 "du": 114,
 "gn": [
@@ -4752,18 +4937,28 @@
 "Drama",
 "Mystery"
 ],
+"im": "tt0246578",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
 "rt": 7.8,
+"sf": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "sy": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 141,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
 "donnie darko 25th anniversary": {
+"bd": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+"ca": "Jake Gyllenhaal, Jena Malone, James Duval, Drew Barrymore",
 "dr": "Richard Kelly",
 "du": 114,
 "gn": [
@@ -4771,18 +4966,27 @@
 "Drama",
 "Mystery"
 ],
+"im": "tt0246578",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
 "rt": 7.8,
+"sf": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "sy": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 141,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
 "donnie darko re release": {
+"bd": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+"ca": "Jake Gyllenhaal, Jena Malone, James Duval, Drew Barrymore",
 "dr": "Richard Kelly",
 "du": 113,
 "gn": [
@@ -4790,14 +4994,21 @@
 "Drama",
 "Mystery"
 ],
+"im": "tt0246578",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/j2AtZFsflxiluaNtajMTI0Avm8C.jpg",
 "rt": 7.8,
+"sf": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "sy": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-04",
+"tmid": 141,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
@@ -5148,19 +5359,29 @@
 "yr": 2026
 },
 "ebenezer": {
+"bd": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+"ca": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen",
 "dr": "Ti West",
 "du": 116,
 "gn": [
 "Fantasy",
 "Comedy"
 ],
+"im": "tt38773219",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+"rt": 7.5,
+"sf": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
 "sy": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 1567605,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -6050,22 +6271,31 @@
 "yr": 2026
 },
 "fatherland": {
+"bd": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+"ca": "Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley",
 "dr": "Pawel Pawlikowski",
 "du": 82,
 "gn": [
 "Drama",
 "History"
 ],
+"im": "tt37304295",
 "lg": [
 "de",
 "en",
 "ru"
 ],
+"ol": "pl",
+"pp": "/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
 "rt": 7.3,
+"sf": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
 "sy": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1437696,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -6146,8 +6376,9 @@
 "feestelijk plezier met peppa de bioscoopbelevenis": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "felice felice": {
@@ -6563,21 +6794,30 @@
 "yr": 2020
 },
 "fjord": {
+"bd": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+"ca": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Ellen Dorrit Petersen",
 "dr": "Christian Mungiu",
 "du": 146,
 "gn": [
 "Drama"
 ],
+"im": "tt35410859",
 "lg": [
 "en",
 "no",
 "ro"
 ],
+"ol": "ro",
+"pp": "/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
 "rt": 7.2,
+"sf": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
 "sy": "Following the deaths of Mihai's parents, Mihai and Lisbeth Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbeth's…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-19",
+"tmid": 1401459,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -6704,18 +6944,27 @@
 "yr": 1994
 },
 "forêt ivre": {
+"bd": "/oSTGEtJaizKJkosRVMomyA3f6gV.jpg",
+"ca": "Anne Coesens, Salomé Richard, Aurélia Petit, Yoann Zimmer",
 "dr": "Manon Coubia",
 "du": 102,
 "gn": [
 "Drama"
 ],
+"im": "tt39381659",
 "lg": [
 "fr"
 ],
+"ol": "fr",
+"pp": "/43KyKtf9yteoi2kn5xE9Z61ZvAY.jpg",
+"sf": "In the northern Alps, Anne, Hélène and Suzanne take turns looking after a mountain hut. Through the seasons, hikers come and go. Stories bloom and fade, leaving each of them facing the silence of their chosen solitude and the poetry of nature.",
 "sy": "In the northern Alps, Anne, Hélène and Suzanne take turns looking after a mountain hut. Through the seasons, hikers come and go. Stories bloom and fade, leaving each of them facing the silence of their chosen…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tmid": 1414395,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -6950,19 +7199,28 @@
 "yr": 2025
 },
 "george michael the faith tour": {
+"bd": "/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+"ca": "George Michael, Deon Estus, Moyes Lucas, Carlos Rios",
 "dr": "Andy Morahan, David Austin",
 "du": 113,
 "gn": [
 "Music",
 "Documentary"
 ],
+"im": "tt40564737",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+"sf": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
 "sy": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-25",
+"tmid": 1649403,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -7146,6 +7404,8 @@
 "yr": 2023
 },
 "godzilla minus zero": {
+"bd": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+"ca": "Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka",
 "dr": "Takashi Yamazaki",
 "du": 136,
 "gn": [
@@ -7153,17 +7413,28 @@
 "Horror",
 "Action"
 ],
+"im": "tt34384661",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+"rt": 7.6,
+"sf": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
 "sy": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1381071,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "godzilla minus zero english subtitles": {
+"bd": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+"ca": "Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka",
 "dr": "Takashi Yamazaki",
 "du": 136,
 "gn": [
@@ -7171,13 +7442,21 @@
 "Horror",
 "Action"
 ],
+"im": "tt34384661",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+"rt": 7.6,
+"sf": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
 "sy": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-27",
+"tmid": 1381071,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -7400,6 +7679,8 @@
 "yr": 2012
 },
 "hadoota": {
+"bd": "/x4wQePzvBw1eJjWHOk6PUZBch7N.jpg",
+"ca": "Ahmed Helmy, Amina Khalil, Maged Elmasry, Khaled El Sawy",
 "dr": "Mazen Ashraf",
 "du": 120,
 "gn": [
@@ -7407,14 +7688,20 @@
 "Comedy",
 "Drama"
 ],
+"im": "tt43638234",
 "lg": [
 "ar"
 ],
+"ol": "ar",
+"pp": "/tHAJ1951bRuQp7P7YY5PYvWzRdK.jpg",
+"sf": "Hadoota, a 40-year-old thug, can’t remember the hiding place of an International artist he kidnapped. He resorts to hypnotherapy to retrieve this missing information. But in order to restore his memory, he needs to confront old enemies, past events, and most importantly… himself.",
 "sy": "Hadoota, a 40-year-old thug, can’t remember the hiding place of an International artist he kidnapped. He resorts to hypnotherapy to retrieve this missing information. But in order to restore his memory, he…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1658555,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -7511,20 +7798,30 @@
 "yr": 2026
 },
 "heart of the beast": {
+"bd": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+"ca": "Brad Pitt, J.K. Simmons, Anna Lambe, Justin Melnick",
 "dr": "David Ayer",
 "du": 101,
 "gn": [
 "Adventure",
 "Thriller"
 ],
+"im": "tt7526136",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
 "rt": 7.4,
+"sf": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
 "sy": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1263337,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -7593,20 +7890,30 @@
 "yr": 2026
 },
 "hen": {
+"bd": "/ii2Ox8CZeZ4yifffFLsR9Rp0kfR.jpg",
+"ca": "Yannis Kokiasmenos, Maria Diakopanagiotou, Argyris Pandazaras, Antonis Kafetzopoulos",
 "dr": "György Pálfi",
 "du": 96,
 "gn": [
 "Horror"
 ],
+"im": "tt29283995",
 "lg": [
 "el",
 "en",
 "it"
 ],
+"ol": "el",
+"pp": "/q1HgK2pyhKfWCALvJTN9Gq9gBu4.jpg",
+"rt": 6.9,
+"sf": "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet touching quest for motherhood mirrors the messy compromises and silent struggles of human lives.",
 "sy": "After a gruesome massacre, Dawid discovers a feral boy hidden in a chest on an isolated farm. Driven by duty, Dawid and his wife, Hanna, take the boy in. But Lukas is not an ordinary child. Though innocent, he…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 1382513,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2025
 },
@@ -7728,6 +8035,8 @@
 "v": 4
 },
 "het zakmes": {
+"bd": "/9wiThrCLnq8OQB9dLEHjmsQ1IFk.jpg",
+"ca": "Olivier Tuinier, Adelheid Roosen, Genio de Groot, Verno Romney",
 "dr": "Ben Sombogaart",
 "du": 90,
 "gn": [
@@ -7735,14 +8044,21 @@
 "Comedy",
 "Adventure"
 ],
+"im": "tt0105884",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/1RaFJ3DdIv3uJKMvOTq8PjnkusO.jpg",
 "rt": 6.3,
+"sf": "Accidentally still in possession of his best friend's pocket knife after they move all the way to a different city, a young boy sets out to return it.",
 "sy": "Accidentally still in possession of his best friend's pocket knife after they move all the way to a different city, a young boy sets out to return it.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-22",
+"tmid": 48449,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1991
 },
@@ -7766,6 +8082,8 @@
 "yr": 2026
 },
 "hexed nl": {
+"bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+"ca": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins",
 "dr": "Jason Hand, Fawn Veerasunthorn",
 "du": 109,
 "gn": [
@@ -7773,32 +8091,49 @@
 "Animation",
 "Family"
 ],
+"im": "tt38077943",
 "lg": [
 "nl"
 ],
+"ol": "en",
+"pp": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+"rt": 6.4,
+"sf": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
 "sy": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tmid": 1538497,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "heysel 85": {
+"bd": "/wsO9xUOoikdLOzLXkxeAFjvGe22.jpg",
+"ca": "Matteo Simoni, Violet Braeckman, Josse De Pauw, Ben Segers",
 "dr": "Teodora Anna Mihai",
 "du": 93,
 "gn": [
 "Drama",
 "History"
 ],
+"im": "tt30135000",
 "lg": [
 "en",
 "fr",
 "it"
 ],
+"ol": "nl",
+"pp": "/fn54b8z4tiq9hPbT5m0FcEbDSrv.jpg",
+"sf": "When 39 people are killed prior to the European Cup at the Brussels Heysel stadium in 1985, the mayor's daughter and an Italian journalist are torn between their professional assignments, family, and human nature.",
 "sy": "When 39 people are killed prior to the European Cup at the Brussels Heysel stadium in 1985, the mayor's daughter and an Italian journalist are torn between their professional assignments, family, and human…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 1447885,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -7961,18 +8296,27 @@
 "yr": 2024
 },
 "hold your breath like a lover": {
+"bd": "/qeWENBqvb5gS9u3RtUt7fFeIxBV.jpg",
+"ca": "Ran Taniguchi, Yusuke Inaba, Gôichi Mine, Tomomitsu Adachi",
 "dr": "Igarashi Kohei",
 "du": 85,
 "gn": [
 "Drama"
 ],
+"im": "tt3905054",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/35otEQkbkIRMehX1sBycO61FCp.jpg",
+"sf": "December 30th, 2017. Two years before the Tokyo Olympics, due to a revision of the Constitution, a National Defense Force is created in Japan and it starts military operations. In an incineration plant, a dog goes lost, but when Tani goes looking for him, she finds nothing. In the plant, Yanais takes down the Christmas decorations and replaces them with the ones for New Year. Gou, addicted to survival games, comes to the plant during the night and starts playing video games with Ken, even if it is his day off. In the meantime, Adachi is just watching their game to kill time. However, all these men share similar problems: pregnancy, adultery, family issues and a friend who died in the war. Meanwhile, Tani, who is troubled with her immoral relationship with Adachi, begins to feel that her father, who was the plant’s manager and is supposed to be dead, seems to be around somehow.",
 "sy": "December 30th, 2017. Two years before the Tokyo Olympics, due to a revision of the Constitution, a National Defense Force is created in Japan and it starts military operations. In an incineration plant, a dog…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 303638,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2014
 },
@@ -8056,8 +8400,11 @@
 "rt": 7.3,
 "sy": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2019
 },
@@ -8127,6 +8474,8 @@
 "yr": 2026
 },
 "how to rob a bank": {
+"bd": "/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+"ca": "Nicholas Hoult, Zoë Kravitz, Pete Davidson, John C. Reilly",
 "dr": "David Leitch",
 "du": 122,
 "gn": [
@@ -8134,13 +8483,21 @@
 "Crime",
 "Thriller"
 ],
+"im": "tt35866986",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+"rt": 6.6,
+"sf": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
 "sy": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-06",
+"tmid": 1437511,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -8351,19 +8708,29 @@
 "yr": 2023
 },
 "i play rocky": {
+"bd": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+"ca": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell",
 "dr": "Peter Farrelly",
 "du": 128,
 "gn": [
 "Drama",
 "History"
 ],
+"im": "tt11995650",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+"rt": 8.4,
+"sf": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
 "sy": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-07",
+"tmid": 1286656,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -8385,19 +8752,28 @@
 "yr": 2026
 },
 "ida": {
+"bd": "/c9SvfYLJyai34bafR1AvqD9vAJi.jpg",
+"ca": "Agata Trzebuchowska, Agata Kulesza, Dawid Ogrodnik, Jerzy Trela",
 "dr": "Pawel Pawlikowski",
 "du": 80,
 "gn": [
 "Drama"
 ],
+"im": "tt2718492",
 "lg": [
 "pl"
 ],
+"ol": "pl",
+"pp": "/gkZzErWo7Hc3dAsQhRs5HZ2MJYc.jpg",
 "rt": 7.2,
+"sf": "In 1960s Poland, young novitiate Anna is on the verge of taking her vows when she discovers a family secret dating back to the years of the German occupation.",
 "sy": "In 1960s Poland, young novitiate Anna is on the verge of taking her vows when she discovers a family secret dating back to the years of the German occupation.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 209274,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2013
 },
@@ -8591,23 +8967,34 @@
 "yr": 2026
 },
 "im keller": {
+"bd": "/xUZXHoSRHQKzxxe1Ov6RPNrrUKI.jpg",
+"ca": "Alessa Duchek, Gerald Duchek, Inge Ellinger, Manfred Ellinger",
 "dr": "Ulrich Seidl",
 "du": 81,
 "gn": [
 "Documentary"
 ],
+"im": "tt3962828",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/1SuEqvXLeKhmOTnwRW6FHZm9tPi.jpg",
 "rt": 6.1,
+"sf": "Filmmaker Ulrich Seidl explores of the dark underside of the human psyche by entering Austrian basements fitted out as private domains for secrets and fetishes.",
 "sy": "Filmmaker Ulrich Seidl explores of the dark underside of the human psyche by entering Austrian basements fitted out as private domains for secrets and fetishes.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 288708,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2014
 },
 "imaginary line": {
+"ca": "Yuka Nakashima, Leiya, Musashi Tanno, Saori",
 "dr": "Kensho Sakamoto",
 "du": 90,
 "gn": [
@@ -8616,14 +9003,21 @@
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/bHVNLtBZYVsXMGxhCC71I7SpILQ.jpg",
+"sf": "Fumiko is a film director who hasn't been able to lay her mother's ashes to rest. At her friend Yume's suggestion, she decides to scatter the ashes into the ocean. They head off to her mother's hometown of Kamakura, but Yume gets arrested and taken into immigration detention. Yume was born to a refugee mother in Japan and grew up in the country but doesn't have residency status. Fumiko fights to get Yume released from the detention center. Then Yume discovers that she is pregnant, which raises the possibility of her release. But she has a miscarriage and her ray of hope vanishes.",
 "sy": "Fumiko is a film director who hasn't been able to lay her mother's ashes to rest. At her friend Yume's suggestion, she decides to scatter the ashes into the ocean. They head off to her mother's hometown of…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 1537809,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2024
 },
 "imaginary line shin dejima japan film festival": {
+"ca": "Yuka Nakashima, Leiya, Musashi Tanno, Saori",
 "dr": "Kensho Sakamoto",
 "du": 90,
 "gn": [
@@ -8632,11 +9026,16 @@
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/bHVNLtBZYVsXMGxhCC71I7SpILQ.jpg",
+"sf": "Fumiko is a film director who hasn't been able to lay her mother's ashes to rest. At her friend Yume's suggestion, she decides to scatter the ashes into the ocean. They head off to her mother's hometown of Kamakura, but Yume gets arrested and taken into immigration detention. Yume was born to a refugee mother in Japan and grew up in the country but doesn't have residency status. Fumiko fights to get Yume released from the detention center. Then Yume discovers that she is pregnant, which raises the possibility of her release. But she has a miscarriage and her ray of hope vanishes.",
 "sy": "Fumiko is a film director who hasn't been able to lay her mother's ashes to rest. At her friend Yume's suggestion, she decides to scatter the ashes into the ocean. They head off to her mother's hometown of…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-12-01",
+"tmid": 1537809,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2024
 },
@@ -9592,6 +9991,8 @@
 "v": 4
 },
 "imago": {
+"bd": "/kZ6omJ5fkHFJXxZTj6VllHadNkn.jpg",
+"ca": "Déni Oumar Pitsaev",
 "dr": "Déni Oumar Pitsaev",
 "du": 109,
 "gn": [
@@ -9599,13 +10000,21 @@
 "Drama",
 "Comedy"
 ],
+"im": "tt36553675",
 "lg": [
 "ka"
 ],
+"ol": "fr",
+"pp": "/6o3sUiVnWaqPDe7zCxBHwHa9zb5.jpg",
+"sf": "I received a land in Pankissi, Georgia, a valley at the foot of the Caucasus, right by the Chechnyan border, where I was born. In exile, I am thinking of building a house in this remote place, inhabited by descendants of my Chechen clan. But how could I possibly live in such a place?",
 "sy": "Hélène is a forty-year-old woman who becomes amnesic after a period in a coma. She then discovers that she lives with Nicolas, her husband. A stranger to a life she is supposed to know perfectly, she meets…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1119539,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2025
 },
@@ -9662,22 +10071,32 @@
 "v": 4
 },
 "in the mood for love 4k restoration": {
+"bd": "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+"ca": "Maggie Cheung Man-Yuk, Tony Leung Chiu-wai, Siu Ping-lam, Rebecca Pan Tik-hua",
 "dr": "Wong Kar-wai",
 "du": 98,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt0118694",
 "lg": [
 "cn",
 "fr",
 "es"
 ],
+"ol": "cn",
+"pp": "/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
 "rt": 8.1,
+"sf": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love.",
 "sy": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 843,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2000
 },
@@ -9759,15 +10178,23 @@
 "yr": 2010
 },
 "inch forward": {
+"ca": "Nairu Yamamoto, Saori, Yukino Murakami, Aya Ayano",
 "dr": "Su Yu-chun",
 "du": 83,
 "gn": [
 "Drama"
 ],
+"im": "tt31158123",
+"ol": "ja",
+"pp": "/vis9yBde9Yv0Wit46XO4lvdXu7M.jpg",
+"sf": "A film about making films, we follow the exploits of Kiriko, an indie film director who is struggling to make a road movie that ends on a beach. Why do so many independent films have to have a beach scene? That is a question that gets asked along the way but her journey to the location is beset with difficulties, from budget to casting. There is only so much she can do and so she inches forward making compromises and finding ways around problems to realise her dream, all while living in the real world and fulfilling obligations to others as best she can.",
 "sy": "A film about making films, we follow the exploits of Kiriko, an indie film director who is struggling to make a road movie that ends on a beach. Why do so many independent films have to have a beach scene?…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 1240381,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2023
 },
@@ -10381,19 +10808,28 @@
 "yr": 1980
 },
 "killer of sheep": {
+"bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
+"ca": "Henry G. Sanders, Kaycee Moore, Charles Bracy, Angela Burnett",
 "dr": "Charles Burnett",
 "du": 80,
 "gn": [
 "Drama"
 ],
+"im": "tt0076263",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/z1CqJKI6gmdAMprD1NOYSCHVXEv.jpg",
 "rt": 6.6,
+"sf": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "sy": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 27432,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1978
 },
@@ -10415,36 +10851,54 @@
 "yr": 1978
 },
 "killer of sheep 4k restoration": {
+"bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
+"ca": "Henry G. Sanders, Kaycee Moore, Charles Bracy, Angela Burnett",
 "dr": "Charles Burnett",
 "du": 80,
 "gn": [
 "Drama"
 ],
+"im": "tt0076263",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/z1CqJKI6gmdAMprD1NOYSCHVXEv.jpg",
 "rt": 6.6,
+"sf": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "sy": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-04",
+"tmid": 27432,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1978
 },
 "killer of sheep re release": {
+"bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
+"ca": "Henry G. Sanders, Kaycee Moore, Charles Bracy, Angela Burnett",
 "dr": "Charles Burnett",
 "du": 80,
 "gn": [
 "Drama"
 ],
+"im": "tt0076263",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/z1CqJKI6gmdAMprD1NOYSCHVXEv.jpg",
 "rt": 6.6,
+"sf": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "sy": "An African-American man working at a slaughterhouse in the Watts area of Los Angeles leads a dissatisfied and listless existence.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 27432,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1978
 },
@@ -10860,19 +11314,28 @@
 "yr": 1969
 },
 "la haine 1995": {
+"bd": "/viGCwLxupyoaLsa6hrnu1gYrB0B.jpg",
+"ca": "Vincent Cassel, Hubert Koundé, Saïd Taghmaoui, Abdel Ahmed Ghili",
 "dr": "Mathieu Kassovitz",
 "du": 98,
 "gn": [
 "Drama"
 ],
+"im": "tt0113247",
 "lg": [
 "fr"
 ],
+"ol": "fr",
+"pp": "/OHdz4GxlkcdLubyo7bSoIBkibu.jpg",
 "rt": 8.1,
+"sf": "After a chaotic night of rioting in a marginal suburb of Paris, three young friends, Vinz, Hubert and Saïd, wander around unoccupied waiting for news about the state of health of a mutual friend who has been seriously injured when confronting the police.",
 "sy": "After a chaotic night of rioting in a marginal suburb of Paris, three young friends, Vinz, Hubert and Saïd, wander around unoccupied waiting for news about the state of health of a mutual friend who has been…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-17",
+"tmid": 406,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1995
 },
@@ -11112,8 +11575,9 @@
 ],
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -11305,21 +11769,30 @@
 "yr": 1967
 },
 "le fabuleux destin d amélie poulain": {
+"bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+"ca": "Audrey Tautou, Mathieu Kassovitz, Rufus, Serge Merlin",
 "dr": "Jean-Pierre Jeunet",
 "du": 122,
 "gn": [
 "Comedy",
 "Romance"
 ],
+"im": "tt0211915",
 "lg": [
 "fr",
 "ru"
 ],
+"ol": "fr",
+"pp": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
 "rt": 7.9,
+"sf": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
 "sy": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tmid": 194,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2001
 },
@@ -11719,6 +12192,8 @@
 "yr": 2026
 },
 "lola rennt": {
+"bd": "/wRcm3iwi4BeMN59U4fjO7u3dOVI.jpg",
+"ca": "Franka Potente, Moritz Bleibtreu, Herbert Knaup, Nina Petri",
 "dr": "Tom Tykwer",
 "du": 81,
 "gn": [
@@ -11726,18 +12201,27 @@
 "Drama",
 "Thriller"
 ],
+"im": "tt0130827",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/v0giIi4bTILVhNhJajet3WWY3FA.jpg",
 "rt": 7.3,
+"sf": "Lola receives a phone call from her boyfriend Manni. He lost 100,000 DM in a subway train that belongs to a very bad guy. She has 20 minutes to raise this amount and meet Manni. Otherwise, he will rob a store to get the money. Three different alternatives may happen depending on some minor event along Lola's run.",
 "sy": "Lola receives a phone call from her boyfriend Manni. He lost 100,000 DM in a subway train that belongs to a very bad guy. She has 20 minutes to raise this amount and meet Manni. Otherwise, he will rob a store…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 104,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1998
 },
 "lola rennt 4k restoration": {
+"bd": "/wRcm3iwi4BeMN59U4fjO7u3dOVI.jpg",
+"ca": "Franka Potente, Moritz Bleibtreu, Herbert Knaup, Nina Petri",
 "dr": "Tom Tykwer",
 "du": 80,
 "gn": [
@@ -11745,16 +12229,23 @@
 "Drama",
 "Thriller"
 ],
+"im": "tt0130827",
 "lg": [
 "de",
 "en",
 "ja"
 ],
+"ol": "de",
+"pp": "/v0giIi4bTILVhNhJajet3WWY3FA.jpg",
 "rt": 7.3,
+"sf": "Lola receives a phone call from her boyfriend Manni. He lost 100,000 DM in a subway train that belongs to a very bad guy. She has 20 minutes to raise this amount and meet Manni. Otherwise, he will rob a store to get the money. Three different alternatives may happen depending on some minor event along Lola's run.",
 "sy": "Lola receives a phone call from her boyfriend Manni. He lost 100,000 DM in a subway train that belongs to a very bad guy. She has 20 minutes to raise this amount and meet Manni. Otherwise, he will rob a store…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-15",
+"tmid": 104,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1998
 },
@@ -12114,8 +12605,9 @@
 "lg": [],
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -12125,8 +12617,9 @@
 "lg": [],
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -12400,8 +12893,9 @@
 "meet the parents focker in law": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "memorias del subdesarrollo": {
@@ -12529,6 +13023,8 @@
 "v": 4
 },
 "minotaur": {
+"bd": "/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+"ca": "Dmitriy Mazurov, Iris Lebedeva, Varvara Shmykova, Juris Žagars",
 "dr": "Andrey Zvyagintsev",
 "du": 140,
 "gn": [
@@ -12536,13 +13032,21 @@
 "Crime",
 "Thriller"
 ],
+"im": "tt37118301",
 "lg": [
 "ru"
 ],
+"ol": "fr",
+"pp": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+"rt": 7.3,
+"sf": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
 "sy": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 848700,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -12584,6 +13088,8 @@
 "yr": 2026
 },
 "minotaur english subs": {
+"bd": "/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+"ca": "Dmitriy Mazurov, Iris Lebedeva, Varvara Shmykova, Juris Žagars",
 "dr": "Andrey Zvyagintsev",
 "du": 140,
 "gn": [
@@ -12591,14 +13097,21 @@
 "Crime",
 "Thriller"
 ],
+"im": "tt37118301",
 "lg": [
 "ru"
 ],
+"ol": "fr",
+"pp": "/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
 "rt": 7.4,
+"sf": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
 "sy": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tmid": 848700,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -12746,14 +13259,22 @@
 "gn": [
 "Documentary"
 ],
+"im": "tt0104894",
 "lg": [
 "de",
 "cs"
 ],
+"ol": "de",
+"pp": "/2BAYayfVfuuoRTLGHyku7XjFIvm.jpg",
+"sf": "Looks at two communities on either side of the Czech-Austrian border. There's an elderly man in Austria looking for a new wife, and he meets a lone single woman on the Czech side of the border.",
 "sy": "Looks at two communities on either side of the Czech-Austrian border. There's an elderly man in Austria looking for a new wife, and he meets a lone single woman on the Czech side of the border.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 56486,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1992
 },
@@ -13160,20 +13681,29 @@
 "v": 4
 },
 "mysterious skin 4k restoration": {
+"bd": "/fg7n4tQTPnUV5JLjlkI0daeLbbn.jpg",
+"ca": "Joseph Gordon-Levitt, Brady Corbet, Michelle Trachtenberg, Jeffrey Licon",
 "dr": "Gregg Araki",
 "du": 105,
 "gn": [
 "Drama"
 ],
+"im": "tt0370986",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/wgSwDqhl6Rt3cuSCwt5sNpPna3x.jpg",
 "qr": 1,
 "rt": 7.7,
+"sf": "A teenage hustler and a young man obsessed with alien abductions cross paths, together discovering a horrible, liberating truth.",
 "sy": "A teenage hustler and a young man obsessed with alien abductions cross paths, together discovering a horrible, liberating truth.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tmid": 11171,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2004
 },
@@ -13210,18 +13740,27 @@
 "yr": 2026
 },
 "nagi notes": {
+"bd": "/sGO8XaTYMNuTVcKhAKA9dIgKV3v.jpg",
+"ca": "Takako Matsu, Shizuka Ishibashi, Kenichi Matsuyama, Kawaguchi Waku",
 "dr": "Koji Fukada",
 "du": 110,
 "gn": [
 "Drama"
 ],
+"im": "tt28551050",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/jYsIMY0XVZ6CcpfEW2HaUafhtzx.jpg",
+"sf": "Yoriko, an artist living in rural Nagi, is haunted by a former love affair she cannot bear to mourn. When Yuri, a recently separated architect, travels from Tokyo to visit her friend and former sister-in-law, both women find themselves at a crossroad, each searching for ways to let go of the past and define their identities. Yuri's brief escape from the city settles into a quiet confrontation of loss and probing for the two women in bucolic Nagi.",
 "sy": "Yoriko, an artist living in rural Nagi, is haunted by a former love affair she cannot bear to mourn. When Yuri, a recently separated architect, travels from Tokyo to visit her friend and former sister-in-law…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-03",
+"tmid": 1448971,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -13234,8 +13773,9 @@
 "nagi notes_": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "naked": {
@@ -13319,36 +13859,56 @@
 "v": 4
 },
 "naza": {
+"bd": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+"ca": "Yuval Abraham, Benjamin Netanyahu",
 "dr": "Yuval Abraham, Rachel Szor",
 "du": 80,
 "gn": [
 "Documentary"
 ],
+"im": "tt44766123",
 "lg": [
 "he"
 ],
+"ol": "en",
+"pp": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
 "rt": 8.1,
+"sf": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
 "sy": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1755291,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "naza 2026": {
+"bd": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+"ca": "Yuval Abraham, Benjamin Netanyahu",
 "dr": "Yuval Abraham, Rachel Szor",
 "du": 80,
 "gn": [
 "Documentary"
 ],
+"im": "tt44766123",
 "lg": [
 "he"
 ],
+"ol": "en",
+"pp": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
 "rt": 8.1,
+"sf": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
 "sy": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1755291,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -13829,22 +14389,30 @@
 "yr": 2018
 },
 "on the sea": {
+"bd": "/eskKodKZgrh6gOK58MZiyxA5u9v.jpg",
+"ca": "Barry Ward, Lorne MacFadyen, Liz White, Henry Lawfull",
 "dr": "Helen Walsh",
 "du": 111,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt31936369",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/hP4JpQe7F7rcs5lOH97fM7kaSFs.jpg",
 "qr": 1,
 "rt": 7.2,
+"sf": "In a rural town in North Wales, mussel harvester Jack has been married to his wife Maggie for over half of his life. He is troubled by his son Tom, who has little interest in the family trade. When Jack crosses paths with Daniel, an itinerant deckhand, their attraction poses an impossible dilemma.",
 "sy": "In a rural town in North Wales, mussel harvester Jack has been married to his wife Maggie for over half of his life. He is troubled by his son Tom, who has little interest in the family trade. When Jack…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1507796,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2025
 },
@@ -13987,19 +14555,28 @@
 "yr": 1992
 },
 "other mommy": {
+"bd": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
+"ca": "Jessica Chastain, Jay Duplass, Arabella Olivia Clark, Karen Allen",
 "dr": "Rob Savage",
 "du": 93,
 "gn": [
 "Horror"
 ],
+"im": "tt36586020",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
 "rt": 5.9,
+"sf": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
 "sy": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-16",
+"tmid": 1400837,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -14011,24 +14588,35 @@
 "v": 4
 },
 "our house": {
+"bd": "/gbAfXcRSrd7WBRk1pNuZtHHw6cK.jpg",
+"ca": "Thomas Mann, Nicola Peltz Beckham, Kate Moyer, Percy Hynes White",
 "dr": "Anthony Scott Burns",
 "du": 90,
 "gn": [
 "Horror"
 ],
+"im": "tt2018069",
 "lg": [
 "fr",
 "en"
 ],
+"ol": "en",
+"pp": "/u1Qt0HtO4ZYY2qcgM42XUd8xgtA.jpg",
 "rt": 5.6,
+"sf": "Ethan is suffering enormous guilt after his parents are killed in a car accident. He quits a promising future at MIT and work on a revolutionary experiment in order to care for his younger siblings.",
 "sy": "Ethan is suffering enormous guilt after his parents are killed in a car accident. He quits a promising future at MIT and work on a revolutionary experiment in order to care for his younger siblings.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 414191,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2018
 },
 "out of sight": {
+"bd": "/rOvXN8m3l4qNKCdNscLUjxK6I9I.jpg",
+"ca": "George Clooney, Jennifer Lopez, Ving Rhames, Don Cheadle",
 "dr": "Steven Soderbergh",
 "du": 123,
 "gn": [
@@ -14036,14 +14624,21 @@
 "Comedy",
 "Crime"
 ],
+"im": "tt0120780",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/v49q7AMR3pB4M762woWB1NYMCLF.jpg",
 "rt": 6.7,
+"sf": "Meet Jack Foley, a smooth criminal who bends the law and is determined to make one last heist. Karen Sisco is a federal marshal who chooses all the right moves … and all the wrong guys. Now they're willing to risk it all to find out if there's more between them than just the law.",
 "sy": "Meet Jack Foley, a smooth criminal who bends the law and is determined to make one last heist. Karen Sisco is a federal marshal who chooses all the right moves … and all the wrong guys. Now they're willing to…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1389,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1998
 },
@@ -14116,22 +14711,31 @@
 "yr": 2025
 },
 "paisà": {
+"bd": "/zNjp6eolIcpGx11tDbE5eekeHEG.jpg",
+"ca": "Carmela Sazio, Robert Van Loon, Benjamin Emanuel, Raymond Campbell",
 "dr": "Roberto Rossellini",
 "du": 125,
 "gn": [
 "Drama",
 "War"
 ],
+"im": "tt0038823",
 "lg": [
 "it",
 "de",
 "la"
 ],
+"ol": "it",
+"pp": "/r5IGAFASCXmp8m51vUbER3WwVcB.jpg",
 "rt": 7.5,
+"sf": "Six stories unfold in various regions, from Sicily to the northern Po Valley as American military personnel interact with a variety of Italian locals over eighteen months in the push north during the Italian Campaign of WWII as German forces retreat.",
 "sy": "Six stories unfold in various regions, from Sicily to the northern Po Valley as American military personnel interact with a variety of Italian locals over eighteen months in the push north during the Italian…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-21",
+"tmid": 8429,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1946
 },
@@ -14244,6 +14848,8 @@
 "yr": 2024
 },
 "paper tiger": {
+"bd": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+"ca": "Adam Driver, Miles Teller, Scarlett Johansson, Gavin Goudey",
 "dr": "James Gray",
 "du": 115,
 "gn": [
@@ -14251,13 +14857,21 @@
 "Drama",
 "Thriller"
 ],
+"im": "tt34385689",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+"rt": 7.1,
+"sf": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
 "sy": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tmid": 1381273,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -14560,19 +15174,28 @@
 "yr": 1966
 },
 "persona hoe lees ik een film": {
+"bd": "/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg",
+"ca": "Bibi Andersson, Liv Ullmann, Margaretha Krook, Gunnar Björnstrand",
 "dr": "Ingmar Bergman",
 "du": 85,
 "gn": [
 "Drama"
 ],
+"im": "tt0060827",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/cl0HEZT8UfzLqaMrYTvGNHOfPYj.jpg",
 "rt": 8.1,
+"sf": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never receiving any answer.",
 "sy": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-04",
+"tmid": 797,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1966
 },
@@ -14674,6 +15297,8 @@
 "yr": 2021
 },
 "pressure": {
+"bd": "/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+"ca": "Andrew Scott, Brendan Fraser, Kerry Condon, Chris Messina",
 "dr": "Anthony Maras",
 "du": 100,
 "gn": [
@@ -14681,14 +15306,22 @@
 "History",
 "War"
 ],
+"im": "tt32547691",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/gFjEggtrejCN79r6SXRjM269OtG.jpg",
 "rt": 7.7,
+"sf": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
 "sy": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1318413,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -14831,20 +15464,30 @@
 "v": 4
 },
 "primetime": {
+"bd": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+"ca": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher",
 "dr": "Lance Oppenheim\n",
 "du": 108,
 "gn": [
 "Drama",
 "Thriller"
 ],
+"im": "tt34206385",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
 "rt": 6.9,
+"sf": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
 "sy": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1375441,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -14948,18 +15591,27 @@
 "yr": 2025
 },
 "queen at sea": {
+"bd": "/308iVAhH5ByQb0wvaJmY3o79apn.jpg",
+"ca": "Juliette Binoche, Tom Courtenay, Anna Calder-Marshall, Florence Hunt",
 "dr": "Lance Hammer",
 "du": 121,
 "gn": [
 "Drama"
 ],
+"im": "tt27541205",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
+"sf": "As advanced dementia erodes an older woman's ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
 "sy": "Amanda and her stepfather Martin struggle with a moral issue that divides them. Has Amanda’s mother Leslie, who has dementia, lost the ability to make critical decisions in her own best interests? And, if so…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1021848,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -15723,21 +16375,32 @@
 "yr": 2016
 },
 "salvation": {
+"bd": "/xL5eX4090b5TCfKy5wNJdAC0rZz.jpg",
+"ca": "Skeet Ulrich, Ashley Moore, Theo Rossi, Claire Forlani",
 "dr": "Emin Alper",
 "du": 120,
 "gn": [
 "Drama",
 "Mystery"
 ],
+"im": "tt7440398",
 "lg": [
 "tr",
 "ar",
 "ku"
 ],
+"ol": "en",
+"pp": "/k0ux5SqOmCR7b4MUHJL5vY2jNjf.jpg",
+"rt": 6.0,
+"sf": "A foster child bonds with a snake-handling Pentecostal community but uncovers sinister truths. She must choose between reporting pastor's crimes or preserving her newfound support system, risking personal safety for a sense of belonging.",
 "sy": "In a remote village, an exiled clan returns, reviving a decades-old land feud. Seized by divine visions, Mesut challenges his brother’s leadership to save his people. Will this new path bring salvation or…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1563506,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -15978,20 +16641,30 @@
 "yr": 2025
 },
 "sense and sensibility": {
+"bd": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+"ca": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Frank Dillane",
 "dr": "Georgia Oakley",
 "du": 131,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt13609648",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
 "rt": 7.4,
+"sf": "A charming, witty, and deeply relatable story of love and sisterhood.",
 "sy": "A charming, witty, and deeply relatable story of love and sisterhood.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1503762,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -16193,8 +16866,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "she was not alone": {
@@ -16217,8 +16891,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4
 },
 "shorts a house of memories": {
@@ -16711,8 +17386,9 @@
 ],
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -16764,19 +17440,28 @@
 "v": 4
 },
 "stand up": {
+"bd": "/dYUNUepvLA63T7RlKzcuWRYTL6t.jpg",
+"ca": "Lucia Zemene, Daan Buringa, Kendrick Etmon, Hana Hussein",
 "dr": "Mari Sanders",
 "du": 96,
 "gn": [
 "Comedy",
 "Drama"
 ],
+"im": "tt14690630",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/8nAsVMFFimVMUvVA5on51sTDiGE.jpg",
+"sf": "Vera is a fun-loving 23-year-old until her entire life is upended after an accident leaves her in a wheelchair. Struggling to cope with her new reality, she meets Xander, who helps to show her that being in a wheelchair doesn’t mean she’s stuck.",
 "sy": "Mišo has a lifelong dream - to become a successful stand-up comedian. He quits his job to finally start fulfilling this dream. However, he is surprised by his niece Júlia, who arrives unannounced from the USA.…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 1676454,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -17704,6 +18389,8 @@
 "yr": 2026
 },
 "the cat in the hat": {
+"bd": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+"ca": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry",
 "dr": "Erica Rivinoja, Alessandro Carloni",
 "du": 108,
 "gn": [
@@ -17711,18 +18398,27 @@
 "Fantasy",
 "Adventure"
 ],
+"im": "tt2321555",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
 "rt": 7.0,
+"sf": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
 "sy": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 1117898,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "the cat in the hat nl": {
+"bd": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+"ca": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry",
 "dr": "Erica Rivinoja, Alessandro Carloni",
 "du": 114,
 "gn": [
@@ -17730,18 +18426,27 @@
 "Fantasy",
 "Adventure"
 ],
+"im": "tt2321555",
 "lg": [
 "nl"
 ],
+"ol": "en",
+"pp": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
 "rt": 7.0,
+"sf": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
 "sy": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 1117898,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "the cat in the hat ov": {
+"bd": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+"ca": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry",
 "dr": "Erica Rivinoja, Alessandro Carloni",
 "du": 108,
 "gn": [
@@ -17749,17 +18454,27 @@
 "Fantasy",
 "Adventure"
 ],
+"im": "tt2321555",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+"rt": 7.4,
+"sf": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
 "sy": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-10",
+"tmid": 1117898,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "the christophers": {
+"bd": "/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+"ca": "Michaela Coel, Ian McKellen, Jessica Gunning, James Corden",
 "dr": "Steven Soderbergh",
 "du": 100,
 "gn": [
@@ -17767,14 +18482,21 @@
 "Drama",
 "Crime"
 ],
+"im": "tt34966562",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
 "rt": 6.8,
+"sf": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
 "sy": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-21",
+"tmid": 1400357,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2025
 },
@@ -17906,6 +18628,8 @@
 "yr": 2023
 },
 "the crow": {
+"bd": "/503LUrI9juBk1rktOPzxyMUTDEu.jpg",
+"ca": "Bill Skarsgård, FKA twigs, Danny Huston, Josette Simon",
 "dr": "Rupert Sanders",
 "du": 113,
 "gn": [
@@ -17913,14 +18637,21 @@
 "Fantasy",
 "Horror"
 ],
+"im": "tt1340094",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/g8TbOXrNMuqq7AaKqdvqS2oG4ob.jpg",
 "rt": 5.8,
+"sf": "Soulmates Eric and Shelly are brutally murdered when the demons of her dark past catch up with them. Given the chance to save his true love by sacrificing himself, Eric sets out to seek merciless revenge on their killers, traversing the worlds of the living and the dead to put the wrong things right.",
 "sy": "Soulmates Eric and Shelly are brutally murdered when the demons of her dark past catch up with them. Given the chance to save his true love by sacrificing himself, Eric sets out to seek merciless revenge on…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 957452,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2024
 },
@@ -17942,20 +18673,30 @@
 "yr": 2026
 },
 "the cycle of love": {
+"bd": "/jqbyogJrwUM0HBOLYjvZIOb4EQC.jpg",
+"ca": "PK Mahanandia, Lotta von Schedvin, Chirag Lobo, Mina Dale",
 "dr": "Orlando von Einsiedel",
 "du": 98,
 "gn": [
 "Documentary",
 "Romance"
 ],
+"im": "tt38063160",
 "lg": [
 "en",
 "hi"
 ],
+"ol": "en",
+"pp": "/3mUMZQ7mTBtCtnrWA7GhWNIHh7o.jpg",
+"sf": "In 1977, PK Mahanandia, a 23-year-old Delhi street artist from a poor, ‘untouchable’ family, picked up a handful of paintbrushes and a second-hand bicycle and set off on a 6000-mile cross-continent mission - to find Lotta, the woman who had captured his heart. A love story like no other, this is an inspiring, heart-warming, epic true-life adventure about the search for self-belief and risking everything for what your heart tells you.",
 "sy": "Explores the romantic journey of PK Mahanandia, a Delhi street artist who trekked 6,000 miles by bicycle in 1977, venturing across continents to reunite with the woman he loved.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1537518,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2025
 },
@@ -18061,6 +18802,8 @@
 "yr": 2025
 },
 "the devils": {
+"bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+"ca": "Vanessa Redgrave, Oliver Reed, Dudley Sutton, Max Adrian",
 "dr": "Ken Russell",
 "du": 112,
 "gn": [
@@ -18068,15 +18811,23 @@
 "History",
 "Horror"
 ],
+"im": "tt0066993",
 "lg": [
 "en",
 "la"
 ],
+"ol": "en",
+"pp": "/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
 "rt": 7.5,
+"sf": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
 "sy": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 31767,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1971
 },
@@ -18101,6 +18852,8 @@
 "yr": 1971
 },
 "the devils 4k restoration": {
+"bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+"ca": "Vanessa Redgrave, Oliver Reed, Dudley Sutton, Max Adrian",
 "dr": "Ken Russell",
 "du": 112,
 "gn": [
@@ -18108,19 +18861,28 @@
 "History",
 "Horror"
 ],
+"im": "tt0066993",
 "lg": [
 "en",
 "la"
 ],
+"ol": "en",
+"pp": "/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
 "rt": 7.5,
+"sf": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
 "sy": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun’s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.​​​​​​​​​​​​​​​​",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 31767,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1971
 },
 "the devils re release": {
+"bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
+"ca": "Vanessa Redgrave, Oliver Reed, Dudley Sutton, Max Adrian",
 "dr": "Ken Russell",
 "du": 111,
 "gn": [
@@ -18128,14 +18890,21 @@
 "History",
 "Horror"
 ],
+"im": "tt0066993",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg",
 "rt": 7.5,
+"sf": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​​​​​​​",
 "sy": "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 31767,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1971
 },
@@ -18283,19 +19052,29 @@
 "yr": 1996
 },
 "the exorcist": {
+"bd": "/xcjJ5khg2yzOa282mza39Lbrm7j.jpg",
+"ca": "Ellen Burstyn, Linda Blair, Jason Miller, Max von Sydow",
 "dr": "William Friedkin",
 "du": 132,
 "gn": [
 "Horror"
 ],
+"im": "tt0070047",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
 "rt": 7.7,
+"sf": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
 "sy": "When a mysterious entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 9552,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1973
 },
@@ -18306,19 +19085,27 @@
 "v": 4
 },
 "the final insult": {
+"ca": "Ayuko Babu, Misha, Maya Dawson, Kwi Soan Fukui",
 "dr": "Charles Burnett",
 "du": 55,
 "gn": [
 "Documentary",
 "Drama"
 ],
+"im": "tt11006022",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/xGGduRJgjVuDNqSeppBdqoKgcF6.jpg",
+"sf": "This video work intermingles fiction with actuality in a poignant confrontation with homelessness.",
 "sy": "This video work intermingles fiction with actuality in a poignant confrontation with homelessness.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-19",
+"tmid": 586909,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1997
 },
@@ -18663,6 +19450,8 @@
 "yr": 2015
 },
 "the hunger games sunrise on the reaping": {
+"bd": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+"ca": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes",
 "dr": "Francis Lawrence",
 "du": 158,
 "gn": [
@@ -18670,13 +19459,21 @@
 "Action",
 "Adventure"
 ],
+"im": "tt32558705",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+"rt": 7.7,
+"sf": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
 "sy": "Return to the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-28",
+"tmid": 1300968,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -19157,6 +19954,8 @@
 "yr": 1980
 },
 "the odyssey": {
+"bd": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+"ca": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson",
 "dr": "Christopher Nolan",
 "du": 173,
 "gn": [
@@ -19164,18 +19963,28 @@
 "Action",
 "Fantasy"
 ],
+"im": "tt33764258",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
 "rt": 8.0,
+"sf": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
 "sy": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1368337,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "the only living pickpocket in new york": {
+"bd": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+"ca": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito",
 "dr": "Noah Segan",
 "du": 88,
 "gn": [
@@ -19183,13 +19992,21 @@
 "Drama",
 "Thriller"
 ],
+"im": "tt36482679",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+"rt": 7.3,
+"sf": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
 "sy": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-30",
+"tmid": 1458099,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -19265,6 +20082,8 @@
 "yr": 2026
 },
 "the return": {
+"bd": "/vgT0kAaWU88do5RrCfHhXRVPnXM.jpg",
+"ca": "Ralph Fiennes, Juliette Binoche, Charlie Plummer, Marwan Kenzari",
 "dr": "Uberto Pasolini",
 "du": 116,
 "gn": [
@@ -19272,14 +20091,21 @@
 "Drama",
 "Adventure"
 ],
+"im": "tt19861162",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/xSj6EbdwHs3MFT2tRj9L3I7TE5j.jpg",
 "rt": 6.7,
+"sf": "After twenty years away, Odysseus washes up on the shores of Ithaca, haggard and unrecognizable. The king has finally returned home, but much has changed in his kingdom since he left to fight in the Trojan war.",
 "sy": "After twenty years away, Odysseus washes up on the shores of Ithaca, haggard and unrecognizable. The king has finally returned home, but much has changed in his kingdom since he left to fight in the Trojan war.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 975511,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2024
 },
@@ -19679,6 +20505,8 @@
 "yr": 1999
 },
 "the terminator 4k restoration": {
+"bd": "/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+"ca": "Arnold Schwarzenegger, Michael Biehn, Linda Hamilton, Paul Winfield",
 "dr": "James Cameron",
 "du": 107,
 "gn": [
@@ -19686,14 +20514,21 @@
 "Thriller",
 "Science Fiction"
 ],
+"im": "tt0088247",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
 "rt": 7.7,
+"sf": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?",
 "sy": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-15",
+"tmid": 218,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 1984
 },
@@ -19988,18 +20823,26 @@
 "yr": 2024
 },
 "the year of the ghost": {
+"bd": "/kaoQZT8q6KZ8bZbZapNBS6rpZaV.jpg",
 "dr": "Louis Hothothot",
 "du": 93,
 "gn": [
 "Documentary"
 ],
+"im": "tt51734028",
 "lg": [
 "zh"
 ],
+"ol": "zh",
+"pp": "/hJJW6ldWooLIT7mFBYqjV6n7EnZ.jpg",
+"sf": "Following his father's death, Louis Hothothot turns the camera on his mother and sister in China. With fearless affection, he explores how misogyny has affected the lives of the women in his family across generations.",
 "sy": "Following his father's death, Louis Hothothot turns the camera on his mother and sister in China. With fearless affection, he explores how misogyny has affected the lives of the women in his family across…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-06",
+"tmid": 1796553,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -20163,19 +21006,28 @@
 "yr": 1996
 },
 "time and water": {
+"bd": "/yPQA2LHKOzLb4e2iu5M0vj7F5H8.jpg",
+"ca": "Andri Snær Magnason",
 "dr": "Sara Dosa",
 "du": 93,
 "gn": [
 "Documentary"
 ],
+"im": "tt39163015",
 "lg": [
 "en",
 "is"
 ],
+"ol": "en",
+"pp": "/1hksIYHtsHCG70nZKbnrYBPk600.jpg",
+"sf": "Facing the death of his country’s glaciers and the loss of his beloved grandparents, Icelandic writer Andri Snær Magnason turns his archives into a time capsule to hold what is slipping away — family, memory, time, and water.",
 "sy": "Facing the death of his country’s glaciers and the loss of his beloved grandparents, Icelandic writer Andri Snær Magnason turns his archives into a time capsule to hold what is slipping away — family, memory…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1596278,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21019,20 +21871,30 @@
 "v": 4
 },
 "verity": {
+"bd": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+"ca": "Dakota Johnson, Anne Hathaway, Josh Hartnett, Brady Wagner",
 "dr": "Michael Showalter",
 "du": 114,
 "gn": [
 "Mystery",
 "Thriller"
 ],
+"im": "tt32261958",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
 "rt": 6.4,
+"sf": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
 "sy": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1283515,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21131,36 +21993,54 @@
 "yr": 1983
 },
 "vier minus drei": {
+"bd": "/sVTrej8EtW6TtSQPuvtZumikGYO.jpg",
+"ca": "Valerie Pachner, Robert Stadlober, Stefanie Reinsperger, Hanno Koffler",
 "dr": "Adrian Goiginger",
 "du": 121,
 "gn": [
 "Drama"
 ],
+"im": "tt38939444",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/pWosA9XyBhHgxo5hm9x3aDVknwu.jpg",
+"sf": "Barbara and her partner Heli are professional clowns, living out their dream of an alternative, joy filled life with their two children, laughing at what doesn't work out. But when a tragic car accident takes Heli and the children, Barbara is left alone. In the face of unspeakable loss, her belief in humor, hope, and humanity is put to the ultimate test. Can her way of seeing the world — through both its light and shadow — help her find a way back to life? She bets she'll laugh again.",
 "sy": "Barbara and her partner Heli are professional clowns, living out their dream of an alternative, joy filled life with their two children, laughing at what doesn't work out. But when a tragic car accident takes…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1249152,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "violent night 2": {
+"bd": "/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+"ca": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris",
 "dr": "Tommy Wirkola",
 "du": 110,
 "gn": [
 "Action",
 "Comedy"
 ],
+"im": "tt32432428",
 "lg": [
 "en",
 "de"
 ],
+"ol": "en",
+"pp": "/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+"sf": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
 "sy": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tmid": 1078446,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21357,18 +22237,28 @@
 "v": 4
 },
 "wen er maar aan": {
+"bd": "/kGmI1a8QyJOOwHLzdY1Mvqje45o.jpg",
+"ca": "Maike Meijer, Bas Hoeflaak, Matti Stooker, Bianca Krijgsman",
 "dr": "Albert Jan van Rees",
 "du": 90,
 "gn": [
 "Comedy"
 ],
+"im": "tt41265990",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/9Dhs1JzWbYtkBwkNugzfxw1ana9.jpg",
+"sf": "Actress M. is facing menopause, loses her long-running role in a crime series, has to deal with an apathetic teenage son, and her sex life is as dry as toast. She tries to reinvent herself, to prove to herself and to the world that she still has a future ahead of her.",
 "sy": "Actress M. is facing menopause, loses her long-running role in a crime series, has to deal with an apathetic teenage son, and her sex life is as dry as toast. She tries to reinvent herself, to prove to herself…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1748411,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21508,18 +22398,27 @@
 "yr": 1995
 },
 "whispers in may": {
+"bd": "/7YKIVbuYL0CtzwcGhkXDwtQgOjb.jpg",
+"ca": "Jjippupmop Qihuo, Mathxiemop Atnyop, Lhithxamop Itgop, Lhithxamop Itsi",
 "dr": "Dongnan Chen",
 "du": 95,
 "gn": [
 "Documentary"
 ],
+"im": "tt39793111",
 "lg": [
 "ii"
 ],
+"ol": "cn",
+"pp": "/d1GN2LBqmtzMOmuF9QlU4poEm02.jpg",
+"sf": "In the rural Liangshan Mountains, 14-year-old Qihuo and her friends embark on a road trip to find a skirt for her traditional menarche rite of passage.",
 "sy": "In the rural Liangshan Mountains, 14-year-old Qihuo and her friends embark on a road trip to find a skirt for her traditional menarche rite of passage.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-06",
+"tmid": 1009485,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21573,6 +22472,8 @@
 "yr": 2026
 },
 "wicker": {
+"bd": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+"ca": "Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki",
 "dr": "Alex Huston Fischer, Eleanor Wilson",
 "du": 105,
 "gn": [
@@ -21580,17 +22481,28 @@
 "Fantasy",
 "Comedy"
 ],
+"im": "tt29611136",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+"rt": 7.6,
+"sf": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
 "sy": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1195803,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
 "wild horse nine": {
+"bd": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+"ca": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo",
 "dr": "Martin McDonagh",
 "du": 118,
 "gn": [
@@ -21598,13 +22510,22 @@
 "Crime",
 "Thriller"
 ],
+"im": "tt15799564",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+"rt": 7.9,
+"sf": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
 "sy": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 891621,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -21681,6 +22602,8 @@
 "yr": 1957
 },
 "wildwood": {
+"bd": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+"ca": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali",
 "dr": "Travis Knight",
 "du": 131,
 "gn": [
@@ -21688,13 +22611,21 @@
 "Adventure",
 "Fantasy"
 ],
+"im": "tt2056785",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+"rt": 8.5,
+"sf": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
 "sy": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-16",
+"tmid": 791523,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -22027,19 +22958,29 @@
 "yr": 2026
 },
 "youri": {
+"bd": "/jrlbaLXB5nzT2TTN8rzrGixnhUi.jpg",
+"ca": "Levan Gelbakhiani, Joes Brauers, Julia Akkermans, Rick Paul van Mulligen",
 "dr": "Sander Burger",
 "du": 110,
 "gn": [
 "Drama"
 ],
+"im": "tt36217285",
 "lg": [
 "en",
 "nl"
 ],
+"ol": "nl",
+"pp": "/ryJUafgUttvBWv4cmvH6uOiQiyu.jpg",
+"sf": "Amsterdam, 1982. When journalist Jan Brokken meets Youri Egorov – the world-famous Soviet pianist who fled his homeland because of his sexuality – an unexpected friendship begins. Jan, quiet and guarded, is drawn to Youri’s brilliance, excess and freedom; Youri, in turn, recognizes in Jan a kindred outsider. As their bond deepens, Youri inspires Jan the courage to pursue the life he has always postponed: becoming a writer.",
 "sy": "Amsterdam, 1982. When journalist Jan Brokken meets Youri Egorov – the world-famous Soviet pianist who fled his homeland because of his sexuality – an unexpected friendship begins. Jan, quiet and guarded, is…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1593415,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
@@ -22080,6 +23021,8 @@
 "yr": 2015
 },
 "yugly": {
+"bd": "/sJZkcbSeK7CYJW9NP5NcpQIjfdB.jpg",
+"ca": "Washim Abdul Gafoor, Axel Auriant, Olivier Chauvel, Fanny Chelim",
 "dr": "Jérémie Degruson",
 "du": 86,
 "gn": [
@@ -22087,13 +23030,21 @@
 "Animation",
 "Comedy"
 ],
+"im": "tt7081280",
 "lg": [
 "nl"
 ],
+"ol": "fr",
+"pp": "/v0k03CaQh6uFc5Ot8Jjhvr5BMYu.jpg",
+"sf": "Yugly, an irresistibly ugly dog, is determined to compete in the World's Best Dog Show, rallied by a bunch of flamboyant strays.",
 "sy": "Yugly, an irresistibly ugly dog, is determined to compete in the World's Best Dog Show, rallied by a bunch of flamboyant strays.",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1218069,
+"tried": "2026-12-02",
 "v": 4,
 "yr": 2026
 },
