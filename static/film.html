@@ -78,6 +78,19 @@ h3.sh small{font:700 12px var(--body);text-transform:none;color:var(--soft)}
 .sc a.cal{display:grid;place-items:center;width:26px;border:1px solid var(--ctlb);border-left:0;background:var(--card2);color:var(--soft);text-decoration:none}
 .sc a.cal svg{width:15px;height:15px}
 .sc a.cal:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+/* days folded: one row per day, tap for times */
+.days{display:grid;gap:6px;margin-top:10px}
+.day{border:1.5px solid var(--ink);background:var(--card)}
+.dbtn{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:150px minmax(0,1fr) 20px;gap:4px 14px;align-items:center;padding:10px 14px}
+.dbtn:hover{background:var(--card2)}
+.dbtn:focus-visible{outline:3px solid var(--hred);outline-offset:-3px}
+.dbtn .dl{font:400 20px/1 var(--display);text-transform:uppercase}
+.dbtn .dm{font:500 13px/1.4 var(--body);color:var(--mute)}.dbtn .dm b{color:var(--ink);font-weight:800}.dbtn .dm span{color:var(--soft);font-size:12px}
+.dbtn .chev{font-size:12px;color:var(--soft);transition:transform .15s;justify-self:end}
+.day.open .chev{transform:rotate(180deg)}
+.day.open .dbtn{border-bottom:1px solid var(--line)}
+.day .evl{border:0}
+@media(max-width:600px){.dbtn{grid-template-columns:minmax(0,1fr) 20px}.dbtn .dm{grid-column:1;grid-row:2}.dbtn .chev{grid-row:1/3;grid-column:2}}
 .legend{font:500 12px/1.5 var(--body);color:var(--soft)}
 .legend b{color:var(--ink);font-weight:800}
 .more{all:unset;cursor:pointer;display:block;margin:12px auto 0;font:800 12px var(--body);letter-spacing:.06em;text-transform:uppercase;border-bottom:1.5px solid var(--ink)}
@@ -139,10 +152,12 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
   if(!all.length){ $('#main').innerHTML=`<div class="empty">No screenings of this film in the current listings. <a href="index.html#cinema" style="font-weight:800">Back to Cinema</a></div>`; return; }
   // facts
   const lg=(info.lg||first.lg||[]).filter(x=>x!=='xx'), mute=(info.lg||first.lg||[]).includes('xx')&&!lg.length;
-  const dubs=up.some(e=>e.dub);
+  const dubs=up.some(e=>e.dub), allDub=up.length&&up.every(e=>e.dub);
+  // spoken language: always shown, so a missing one is visible instead of silently left out
+  const spoken=mute?'No dialogue':lg.length?langNames(lg)+(dubs?(allDub?' (every screening here is dubbed into Dutch)':' · some screenings dubbed into Dutch'):''):allDub?'Dutch (dubbed version)':'Not listed by the cinemas';
   const gn=[...new Set([...(pick('gn')||[]).map(x=>GMAP[x]).filter(Boolean),...(pick('qr')?['Queer']:[])])];
   const facts=[
-    lg.length||mute?['Spoken',(mute?'No dialogue':langNames(lg))+(dubs?' · some screenings dubbed into Dutch':'')]:null,
+    ['Spoken',spoken],
     pick('dr')?['Director',pick('dr')]:null,
     info.cs?['Cast',info.cs]:null,
   ].filter(Boolean);
@@ -164,23 +179,24 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
     <div class="btns">${info.tr?`<button type="button" class="pri" id="trb">Watch the trailer</button>`:''}${info.cv?`<a href="https://www.cineville.nl/films/${encodeURIComponent(info.cv)}" target="_blank" rel="noopener">Cineville &#8599;</a>`:''}<a href="${im}" target="_blank" rel="noopener">IMDb &#8599;</a><a href="${lb}" target="_blank" rel="noopener">Letterboxd &#8599;</a></div></div>`;
   const trb=$('#trb'); if(trb) trb.onclick=()=>{ let t=$('#trailer'); if(t){ t.remove(); trb.textContent='Watch the trailer'; return; } t=document.createElement('div'); t.id='trailer'; t.innerHTML=`<video controls autoplay playsinline src="${esc(info.tr)}"></video>`; hero.appendChild(t); trb.textContent='Close the trailer'; };
   // screenings, by day, then cinema
-  let en=false;
+  let en=false; const OPEN=new Set();   // days start folded: you see when it is on, tap a day for the times
   const draw=()=>{
     const list=up.filter(e=>!en||!e.nl);   // same rule as the Cinema tab
     if(!up.length){ $('#main').innerHTML=`<h3 class="sh">Screenings</h3><div class="empty">No more screenings in the current listings.</div>`; return; }
     const by={}; list.forEach(e=>(by[e.d]=by[e.d]||[]).push(e));
-    const days=Object.keys(by).sort(), SHOW=5;
+    const days=Object.keys(by).sort();
     const nc=new Set(list.map(e=>e.v)).size;
     let h=`<h3 class="sh">Screenings <small>${list.length} coming up at ${nc} ${nc===1?'cinema':'cinemas'}</small></h3>
       <div class="tools"><label class="sw"><input type="checkbox" id="enf"${en?' checked':''}><span class="trk"><i></i></span>English-friendly only</label></div>`;
-    h+=days.map((d,j)=>{ const cm=new Map(); by[d].forEach(e=>{ if(!cm.has(e.v)) cm.set(e.v,[]); cm.get(e.v).push(e); });
-      return `<div class="dgrp${j>=SHOW?' later':''}"${j>=SHOW?' hidden':''}><div class="dh">${dayLabel(d)}<small>${by[d].length} ${by[d].length===1?'screening':'screenings'}</small></div><div class="evl">${[...cm.entries()].map(([v,s])=>`<div class="cin"><b><a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>${s[0].ar?`<small>${esc(s[0].ar)}</small>`:''}</b><div class="shows">${s.map(e=>`<span class="sc"><a class="st" href="${esc(e.u||'#')}" target="_blank" rel="noopener" title="Tickets at ${esc(v)}">${e.h||'Time?'}${e.p?`<span>${esc(e.p.replace(/^from /i,''))}</span>`:''}${subH(e)}</a>${e.h?`<a class="cal" href="${esc(calUrl(e,title,pick('du')))}" target="_blank" rel="noopener" title="Add ${e.h} at ${esc(v)} to your calendar" aria-label="Add to calendar">${CAL}</a>`:''}</span>`).join('')}</div></div>`).join('')}</div></div>`; }).join('');
+    h+=`<div class="days">`+days.map(d=>{ const cm=new Map(); by[d].forEach(e=>{ if(!cm.has(e.v)) cm.set(e.v,[]); cm.get(e.v).push(e); });
+      const open=OPEN.has(d), times=by[d].map(e=>e.h).filter(Boolean).sort(), span=times.length?(times[0]===times[times.length-1]?times[0]:times[0]+' to '+times[times.length-1]):'';
+      const names=[...cm.keys()], cin=names.length>3?names.slice(0,3).join(', ')+' +'+(names.length-3):names.join(', ');
+      return `<div class="day${open?' open':''}"><button type="button" class="dbtn" data-d="${d}" aria-expanded="${open}"><span class="dl">${dayLabel(d)}</span><span class="dm"><b>${by[d].length} ${by[d].length===1?'screening':'screenings'}</b>${span?` · ${span}`:''}<br><span>${esc(cin)}</span></span><span class="chev" aria-hidden="true">&#9662;</span></button>${open?`<div class="evl">${[...cm.entries()].map(([v,s])=>`<div class="cin"><b><a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>${s[0].ar?`<small>${esc(s[0].ar)}</small>`:''}</b><div class="shows">${s.map(e=>`<span class="sc"><a class="st" href="${esc(e.u||'#')}" target="_blank" rel="noopener" title="Tickets at ${esc(v)}">${e.h||'Time?'}${e.p?`<span>${esc(e.p.replace(/^from /i,''))}</span>`:''}${subH(e)}</a>${e.h?`<a class="cal" href="${esc(calUrl(e,title,pick('du')))}" target="_blank" rel="noopener" title="Add ${e.h} at ${esc(v)} to your calendar" aria-label="Add to calendar">${CAL}</a>`:''}</span>`).join('')}</div></div>`).join('')}</div>`:''}</div>`; }).join('')+`</div>`;
     if(!days.length) h+=`<div class="empty">No English-friendly screenings listed.</div>`;
-    if(days.length>SHOW) h+=`<button class="more" id="morebtn" type="button">Show ${days.length-SHOW} more days</button>`;
     h+=`<p class="legend"><b>NL subs, EN subs:</b> subtitles as the cinema lists them. <b>NL dub:</b> dubbed into Dutch. No label: the cinema does not say. <b>English-friendly only:</b> hides screenings we know have no English (not spoken in English, no English subtitles). The calendar button saves the screening with the film's length${up.some(e=>e.ch)?' (plus about 20 minutes of ads at Pathé and Vue)':''}.</p>`;
     $('#main').innerHTML=h;
     $('#enf').onchange=ev=>{ en=ev.target.checked; draw(); };
-    const mb=$('#morebtn'); if(mb) mb.onclick=()=>{ document.querySelectorAll('.dgrp.later').forEach(x=>x.hidden=false); mb.remove(); };
+    document.querySelectorAll('.dbtn').forEach(b=>b.onclick=()=>{ const d=b.dataset.d; OPEN.has(d)?OPEN.delete(d):OPEN.add(d); const y=b.getBoundingClientRect().top; draw(); const nb=document.querySelector(`.dbtn[data-d="${d}"]`); if(nb) window.scrollBy(0,nb.getBoundingClientRect().top-y); });
   };
   draw();
 }).catch(()=>{ $('#main').innerHTML='<div class="empty">Could not load the listings. Try again in a moment.</div>'; });
