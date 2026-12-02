@@ -2001,7 +2001,7 @@ const subH = e => e.dub ? '<em class="sub dub" title="Dubbed into Dutch">NL dub<
 const filmUrl = k => "film.html#"+encodeURIComponent(k);
 const imgUrl = (u,w) => !u ? "" : /imgix\.net/.test(u) ? `${u}?w=${w}&auto=format,compress` : u;
 /* Pictures on the cards. PIC: "" (none), "still" or "poster". LOOK: "copy" (photocopy) or "colour". */
-let PIC="still", LOOK="copy";
+let PIC="poster", LOOK="copy";   // Gil's pick (2 Dec): poster, photocopy
 function showsH(f){
   const by=new Map(); f.s.forEach(e=>{ const v=e.v||"Unknown"; if(!by.has(v)) by.set(v,[]); by.get(v).push(e); });
   const rows=[...by.entries()];   // already in order of each cinema's first showing
@@ -2019,8 +2019,8 @@ function filmCard(f){
   const lg=(f.lg||info.lg||[]).filter(x=>x!=="xx"), mute=(f.lg||info.lg||[]).includes("xx")&&!lg.length;
   const m=[f.yr,f.du?f.du+" min":"",f.dr,lg.length?langNames(lg):mute?"No dialogue":""].filter(Boolean);
   const gq=f.g&&f.g.has("Queer"), gs=[...(f.g||[])].filter(x=>x!=="Queer").slice(0,2).concat(gq?["Queer"]:[]), g=gs[0];
-  const pu=PIC==="still"?(info.st||""):PIC==="poster"?(info.ps||""):"";
-  const pic=pu?`<a class="fpic" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="${esc(imgUrl(pu,PIC==="still"?420:220))}" alt=""></a>`:"";
+  const pu=PIC==="still"?(info.st||info.ps||""):PIC==="poster"?(info.ps||info.st||""):"";   // no poster yet: the still, cropped to the same shape
+  const pic=pu?`<a class="fpic" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="${esc(imgUrl(pu,PIC==="still"?420:240))}" alt=""></a>`:"";
   return `<article class="film${pic?" has-pic":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[g]||"#8A857F"}">${pic}<div class="fbody">
     <h3 class="ftl"><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
     ${m.length?`<p class="fm">${esc(m.join(" · "))}</p>`:""}<div class="gts">${gs.map(x=>`<span class="gtag" style="--gc:${GCOL[x]||"#8A857F"}"><i></i>${esc(x)}</span>`).join("")}</div>
