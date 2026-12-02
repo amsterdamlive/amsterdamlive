@@ -1,15 +1,23 @@
 name: Refresh agenda
 
 on:
+  # The clock: cron-job.org presses "Run workflow" (workflow_dispatch) on time, because GitHub's own
+  # schedule ran hours late or not at all (nothing ran on the morning of 2 Dec 2026).
+  #   full  ~06:17 and ~15:17 UTC: every source, twice a day, so small venue sites are not visited more often
+  #   quick ~09:17, 12:17, 18:17 and 21:17 UTC: only the sources that change during the day (Resident Advisor,
+  #         protest agendas, radar, City of Amsterdam, Luma; see QUICK in fetch.py). Every 3 hours, not hourly,
+  #         so the big agendas are less likely to block us.
+  # The GitHub schedule below is only a backup, at the same times. Keep it in step with "Decide quick or full".
   schedule:
-    # Full refresh: every source, twice a day, so small venue sites are not visited more often than needed.
-    # Off the hour, because GitHub delays runs scheduled on the hour the most.
-    - cron: "17 5,14 * * *"      # ~07:17 and 16:17 Amsterdam (06:17 and 15:17 in winter)
-    # Quick refresh, hourly from morning to past midnight: only the sources that change during the day
-    # (Resident Advisor, protest agendas, radar, City of Amsterdam, Luma; see QUICK in fetch.py).
-    # Every other source keeps the events of the last full refresh. Keep this line in step with "Decide quick or full".
-    - cron: "47 6-23 * * *"
-  workflow_dispatch: {}     # "Run workflow" button for a manual refresh
+    - cron: "17 5,14 * * *"         # full
+    - cron: "17 9,12,18,21 * * *"   # quick
+  workflow_dispatch:      # "Run workflow" button, and the cron-job.org clock
+    inputs:
+      mode:
+        description: "full = every source; quick = only the sources that change during the day"
+        type: choice
+        options: [full, quick]
+        default: full
   push:
     branches: [main]
 
@@ -45,10 +53,10 @@ jobs:
             if [ -n "$changed" ] && ! echo "$changed" | grep -qvE '^(template\.html|README\.md|static/[^/]+\.html)$'; then fast=true; fi
           fi
           quick=false
-          if [ "${{ github.event.schedule }}" = "47 6-23 * * *" ]; then quick=true; fi
+          if [ "${{ github.event.schedule }}" = "17 9,12,18,21 * * *" ] || [ "${{ inputs.mode }}" = "quick" ]; then quick=true; fi
           echo "fast=$fast" >> "$GITHUB_OUTPUT"
           echo "quick=$quick" >> "$GITHUB_OUTPUT"
-          echo "Design-only path: $fast; hourly quick refresh: $quick"
+          echo "Design-only path: $fast; quick refresh: $quick"
 
       - uses: actions/setup-python@v5
         with:

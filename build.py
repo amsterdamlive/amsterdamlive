@@ -560,7 +560,7 @@ def main():
         last = max(e["d"] for e in own)
         # Own site unreachable this run (events kept from last time): drop only the copies of those kept events,
         # so shows announced since then still come in through I amsterdam or RA.
-        # (The hourly quick refresh keeps most sources on purpose: there the copies are dropped as usual.)
+        # (The quick refresh keeps most sources on purpose: there the copies are dropped as usual.)
         stale = src in kept and not os.environ.get("QUICK_REFRESH")
         by_day = {}
         if stale:

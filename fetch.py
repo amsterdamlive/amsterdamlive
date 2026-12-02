@@ -431,7 +431,7 @@ def fetch_detail(status, today, key):
     status[key + "_detail"] = f"ok ({got} pages)"
 
 
-# Sources that change during the day and are cheap to read: the hourly quick refresh reads only these
+# Sources that change during the day and are cheap to read: the quick refresh (every 3 hours) reads only these
 # (python3 fetch.py --quick); every other source keeps the events of the last full refresh (see build.py).
 QUICK = {"ra", "radar", "watkanikdoen", "xr", "rightsforum", "activismeagenda", "aktieagenda", "socialisme", "amsterdamcal", "luma"}
 
