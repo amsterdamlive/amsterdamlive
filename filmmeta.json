@@ -179,6 +179,24 @@
 "v": 4,
 "yr": 2026
 },
+"a fox under a pink moon": {
+"dr": "Mehrdad Oskouei",
+"du": 76,
+"gn": [
+"Documentary"
+],
+"lg": [
+"fa",
+"tr"
+],
+"sy": "At just 16, Soraya is already creating stunning drawings and sculptures that are as beautiful as they are dark. This strong-willed Afghan sculptor and illustrator has been trying for five years to escape Iran…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2025
+},
 "a geisha s diary": {
 "dr": "Yūzō Kawashima",
 "du": 99,
@@ -3172,6 +3190,13 @@
 "tried": "2026-11-08",
 "v": 4
 },
+"cinédialoog time and water": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4
+},
 "citizen osama": {
 "dr": "Ahmed Hassouna",
 "du": 68,
@@ -4654,6 +4679,24 @@
 "tried": "2026-11-30",
 "v": 4,
 "yr": 2022
+},
+"domani interrogo": {
+"dr": "Umberto Riccioni Carteni",
+"du": 95,
+"gn": [
+"Drama"
+],
+"lg": [
+"it"
+],
+"rt": 6.6,
+"sy": "An English teacher at technical school in the outskirts of Rome knows that her twenty-four eighteen-year-old students do not consider her a human being, speak ill of her, are ready to contest her and feel a…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2026
 },
 "donnie darko": {
 "dr": "Richard Kelly",
@@ -6314,6 +6357,13 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-11",
+"v": 4
+},
+"film lecture through a glass darkly the life and films of ingmar bergman": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
 "v": 4
 },
 "film lecture time after time over herhaling in films en andere verhalen": {
@@ -12943,6 +12993,25 @@
 "tried": "2026-10-14",
 "v": 4
 },
+"muganga": {
+"dr": "Marie-Hélène Roux",
+"du": 105,
+"gn": [
+"History",
+"Drama"
+],
+"lg": [
+"fr"
+],
+"rt": 7.5,
+"sy": "Denis Mukwege, a Congolese doctor, pastor and future Nobel Peace Prize laureate, meets Guy Cadière, a Belgian surgeon and atheist. Despite their differences, they unite for a common purpose: to restore the…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2025
+},
 "museumnacht 2026": {
 "tm5": true,
 "tmdb": true,
@@ -16941,6 +17010,26 @@
 "v": 4,
 "yr": 1994
 },
+"tales from the hood": {
+"dr": "Rusty Cundieff",
+"du": 98,
+"gn": [
+"Horror",
+"Crime",
+"Thriller"
+],
+"lg": [
+"en"
+],
+"rt": 6.3,
+"sy": "A strange mortician tells four horrific tales to three drug dealers that he traps in a local funeral parlor.",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 1995
+},
 "taming the garden": {
 "dr": "Salomé Jashi",
 "du": 92,
@@ -20049,6 +20138,23 @@
 "v": 4,
 "yr": 2026
 },
+"tin castle film soep": {
+"dr": "Alexander Murphy",
+"du": 106,
+"gn": [
+"Documentary"
+],
+"lg": [
+"en"
+],
+"sy": "Along a long-forgotten road, the O’Reillys live in a rundown trailer stranded in the middle of the fields. Pa’, Lisa, and their ten children weather the seasons in their tin castle, heirs to a way of life on…",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2026
+},
 "to die for": {
 "dr": "Gus Van Sant",
 "du": 106,
@@ -20526,6 +20632,13 @@
 "tried": "2026-11-06",
 "v": 4,
 "yr": 2026
+},
+"uitkijk x simulacrum wr mysteries of the organism 1971": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4
 },
 "ukrainian new wave coming closer": {
 "tm5": true,

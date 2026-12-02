@@ -389,6 +389,12 @@
 "skip": true,
 "q": "not found"
 },
+"Amsterdamse Poort": {
+"lat": 52.31413,
+"lon": 4.95296,
+"q": "name",
+"area": "Zuidoost"
+},
 "Analogue Shop": {
 "lat": 52.37155,
 "lon": 4.90417,
@@ -1433,6 +1439,12 @@
 "skip": true,
 "q": "not found"
 },
+"Café de Muurbloem": {
+"lat": 52.3742,
+"lon": 4.87769,
+"q": "name",
+"area": "Centrum"
+},
 "Calvijn College / Mundus college": {
 "lat": 52.35587,
 "lon": 4.83163,
@@ -2427,6 +2439,12 @@
 "skip": true,
 "q": "not found"
 },
+"Dome Concerts": {
+"lat": 52.31341,
+"lon": 4.93712,
+"q": "name",
+"area": "Zuidoost"
+},
 "Dominicuskerk": {
 "lat": 52.37701,
 "lon": 4.89333,
@@ -2462,6 +2480,10 @@
 "lon": 4.89933,
 "q": "name",
 "area": "Centrum"
+},
+"EDGE Stadium": {
+"skip": true,
+"q": "not found"
 },
 "EM Studio Gallery": {
 "lat": 52.37419,
@@ -4581,6 +4603,18 @@
 "q": "name",
 "area": "West"
 },
+"OBA Buitenveldert": {
+"lat": 52.33261,
+"lon": 4.87595,
+"q": "name",
+"area": "Zuid"
+},
+"OBA De Hallen": {
+"lat": 52.3669,
+"lon": 4.86889,
+"q": "name",
+"area": "West"
+},
 "OBA Javaplein": {
 "lat": 52.36418,
 "lon": 4.93883,
@@ -5873,6 +5907,12 @@
 "q": "name",
 "area": "Zuidoost"
 },
+"Stadsloket Noord, Burgerzaal": {
+"lat": 52.40093,
+"lon": 4.93298,
+"q": "name",
+"area": "Noord"
+},
 "Stadsloket Oost": {
 "lat": 52.35675,
 "lon": 4.9309,
@@ -6292,6 +6332,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"TechInc (Technologia Incognita)": {
+"lat": 52.34557,
+"lon": 4.82646,
+"q": "addr",
+"area": "Nieuw-West"
+},
 "Technologia Incognita": {
 "lat": 52.34557,
 "lon": 4.82646,
@@ -6619,6 +6665,12 @@
 "Theatercafé De Roode Remise": {
 "skip": true,
 "q": "not found"
+},
+"Theaterzaal Ru Paré": {
+"lat": 52.36256,
+"lon": 4.83859,
+"q": "name",
+"area": "Nieuw-West"
 },
 "Three Sisters Pub": {
 "lat": 52.36646,
@@ -7254,6 +7306,12 @@
 "skip": true,
 "q": "not found"
 },
+"Winkelcentrum Hogeweij": {
+"lat": 52.38008,
+"lon": 4.82247,
+"q": "name",
+"area": "Nieuw-West"
+},
 "Winternights Maastricht": {
 "skip": true,
 "q": "not found"
@@ -7263,6 +7321,12 @@
 "lon": 5.0411,
 "q": "name",
 "area": "Weesp"
+},
+"Woonproject Hoogte": {
+"lat": 52.36689,
+"lon": 4.9228,
+"q": "addr",
+"area": "Centrum"
 },
 "World Trade Center (Amsterdam)": {
 "lat": 52.33654,

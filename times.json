@@ -281,6 +281,11 @@
 "eh": "15:00",
 "chk": "2026-10-29"
 },
+"https://marineterrein.nl/agenda/inloopworkshop-glinsterende-kersthangers": {
+"h": "14:00",
+"eh": "16:30",
+"chk": "2026-12-02"
+},
 "https://marineterrein.nl/agenda/klankconcerten-met-de-gongluider-van-amsterdam": {
 "h": "18:00",
 "eh": "19:00",
@@ -320,6 +325,16 @@
 "h": "11:00",
 "eh": "15:00",
 "chk": "2026-11-27"
+},
+"https://marineterrein.nl/agenda/workshop-kerstkaarten-borduren-versturen": {
+"h": "14:00",
+"eh": "16:00",
+"chk": "2026-12-02"
+},
+"https://marineterrein.nl/agenda/workshop-kerststerren-maken-2": {
+"h": "14:00",
+"eh": "16:00",
+"chk": "2026-12-02"
 },
 "https://parallel.am/programme/antidoto-ade": {
 "h": "17:00",
@@ -727,6 +742,10 @@
 "eh": null,
 "chk": "2026-10-26"
 },
+"https://tolhuistuin.nl/en/events/care-pop-up-expo": {
+"none": true,
+"chk": "2026-12-02"
+},
 "https://tolhuistuin.nl/en/events/chanel-beads": {
 "h": "19:30",
 "eh": null,
@@ -860,6 +879,30 @@
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
 "chk": "2026-11-22"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
+"none": true,
+"chk": "2026-12-02"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -1399,6 +1442,10 @@
 "none": true,
 "chk": "2026-11-05"
 },
+"https://tolhuistuin.nl/en/events/new-energy-2": {
+"none": true,
+"chk": "2026-12-02"
+},
 "https://tolhuistuin.nl/en/events/new-energy?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
 "chk": "2026-10-26"
@@ -1672,6 +1719,46 @@
 "eh": null,
 "chk": "2026-10-26"
 },
+"https://tolhuistuin.nl/en/events/the-space-choir/10": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/11": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/12": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/13": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/14": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/15": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/16": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/17": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
 "https://tolhuistuin.nl/en/events/the-space-choir/18": {
 "h": "17:30",
 "eh": null,
@@ -1701,6 +1788,11 @@
 "h": "20:00",
 "eh": null,
 "chk": "2026-10-11"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/24": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/28": {
 "h": "20:00",
@@ -1746,6 +1838,11 @@
 "h": "17:30",
 "eh": null,
 "chk": "2026-10-11"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/4": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/40": {
 "h": "20:00",
@@ -1797,6 +1894,11 @@
 "eh": null,
 "chk": "2026-10-11"
 },
+"https://tolhuistuin.nl/en/events/the-space-choir/5": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
 "https://tolhuistuin.nl/en/events/the-space-choir/50": {
 "h": "20:00",
 "eh": null,
@@ -1847,6 +1949,11 @@
 "eh": null,
 "chk": "2026-10-11"
 },
+"https://tolhuistuin.nl/en/events/the-space-choir/6": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
 "https://tolhuistuin.nl/en/events/the-space-choir/60": {
 "h": "20:00",
 "eh": null,
@@ -1871,6 +1978,21 @@
 "h": "20:00",
 "eh": null,
 "chk": "2026-10-11"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/7": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/8": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/9": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-02"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw/22": {
 "h": "17:30",
@@ -2652,6 +2774,26 @@
 "none": true,
 "chk": "2026-11-29"
 },
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-314": {
+"h": "17:00",
+"chk": "2026-12-02"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-315": {
+"h": "17:00",
+"chk": "2026-12-02"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-316": {
+"h": "17:00",
+"chk": "2026-12-02"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-317": {
+"h": "17:00",
+"chk": "2026-12-02"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-318": {
+"h": "17:00",
+"chk": "2026-12-02"
+},
 "https://www.dehallen-amsterdam.nl/en/agenda/denim-city-future-heroes": {
 "none": true,
 "chk": "2026-10-25"
@@ -2892,7 +3034,7 @@
 "eh": "21:50"
 }
 },
-"chk": "2026-11-20"
+"chk": "2026-12-02"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/barok-dagen-weesp": {
 "dates": {
@@ -3287,6 +3429,19 @@
 },
 "chk": "2026-11-29"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lovng-room-livemuziekavond-in-cafe-de-muurbloem": {
+"dates": {
+"2026-12-03": {
+"h": "20:00",
+"eh": "21:30"
+},
+"2026-12-10": {
+"h": "20:00",
+"eh": "21:35"
+}
+},
+"chk": "2026-12-02"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lucky-fonz-iii": {
 "dates": {
 "2026-11-14": {
@@ -3456,6 +3611,15 @@
 }
 },
 "chk": "2026-11-29"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/silent-discos-op-ongelooflijke-plekken": {
+"dates": {
+"2026-12-12": {
+"h": "18:30",
+"eh": "21:00"
+}
+},
+"chk": "2026-12-02"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sinterklaasconcert-4": {
 "dates": {
@@ -4933,6 +5097,19 @@
 }
 },
 "chk": "2026-10-20"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/siddhartha": {
+"dates": {
+"2027-01-23": {
+"h": "20:00",
+"eh": "21:30"
+},
+"2027-01-24": {
+"h": "15:00",
+"eh": "16:30"
+}
+},
+"chk": "2026-12-02"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/signalen-van-boven": {
 "dates": {
