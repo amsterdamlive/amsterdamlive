@@ -389,6 +389,7 @@ def extra_jobs(status, today, want):
     add("plukdeliefde", _dir_job(status, "plukdeliefde", label="Amsterdam entries"))
     add("knit", _dir_job(status, "knit", label="nights"))
     add("museumprices", _file_job(status, "museumprices", "museumprices.json", "museums"))
+    add("cinevillelang", _file_job(status, "cinevillelang", "cinevillelang.json", "screenings"))
     # Protest and activism agendas: national lists, the parsers keep Amsterdam only. A failure keeps the previous events (see build.py).
     def protest_job(key):
         def run():

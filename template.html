@@ -1940,7 +1940,7 @@ function showsH(f){
   const by=new Map(); f.s.forEach(e=>{ const v=e.v||"Unknown"; if(!by.has(v)) by.set(v,[]); by.get(v).push(e); });
   const rows=[...by.entries()];   // already in order of each cinema's first showing
   const exp=cinState.exp.has(f.k), vis=exp?rows:rows.slice(0,CIN_SHOWN);
-  const row=([v,list])=>`<div class="cin"><b>${v==="Unknown"?esc(v):`<a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>`}</b><div>${list.map(e=>{ const [pt]=priceBits(e); return `<a class="st" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"Time?"}${pt?`<span>${esc(pt.replace(/^from /,""))}</span>`:""}${e.sb&&e.sb.length?`<em>${esc(e.sb.map(x=>x.toUpperCase()).join("/"))} subs</em>`:""}</a>`; }).join("")}</div></div>`;
+  const row=([v,list])=>`<div class="cin"><b>${v==="Unknown"?esc(v):`<a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>`}</b><div>${list.map(e=>{ const [pt]=priceBits(e); return `<a class="st" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"Time?"}${pt?`<span>${esc(pt.replace(/^from /,""))}</span>`:""}${e.sb&&e.sb.includes("en")?`<em>EN subs</em>`:""}</a>`; }).join("")}</div></div>`;
   return `<div class="shows2">${vis.map(row).join("")}</div>${!exp&&rows.length>CIN_SHOWN?`<button class="morec" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-CIN_SHOWN} more cinemas</button>`:""}`;
 }
 let lastFilms=new Map();
@@ -1966,7 +1966,7 @@ function renderCin(){
   const gOn=cinState.gn||new Set(genres);
   const list=CIN.filter(e=>e.d===cinState.day && cinOk(e));
   const films=new Map();
-  list.forEach(e=>{ const k=fk(e); if(!films.has(k)) films.set(k,{t:e.t,k,s:[],g:new Set()}); const f=films.get(k); f.s.push(e); gOf(e).forEach(x=>f.g.add(x)); for(const x of ["yr","du","dr","lg","rt","sy"]) if(e[x]&&!f[x]) f[x]=e[x]; });
+  list.forEach(e=>{ const k=fk(e); if(!films.has(k)) films.set(k,{t:e.t,k,s:[],g:new Set()}); const f=films.get(k); f.s.push(e); gOf(e).forEach(x=>f.g.add(x)); for(const x of ["yr","du","dr","rt","sy"]) if(e[x]&&!f[x]) f[x]=e[x]; if(e.lg&&!e.dub&&!f.lg) f.lg=e.lg; });   // language from a screening that is not dubbed
   const arr=[...films.values()].map(f=>({...f,s:f.s.sort((a,b)=>(a.h||"99").localeCompare(b.h||"99"))}))
     .sort((a,b)=>(a.s[0].h||"99").localeCompare(b.s[0].h||"99")||a.t.localeCompare(b.t));
   // how many times each film plays over the 7 days from the chosen day, with the current filters

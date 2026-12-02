@@ -584,6 +584,22 @@ def main():
         import filmmeta
         filmmeta.enrich(events, today)
     except Exception as ex: print(f"  !! film info lookup failed ({ex}); continuing without it")
+    try:                                             # exact spoken language and subtitles per screening (Cineville), Pathe and Vue rule
+        cl = importlib.import_module("cinevillelang")
+        f_cl = os.path.join(DATA, "cinevillelang.json")
+        n_cl = cl.apply(events, json.load(open(f_cl))) if os.path.exists(f_cl) else 0
+        n_ch = cl.chains(events)
+        print(f"  film language: {n_cl} screenings matched to Cineville, {n_ch} Pathe and Vue screenings")
+    except Exception as ex: print(f"  !! film language skipped ({ex})")
+    films_out = {}
+    try:                                             # one entry per film (pictures, trailer, cast, IMDb) for the film page and Cinema tab
+        import films, filmmeta
+        try: fm_cache = json.load(open(filmmeta.CACHE))
+        except Exception: fm_cache = {}
+        films_out = films.build(events, fm_cache, films.load_previous(prev), filmmeta.norm)
+        print(f"  films.json: {len(films_out)} films, {sum(1 for f in films_out.values() if f.get('st'))} with a still, "
+              f"{sum(1 for f in films_out.values() if f.get('ps'))} with a poster, {sum(1 for f in films_out.values() if f.get('im'))} with an IMDb id")
+    except Exception as ex: print(f"  !! films.json skipped ({ex})")
     try:                                             # museum admission for exhibitions that have no price of their own
         mp = importlib.import_module("museumprices")
         n_mp = mp.apply(events, mp.load(os.path.join(DATA, "museumprices.json")))
@@ -600,6 +616,7 @@ def main():
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     json.dump({"updated": stamp, "events": events, "sources": src}, open(os.path.join(out, "events.json"), "w"),
               ensure_ascii=False, separators=(",", ":"))
+    json.dump(films_out, open(os.path.join(out, "films.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     import shutil
     for d in ("fonts", "static"):                    # fonts are served from this site; static/ holds the About and venue pages
         sdir = os.path.join(HERE, d)

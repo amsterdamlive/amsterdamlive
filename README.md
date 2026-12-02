@@ -49,6 +49,25 @@ elsewhere but not filled in on the site yet.
 Event field names in `events.json`: t title, d date, ed end date, h/eh start/end time, v venue, u link, c category,
 p price, b short description, s source, nl looks Dutch-language, to original title when translated, la/lo coordinates,
 ar district, a also listed on.
+Film screenings also carry: lg spoken languages, sb subtitle languages, dub dubbed into Dutch, ef English-friendly
+(English spoken or English subtitles), yr/du/dr/gn/rt/sy year, minutes, director, genres, TMDB score, short synopsis.
+
+## Film language, pictures and film pages (2 Dec 2026)
+
+- `parsers/cinevillelang.py` reads Cineville's public screenings API for the 21 Amsterdam member cinemas (one request a
+  second, full refresh only). Each of our screenings at those cinemas is matched to Cineville's (same cinema, start within
+  10 minutes, same film) and gets the exact spoken languages and the subtitles shown that night. Some cinemas never fill
+  in subtitles at Cineville, so an empty list counts as "not listed", never as "no subtitles".
+- Pathé and Vue (Filmladder): Dutch practice is the original language with Dutch subtitles; `(NL)` in the title means
+  dubbed into Dutch (`dub`), `(OV)` the original version of a dubbed film.
+- `films.py` writes `films.json`, one entry per film keyed like the Cinema tab groups films: still and poster (Cineville
+  first, else TMDB), trailer, cast, Cineville page, IMDb and TMDB ids, full synopsis. These facts are moved out of
+  `events.json` so they are not repeated on every screening. Quick and design-only refreshes carry them over from the
+  previous `films.json`.
+- `filmmeta.py` also saves TMDB's poster, backdrop, IMDb id, cast and full synopsis (`tm7`), at most 120 older titles per
+  full refresh, and only from a TMDB film whose year matches (give or take one), so a remake never lends its poster.
+- `static/film.html#<film key>` is the film page. `static/cinema-preview.html` is the Cinema tab preview with pictures
+  (not linked from the site until approved).
 
 ## Luma
 

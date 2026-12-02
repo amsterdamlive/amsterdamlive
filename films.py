@@ -1,0 +1,71 @@
+"""films.json: one entry per film, for the film page and the pictures on the Cinema tab.
+
+events.json has one row per screening. Facts that belong to the film (picture, trailer, cast, full synopsis, IMDb id,
+Cineville page) would repeat on every row, so build.py moves them here instead, keyed the same way the Cinema tab
+groups screenings (filmKey in template.html: lower case, no bracketed bits, letters and digits only).
+
+Where a picture comes from, in order:
+  still   Cineville's cover image, else TMDB's backdrop
+  poster  Cineville's poster, else TMDB's poster
+A quick or design-only refresh has no fresh Cineville data, so missing film facts are carried over from the
+previous films.json.
+"""
+import json, re, subprocess
+
+MOVE = ("cv", "ps", "st", "tr", "cs")          # per-film facts that leave events.json
+TMDB_IMG = "https://image.tmdb.org/t/p/"
+
+
+def key(t):
+    k = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", (t or "").lower())
+    k = re.sub(r"[\W_]+", " ", k).strip()
+    return k or t
+
+
+def load_previous(events_url):
+    """films.json next to the previous events.json (URL or path)."""
+    if not events_url: return {}
+    url = re.sub(r"events\.json$", "films.json", events_url)
+    try:
+        if url.startswith("http"):
+            r = subprocess.run(["curl", "-sS", "-f", "-m", "60", url], capture_output=True, text=True)
+            return json.loads(r.stdout or "{}")
+        return json.load(open(url))
+    except Exception:
+        return {}
+
+
+def build(events, meta, previous=None, norm=None):
+    """Return {key: film}. Pops the MOVE fields off the screenings. meta is filmmeta.json, norm its title key."""
+    previous = previous or {}
+    out = {}
+    for e in events:
+        if e.get("c") != "film" or (e.get("ed") and e["ed"] != e["d"]): continue
+        k = key(e["t"])
+        f = out.setdefault(k, {"t": e["t"]})
+        if not e.get("dub") and re.search(r"\((?:NL|nederlands)", f["t"], re.I): f["t"] = e["t"]   # name the film by its original version
+        for x in MOVE:
+            if e.get(x) and not f.get(x): f[x] = e[x]
+        for x in ("yr", "du", "dr", "gn", "rt", "sy", "qr"):
+            if e.get(x) and not f.get(x): f[x] = e[x]
+        if e.get("lg") and not e.get("dub") and not f.get("lg"): f["lg"] = e["lg"]
+        m = (meta or {}).get(norm(e["t"])) if norm else None
+        if m:
+            for a, b in (("im", "im"), ("sf", "sf"), ("ol", "ol"), ("tmid", "tm")):
+                if m.get(a) and not f.get(b): f[b] = m[a]
+            if m.get("ca") and not f.get("cs"): f["cs"] = m["ca"]
+            if m.get("pp") and not f.get("pt"): f["pt"] = TMDB_IMG + "w342" + m["pp"]
+            if m.get("bd") and not f.get("bt"): f["bt"] = TMDB_IMG + "w780" + m["bd"]
+    for e in events:
+        if e.get("c") == "film":
+            for x in MOVE: e.pop(x, None)
+    for k, f in out.items():
+        p = previous.get(k) or {}
+        for x in ("cv", "ps", "st", "tr", "cs", "im", "sf", "tm"):
+            if not f.get(x) and p.get(x): f[x] = p[x]
+        # one picture of each kind, Cineville first
+        if not f.get("ps") and f.get("pt"): f["ps"] = f["pt"]
+        if not f.get("st") and f.get("bt"): f["st"] = f["bt"]
+        if f.get("sf") and f.get("sy") and f["sf"] == f["sy"]: f.pop("sf")
+        f.pop("pt", None); f.pop("bt", None)
+    return out

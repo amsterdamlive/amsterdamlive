@@ -85,25 +85,39 @@ def _queer(d):
     return any(k.get("name", "").lower() in QUEER_KW for k in kws)
 
 
-def from_tmdb(title, key):
+def from_tmdb(title, key, year=None):
+    """TMDB facts for an exact title match. With a known year, only a film from that year (give or take one) is taken,
+    so a remake or a namesake never lends its poster or synopsis."""
     hdr = [f"Authorization: Bearer {key}"] if len(key) > 40 else []
     q = "" if hdr else f"&api_key={key}"
     base = "https://api.themoviedb.org/3"
     for v in variants(title):
         s = _get(f"{base}/search/movie?query={urllib.parse.quote(v)}{q}", hdr)
         want = norm(v)
-        hit = next((m for m in (s.get("results") or [])[:6] if want in (norm(m.get("title", "")), norm(m.get("original_title", "")))), None)
+        hits = [m for m in (s.get("results") or [])[:6] if want in (norm(m.get("title", "")), norm(m.get("original_title", "")))]
+        if year:
+            hits = [m for m in hits if (m.get("release_date") or "")[:4].isdigit() and abs(int(m["release_date"][:4]) - int(year)) <= 1]
+        hit = hits[0] if hits else None
         if not hit: time.sleep(0.25); continue
         d = _get(f"{base}/movie/{hit['id']}?append_to_response=credits,keywords{q}", hdr)
         yr = (d.get("release_date") or "")[:4]
         dirs = [c["name"] for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"][:2]
         if d.get("runtime") and yr:
+            cast = [c["name"] for c in (d.get("credits") or {}).get("cast", []) if c.get("name")][:4]
             return {"yr": int(yr), "du": d["runtime"], "dr": ", ".join(dirs),
                     "lg": [l["iso_639_1"] for l in (d.get("spoken_languages") or []) if l.get("iso_639_1")][:3],
                     "gn": [g["name"] for g in (d.get("genres") or [])][:3],
                     **({"qr": 1} if _queer(d) else {}),
                     **({"rt": round(d["vote_average"], 1)} if d.get("vote_count", 0) >= 20 and d.get("vote_average") else {}),
-                    **({"sy": _short(d["overview"])} if d.get("overview") else {})}
+                    **({"sy": _short(d["overview"])} if d.get("overview") else {}),
+                    # film page extras (kept in filmmeta.json and films.json, not copied onto every screening)
+                    **({"pp": d["poster_path"]} if d.get("poster_path") else {}),
+                    **({"bd": d["backdrop_path"]} if d.get("backdrop_path") else {}),
+                    **({"im": d["imdb_id"]} if d.get("imdb_id") else {}),
+                    **({"sf": _short(d["overview"], 900)} if d.get("overview") else {}),
+                    **({"ca": ", ".join(cast)} if cast else {}),
+                    **({"ol": d["original_language"]} if d.get("original_language") else {}),
+                    "tmid": d.get("id")}
         time.sleep(0.25)
     return None
 
@@ -116,6 +130,8 @@ def _short(t, n=210):
 
 
 FIELDS = ("yr", "du", "dr", "lg", "gn", "rt", "sy", "qr")
+EXTRAS = ("pp", "bd", "im", "sf", "ca", "ol", "tmid")   # film page only: poster, still, IMDb id, full synopsis, cast, original language
+EXTRA_MAX = int(os.environ.get("FILMMETA_EXTRA_MAX", "120"))   # older titles get the extras a batch per full refresh (tm7)
 
 
 def enrich(events, today):
@@ -124,15 +140,18 @@ def enrich(events, today):
     except Exception: cache = {}
     key = os.environ.get("TMDB_API_KEY", "").strip()
     now = today.isoformat()
-    todo, seen, nregen = [], set(), 0
+    todo, seen, nregen, nextra = [], set(), 0, 0
+    run = lambda e: e.get("ed") and e["ed"] != e["d"]   # a festival or long run, not one film: no film info (it matched the wrong film)
     for e in events:
-        if e.get("c") != "film": continue
+        if e.get("c") != "film" or run(e): continue
         k = norm(e["t"])
         if k in seen: continue
         c = cache.get(k)
         regen = (key and not c.get("gn") and not c.get("tm6") and nregen < REGEN_MAX) if c else False   # cleaner title guesses (tm6): look again for films still without a genre, a few per run
         nregen += 1 if regen else 0
-        if c and not regen and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
+        extra = bool(key and c and c.get("tmdb") and not c.get("tm7") and nextra < EXTRA_MAX)   # poster, IMDb id, full synopsis
+        nextra += 1 if extra else 0
+        if c and not regen and not extra and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
             if c.get("yr") or (today - datetime.date.fromisoformat(c.get("tried", now))).days < RETRY_AFTER_DAYS: continue
         seen.add(k); todo.append((k, e["t"]))
     done = 0
@@ -141,17 +160,19 @@ def enrich(events, today):
         if not c.get("yr"):
             c.update(from_cineville(title) or {})
             time.sleep(0.25)
-        if key and (not c.get("tm5") or (not c.get("gn") and not c.get("tm6"))):
-            m = from_tmdb(title, key)
+        if key and (not c.get("tm5") or not c.get("tm7") or (not c.get("gn") and not c.get("tm6"))):
+            m = from_tmdb(title, key, c.get("yr"))
             if m:
                 for f in FIELDS:
                     if m.get(f) and not c.get(f): c[f] = m[f]
+                for f in EXTRAS:
+                    if m.get(f): c[f] = m[f]
         c.update({"tried": now, "tmdb": bool(key), "v": 4})
-        if key: c["tm5"] = c["tm6"] = True
+        if key: c["tm5"] = c["tm6"] = c["tm7"] = True
         cache[k] = c
         done += 1
     for e in events:
-        if e.get("c") != "film": continue
+        if e.get("c") != "film" or run(e): continue
         c = cache.get(norm(e["t"]))
         if not c: continue
         for f in FIELDS:
