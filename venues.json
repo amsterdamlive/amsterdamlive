@@ -2077,6 +2077,12 @@
 "q": "name",
 "area": null
 },
+"De Boswinkel": {
+"lat": 52.32744,
+"lon": 4.85487,
+"q": "name",
+"area": null
+},
 "De Bouwput": {
 "lat": 52.38307,
 "lon": 4.8428,
@@ -2489,6 +2495,10 @@
 "q": "name",
 "area": "Zuid"
 },
+"Dijktheater": {
+"skip": true,
+"q": "not found"
+},
 "Ding Dong gallery": {
 "skip": true,
 "q": "not found"
@@ -2646,6 +2656,12 @@
 "lon": 4.89704,
 "q": "name",
 "area": "Centrum"
+},
+"Elsa's Cafe": {
+"lat": 52.35313,
+"lon": 4.93191,
+"q": "addr",
+"area": "Oost"
 },
 "Elthethokerk": {
 "lat": 52.36362,
@@ -3282,6 +3298,10 @@
 "lon": 4.91281,
 "q": "name",
 "area": "Noord"
+},
+"Het Gamelanhuis": {
+"skip": true,
+"q": "not found"
 },
 "Het Groene Veld": {
 "lat": 52.40985,
@@ -4003,6 +4023,10 @@
 "lon": 4.85137,
 "q": "addr",
 "area": "West"
+},
+"LOLA Lijn Buurtkamer": {
+"skip": true,
+"q": "not found"
 },
 "LYUBLU": {
 "skip": true,
@@ -5098,6 +5122,10 @@
 "lon": 4.92206,
 "q": "name",
 "area": "Oost"
+},
+"Pakhuis de Zwijger, Piet Heinkade 179, Amsterdam": {
+"skip": true,
+"q": "not found"
 },
 "Palladium Amsterdam": {
 "lat": 52.36358,

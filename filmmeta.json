@@ -1608,6 +1608,25 @@
 "v": 4,
 "yr": 1978
 },
+"avengers doomsday": {
+"dr": "Anthony Russo, Joe Russo",
+"du": 151,
+"gn": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"lg": [
+"en"
+],
+"sy": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2026
+},
 "avengers endgame": {
 "dr": "Anthony Russo, Joe Russo",
 "du": 162,
@@ -3536,6 +3555,13 @@
 "v": 4,
 "yr": 1966
 },
+"community drinks screening doccii 2026 en": {
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4
+},
 "compensation": {
 "dr": "Zeinabu irene Davis",
 "du": 93,
@@ -3899,6 +3925,26 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2016
+},
+"crouching tiger hidden dragon": {
+"dr": "Ang Lee",
+"du": 120,
+"gn": [
+"Romance",
+"Drama",
+"Action"
+],
+"lg": [
+"zh"
+],
+"rt": 7.4,
+"sy": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
+"tm5": true,
+"tm6": true,
+"tmdb": true,
+"tried": "2026-12-02",
+"v": 4,
+"yr": 2000
 },
 "cría cuervos": {
 "dr": "Carlos Saura",
@@ -12057,8 +12103,9 @@
 },
 "maite hontelé la novia la novia 2026": {
 "tm5": true,
+"tm6": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tried": "2026-12-02",
 "v": 4
 },
 "makandra ritme": {
