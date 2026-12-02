@@ -14,13 +14,13 @@ sys.path.insert(0, os.path.join(HERE, "parsers"))
 
 CINEMA_KEYS = ["eye", "rialto", "uitkijk", "themovies", "studiok", "ketelhuis", "hyena", "filmhallen", "cinecenter",
                "melkwegcinema", "amstelveen", "devlugt", "thepulse", "omval", "docpaviljoen", "kriterion", "filmladder"]
-AGG = {"radar", "offbeat", "amsterdamalternative", "iamsterdam", "luma", "amsterdamcal", "activismeagenda", "aktieagenda"}
+AGG = {"radar", "offbeat", "amsterdamalternative", "iamsterdam", "luma", "amsterdamcal", "activismeagenda", "aktieagenda", "jazzin"}
 # Page keys whose markdown feeds a parser of the same name
 MD_KEYS = ["mezrab", "vrankrijk", "aralez", "desering", "amsterdamalternative", "offbeat", "likeminds",
            "garagenoord", "skatecafe", "deceuvel", "nieuweanita", "verzetsmuseum", "wereldmuseum", "odessa",
            "ot301", "ccamstel", "volkshotel", "lab111", "tolhuistuin", "dezwijger", "schooloflife",
            "verbroederij", "radion", "parallel", "opsolder", "grachten", "dehallen", "waterkant", "brecht", "iisg",
-           "frascati", "amsterdammuseum", "marineterrein", "tanker", "prik", "theaternl", "supermercator", "supermercator6040"]
+           "frascati", "amsterdammuseum", "marineterrein", "tanker", "prik", "supermercator", "supermercator6040"]
 
 SOURCES = {
     "supermercator": ("Supermercator", "https://www.supermercator.nl/"),
@@ -86,6 +86,11 @@ SOURCES = {
     "pllek": ("Pllek", "https://pllek.nl/agenda/"),
     "comedycafe": ("Comedy Café Amsterdam", "https://www.comedycafe.nl/agenda/"),
     "maloemelo": ("Maloe Melo", "https://www.maloemelo.com/"),
+    "plantagedok": ("Plantage Dok", "https://plantagedok.nl/events/"),
+    "jazzin": ("Jazzin' Amsterdam", "https://jazzin.amsterdam/"),
+    "plukdeliefde": ("Pluk de Liefde", "https://www.plukdeliefde.nl/agenda/"),
+    "knit": ("KNIT", "https://knit.amsterdam/events"),
+    "playpartners": ("Play Partners", "https://www.playpartners.nl/events"),
     "muziekgebouw": ("Muziekgebouw aan 't IJ", "https://www.muziekgebouw.nl/agenda"),
     "splendor": ("Splendor", "https://www.splendoramsterdam.com/en/agenda"),
     "orgelpark": ("Orgelpark", "https://www.orgelpark.nl/en/agenda"),
@@ -120,8 +125,7 @@ SOURCES = {
     "marineterrein": ("Marineterrein", "https://www.marineterrein.nl/agenda"),
     "tanker": ("De Roze Tanker", "https://www.detanker.nl/agenda"),
     "prik": ("Prik", "https://www.prikamsterdam.nl"),
-    "theaternl": ("Theater.nl (Nationale Opera & Ballet)", "https://www.theater.nl/voorstellingen/opera/amsterdam"),
-    "iamsterdamballet": ("I amsterdam (Dutch National Ballet nights)", "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/dutch-national-opera-and-ballet"),
+    "iamsterdamballet": ("I amsterdam (Dutch National Opera & Ballet nights)", "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/dutch-national-opera-and-ballet"),
     "weekly": ("Weekly nights (entered by hand)", "https://github.com/amsterdamlive/amsterdamlive/blob/main/parsers/weekly.py"),
     "watkanikdoen": ("Wat kan ik doen?", "https://watkanikdoen.nl/acties"),
     "rightsforum": ("The Rights Forum", "https://rightsforum.org/agenda/"),
@@ -241,6 +245,13 @@ def collect(today):
     per["offlineclub"] = run("offlineclub", importlib.import_module("offlineclub").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
     f = os.path.join(DATA, "debalie.json")
     per["debalie"] = run("debalie", importlib.import_module("debalie").parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
+    for _k, _fn in (("jazzin", "jazzin.html"), ("playpartners", "playpartners.json")):     # one-file sources
+        f = os.path.join(DATA, _fn)
+        per[_k] = run(_k, importlib.import_module(_k).parse, open(f, errors="ignore").read(), today) if os.path.exists(f) else []
+    for _k in ("plukdeliefde", "knit"):                                                     # list page plus event pages
+        _m = importlib.import_module(_k)
+        _in = _m.load(os.path.join(DATA, _k)) if os.path.isdir(os.path.join(DATA, _k)) else ("", {})
+        per[_k] = run(_k, _m.parse_pages, *_in, today) if _in[0] else []
     for _k in ("bimhuis", "nieuweliefde", "pllek", "melkweg", "paradiso", "zaal100", "perdu", "framerframed", "muziekgebouw", "splendor", "orgelpark"):
         _d = os.path.join(DATA, _k)
         _m = importlib.import_module(_k)
@@ -547,9 +558,17 @@ def main():
         own = per.get(src) or []
         if not own: continue
         last = max(e["d"] for e in own)
+        # Own site unreachable this run (events kept from last time): drop only the copies of those kept events,
+        # so shows announced since then still come in through I amsterdam or RA.
+        # (The hourly quick refresh keeps most sources on purpose: there the copies are dropped as usual.)
+        stale = src in kept and not os.environ.get("QUICK_REFRESH")
+        by_day = {}
+        if stale:
+            for x in own: by_day.setdefault(x["d"], []).append(x["t"])
         for agg in ("iamsterdam", "ra"):
             if per.get(agg):
-                drop = lambda e: e.get("v", "").lower().startswith(vname.lower()) and e["d"] <= last and e.get("c") != "film" and not e.get("ed")
+                drop = lambda e: (e.get("v", "").lower().startswith(vname.lower()) and e["d"] <= last and e.get("c") != "film" and not e.get("ed")
+                                  and (not stale or any(same_event(t, e["t"]) for t in by_day.get(e["d"], []))))
                 for e in per[agg]:          # keep a price the venue's own site does not give (Ziggo Dome sells via Ticketmaster)
                     if e.get("p") and drop(e):
                         hit = next((x for x in own if x["d"] == e["d"] and not x.get("p") and same_event(x["t"], e["t"])), None)
@@ -565,6 +584,11 @@ def main():
         import filmmeta
         filmmeta.enrich(events, today)
     except Exception as ex: print(f"  !! film info lookup failed ({ex}); continuing without it")
+    try:                                             # museum admission for exhibitions that have no price of their own
+        mp = importlib.import_module("museumprices")
+        n_mp = mp.apply(events, mp.load(os.path.join(DATA, "museumprices.json")))
+        if n_mp: print(f"  museum admission: price on {n_mp} exhibitions")
+    except Exception as ex: print(f"  !! museum prices skipped ({ex})")
     try:                                             # Stadspas deals: discount price for events at partner venues
         sp = importlib.import_module("stadspas")
         n_sp = sp.apply(events, sp.load(os.path.join(DATA, "stadspas")))

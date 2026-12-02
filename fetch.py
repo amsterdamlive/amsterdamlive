@@ -186,11 +186,12 @@ def fetch_ade(status, today, max_pages=80):
         n += len(items); time.sleep(1.0)
     status["ade"] = f"ok ({n} listings)"
 
-def fetch_cinemas(status, today):
-    """Cinemas whose programme comes from an API or per-day request. Each writes one file in _data/ for its parser."""
+def cinema_jobs(status, today):
+    """Cinemas whose programme comes from an API or per-day request, as (key, function) pairs. Each writes one file
+    in _data/ for its parser. The Cineville venues share one API, so they run one after another in a single job."""
     sys.path.insert(0, os.path.join(HERE, "parsers"))
     import eye, rialto, uitkijk, studiok, ketelhuis, cineville_common
-    jobs = {
+    single = {
         "eye": lambda p: eye.fetch_json(today, p),
         "rialto": lambda p: rialto.fetch_text(today, p),
         "uitkijk": lambda p: uitkijk.fetch(p),
@@ -203,16 +204,20 @@ def fetch_cinemas(status, today):
         "melkwegcinema": lambda p: curl("https://www.melkweg.nl/nl/agenda/", p),
         "filmladder": lambda p: curl("https://www.filmladder.nl/amsterdam/bioscopen", p),
     }
-    for k in ("amstelveen", "devlugt", "thepulse", "omval", "docpaviljoen", "kriterion"):
-        jobs[k] = (lambda kk: lambda p: cineville_common.fetch_venue(kk, today, p))(k)
-    for k, job in jobs.items():
+    def one(k, job):
         out = os.path.join(DATA, f"{k}.cin")
         try:
             job(out)
             status[k] = "ok" if os.path.exists(out) and os.path.getsize(out) > 20 else "empty"
         except Exception as ex:
             status[k] = f"error {str(ex)[:60]}"
-        time.sleep(1.0)
+    jobs = [(k, (lambda kk, jj: lambda: one(kk, jj))(k, j)) for k, j in single.items()]
+    def cineville():
+        for k in ("amstelveen", "devlugt", "thepulse", "omval", "docpaviljoen", "kriterion"):
+            one(k, lambda p, kk=k: cineville_common.fetch_venue(kk, today, p))
+            time.sleep(1.0)
+    jobs.append(("cineville", cineville))
+    return jobs
 
 def fetch_iamsterdam(status, max_pages=300):
     d = os.path.join(DATA, "iamsterdam"); os.makedirs(d, exist_ok=True)
@@ -251,64 +256,91 @@ def fetch_iamsterdam_ballet(status, listing_dir):
         time.sleep(1.0)
     status["iamsterdamballet"] = f"ok ({got} productions)" if got else "error: no ballet pages found"
 
-def fetch_extras(status, today, want):
-    """Sources read from an API or a plain page, no browser needed. Each failure keeps the previous data (see build.py)."""
+def _dir_job(status, key, mod_name=None, label="events", cleanup=True):
+    """A source whose fetch(dirpath) returns a count; on failure its folder is removed so build.py keeps the previous events."""
+    import shutil
+    def run():
+        mod = __import__(mod_name or key)
+        try: status[key] = f"ok ({mod.fetch(os.path.join(DATA, key))} {label})"
+        except Exception as ex:
+            status[key] = f"error {str(ex)[:60]}"
+            if cleanup: shutil.rmtree(os.path.join(DATA, key), ignore_errors=True)
+    return run
+
+def _file_job(status, key, fn, label="items"):
+    """A source whose fetch(out_file) returns a count; on failure the file is removed so build.py keeps the previous events."""
+    def run():
+        out = os.path.join(DATA, fn)
+        try: status[key] = f"ok ({__import__(key).fetch(out)} {label})"
+        except Exception as ex:
+            status[key] = f"error {str(ex)[:60]}"
+            if os.path.exists(out): os.remove(out)
+    return run
+
+def fetch_dehallen(status):
+    """De Hallen's agenda (Webflow) pages with ?<id>_page=N; read every page and add it to the browser render."""
+    try:
+        first = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, "https://www.dehallen-amsterdam.nl/en/agenda"], capture_output=True, text=True).stdout
+        pm = re.search(r'href="\?([a-z0-9]+)_page=2"', first)
+        parts, seen = [to_md(first)], set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', first))
+        for n in range(2, 12) if pm else []:
+            body = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, f"https://www.dehallen-amsterdam.nl/en/agenda?{pm.group(1)}_page={n}"], capture_output=True, text=True).stdout
+            got = set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', body))
+            if not got - seen: break
+            seen |= got; parts.append(to_md(body)); time.sleep(1.5)
+        if len(parts) > 1:
+            f = os.path.join(DATA, "dehallen.md")
+            old = open(f).read() if os.path.exists(f) else "SOURCE: https://www.dehallen-amsterdam.nl/en/agenda\n\n"
+            open(f, "w").write(old + "\n\n" + "\n\n".join(parts))
+            status["dehallen"] = f"ok ({len(seen)} agenda pages linked, {len(parts)} list pages)"
+    except Exception as ex:
+        status["dehallen"] = f"paged fetch error {str(ex)[:50]}"
+
+def fetch_frascati(status):
+    """Frascati's agenda is paged (?p54_page=N, 10 productions a page) and needs a cookie jar; read every page,
+    convert to the same markdown the browser render gives, and replace the one-page render."""
+    import tempfile
+    jar = tempfile.mktemp(suffix=".cookies"); parts, seen = [], set()
+    try:
+        for n in range(1, 9):
+            url = "https://www.frascatitheater.nl/nl/agenda" + ("" if n == 1 else f"?p54_page={n}")
+            r = subprocess.run(["curl", "-sS", "-L", "--max-redirs", "8", "-m", "40", "-A", UA, "-c", jar, "-b", jar, "-w", "\n%{http_code}", url], capture_output=True, text=True)
+            body, _, code = r.stdout.rpartition("\n")
+            ids = set(re.findall(r'data-entry-id="(\d+)"', body)) if code.strip() == "200" else set()
+            if not ids - seen: break
+            seen |= ids; parts.append(to_md(body)); time.sleep(1.5)
+    except Exception as ex:
+        status["frascati"] = f"paged fetch error {str(ex)[:50]}"
+    finally:
+        if os.path.exists(jar): os.remove(jar)
+    if len(seen) >= 10:
+        open(os.path.join(DATA, "frascati.md"), "w").write("SOURCE: https://www.frascatitheater.nl/nl/agenda\n\n" + "\n\n".join(parts))
+        status["frascati"] = f"ok ({len(seen)} productions, {len(parts)} pages)"
+
+def extra_jobs(status, today, want):
+    """Sources read from an API or a plain page, no browser needed, as (key, function) pairs. Each runs on its own
+    thread next to the others: every source is a different site, so each site still gets one request at a time.
+    Each failure keeps the previous data (see build.py)."""
     sys.path.insert(0, os.path.join(HERE, "parsers"))
-    if not want or "dehallen" in want:
-        # De Hallen's agenda (Webflow) pages with ?<id>_page=N; read every page and add it to the browser render.
-        try:
-            first = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, "https://www.dehallen-amsterdam.nl/en/agenda"], capture_output=True, text=True).stdout
-            pm = re.search(r'href="\?([a-z0-9]+)_page=2"', first)
-            parts, seen = [to_md(first)], set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', first))
-            for n in range(2, 12) if pm else []:
-                body = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A", UA, f"https://www.dehallen-amsterdam.nl/en/agenda?{pm.group(1)}_page={n}"], capture_output=True, text=True).stdout
-                got = set(re.findall(r'href="(/en/agenda/[a-z0-9-]+)"', body))
-                if not got - seen: break
-                seen |= got; parts.append(to_md(body)); time.sleep(1.5)
-            if len(parts) > 1:
-                f = os.path.join(DATA, "dehallen.md")
-                old = open(f).read() if os.path.exists(f) else "SOURCE: https://www.dehallen-amsterdam.nl/en/agenda\n\n"
-                open(f, "w").write(old + "\n\n" + "\n\n".join(parts))
-                status["dehallen"] = f"ok ({len(seen)} agenda pages linked, {len(parts)} list pages)"
-        except Exception as ex:
-            status["dehallen"] = f"paged fetch error {str(ex)[:50]}"
-    if not want or "frascati" in want:
-        # Frascati's agenda is paged (?p54_page=N, 10 productions a page) and needs a cookie jar; read every page,
-        # convert to the same markdown the browser render gives, and replace the one-page render.
-        import tempfile, time as _t
-        jar = tempfile.mktemp(suffix=".cookies"); parts, seen = [], set()
-        try:
-            for n in range(1, 9):
-                url = "https://www.frascatitheater.nl/nl/agenda" + ("" if n == 1 else f"?p54_page={n}")
-                r = subprocess.run(["curl", "-sS", "-L", "--max-redirs", "8", "-m", "40", "-A", UA, "-c", jar, "-b", jar, "-w", "\n%{http_code}", url], capture_output=True, text=True)
-                body, _, code = r.stdout.rpartition("\n")
-                ids = set(re.findall(r'data-entry-id="(\d+)"', body)) if code.strip() == "200" else set()
-                if not ids - seen: break
-                seen |= ids; parts.append(to_md(body)); _t.sleep(1.5)
-        except Exception as ex:
-            status["frascati"] = f"paged fetch error {str(ex)[:50]}"
-        finally:
-            if os.path.exists(jar): os.remove(jar)
-        if len(seen) >= 10:
-            open(os.path.join(DATA, "frascati.md"), "w").write("SOURCE: https://www.frascatitheater.nl/nl/agenda\n\n" + "\n\n".join(parts))
-            status["frascati"] = f"ok ({len(seen)} productions, {len(parts)} pages)"
-    if not want or "ra" in want:
+    import shutil, tribe, eventcard
+    jobs = []
+    def add(key, fn, keys=None):
+        if not want or (keys or {key}) & want: jobs.append((key, fn))
+
+    def ra_job():
         import ra
         try: status["ra"] = f"ok ({ra.fetch(os.path.join(DATA, 'ra'), today)} listings)"
         except Exception as ex:
             status["ra"] = f"error {str(ex)[:60]}"
-            import shutil; shutil.rmtree(os.path.join(DATA, "ra"), ignore_errors=True)   # build.py then keeps the previous RA events
-    if not want or "delamar" in want:
-        import delamar
-        try: status["delamar"] = f"ok ({delamar.fetch(os.path.join(DATA, 'delamar'))} show pages)"
-        except Exception as ex:
-            status["delamar"] = f"error {str(ex)[:60]}"
-            import shutil; shutil.rmtree(os.path.join(DATA, "delamar"), ignore_errors=True)   # build.py then keeps the previous events
-    if not want or {"bigvenues", "ziggodome", "afaslive", "arena", "carre"} & want:
+            shutil.rmtree(os.path.join(DATA, "ra"), ignore_errors=True)   # build.py then keeps the previous RA events
+    add("ra", ra_job)
+    add("delamar", _dir_job(status, "delamar", label="show pages"))
+    def big_job():
         import bigvenues          # Ziggo Dome, AFAS Live, Johan Cruijff ArenA, Carré (a failed venue keeps its previous events)
         bw = None if not want or "bigvenues" in want else want
         status.update(bigvenues.fetch(os.path.join(DATA, "bigvenues"), bw))
-    if not want or "offlineclub" in want:
+    add("bigvenues", big_job, {"bigvenues", "ziggodome", "afaslive", "arena", "carre"})
+    def offline_job():
         import offlineclub
         out = os.path.join(DATA, "offlineclub.html")
         code = offlineclub.fetch(out)
@@ -316,147 +348,54 @@ def fetch_extras(status, today, want):
             status["offlineclub"] = f"error {code}"
             if os.path.exists(out): os.remove(out)
         else: status["offlineclub"] = "ok"
-    if not want or "debalie" in want:
-        import debalie
-        out = os.path.join(DATA, "debalie.json")
-        try: status["debalie"] = f"ok ({debalie.fetch(out)} items)"
-        except Exception as ex:
-            status["debalie"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)   # build.py then keeps the previous events
-    if not want or "bimhuis" in want:
-        import bimhuis, shutil
-        try: status["bimhuis"] = f"ok ({bimhuis.fetch(os.path.join(DATA, 'bimhuis'))} events)"
-        except Exception as ex:
-            status["bimhuis"] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, "bimhuis"), ignore_errors=True)
-    if not want or "nieuweliefde" in want:
-        import nieuweliefde, shutil
-        try: status["nieuweliefde"] = f"ok ({nieuweliefde.fetch(os.path.join(DATA, 'nieuweliefde'))} events)"
-        except Exception as ex:
-            status["nieuweliefde"] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, "nieuweliefde"), ignore_errors=True)
-    if not want or "zaal100" in want:
-        import zaal100
-        try: status["zaal100"] = f"ok ({zaal100.fetch(os.path.join(DATA, 'zaal100'))} events)"
-        except Exception as ex: status["zaal100"] = f"error {str(ex)[:60]}"
-    if not want or "perdu" in want:
-        import perdu
-        try: status["perdu"] = f"ok ({perdu.fetch(os.path.join(DATA, 'perdu'))} events)"
-        except Exception as ex: status["perdu"] = f"error {str(ex)[:60]}"
-    if not want or "framerframed" in want:
-        import framerframed
-        try: status["framerframed"] = f"ok ({framerframed.fetch(os.path.join(DATA, 'framerframed'))} events)"
-        except Exception as ex: status["framerframed"] = f"error {str(ex)[:60]}"
-    if not want or "pllek" in want:
-        import pllek, shutil
-        try: status["pllek"] = f"ok ({pllek.fetch(os.path.join(DATA, 'pllek'))} events)"
-        except Exception as ex:
-            status["pllek"] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, "pllek"), ignore_errors=True)
-    import tribe
-    if not want or any(k in want for k in tribe.SITES):
-        import shutil
-        try: status["tribe"] = f"ok ({tribe.fetch(os.path.join(DATA, 'tribe'), [k for k in tribe.SITES if not want or k in want])} events)"
-        except Exception as ex:
-            status["tribe"] = f"error {str(ex)[:60]}"
-    if not want or "stadspas" in want:
-        import stadspas
-        try: status["stadspas"] = f"ok ({stadspas.fetch(os.path.join(DATA, 'stadspas'))} deals)"
-        except Exception as ex: status["stadspas"] = f"error {str(ex)[:60]}"
-    if not want or "muziekgebouw" in want:
-        import muziekgebouw
-        try: status["muziekgebouw"] = f"ok ({muziekgebouw.fetch(os.path.join(DATA, 'muziekgebouw'))} events)"
-        except Exception as ex: status["muziekgebouw"] = f"error {str(ex)[:60]}"
-    if not want or "splendor" in want:
-        import splendor
-        try: status["splendor"] = f"ok ({splendor.fetch(os.path.join(DATA, 'splendor'))} events)"
-        except Exception as ex: status["splendor"] = f"error {str(ex)[:60]}"
-    if not want or "orgelpark" in want:
-        import orgelpark
-        try: status["orgelpark"] = f"ok ({orgelpark.fetch(os.path.join(DATA, 'orgelpark'))} events)"
-        except Exception as ex: status["orgelpark"] = f"error {str(ex)[:60]}"
-    import eventcard
-    if not want or any(k in want for k in eventcard.SITES):
-        try: status["eventcard"] = f"ok ({eventcard.fetch(os.path.join(DATA, 'eventcard'), [k for k in eventcard.SITES if not want or k in want])} shows)"
-        except Exception as ex: status["eventcard"] = f"error {str(ex)[:60]}"
-    if not want or "paradiso" in want:
-        import paradiso, shutil
-        try: status["paradiso"] = f"ok ({paradiso.fetch(os.path.join(DATA, 'paradiso'))} events)"
-        except Exception as ex:
-            status["paradiso"] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, "paradiso"), ignore_errors=True)
-    if not want or "melkweg" in want:
-        import melkweg, shutil
+    add("offlineclub", offline_job)
+    add("debalie", _file_job(status, "debalie", "debalie.json"))
+    for key in ("bimhuis", "nieuweliefde", "pllek", "paradiso", "felixmeritis"):
+        add(key, _dir_job(status, key))
+    for key in ("zaal100", "perdu", "framerframed", "muziekgebouw", "splendor", "orgelpark"):
+        add(key, _dir_job(status, key, cleanup=False))
+    def melkweg_job():
+        import melkweg
         try: status["melkweg"] = f"ok ({melkweg.fetch(os.path.join(DATA, 'melkweg'))} events)"
         except Exception as ex:
-            status["melkweg"] = f"error {str(ex)[:60]}"
+            status["melkweg"] = f"error {str(ex)[:80]}"
             shutil.rmtree(os.path.join(DATA, "melkweg"), ignore_errors=True)
-    if not want or "felixmeritis" in want:
-        import felixmeritis, shutil
-        try: status["felixmeritis"] = f"ok ({felixmeritis.fetch(os.path.join(DATA, 'felixmeritis'))} events)"
-        except Exception as ex:
-            status["felixmeritis"] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, "felixmeritis"), ignore_errors=True)   # build.py then keeps the previous events
-    import shutil
+    add("melkweg", melkweg_job)
+    def tribe_job():
+        try: status["tribe"] = f"ok ({tribe.fetch(os.path.join(DATA, 'tribe'), [k for k in tribe.SITES if not want or k in want])} events)"
+        except Exception as ex: status["tribe"] = f"error {str(ex)[:60]}"
+    add("tribe", tribe_job, set(tribe.SITES))
+    add("stadspas", _dir_job(status, "stadspas", label="deals", cleanup=False))
+    def eventcard_job():
+        try: status["eventcard"] = f"ok ({eventcard.fetch(os.path.join(DATA, 'eventcard'), [k for k in eventcard.SITES if not want or k in want])} shows)"
+        except Exception as ex: status["eventcard"] = f"error {str(ex)[:60]}"
+    add("eventcard", eventcard_job, set(eventcard.SITES))
     for key in ("jck", "allardpierson", "mediamatic"):      # directory sources: list page plus detail pages
-        if want and key not in want: continue
-        mod = __import__(key)
-        try: status[key] = f"ok ({mod.fetch(os.path.join(DATA, key))} items)"
-        except Exception as ex:
-            status[key] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, key), ignore_errors=True)   # build.py then keeps the previous events
+        add(key, _dir_job(status, key, label="items"))
     for key, fn in (("bijlmerparktheater", "bijlmerparktheater.json"), ("westergas", "westergas.json"), ("pinknieuwwest", "pinknieuwwest.ics")):
-        if want and key not in want: continue
-        mod = __import__(key); out = os.path.join(DATA, fn)
-        try: status[key] = f"ok ({mod.fetch(out)} items)"
-        except Exception as ex:
-            status[key] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)
-    if not want or "aktieagenda" in want:
-        import aktieagenda
-        out = os.path.join(DATA, "aktieagenda.html")
-        try: status["aktieagenda"] = f"ok ({aktieagenda.fetch(out)} Amsterdam entries)"
-        except Exception as ex:
-            status["aktieagenda"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)
-    if not want or "activismeagenda" in want:
-        import activismeagenda
-        out = os.path.join(DATA, "activismeagenda.json")
-        try: status["activismeagenda"] = f"ok ({activismeagenda.fetch(out)} entries)"
-        except Exception as ex:
-            status["activismeagenda"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)   # build.py then keeps the previous events
-    if not want or "waag" in want:
-        import waag
-        out = os.path.join(DATA, "waag.html")
-        try: status["waag"] = f"ok ({waag.fetch(out)} page)"
-        except Exception as ex:
-            status["waag"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)
-    if not want or "amsterdamcal" in want:
-        import amsterdamcal
-        out = os.path.join(DATA, "amsterdamcal.json")
-        try: status["amsterdamcal"] = f"ok ({amsterdamcal.fetch(out)} pages)"
-        except Exception as ex:
-            status["amsterdamcal"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)   # build.py then keeps the previous events
-    if not want or "luma" in want:
-        import luma
-        out = os.path.join(DATA, "luma.json")
-        try: status["luma"] = f"ok ({luma.fetch(out)} entries)"
-        except Exception as ex:
-            status["luma"] = f"error {str(ex)[:60]}"
-            if os.path.exists(out): os.remove(out)   # build.py then keeps the previous events
+        add(key, _file_job(status, key, fn))
+    add("aktieagenda", _file_job(status, "aktieagenda", "aktieagenda.html", "Amsterdam entries"))
+    add("activismeagenda", _file_job(status, "activismeagenda", "activismeagenda.json", "entries"))
+    add("waag", _file_job(status, "waag", "waag.html", "page"))
+    add("amsterdamcal", _file_job(status, "amsterdamcal", "amsterdamcal.json", "pages"))
+    add("luma", _file_job(status, "luma", "luma.json", "entries"))
+    add("jazzin", _file_job(status, "jazzin", "jazzin.html", "gigs"))
+    add("playpartners", _file_job(status, "playpartners", "playpartners.json", "events"))
+    add("plukdeliefde", _dir_job(status, "plukdeliefde", label="Amsterdam entries"))
+    add("knit", _dir_job(status, "knit", label="nights"))
+    add("museumprices", _file_job(status, "museumprices", "museumprices.json", "museums"))
     # Protest and activism agendas: national lists, the parsers keep Amsterdam only. A failure keeps the previous events (see build.py).
-    import shutil
-    for key, mod in (("watkanikdoen", "watkanikdoen"), ("rightsforum", "rightsforum"), ("xr", "xr")):
-        if want and key not in want: continue
-        m = __import__(mod)
-        try: status[key] = f"ok ({m.fetch(os.path.join(DATA, key), today)} listings)" if key != "rightsforum" else f"ok ({m.fetch(os.path.join(DATA, key))} pages)"
-        except Exception as ex:
-            status[key] = f"error {str(ex)[:60]}"
-            shutil.rmtree(os.path.join(DATA, key), ignore_errors=True)
-    if not want or "socialisme" in want:
+    def protest_job(key):
+        def run():
+            m = __import__(key)
+            try: status[key] = f"ok ({m.fetch(os.path.join(DATA, key), today)} listings)" if key != "rightsforum" else f"ok ({m.fetch(os.path.join(DATA, key))} pages)"
+            except Exception as ex:
+                status[key] = f"error {str(ex)[:60]}"
+                shutil.rmtree(os.path.join(DATA, key), ignore_errors=True)
+        return run
+    for key in ("watkanikdoen", "rightsforum", "xr"):
+        add(key, protest_job(key))
+    def socialisme_job():
         import socialisme
         out = os.path.join(DATA, "socialisme.html")
         code = socialisme.fetch(out)
@@ -464,47 +403,83 @@ def fetch_extras(status, today, want):
             status["socialisme"] = f"error {code}"
             if os.path.exists(out): os.remove(out)
         else: status["socialisme"] = "ok"
+    add("socialisme", socialisme_job)
+    return jobs
 
-def fetch_details(status, today, want):
-    """Event pages for sources whose list leaves out times or prices (see parsers/_detail.py)."""
+def fetch_detail(status, today, key):
+    """Event pages for one source whose list leaves out times or prices (see parsers/_detail.py)."""
     import _detail, importlib, shutil
-    for key in _detail.SOURCES:
-        if want and key not in want: continue
-        md = os.path.join(DATA, f"{key}.md")
-        if not os.path.exists(md): continue
-        try: evs = importlib.import_module(key).parse(open(md, errors="ignore").read(), today)
-        except Exception as ex: status[key + "_detail"] = f"error {str(ex)[:60]}"; continue
-        ddir = os.path.join(DATA, "detail", key)
-        shutil.rmtree(ddir, ignore_errors=True); os.makedirs(ddir, exist_ok=True)
-        todo = [e for e in evs if e.get("u") and (not e.get("eh") or not e.get("p") or not e.get("h"))
-                and e.get("d", "") <= (today + datetime.timedelta(days=45)).isoformat()]
-        urls = list(dict.fromkeys(e["u"] for e in todo))[:_detail.MAX]
-        got = 0
-        for u in urls:
-            r = subprocess.run(["curl", "-sS", "-L", "-m", "30", "-A", UA, "-o", os.path.join(ddir, _detail.fname(u)), "-w", "%{http_code}", u], capture_output=True, text=True)
-            if r.stdout.strip() == "200": got += 1
-            time.sleep(_detail.PAUSE.get(key, 1))
-        status[key + "_detail"] = f"ok ({got} pages)"
+    md = os.path.join(DATA, f"{key}.md")
+    if not os.path.exists(md): return
+    try: evs = importlib.import_module(key).parse(open(md, errors="ignore").read(), today)
+    except Exception as ex: status[key + "_detail"] = f"error {str(ex)[:60]}"; return
+    ddir = os.path.join(DATA, "detail", key)
+    shutil.rmtree(ddir, ignore_errors=True); os.makedirs(ddir, exist_ok=True)
+    todo = [e for e in evs if e.get("u") and (not e.get("eh") or not e.get("p") or not e.get("h"))
+            and e.get("d", "") <= (today + datetime.timedelta(days=45)).isoformat()]
+    urls = list(dict.fromkeys(e["u"] for e in todo))[:_detail.MAX]
+    got = 0
+    for u in urls:
+        r = subprocess.run(["curl", "-sS", "-L", "-m", "30", "-A", UA, "-o", os.path.join(ddir, _detail.fname(u)), "-w", "%{http_code}", u], capture_output=True, text=True)
+        if r.stdout.strip() == "200": got += 1
+        time.sleep(_detail.PAUSE.get(key, 1))
+    status[key + "_detail"] = f"ok ({got} pages)"
+
+
+# Sources that change during the day and are cheap to read: the hourly quick refresh reads only these
+# (python3 fetch.py --quick); every other source keeps the events of the last full refresh (see build.py).
+QUICK = {"ra", "radar", "watkanikdoen", "xr", "rightsforum", "activismeagenda", "aktieagenda", "socialisme", "amsterdamcal", "luma"}
+
+
+def run_jobs(jobs, workers, times, status):
+    """Run (name, function) pairs on a thread pool; print each one as it finishes, with how long it took."""
+    def timed(name, fn):
+        t0 = time.time()
+        try: fn()
+        except Exception as ex: status.setdefault(name, f"error {str(ex)[:60]}")
+        times[name] = time.time() - t0
+        print(f"  done {name:22} {times[name]:5.0f}s", flush=True)
+    with cf.ThreadPoolExecutor(workers) as ex:
+        for f in [ex.submit(timed, n, fn) for n, fn in jobs]: f.result()
 
 
 def main():
     os.makedirs(DATA, exist_ok=True)
     today = datetime.date.today()
-    want = set(sys.argv[1:])
+    args = sys.argv[1:]
+    want = set(QUICK) if "--quick" in args else {a for a in args if not a.startswith("--")}
     pages = dict(PAGES); pages.update(cavia_urls(today))
     if want: pages = {k: v for k, v in pages.items() if k in want or (k.startswith("cavia") and "cavia" in want)}
-    status = {}
-    if pages: asyncio.run(render_all(pages, status))
-    if not want or "theaternl" in want: asyncio.run(render_theaternl(status))
-    if not want or "ruigoord" in want: fetch_ruigoord(status)
-    if not want or "radar" in want: fetch_radar(status)
-    if not want or "iamsterdam" in want: fetch_iamsterdam(status)
-    if not want or "ade" in want: fetch_ade(status, today)
-    if not want or "cinemas" in want: fetch_cinemas(status, today)
-    fetch_extras(status, today, want)
-    fetch_details(status, today, want)
-    json.dump({"fetched": today.isoformat(), "status": status}, open(os.path.join(DATA, "fetch_status.json"), "w"), indent=1)
+    status, times = {}, {}
+    t0 = time.time()
+
+    def browser_job():
+        """Venue pages rendered in Chromium, then the steps that build on those renders, side by side."""
+        if pages: asyncio.run(render_all(pages, status))
+        after = []
+        if not want or "dehallen" in want: after.append(("dehallen_pages", lambda: fetch_dehallen(status)))
+        if not want or "frascati" in want: after.append(("frascati_pages", lambda: fetch_frascati(status)))
+        import _detail
+        for key in _detail.SOURCES:
+            if not want or key in want: after.append((key + "_detail", (lambda k: lambda: fetch_detail(status, today, k))(key)))
+        run_jobs(after, 6, times, status)
+
+    jobs = []
+    if pages or not want or want & {"dehallen", "frascati"}: jobs.append(("browser", browser_job))
+    if "theaternl" in want: jobs.append(("theaternl", lambda: asyncio.run(render_theaternl(status))))   # blocked by Cloudflare since late Nov 2026; opera now comes from I amsterdam
+    if not want or "iamsterdam" in want: jobs.append(("iamsterdam", lambda: fetch_iamsterdam(status)))
+    if not want or "cinemas" in want:
+        for name, fn in cinema_jobs(status, today): jobs.append((name, fn))
+    if not want or "ruigoord" in want: jobs.append(("ruigoord", lambda: fetch_ruigoord(status)))
+    if not want or "radar" in want: jobs.append(("radar", lambda: fetch_radar(status)))
+    if not want or "ade" in want: jobs.append(("ade", lambda: fetch_ade(status, today)))
+    jobs += extra_jobs(status, today, want)
+    run_jobs(jobs, int(os.environ.get("FETCH_WORKERS", "12")), times, status)
+    json.dump({"fetched": today.isoformat(), "status": status, "seconds": {k: round(v) for k, v in times.items()}},
+              open(os.path.join(DATA, "fetch_status.json"), "w"), indent=1)
     for k in sorted(status): print(f"{k:22} {status[k]}")
+    slow = sorted(times.items(), key=lambda kv: -kv[1])[:8]
+    print(f"\nfetch took {time.time() - t0:.0f}s; slowest: " + ", ".join(f"{k} {v:.0f}s" for k, v in slow))
 
 if __name__ == "__main__":
     main()

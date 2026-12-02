@@ -5,13 +5,21 @@ Every event links back to its original listing. No ads, no tickets, no tracking.
 
 ## How it works
 
-Twice a day GitHub runs `.github/workflows/refresh.yml`:
+GitHub runs `.github/workflows/refresh.yml` three times a day for a full refresh, plus an hourly quick refresh
+(see below):
 
 1. `fetch.py` downloads each source page into `_data/` (headless Chromium, the radar.squat.net API and I amsterdam's listing pages).
 2. `build.py` runs one small parser per source (`parsers/<source>.py`), removes duplicates across sources, flags Dutch-language events, adds locations and districts (`geo.py`), and writes `public/index.html` + `public/events.json`.
 3. The `public/` folder is published with GitHub Pages.
 
 If a source fails or is blocked on a run, the site keeps that source's events from the previous run.
+
+Sources are read side by side on a thread pool (each source is a different site, so each site still gets one request
+at a time). The log prints every source as it finishes, with how long it took, and the slowest ones at the end.
+
+**Hourly quick refresh:** from morning to past midnight, `fetch.py --quick` reads only the sources that change during
+the day (Resident Advisor, radar, the protest agendas, City of Amsterdam, Luma; `QUICK` in `fetch.py`). Every other
+source keeps the events of the last full refresh. The quick run skips film info and page prices.
 
 Some agenda pages list no start time. `pagetimes.py` opens those events' own pages once (Tolhuistuin, Cinetol,
 I amsterdam), reads the time and remembers it in `times.json`, so later runs only visit new events. At most 300
@@ -48,6 +56,20 @@ ar district, a also listed on.
 about 40 events). Events from The Offline Club's calendar are skipped because that source already has them. Tech and startup
 meetups go under Talk; everything else is sorted by `classify_other` in `build.py`. If Luma changes or blocks the endpoint
 the source keeps its previous events.
+
+## Added 2 Dec 2026
+
+- **Jazzin' Amsterdam** (`parsers/jazzin.py`): the jazz calendar's front page carries about four weeks of gigs as data.
+  Venues we read from their own site are skipped there, so their own listing wins.
+- **Plantage Dok**: through The Events Calendar API in `parsers/tribe.py` (add a WordPress venue there with one line).
+- **Pluk de Liefde** (`parsers/plukdeliefde.py`), Amsterdam entries only; **KNIT** (`parsers/knit.py`); **Play Partners**
+  (`parsers/playpartners.py`, its Squarespace events page answers as JSON), Amsterdam events only.
+- **Opera**: theater.nl blocks automated visits (Cloudflare) since late November, so opera nights now come from the
+  same I amsterdam event pages as ballet (`parsers/iamsterdamballet.py`).
+- **Museum admission** (`parsers/museumprices.py`): exhibitions without a price get the museum's adult ticket price
+  from its museum.nl page.
+- **Melkweg**: when plain requests are refused, the agenda and event pages are read in Chromium. When it is unreachable
+  anyway, shows announced since the last good run still come in through I amsterdam and Resident Advisor.
 
 ## Agenda filters
 

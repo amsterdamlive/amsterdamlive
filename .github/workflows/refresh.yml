@@ -2,8 +2,13 @@ name: Refresh agenda
 
 on:
   schedule:
-    - cron: "0 5 * * *"    # ~07:00 Amsterdam (06:00 in winter)
-    - cron: "0 14 * * *"   # ~16:00 Amsterdam (15:00 in winter)
+    # Full refresh: every source, three times a day (about 15 minutes since the sources are read side by side).
+    # Off the hour, because GitHub delays runs scheduled on the hour the most.
+    - cron: "17 5,11,16 * * *"   # ~07:17, 13:17 and 18:17 Amsterdam (06:17, 12:17, 17:17 in winter)
+    # Quick refresh, hourly from morning to past midnight: only the sources that change during the day
+    # (Resident Advisor, protest agendas, radar, City of Amsterdam, Luma; see QUICK in fetch.py).
+    # Every other source keeps the events of the last full refresh. Keep this line in step with "Decide quick or full".
+    - cron: "47 6-23 * * *"
   workflow_dispatch: {}     # "Run workflow" button for a manual refresh
   push:
     branches: [main]
@@ -39,8 +44,11 @@ jobs:
             echo "$changed"
             if [ -n "$changed" ] && ! echo "$changed" | grep -qvE '^(template\.html|README\.md|static/[^/]+\.html)$'; then fast=true; fi
           fi
+          quick=false
+          if [ "${{ github.event.schedule }}" = "47 6-23 * * *" ]; then quick=true; fi
           echo "fast=$fast" >> "$GITHUB_OUTPUT"
-          echo "Quick path: $fast"
+          echo "quick=$quick" >> "$GITHUB_OUTPUT"
+          echo "Design-only path: $fast; hourly quick refresh: $quick"
 
       - uses: actions/setup-python@v5
         with:
@@ -61,14 +69,14 @@ jobs:
           key: opus-mt-nl-en-v1
 
       - name: Install browser
-        if: steps.mode.outputs.fast != 'true'
+        if: steps.mode.outputs.fast != 'true' && steps.mode.outputs.quick != 'true'
         run: python -m playwright install --with-deps chromium
 
       - name: Fetch listings
         if: steps.mode.outputs.fast != 'true'
         env:
           TZ: Europe/Amsterdam
-        run: python -u fetch.py
+        run: python -u fetch.py ${{ steps.mode.outputs.quick == 'true' && '--quick' || '' }}
 
       - name: Build site
         env:
@@ -76,8 +84,9 @@ jobs:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
-          FILMMETA_MAX: ${{ steps.mode.outputs.fast == 'true' && '0' || '500' }}
-          PAGE_PRICES_MAX: ${{ steps.mode.outputs.fast == 'true' && '0' || '500' }}
+          FILMMETA_MAX: ${{ (steps.mode.outputs.fast == 'true' || steps.mode.outputs.quick == 'true') && '0' || '500' }}
+          PAGE_PRICES_MAX: ${{ (steps.mode.outputs.fast == 'true' || steps.mode.outputs.quick == 'true') && '0' || '500' }}
+          QUICK_REFRESH: ${{ steps.mode.outputs.quick == 'true' && '1' || '' }}
         run: |
           OWNER="${GITHUB_REPOSITORY_OWNER,,}"
           REPO="${GITHUB_REPOSITORY#*/}"

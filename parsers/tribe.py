@@ -16,6 +16,9 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 SITES = {
     "comedycafe": {"base": "https://www.comedycafe.nl", "c": "comedy", "v": "Comedy Café Amsterdam", "name": "Comedy Café Amsterdam"},
     "maloemelo": {"base": "https://www.maloemelo.com", "c": "live", "v": "Maloe Melo", "name": "Maloe Melo"},
+    # Plantage Dok: artist-run former squat near Artis; Thursday Dok Nights (vegan dinner plus art, music or film) and
+    # one-off concerts, workshops and festivals. Its halls (Dokhuis, Dokzaal) are shown as Plantage Dok.
+    "plantagedok": {"base": "https://plantagedok.nl", "c": "community", "v": "Plantage Dok", "name": "Plantage Dok", "own": r"dok|plantage"},
 }
 MAX_PAGES = 4
 NL = set("de het een en van voor met over wat hoe jouw je jij niet ook maar naar bij zijn wordt worden deze dit die onze avond tijd beste komen jouw maken grappen".split())
@@ -63,6 +66,10 @@ def _cat(k, title, cats):
         if re.search(r"workshop|class|cursus", s): return "class"
         return "comedy"
     if re.search(r"\bjam\b|jamsess", s): return "live"
+    if base == "community":
+        if re.search(r"workshop|cursus|\bclass\b", s): return "class"
+        if re.search(r"concert|live music|livemuziek|\bjazz\b|\bband\b|improvis", s): return "live"
+        if re.search(r"dinner|diner|\beten\b|kitchen|keuken|soup|soep", s): return "food"
     return base
 
 
@@ -78,7 +85,7 @@ def parse_pages(data, details, today):
             if d < today.isoformat(): continue
             if re.search(r"cancel+ed|geannuleerd|afgelast", title, re.I): continue
             ven = _t((e.get("venue") or {}).get("venue") if isinstance(e.get("venue"), dict) else "") or cfg["v"]
-            if re.search(r"comedy cafe|maloe", ven, re.I) or not ven: ven = cfg["v"]
+            if re.search(r"comedy cafe|maloe", ven, re.I) or not ven or re.search(cfg.get("own", "^$"), ven, re.I): ven = cfg["v"]
             so = bool(re.search(r"\[?sold out\]?|uitverkocht", title, re.I))
             title = re.sub(r"\s*\[(?:sold out|uitverkocht)\]\s*", " ", title, flags=re.I).strip()
             cats = [c.get("name", "") for c in (e.get("categories") or []) if isinstance(c, dict)]

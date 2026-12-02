@@ -1143,6 +1143,7 @@ const isXmas = e => XM_RX.test(e.t+" "+(e.b||"")+" "+(e.lb||""));
 const isQueer = e => QUEER_RX.test((e.t||"")+" "+(e.b||"")) || QUEER_VENUES.test(e.v||"");
 function typeOf(e){
   const v=e.v||"";
+  if(TYPES.some(t=>t[0]===e.c)) return e.c;   // newer readers give the type itself (live, classical, stage, class)
   switch(e.c){
     case "club": return "club";
     case "comedy": return "comedy";

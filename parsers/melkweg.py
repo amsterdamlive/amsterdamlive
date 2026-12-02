@@ -23,8 +23,33 @@ SKIP = {"Film", "Expositie"}
 
 
 def _curl(url, out):
-    r = subprocess.run(["curl", "-sS", "-L", "-m", "45", "-A", UA, "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
+    r = subprocess.run(["curl", "-sS", "-L", "-m", "45", "-A", UA,
+                        "-H", "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                        "-H", "Accept-Language: en-GB,en;q=0.9,nl;q=0.8",
+                        "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
     return r.stdout.strip()
+
+
+class _Browser:
+    """Fallback when plain requests are refused (seen from GitHub's servers since 29 Nov): the same pages in Chromium."""
+    def __init__(self):
+        from playwright.sync_api import sync_playwright
+        self.pw = sync_playwright().start()
+        self.browser = self.pw.chromium.launch()
+        self.page = self.browser.new_context(user_agent=UA, locale="en-GB", timezone_id="Europe/Amsterdam").new_page()
+
+    def get(self, url, out):
+        try:
+            r = self.page.goto(url, timeout=45000, wait_until="domcontentloaded")
+            if not r or r.status >= 400: return str(r.status if r else 0)
+            open(out, "w").write(self.page.content())
+            return "200"
+        except Exception:
+            return "0"
+
+    def close(self):
+        try: self.browser.close(); self.pw.stop()
+        except Exception: pass
 
 
 def _events(html):
@@ -53,20 +78,34 @@ def fetch(dirpath, today=None):
     today = today or datetime.date.today()
     os.makedirs(os.path.join(dirpath, "detail"), exist_ok=True)
     path = os.path.join(dirpath, "list.html")
-    if _curl(LIST, path) != "200":
+    get, browser = _curl, None
+    code = _curl(LIST, path)
+    if code != "200":
         time.sleep(20)
-        if _curl(LIST, path) != "200": raise RuntimeError("melkweg agenda not reachable")
-    evs = _events(open(path, errors="ignore").read())
-    if not evs: raise RuntimeError("melkweg: no events in page (layout change?)")
-    n = 0
-    for a in evs:
-        st = _local(a.get("startTime") or a.get("startDate") or "")
-        if not st or a.get("profile") in SKIP or not a.get("url"): continue
-        if not (today <= st.date() <= today + datetime.timedelta(days=DAYS)): continue
-        _curl(BASE + a["url"], os.path.join(dirpath, "detail", _slug(a["url"]) + ".html"))
-        n += 1
-        time.sleep(1)
-    return n
+        code = _curl(LIST, path)
+    if code != "200":
+        try:
+            browser = _Browser(); get = browser.get
+            bcode = get(LIST, path)
+        except Exception as ex:
+            bcode = f"browser failed: {str(ex)[:40]}"
+        if bcode != "200":
+            if browser: browser.close()
+            raise RuntimeError(f"melkweg agenda not reachable (HTTP {code}, browser {bcode})")
+    try:
+        evs = _events(open(path, errors="ignore").read())
+        if not evs: raise RuntimeError("melkweg: no events in page (layout change?)")
+        n = 0
+        for a in evs:
+            st = _local(a.get("startTime") or a.get("startDate") or "")
+            if not st or a.get("profile") in SKIP or not a.get("url"): continue
+            if not (today <= st.date() <= today + datetime.timedelta(days=DAYS)): continue
+            get(BASE + a["url"], os.path.join(dirpath, "detail", _slug(a["url"]) + ".html"))
+            n += 1
+            time.sleep(1)
+        return n
+    finally:
+        if browser: browser.close()
 
 
 def _price(html):

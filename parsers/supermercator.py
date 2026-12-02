@@ -49,14 +49,30 @@ def parse_cine(md, today):
     return out
 
 
+DATE_LINE = re.compile(r"(?im)^\s*([a-z]{3})[a-z]*\.?\s+(\d{1,2})\s*$")
+STOP = re.compile(r"(?im)^\s*(\[tickets\]|to keep our space running|page updated)")
+
+
 def parse_play(md, today):
+    """Entries are a date line ("Nov 26" or "DEC 3"), a title (plain or linked to the ticket shop) and a description.
+    The ticket link may also sit under the description as [tickets](...)."""
     out = []
-    for m in re.finditer(r"\n\s*([A-Z][a-z]{2})\s+(\d{1,2})\s*\n+\s*\[([^\]]+)\]\(([^)]+)\)\s*\n(.*?)(?=\n\s*[A-Z][a-z]{2}\s+\d{1,2}\s*\n|\[tickets\]|$)", md, re.S):
-        mon = EN_MON.get(m.group(1).lower())
-        d = _date(int(m.group(2)), mon, today) if mon else None
+    marks = [m for m in DATE_LINE.finditer(md) if m.group(1).lower() in EN_MON]
+    for i, m in enumerate(marks):
+        d = _date(int(m.group(2)), EN_MON[m.group(1).lower()], today)
         if not d or d < today: continue
-        out.append({"t": _clean(m.group(3)), "d": d.isoformat(), "h": "19:00", "eh": "21:00", "v": VENUE, "u": m.group(4),
-                    "c": "workshop", "s": "supermercator", "p": "€20, pay what you can", "b": _clean(m.group(5))[:220]})
+        chunk = md[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(md)]
+        tick = re.search(r"\[tickets?\]\(([^)]+)\)", chunk, re.I)
+        stop = STOP.search(chunk)
+        lines = [l.strip() for l in (chunk[:stop.start()] if stop else chunk).split("\n") if l.strip()]
+        if not lines: continue
+        lm = re.fullmatch(r"\[([^\]]+)\]\(([^)]+)\)", lines[0])
+        title = _clean(lm.group(1) if lm else lines[0])
+        if not re.search(r"[A-Za-z]", title): continue
+        url = (lm.group(2) if lm else None) or (tick.group(1) if tick else PLAY)
+        out.append({"t": title.title() if title.isupper() else title, "d": d.isoformat(), "h": "19:00", "eh": "21:00",
+                    "v": VENUE, "u": url, "c": "workshop", "s": "supermercator", "p": "€20, pay what you can",
+                    "b": _clean(" ".join(lines[1:]))[:220]})
     return out
 
 
