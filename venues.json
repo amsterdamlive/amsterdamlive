@@ -769,6 +769,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"Basisschool De Archipel": {
+"lat": 52.3947,
+"lon": 4.93223,
+"q": "name",
+"area": "Noord"
+},
 "Bears Amsterdam": {
 "lat": 52.37651,
 "lon": 4.89574,
@@ -1493,6 +1499,12 @@
 "skip": true,
 "q": "not found"
 },
+"Café de Kleine Bes, Amsterdam": {
+"lat": 52.36484,
+"lon": 4.92512,
+"q": "name",
+"area": "Oost"
+},
 "Café de Muurbloem": {
 "lat": 52.3742,
 "lon": 4.87769,
@@ -1965,6 +1977,12 @@
 "lat": 52.37596,
 "lon": 4.9089,
 "q": "addr",
+"area": "Centrum"
+},
+"DAM Gallery": {
+"lat": 52.37312,
+"lon": 4.89235,
+"q": "name",
 "area": "Centrum"
 },
 "DAT!school": {
@@ -2599,6 +2617,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Eetcafé Edita": {
+"lat": 52.36355,
+"lon": 4.88486,
+"q": "name",
+"area": "Centrum"
+},
 "Eighty-Four Amsterdam": {
 "lat": 52.35632,
 "lon": 4.92955,
@@ -2888,6 +2912,12 @@
 "lon": 4.9322,
 "q": "name",
 "area": "Oost"
+},
+"Frans Halsbuurt": {
+"lat": 52.36267,
+"lon": 4.90204,
+"q": "name",
+"area": "Centrum"
 },
 "Frascati": {
 "lat": 52.37034,
@@ -3886,6 +3916,10 @@
 "q": "name",
 "area": "Weesp"
 },
+"Korte Ouderkerkerdijk 45": {
+"skip": true,
+"q": "not found"
+},
 "Kraaienplein": {
 "lat": 52.38624,
 "lon": 4.91471,
@@ -3987,6 +4021,12 @@
 "Landelijke demonstratie tegen rascisme en fascisme, Palestine block (13.30u verz": {
 "skip": true,
 "q": "not found"
+},
+"Landmarkt": {
+"lat": 52.38091,
+"lon": 4.96827,
+"q": "name",
+"area": "Noord"
 },
 "Langs de Amstel (diverse locaties)": {
 "skip": true
@@ -4786,6 +4826,12 @@
 "lon": 4.83506,
 "q": "name",
 "area": "Nieuw-West"
+},
+"OBA Roelof Hartplein": {
+"lat": 52.35261,
+"lon": 4.8826,
+"q": "name",
+"area": "Zuid"
 },
 "OBA Spaarndammerbuurt": {
 "lat": 52.38891,
@@ -6067,6 +6113,12 @@
 "skip": true,
 "q": "not found"
 },
+"Stadscafé Ten Westen": {
+"lat": 52.38339,
+"lon": 4.89156,
+"q": "name",
+"area": "Centrum"
+},
 "Stadsdeelkantoor Zuid": {
 "lat": 52.33872,
 "lon": 4.87134,
@@ -7084,6 +7136,12 @@
 "skip": true,
 "q": "not found"
 },
+"Vermeers Wijnkamer (NH Collection Barbizon Palace)": {
+"lat": 52.37643,
+"lon": 4.90036,
+"q": "name",
+"area": "Centrum"
+},
 "Veronica Schip": {
 "lat": 52.39049,
 "lon": 4.87373,
@@ -7829,6 +7887,12 @@
 "lon": 4.87355,
 "q": "name",
 "area": "West"
+},
+"ŌSMOS Studio": {
+"lat": 52.31816,
+"lon": 4.98068,
+"q": "name",
+"area": "Zuidoost"
 },
 "‘45 Amsterdam": {
 "skip": true,

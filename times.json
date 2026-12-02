@@ -187,6 +187,11 @@
 "eh": "15:00",
 "chk": "2026-11-14"
 },
+"https://hipsy.nl/event/255416-ecstatic-dance-samaya": {
+"h": "18:00",
+"eh": "22:00",
+"chk": "2026-12-02"
+},
 "https://hipsy.nl/event/255416-ecstatic-dance-yarun-dee": {
 "h": "18:00",
 "eh": "22:00",
@@ -2929,6 +2934,15 @@
 },
 "chk": "2026-11-29"
 },
+"https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/the-cocoon-circle-adem-bodywork-en-live-muziek": {
+"dates": {
+"2026-12-12": {
+"h": "10:30",
+"eh": "13:00"
+}
+},
+"chk": "2026-12-02"
+},
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/workshop-parfum-maken": {
 "dates": {
 "2026-10-17": {
@@ -4598,6 +4612,19 @@
 }
 },
 "chk": "2026-11-19"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/holiday-on-ice-cinema-of-dreams": {
+"dates": {
+"2026-12-23": {
+"h": "15:00",
+"eh": "17:00"
+},
+"2026-12-24": {
+"h": "14:00",
+"eh": "16:00"
+}
+},
+"chk": "2026-12-02"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/ida": {
 "dates": {
