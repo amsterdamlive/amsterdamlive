@@ -79,17 +79,20 @@ def fetch(dirpath, today=None):
     os.makedirs(os.path.join(dirpath, "detail"), exist_ok=True)
     path = os.path.join(dirpath, "list.html")
     get, browser = _curl, None
+    has = lambda: os.path.exists(path) and bool(_events(open(path, errors="ignore").read()))
+    ok = lambda c: c == "200" and has()   # a 200 can also be a bot-check page
     code = _curl(LIST, path)
-    if code != "200":
+    if not ok(code):
         time.sleep(20)
         code = _curl(LIST, path)
-    if code != "200":
+    if not ok(code):
+        if code == "200": code = "200 without events"
         try:
             browser = _Browser(); get = browser.get
             bcode = get(LIST, path)
         except Exception as ex:
             bcode = f"browser failed: {str(ex)[:40]}"
-        if bcode != "200":
+        if bcode != "200" or not has():
             if browser: browser.close()
             raise RuntimeError(f"melkweg agenda not reachable (HTTP {code}, browser {bcode})")
     try:

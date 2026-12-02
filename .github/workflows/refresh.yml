@@ -2,9 +2,9 @@ name: Refresh agenda
 
 on:
   schedule:
-    # Full refresh: every source, three times a day (about 15 minutes since the sources are read side by side).
+    # Full refresh: every source, twice a day, so small venue sites are not visited more often than needed.
     # Off the hour, because GitHub delays runs scheduled on the hour the most.
-    - cron: "17 5,11,16 * * *"   # ~07:17, 13:17 and 18:17 Amsterdam (06:17, 12:17, 17:17 in winter)
+    - cron: "17 5,14 * * *"      # ~07:17 and 16:17 Amsterdam (06:17 and 15:17 in winter)
     # Quick refresh, hourly from morning to past midnight: only the sources that change during the day
     # (Resident Advisor, protest agendas, radar, City of Amsterdam, Luma; see QUICK in fetch.py).
     # Every other source keeps the events of the last full refresh. Keep this line in step with "Decide quick or full".

@@ -356,7 +356,12 @@ def extra_jobs(status, today, want):
         add(key, _dir_job(status, key, cleanup=False))
     def melkweg_job():
         import melkweg
-        try: status["melkweg"] = f"ok ({melkweg.fetch(os.path.join(DATA, 'melkweg'))} events)"
+        try:
+            status["melkweg"] = f"ok ({melkweg.fetch(os.path.join(DATA, 'melkweg'))} events)"
+            # Melkweg Cinema reads the same agenda data; when its own plain request was refused, use this copy
+            cin, lst = os.path.join(DATA, "melkwegcinema.cin"), os.path.join(DATA, "melkweg", "list.html")
+            if os.path.exists(lst) and (not os.path.exists(cin) or "initialEvents" not in open(cin, errors="ignore").read()):
+                shutil.copy(lst, cin); status["melkwegcinema"] = "ok (from the Melkweg agenda page)"
         except Exception as ex:
             status["melkweg"] = f"error {str(ex)[:80]}"
             shutil.rmtree(os.path.join(DATA, "melkweg"), ignore_errors=True)

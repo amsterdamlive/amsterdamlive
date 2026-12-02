@@ -5,7 +5,7 @@ Every event links back to its original listing. No ads, no tickets, no tracking.
 
 ## How it works
 
-GitHub runs `.github/workflows/refresh.yml` three times a day for a full refresh, plus an hourly quick refresh
+GitHub runs `.github/workflows/refresh.yml` twice a day for a full refresh, plus an hourly quick refresh
 (see below):
 
 1. `fetch.py` downloads each source page into `_data/` (headless Chromium, the radar.squat.net API and I amsterdam's listing pages).
