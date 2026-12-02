@@ -51,6 +51,19 @@
 "t": "Van Dik Hout",
 "u": "https://www.paradiso.nl/en/program/van-dik-hout/2793300"
 },
+"2807427": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-14T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-11-14T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Merol + MAHA",
+"u": "https://www.paradiso.nl/en/program/merol/2807427"
+},
 "2807453": {
 "chk": "2026-11-29",
 "d": "2027-01-16",
@@ -272,6 +285,19 @@
 "t": "Trentemøller",
 "u": "https://www.paradiso.nl/en/program/trentemoller/2856950"
 },
+"2859765": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-14T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-11-14T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Moon Walker",
+"u": "https://www.paradiso.nl/en/program/moon-walker/2859765"
+},
 "2860814": {
 "chk": "2026-12-02",
 "d": "2026-11-17",
@@ -479,6 +505,19 @@
 "status": "EventScheduled",
 "t": "Kaya Imani",
 "u": "https://www.paradiso.nl/en/program/kaya-imani/2884450"
+},
+"2884623": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-14T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-14T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Julia Sabaté",
+"u": "https://www.paradiso.nl/en/program/julia-sabate/2884623"
 },
 "2884634": {
 "chk": "2026-11-29",
@@ -701,6 +740,19 @@
 "t": "Charlot",
 "u": "https://www.paradiso.nl/en/program/charlot/2889499"
 },
+"2889551": {
+"chk": "2026-12-02",
+"d": "2026-11-15",
+"en": "2026-11-15T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-15T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Feeble Little Horse + if i was a pony",
+"u": "https://www.paradiso.nl/en/program/feeble-little-horse/2889551"
+},
 "2890460": {
 "chk": "2026-12-02",
 "d": "2026-11-29",
@@ -726,6 +778,32 @@
 "status": "EventScheduled",
 "t": "Isaac Roux",
 "u": "https://www.paradiso.nl/en/program/isaac-roux/2890476"
+},
+"2890783": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-14T20:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-14T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "heylucas + Monoko",
+"u": "https://www.paradiso.nl/en/program/heylucas/2890783"
+},
+"2890872": {
+"chk": "2026-12-02",
+"d": "2026-11-16",
+"en": "2026-11-16T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-16T18:30:00+01:00",
+"status": "EventPostponed",
+"t": "SOFY",
+"u": "https://www.paradiso.nl/en/program/sofy/2890872"
 },
 "2891474": {
 "chk": "2026-11-29",
@@ -1312,6 +1390,19 @@
 "t": "Genevieve Stokes - Hiding Places Tour",
 "u": "https://www.paradiso.nl/en/program/genevieve-stokes-hiding-places-tour/2903076"
 },
+"2903080": {
+"chk": "2026-12-02",
+"d": "2026-11-15",
+"en": "2026-11-15T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-15T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "mustbejohn",
+"u": "https://www.paradiso.nl/en/program/mustbejohn/2903080"
+},
 "2903089": {
 "chk": "2026-12-02",
 "d": "2026-11-25",
@@ -1545,6 +1636,19 @@
 "status": "EventScheduled",
 "t": "Super-Sonic Jazz Festival · Sunday",
 "u": "https://www.paradiso.nl/en/program/super-sonic-jazz-festival-sunday/2907947"
+},
+"2908023": {
+"chk": "2026-12-02",
+"d": "2026-11-15",
+"en": "2026-11-15T21:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-15T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Bokoesam",
+"u": "https://www.paradiso.nl/en/program/bokoesam/2908023"
 },
 "2908030": {
 "chk": "2026-11-29",
@@ -2521,6 +2625,19 @@
 "t": "BLUAI",
 "u": "https://www.paradiso.nl/en/program/bluai/2929166"
 },
+"2929249": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-15T00:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 0,
+"st": "2026-11-14T22:30:00+01:00",
+"status": "EventScheduled",
+"t": "Gay80s90s",
+"u": "https://www.paradiso.nl/en/program/gay80s90s/2929249"
+},
 "2929580": {
 "chk": "2026-11-30",
 "d": "2026-12-05",
@@ -3262,6 +3379,19 @@
 "t": "The Womack Sisters",
 "u": "https://www.paradiso.nl/en/program/womack-sisters/2939464"
 },
+"2939630": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-14T21:15:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-14T19:15:00+01:00",
+"status": "EventScheduled",
+"t": "Dirty Blond + Philine",
+"u": "https://www.paradiso.nl/en/program/dirty-blond/2939630"
+},
 "2939679": {
 "chk": "2026-11-29",
 "d": "2026-12-18",
@@ -3417,6 +3547,19 @@
 "status": "EventScheduled",
 "t": "Cardinal Black",
 "u": "https://www.paradiso.nl/en/program/cardinal-black/2941112"
+},
+"2941170": {
+"chk": "2026-12-02",
+"d": "2026-11-13",
+"en": "2026-11-14T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-13T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Ziongate x Moonshine",
+"u": "https://www.paradiso.nl/en/program/ziongate-x-moonshine-parallel/2941170"
 },
 "2941187": {
 "chk": "2026-12-02",
@@ -4678,6 +4821,19 @@
 "status": "EventScheduled",
 "t": "Standing on the Corner",
 "u": "https://www.paradiso.nl/en/program/standing-on-the-corner/2949479"
+},
+"2949484": {
+"chk": "2026-12-02",
+"d": "2026-11-14",
+"en": "2026-11-15T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-14T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Saint Levant Afterparty",
+"u": "https://www.paradiso.nl/en/program/saint-levant-afterparty/2949484"
 },
 "2949586": {
 "chk": "2026-11-29",
