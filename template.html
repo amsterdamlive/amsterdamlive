@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amsterdam Live</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='0' y='0' width='32' height='32' fill='%23151213'/%3E%3Crect x='0' y='0' width='32' height='4.0' fill='%23C23A35'/%3E%3Crect x='0' y='28.0' width='32' height='4.0' fill='%23C23A35'/%3E%3Cpath transform='translate%2810.65 24.60%29 scale%280.01110 -0.01110%29' d='M345 -16Q220 -16 154.5 42.0Q89 100 65.0 201.0Q41 302 41 430Q41 567 68.0 654.5Q95 742 160.5 798.0Q226 854 341 893L563 969V1123Q563 1244 484 1244Q412 1244 412 1146V1056H64Q63 1064 63.0 1076.5Q63 1089 63 1105Q63 1329 168.5 1422.5Q274 1516 503 1516Q623 1516 718.0 1473.5Q813 1431 868.5 1348.0Q924 1265 924 1143V0H568V178Q542 84 482.0 34.0Q422 -16 345 -16ZM486 262Q530 262 546.0 299.0Q562 336 562 379V797Q488 767 447.0 721.5Q406 676 406 588V395Q406 262 486 262Z' fill='%23C23A35'/%3E%3C/svg%3E">
 <meta name="description" content="Everything on in Amsterdam today, from squats to concert halls, in one agenda. Updated twice a day.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -862,6 +863,8 @@ nav.tabs button .tl{font-size:23px}
 #wel .wb .go{background:var(--hred);border-color:var(--hred);color:#fff}
 #wel .wb button:hover{transform:none;box-shadow:3px 3px 0 var(--ink)}
 #wel .wa{display:block;margin:14px 22px 18px;font:700 13px var(--body);color:var(--ink)}
+#wel .wb{margin:0 22px 22px}
+#wel .wc{max-height:calc(100dvh - 32px);overflow:auto}
 #ring{position:fixed;z-index:190;border:2px solid var(--hred);box-shadow:0 0 0 9999px rgba(21,18,19,.42)!important;transition:none}
 #guide{position:fixed;z-index:200;width:min(380px,calc(100vw - 24px));right:auto;bottom:auto;background:var(--card);border:1.5px solid var(--ink)!important;box-shadow:6px 6px 0 rgba(21,18,19,.35)!important;padding:14px 16px 14px;gap:9px;animation:none;transition:none}
 #guide .gt{display:flex;justify-content:space-between;align-items:center}
@@ -1042,6 +1045,84 @@ nav.tabs{margin-top:-18px}
 
 .ev .ty+.lb2{margin-left:10px}.ev .lb2+.lb2{margin-left:8px}.ev .lb2{font-weight:800;letter-spacing:.07em}
 .ev .lb2.xm b{color:#B8923A;font-size:11px;line-height:1}
+
+
+/* ===== Getting around (2 Dec): back to top, slim day bar (phones), filter sheet (phones), swipe between days ===== */
+#totop{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:140;width:46px;height:46px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:3px 3px 0 rgba(21,18,19,.3);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s;padding:0}
+#totop svg{width:20px;height:20px}
+html.scrolled #totop{opacity:1;transform:none;pointer-events:auto}
+body.mapopen #totop{display:none}
+@media(max-width:700px){html.agbar #totop{bottom:calc(var(--barh,46px) + 14px)}}
+@media(min-width:701px){#totop{right:28px;bottom:28px}}
+
+#slim{display:none}
+@media(max-width:700px){
+  #slim{position:absolute;left:-1.5px;right:-1.5px;top:100%;height:44px;display:flex;align-items:stretch;background:var(--card);border:1.5px solid var(--ink);border-top:0;box-shadow:0 3px 0 rgba(21,18,19,.12);opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .16s,transform .16s}
+  html.slimon #slim{opacity:1;transform:none;pointer-events:auto}
+  html.slimon #view-agenda .grp{top:calc(var(--tabh) + 43px)}
+}
+#slim button{flex-direction:row;gap:6px;border:0;background:none;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;font:800 12px var(--body);letter-spacing:.06em;text-transform:uppercase}
+#slim .ar{width:46px;font:800 26px/1 var(--body)}
+#slim .ar:disabled{color:#c9c2b8;cursor:default}
+#slim .d{flex:1;flex-direction:column;gap:1px;font:400 21px/1 var(--display);letter-spacing:.02em}
+#slim .d small{font:800 10px var(--body);letter-spacing:.08em;color:var(--hred)}
+#slim .fi{padding:0 14px;gap:6px;border-left:1.5px solid var(--line)}
+#slim .fi em{font-style:normal;background:var(--hred);color:#fff;padding:1px 5px;font-size:11px}
+#slim.nodays .ar{display:none}
+#slim.nodays .d{align-items:flex-start;padding-left:14px}
+
+.swl{animation:swl .26s ease-out}.swr{animation:swr .26s ease-out}
+@keyframes swl{from{transform:translateX(46px);opacity:.25}}
+@keyframes swr{from{transform:translateX(-46px);opacity:.25}}
+#daytoast{position:fixed;left:50%;top:calc(var(--tabh,0px) + 60px);transform:translate(-50%,-8px);z-index:470;background:var(--ink);color:#fff;font:400 22px/1 var(--display);text-transform:uppercase;letter-spacing:.03em;padding:10px 16px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;white-space:nowrap}
+#daytoast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.swl,.swr{animation:none}#totop,#slim{transition:none}}
+
+/* filter sheet (phones): the filters slide up from the bottom */
+#fsh-head,#fsh-foot,#fsh-back{display:none}
+@media(max-width:700px){
+  html.fsopen{overflow:hidden}
+  html.fsopen #agfilters.open .fpanel{position:fixed;left:0;right:0;top:calc(12dvh + 64px);bottom:0;z-index:420;overflow:auto;margin:0;border:0;overscroll-behavior:contain;align-content:flex-start;gap:0;padding:6px 16px calc(92px + env(safe-area-inset-bottom,0px))!important}
+  html.fsopen #agfilters.open .fpanel>.row{flex:0 0 100%;padding:14px 0!important;margin:0}
+  html.fsopen #agfilters.open .fpanel>.row .lab{display:block;flex:0 0 100%;margin-bottom:4px}
+  html.fsopen #agfilters.open .fpanel .seg{display:flex;width:100%}
+  html.fsopen #agfilters.open .fpanel .seg button{flex:1 1 auto;padding:0 5px;min-height:42px;justify-content:center;text-align:center;font-size:10.5px;letter-spacing:.03em}
+  html.fsopen #agfilters.open .fpanel .chip{min-height:34px}
+  html.fsopen #fsh-back{display:block;position:fixed;inset:0;z-index:415;background:rgba(21,18,19,.5)}
+  html.fsopen #fsh-head{display:flex;position:fixed;left:0;right:0;top:12dvh;z-index:425;height:64px;align-items:center;gap:10px;padding:0 8px 0 16px}
+  html.fsopen #fsh-foot{display:block;position:fixed;left:0;right:0;bottom:0;z-index:425;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+  #fsh-head b{flex:1;display:flex;flex-direction:column;gap:3px}
+  #fsh-head b span{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+  #fsh-head b small{font:700 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase}
+  #fsh-head .cl{font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;height:34px;padding:0 12px;cursor:pointer;background:none}
+  #fsh-head .x{border:0;background:none;font-size:32px;line-height:1;cursor:pointer;padding:0 8px}
+  #fsh-foot button{width:100%;height:52px;border:0;font:800 14px var(--body);letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
+  html.fsin #agfilters.open .fpanel,html.fsin #fsh-head{animation:fsu .24s ease-out}
+  html.fsin #fsh-foot{animation:fsu .24s ease-out}
+  html.fsin #fsh-back{animation:fsf .24s ease-out}
+}
+@keyframes fsu{from{transform:translateY(70px);opacity:.3}}
+@keyframes fsf{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){html.fsin #agfilters.open .fpanel,html.fsin #fsh-head,html.fsin #fsh-foot,html.fsin #fsh-back{animation:none}}
+
+/* the filter sheet look (Gil picked B, calm paper): small labels, Area, Venue, Price side by side */
+@media(max-width:700px){
+  html #fsh-head{background:var(--card);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+  html #fsh-head::before{content:"";position:absolute;left:50%;top:6px;width:40px;height:4px;margin-left:-20px;background:#cfc8bd}
+  html #fsh-head b span{font:800 20px/1 var(--body);text-transform:none;letter-spacing:0}
+  html #fsh-head b small{color:var(--soft);text-transform:none;letter-spacing:0;font-weight:600}
+  html #fsh-head .cl{border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-size:14px}
+  html #fsh-head .x{color:var(--ink)}
+  html.fsopen #agfilters.open .fpanel{background:var(--card)}
+  html.fsopen #agfilters.open .fpanel>.row{border-bottom:1px solid var(--line)!important}
+  html.fsopen #agfilters.open .fpanel>.row .lab{font:700 11px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+  html.fsopen #agfilters.open .fpanel>.row:has(.ddb){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  html.fsopen #agfilters.open .fpanel>.row:has(.ddb) .lab,html.fsopen #agfilters.open .fpanel>.row:has(.ddb) .sw{grid-column:1/-1}
+  html.fsopen #agfilters.open .fpanel .ddb{width:100%;min-height:44px;justify-content:center}
+  html.fsopen #agfilters.open .fpanel .sw{min-height:44px;margin-top:4px}
+  html #fsh-foot{background:var(--card);border-top:1px solid var(--line)}
+  html #fsh-foot button{background:var(--ink);color:#fff}
+}
 </style>
 </head>
 <body>
@@ -1335,7 +1416,7 @@ function passes(e){
   if(gone(e)) return false;   // over already today
   if(state.fest && e.fest!==state.fest) return false;   // tapped a festival label: only that festival
   if(!typeOk(e)) return false;
-  if(e.q && !state.q && !(state.cats.has("community") && state.cats.size<CATS.length)) return false;   // quiet city sessions: only with Community filtered on, or in search
+  if(e.q && !state.q && !(state.cats.size===1 && state.cats.has("community"))) return false;   // quiet city sessions: only when Community is the only type on, or in search
   if(state.en && e.nl) return false;
   if(state.price!==null){ const lo=lowPrice(myPrice(e)[0]); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
   if(state.venues.size && !state.venues.has(e.v)) return false;
@@ -1717,9 +1798,9 @@ function drawMap(list,id="map"){
       :`<div class="mlh"><small>${MAPV.now?"Nothing on right now in this part of the map.":"Nothing in this part of the map. Zoom out or move it."}</small></div>`);
   };
   const onBtn=ev=>{ const b=ev.target.closest("button[data-m]"); if(!b) return; const k=b.dataset.m;
-    if(k==="near"){ if(!navigator.geolocation){b.textContent="Not available";return;} b.textContent="Finding you…";
+    if(k==="near"){ if(!navigator.geolocation){b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);return;} b.textContent="Finding you…";
       navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); b.innerHTML='<i class="ico me"></i>Near me';},
-        ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',2500);},{timeout:8000,maximumAge:60000}); }
+        ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);},{timeout:8000,maximumAge:60000}); }
     if(k==="now"){ MAPV.now=!MAPV.now; b.classList.toggle("on",MAPV.now); build(); if(focus) back();
       if(MAPV.now&&marks.length) MAP.fitBounds(marks.map(x=>[x.la,x.lo]),{padding:[60,60],maxZoom:15}); follow(); }
     if(k==="full") setFull(!MAPV.full);
@@ -2146,16 +2227,138 @@ addEventListener("resize",()=>{ positionThumbs(); document.querySelectorAll(".da
 document.fonts?.ready.then(positionThumbs);
 setDay(state.day);
 applyHash();
+/* the time-of-day headings stick just under the tabs: --tabh is the tabs' height */
+const setTabH=()=>{ const n=document.querySelector("nav.tabs"); if(n) document.documentElement.style.setProperty("--tabh",n.offsetHeight+"px"); };
+setTabH(); addEventListener("resize",setTabH); document.fonts?.ready.then(setTabH);
+/* ===== Getting around (2 Dec): back to top, slim day bar (phones), filter sheet (phones), swipe between days ===== */
+{
+const H=document.documentElement, phone=()=>innerWidth<=700;
+const tabH=()=>parseFloat(getComputedStyle(H).getPropertyValue("--tabh"))||0;
+const UP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7"/></svg>';
+const calm=matchMedia("(prefers-reduced-motion: reduce)");   /* people who turn motion off get instant jumps */
+const goTop=()=>scrollTo({top:0,behavior:calm.matches?"auto":"smooth"});
+
+/* back to top: shows once you have scrolled down */
+const up=document.createElement("button"); up.id="totop"; up.type="button"; up.setAttribute("aria-label","Back to top"); up.innerHTML=UP; up.onclick=goTop; document.body.appendChild(up);
+/* tap the open tab again to go back to the top */
+document.querySelector("nav.tabs").addEventListener("click",ev=>{
+  const b=ev.target.closest('button[role="tab"]');
+  if(b&&b.getAttribute("aria-selected")==="true"&&scrollY>40){ ev.stopPropagation(); goTop(); }
+},true);
+
+/* a short label in the middle of the screen when the day changes */
+const tt=document.createElement("div"); tt.id="daytoast"; tt.setAttribute("aria-live","polite"); document.body.appendChild(tt); let tto;
+function toast(t){ tt.textContent=t; tt.classList.add("on"); clearTimeout(tto); tto=setTimeout(()=>tt.classList.remove("on"),900); }
+
+/* stepping one day, shared by the slim bar and swiping */
+const viewOf=()=>CUR==="cin"?"cin":CUR==="agenda"?"agenda":null;
+function sib(dir){ const v=viewOf(); if(!v) return null; const cur=document.querySelector(`#view-${v} .days .e.on`); if(!cur) return null;
+  let n=dir>0?cur.nextElementSibling:cur.previousElementSibling; while(n&&!n.classList.contains("e")) n=dir>0?n.nextElementSibling:n.previousElementSibling; return n; }
+function dayLabel(){ const v=viewOf(); const k=v==="cin"?cinState.day:state.day; if(!k) return "";
+  const d=parse(k); return (k===todayIso?"Today · ":"")+`${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}`; }
+function stepDay(dir,swipe){
+  const n=sib(dir); if(!n){ toast(dir>0?"No later days":"No earlier days"); return; }
+  n.click(); toast(dayLabel());
+  const head=document.querySelector(`#view-${viewOf()} .dayhead`);
+  if(head){ const y=head.getBoundingClientRect().top+scrollY-tabH()-8; if(scrollY>y) scrollTo({top:y,behavior:swipe?"auto":"smooth"}); }
+  if(swipe){ const l=document.querySelector(CUR==="cin"?"#cinlist":"#aglist"); if(l){ l.classList.remove("swl","swr"); void l.offsetWidth; l.classList.add(dir>0?"swl":"swr"); } }
+}
+
+/* slim day bar under the tabs (phones), once the day strip has scrolled away */
+const slim=document.createElement("div"); slim.id="slim"; document.querySelector("nav.tabs").appendChild(slim);
+function drawSlim(){
+  const v=viewOf(), fb=document.querySelector(".fbar"), n=fb&&fb.querySelector(".ct")?fb.querySelector(".ct").textContent:"";
+  slim.classList.toggle("nodays",!v);
+  const lab=v?dayLabel():(CUR==="exh"?"On now":"");
+  const html=`<button type="button" class="ar" data-s="prev" aria-label="Previous day"${v&&!sib(-1)?" disabled":""}>‹</button><button type="button" class="d" data-s="day">${esc(lab).replace("Today · ","<small>Today</small>")}</button><button type="button" class="ar" data-s="next" aria-label="Next day"${v&&!sib(1)?" disabled":""}>›</button><button type="button" class="fi" data-s="fil">Filters${n?`<em>${n}</em>`:""}</button>`;
+  if(slim.innerHTML!==html) slim.innerHTML=html;
+}
+slim.addEventListener("click",ev=>{
+  const b=ev.target.closest("[data-s]"); if(!b) return; ev.stopPropagation();
+  const s=b.dataset.s;
+  if(s==="prev") stepDay(-1); if(s==="next") stepDay(1);
+  if(s==="day"){ const h=document.querySelector(`#view-${CUR} .dayhead`); if(h) scrollTo({top:h.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); }
+  if(s==="fil"){
+    const fb=document.querySelector(".fbar"), af=document.querySelector("#agfilters");
+    if(CUR==="agenda"&&fb){ if(!af.classList.contains("open")) fb.click(); }
+    else { const f=document.querySelector(`#view-${CUR} .dayhead`); if(f) scrollTo({top:f.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); }
+  }
+});
+
+/* filter sheet (phones): Filters slide up from the bottom, with a button that shows the result */
+const af=document.querySelector("#agfilters");
+const sh=document.createElement("div"); sh.id="fsh-head"; sh.innerHTML='<b><span>Filters</span><small></small></b><button type="button" class="cl">Clear</button><button type="button" class="x" aria-label="Close">&times;</button>';
+const sf=document.createElement("div"); sf.id="fsh-foot"; sf.innerHTML='<button type="button">Show events</button>';
+const sb=document.createElement("div"); sb.id="fsh-back";
+document.body.append(sb,sh,sf);
+const closeSheet=()=>{ const fb=document.querySelector(".fbar"); if(af.classList.contains("open")&&fb) fb.click(); };
+sh.querySelector(".x").onclick=closeSheet; sb.onclick=closeSheet;
+sh.querySelector(".cl").onclick=()=>{ const c=document.querySelector("#agclr"); if(c&&!c.hidden) c.click(); };
+sf.querySelector("button").onclick=()=>{ closeSheet(); const h=document.querySelector("#view-agenda .dayhead"); if(h) scrollTo({top:h.getBoundingClientRect().top+scrollY-tabH()-8,behavior:"smooth"}); };
+let shScroll=0, wasOpen=false;
+function syncSheet(){
+  const o=phone()&&af.classList.contains("open")&&CUR==="agenda";
+  if(o&&!wasOpen){ H.classList.add("fsin"); setTimeout(()=>H.classList.remove("fsin"),260); shScroll=0; }
+  wasOpen=o; H.classList.toggle("fsopen",o);
+  if(!o) return;
+  const c=(document.querySelector("#agcount")||{}).textContent||"", m=c.match(/^(\d+)(?: of (\d+))?/);
+  sf.querySelector("button").textContent=m?`Show ${m[1]} event${m[1]==="1"?"":"s"}`:"Show events";
+  sh.querySelector("small").textContent=m?(m[2]?`${m[1]} of ${m[2]} events`:`${m[1]} events`):"";
+  const cl=document.querySelector("#agclr"); sh.querySelector(".cl").style.visibility=cl&&!cl.hidden?"visible":"hidden";
+  const p=af.querySelector(".fpanel"); if(p&&!p.__fs){ p.__fs=1; p.scrollTop=shScroll; p.addEventListener("scroll",()=>{ shScroll=p.scrollTop; },{passive:true}); }
+  /* an Area, Venue or Price list that just opened scrolls into view inside the sheet */
+  const dd=af.querySelector(".ddp.on"), k=dd?(af.querySelector('.ddb[aria-expanded="true"]')||{}).dataset?.v:"";
+  if(k&&k!==lastDd&&p){ const top=dd.offsetTop-60; if(top>p.scrollTop) p.scrollTo({top,behavior:"smooth"}); }
+  lastDd=k||"";
+}
+let lastDd="";
+new MutationObserver(syncSheet).observe(af,{attributes:true,attributeFilter:["class"],childList:true});
+new MutationObserver(syncSheet).observe(document.querySelector("#agcount"),{childList:true,characterData:true,subtree:true});
+addEventListener("keydown",e=>{ if(e.key==="Escape"&&H.classList.contains("fsopen")) closeSheet(); });
+
+/* swipe the Agenda or Cinema list left or right to change day (phones and tablets) */
+let sx=null, sy=0, st=0;
+document.addEventListener("touchstart",ev=>{
+  sx=null; if(ev.touches.length!==1) return;
+  const t=ev.target; if(t.closest(".mapwrap,.days,.ddp,input,.fpanel,.leaflet-container,#guide,#wel")) return;
+  if(!t.closest("#aglist,#cinlist")) return;
+  sx=ev.touches[0].clientX; sy=ev.touches[0].clientY; st=Date.now();
+},{passive:true});
+document.addEventListener("touchend",ev=>{
+  if(sx==null) return; const t=ev.changedTouches[0], dx=t.clientX-sx, dy=t.clientY-sy; sx=null;
+  if(Math.abs(dx)>70&&Math.abs(dy)<50&&Date.now()-st<800) stepDay(dx<0?1:-1,true);
+},{passive:true});
+
+/* keep the floating button above the List/Map bar, and show the slim bar once the days have scrolled away */
+let raf=0;
+function onScroll(){
+  raf=0;
+  H.classList.toggle("scrolled",scrollY>innerHeight*1.1);
+  const v=document.querySelector(`#view-${CUR}`), ref=v&&(v.querySelector(".daybar")||v.querySelector(".dayhead"));
+  const past=!!(phone()&&ref&&ref.offsetParent&&ref.getBoundingClientRect().bottom<tabH()+2&&["agenda","cin","exh"].includes(CUR));
+  H.classList.toggle("slimon",past); if(past) drawSlim();
+}
+addEventListener("scroll",()=>{ if(!raf) raf=requestAnimationFrame(onScroll); },{passive:true});
+function refresh(){
+  const vs=document.querySelector("#view-agenda .viewsw");
+  H.classList.toggle("agbar",CUR==="agenda"&&phone()&&!!vs);
+  if(vs&&phone()) H.style.setProperty("--barh",vs.offsetHeight+"px");
+  syncSheet(); onScroll(); drawSlim();
+}
+let rt=0; const later=()=>{ clearTimeout(rt); rt=setTimeout(refresh,40); };
+new MutationObserver(later).observe(document.querySelector("#aglist"),{childList:true});
+new MutationObserver(later).observe(document.querySelector("#cinlist"),{childList:true});
+document.querySelectorAll('nav.tabs button[role="tab"]').forEach(b=>new MutationObserver(later).observe(b,{attributes:true,attributeFilter:["aria-selected"]}));
+addEventListener("resize",later);
+setTimeout(refresh,300);
+}
+
 </script>
 <script>
 /* ===== RELEASE 1 JS: calm layer (count tag, phone filter bar, venue panel and links, Christmas chip, Sources page, exhibition calendar, tour) ===== */
 (function(){
 
 const $=s=>document.querySelector(s);
-// favicon: the slab
-const fav=document.querySelector('link[rel=icon]')||document.createElement('link');fav.rel='icon';
-fav.href="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='#151213'/><rect width='32' height='5' fill='#C23A35'/><rect y='27' width='32' height='5' fill='#C23A35'/><text x='16' y='24' text-anchor='middle' font-size='24' font-family='Anton,Impact,Arial Narrow,sans-serif' fill='#C23A35'>a</text></svg>");
-document.head.appendChild(fav);
 // phone filter bar
 const af=$('#agfilters');
 const fbar=document.createElement('button'); fbar.type='button'; fbar.className='fbar'; fbar.innerHTML='<span>Filters</span><span class="s"></span><span class="a">&#9662;</span>';
