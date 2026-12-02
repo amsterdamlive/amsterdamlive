@@ -325,6 +325,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Amsterdam Blue Dock, CvA": {
+"lat": 52.37596,
+"lon": 4.9089,
+"q": "addr",
+"area": "Centrum"
+},
 "Amsterdam Centraal": {
 "lat": 52.3789,
 "lon": 4.90058,
@@ -1087,6 +1093,12 @@
 "q": "name",
 "area": "Zuidoost"
 },
+"Buiksloterkerk Amsterdam": {
+"lat": 52.40183,
+"lon": 4.9162,
+"q": "addr",
+"area": "Noord"
+},
 "Buikslotermeerplein": {
 "lat": 52.39615,
 "lon": 4.94132,
@@ -1291,17 +1303,35 @@
 "q": "name",
 "area": "West"
 },
+"Cafe Het Molenpad": {
+"lat": 52.3672,
+"lon": 4.88282,
+"q": "addr",
+"area": "Centrum"
+},
 "Cafe Nassau": {
 "lat": 52.38293,
 "lon": 4.87719,
 "q": "name",
 "area": "West"
 },
+"Cafe Parisius": {
+"lat": 52.36396,
+"lon": 4.93844,
+"q": "addr",
+"area": "Oost"
+},
 "Cafe Restaurant De Bazel": {
 "lat": 52.36484,
 "lon": 4.89249,
 "q": "name",
 "area": "Centrum"
+},
+"Cafe Rivièra": {
+"lat": 52.34056,
+"lon": 4.90733,
+"q": "addr",
+"area": "Zuid"
 },
 "Café 't Helletje": {
 "lat": 52.30967,
@@ -1351,6 +1381,12 @@
 "q": "name",
 "area": "West"
 },
+"Café Czaar": {
+"lat": 52.37184,
+"lon": 4.93175,
+"q": "addr",
+"area": "Centrum"
+},
 "Café Dapper": {
 "lat": 52.36104,
 "lon": 4.92828,
@@ -1392,6 +1428,18 @@
 "lon": 4.89524,
 "q": "name",
 "area": "Centrum"
+},
+"Café Parisius": {
+"lat": 52.36396,
+"lon": 4.93844,
+"q": "addr",
+"area": "Oost"
+},
+"Café Quelle": {
+"lat": 52.36185,
+"lon": 4.86475,
+"q": "addr",
+"area": "West"
 },
 "Café Restaurant Amsterdam": {
 "lat": 52.38422,
@@ -1435,6 +1483,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Café de Engelbewaarder": {
+"lat": 52.37002,
+"lon": 4.89811,
+"q": "addr",
+"area": "Centrum"
+},
 "Café de Jaren": {
 "skip": true,
 "q": "not found"
@@ -1444,6 +1498,12 @@
 "lon": 4.87769,
 "q": "name",
 "area": "Centrum"
+},
+"Café de Pianist": {
+"lat": 52.38345,
+"lon": 4.87237,
+"q": "addr",
+"area": "West"
 },
 "Calvijn College / Mundus college": {
 "lat": 52.35587,
@@ -1809,6 +1869,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Concertgemaal Amsterdam": {
+"lat": 52.40896,
+"lon": 4.90883,
+"q": "addr",
+"area": "Noord"
+},
 "Concerto Record Store": {
 "skip": true,
 "q": "not found"
@@ -1851,6 +1917,12 @@
 "skip": true,
 "q": "not found"
 },
+"Contra Amsterdam": {
+"lat": 52.36915,
+"lon": 4.89506,
+"q": "addr",
+"area": "Centrum"
+},
 "Crane Hotel Faralda": {
 "lat": 52.39941,
 "lon": 4.89484,
@@ -1888,6 +1960,12 @@
 "lon": 4.89199,
 "q": "name",
 "area": "Zuid"
+},
+"CvA": {
+"lat": 52.37596,
+"lon": 4.9089,
+"q": "addr",
+"area": "Centrum"
 },
 "DAT!school": {
 "lat": 52.40005,
@@ -2097,6 +2175,12 @@
 "lat": 52.36179,
 "lon": 4.92652,
 "q": "name",
+"area": "Oost"
+},
+"De KHL": {
+"lat": 52.37406,
+"lon": 4.93628,
+"q": "addr",
 "area": "Oost"
 },
 "De Kade, Zaandam": {
@@ -2539,6 +2623,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Elthethokerk": {
+"lat": 52.36362,
+"lon": 4.93727,
+"q": "addr",
+"area": "Oost"
+},
 "Elthetokerk": {
 "lat": 52.36361,
 "lon": 4.93718,
@@ -2971,6 +3061,12 @@
 "q": "name",
 "area": "Zuidoost"
 },
+"Greene Room": {
+"lat": 52.39354,
+"lon": 4.85224,
+"q": "addr",
+"area": "West"
+},
 "Griffioen": {
 "lat": 52.33475,
 "lon": 4.86499,
@@ -3129,9 +3225,21 @@
 "skip": true,
 "q": "not found"
 },
+"Het Badhuistheater": {
+"lat": 52.35946,
+"lon": 4.91271,
+"q": "addr",
+"area": "Oost"
+},
 "Het Brinkhuis": {
 "skip": true,
 "q": "not found"
+},
+"Het Concertgebouw": {
+"lat": 52.35643,
+"lon": 4.87949,
+"q": "addr",
+"area": "Zuid"
 },
 "Het Documentaire Paviljoen": {
 "lat": 52.32622,
@@ -3564,6 +3672,12 @@
 "q": "addr",
 "area": "Centrum"
 },
+"Jazz op zondag - Podium Horizon Amsterdam": {
+"lat": 52.39058,
+"lon": 4.87278,
+"q": "addr",
+"area": "West"
+},
 "Jekkah": {
 "lat": 52.31354,
 "lon": 4.95068,
@@ -3742,6 +3856,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Kompaszaal": {
+"lat": 52.3773,
+"lon": 4.93978,
+"q": "addr",
+"area": "Oost"
+},
 "Koninklijk Instituut voor de Tropen (Royal Tropical Institute)": {
 "lat": 52.36254,
 "lon": 4.92224,
@@ -3844,6 +3964,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"LIMINAL": {
+"lat": 52.38973,
+"lon": 4.85137,
+"q": "addr",
+"area": "West"
+},
 "LYUBLU": {
 "skip": true,
 "q": "not found"
@@ -3864,6 +3990,12 @@
 },
 "Langs de Amstel (diverse locaties)": {
 "skip": true
+},
+"Laurierstraat 72": {
+"lat": 52.37231,
+"lon": 4.88114,
+"q": "addr",
+"area": "Centrum"
 },
 "Le Flaneur": {
 "lat": 52.37147,
@@ -3923,6 +4055,10 @@
 "q": "name",
 "area": "West"
 },
+"Location after sign-up": {
+"skip": true,
+"q": "not found"
+},
 "Lofi": {
 "skip": true,
 "q": "not found"
@@ -3962,6 +4098,12 @@
 "lon": 4.98598,
 "q": "name",
 "area": "Zuidoost"
+},
+"Lotti's Amsterdam": {
+"lat": 52.37181,
+"lon": 4.88739,
+"q": "addr",
+"area": "Centrum"
 },
 "Lotti's Bar @ The Hoxton": {
 "skip": true,
@@ -4713,6 +4855,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Oedipus Brewing": {
+"lat": 52.38537,
+"lon": 4.92406,
+"q": "addr",
+"area": "Noord"
+},
 "Oedipus Craft Space": {
 "skip": true,
 "q": "not found"
@@ -4772,6 +4920,12 @@
 "lon": 4.92788,
 "q": "addr",
 "area": "Oost"
+},
+"Openbare Bibliotheek Amsterdam": {
+"lat": 52.37625,
+"lon": 4.9082,
+"q": "addr",
+"area": "Centrum"
 },
 "Oranjekerk": {
 "lat": 52.35286,
@@ -5009,6 +5163,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"Pianola Museum": {
+"lat": 52.37862,
+"lon": 4.88364,
+"q": "addr",
+"area": "Centrum"
+},
 "Pier 14": {
 "lat": 52.40438,
 "lon": 4.86104,
@@ -5094,6 +5254,12 @@
 "lon": 4.83655,
 "q": "name",
 "area": "Nieuw-West"
+},
+"Pompstation": {
+"lat": 52.36591,
+"lon": 4.93349,
+"q": "addr",
+"area": "Oost"
 },
 "Pong: Pingpongbar": {
 "lat": 52.37175,
@@ -5774,6 +5940,12 @@
 "Spaklerweg 51-55, Amsterdam": {
 "skip": true,
 "q": "not found"
+},
+"SpareKey": {
+"lat": 52.34657,
+"lon": 4.84735,
+"q": "addr",
+"area": "Zuid"
 },
 "SpareKey Bar&Cafe": {
 "lat": 52.37827,
@@ -6708,6 +6880,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Tolhuis, t.o. pont van Amsterdam Noord": {
+"lat": 52.38308,
+"lon": 4.90486,
+"q": "addr",
+"area": "Noord"
+},
 "Tolhuistuin": {
 "lat": 52.38371,
 "lon": 4.90493,
@@ -6859,6 +7037,12 @@
 "lon": 4.87504,
 "q": "name",
 "area": "West"
+},
+"Van Puffelen": {
+"lat": 52.37169,
+"lon": 4.88322,
+"q": "addr",
+"area": "Centrum"
 },
 "Van Tuyll van": {
 "lat": 52.34488,
