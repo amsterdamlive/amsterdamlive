@@ -466,6 +466,11 @@
 "eh": "07:00",
 "chk": "2026-10-29"
 },
+"https://radion.amsterdam/program/baile-trama/": {
+"h": "23:00",
+"eh": "07:00",
+"chk": "2026-12-03"
+},
 "https://radion.amsterdam/program/beyond-the-dance-floor-ade-edition-2/": {
 "h": "19:30",
 "eh": "23:00",
@@ -2629,6 +2634,10 @@
 "h": "20:00",
 "chk": "2026-10-13"
 },
+"https://www.cinetol.nl/events/modern-figure": {
+"h": "20:30",
+"chk": "2026-12-03"
+},
 "https://www.cinetol.nl/events/newbies3": {
 "h": "20:00",
 "chk": "2026-11-27"
@@ -2744,6 +2753,10 @@
 "https://www.cinetol.nl/events/textures-3": {
 "h": "20:30",
 "chk": "2026-11-12"
+},
+"https://www.cinetol.nl/events/tom-forever": {
+"h": "20:30",
+"chk": "2026-12-03"
 },
 "https://www.cinetol.nl/events/velocity-made-good": {
 "h": "20:30",
@@ -3500,6 +3513,19 @@
 }
 },
 "chk": "2026-10-11"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maar-wat-er-ook-gebeurt-er-klinkt-muziek-olga-zuiderhoek-en-gerard-bouwhuis": {
+"dates": {
+"2026-12-30": {
+"h": "16:00",
+"eh": "17:40"
+},
+"2026-12-31": {
+"h": "20:15",
+"eh": "21:55"
+}
+},
+"chk": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/macy-gray-the-trouble-with-the-truth-tour": {
 "dates": {
@@ -5515,6 +5541,10 @@
 "https://www.orgelpark.nl/en/agenda/bachs-triosonates": {
 "h": "13:13",
 "chk": "2026-11-29"
+},
+"https://www.talent-home.com/zingend-lezen/": {
+"none": true,
+"chk": "2026-12-03"
 },
 "https://www.winternights.nl/": {
 "none": true,

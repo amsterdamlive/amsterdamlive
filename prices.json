@@ -20,6 +20,11 @@
 "t": "2026-12-03",
 "tk": "https://tickets.ccamstel.nl/nl-NL/Show/Details/46237"
 },
+"https://ccamstel.nl/programma/als-ik-niet-kijk-heb-ik-het-niet-gezien/": {
+"p": "€5",
+"t": "2026-12-03",
+"tk": "https://tickets.ccamstel.nl/nl-NL/Show/Details/46291"
+},
 "https://ccamstel.nl/programma/artistieke-interventies-in-de-publieke-ruimte/": {
 "p": "Free",
 "t": "2026-11-29",
@@ -70,6 +75,10 @@
 },
 "t": "2026-11-29",
 "tk": "https://tickets.ccamstel.nl/nl-NL/Show/Details/45630"
+},
+"https://ccamstel.nl/programma/doorkijkspiegel/": {
+"p": null,
+"t": "2026-12-03"
 },
 "https://ccamstel.nl/programma/dress-up-speak-up/": {
 "p": "€20,50",
@@ -310,6 +319,10 @@
 },
 "t": "2026-11-29",
 "tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11839840"
+},
+"https://debalie.nl/programma/den-uyl-lezing-2027-door-femke-halsema-18-01-2027/": {
+"p": null,
+"t": "2026-12-03"
 },
 "https://debalie.nl/programma/een-heerlijk-avondje-zonder-ai-poezie-met-deckwitz-en-van-dis-04-12-2026/": {
 "p": "from €11",
@@ -3775,6 +3788,10 @@
 "p": null,
 "t": "2026-10-22"
 },
+"https://offbeat.amsterdam/event/diy-bike-kitchen-3": {
+"p": null,
+"t": "2026-12-03"
+},
 "https://offbeat.amsterdam/event/diy-bike-kitchen-3010": {
 "p": null,
 "t": "2026-10-28"
@@ -5030,6 +5047,10 @@
 "https://offbeat.amsterdam/event/infocafe-bollox-12": {
 "p": null,
 "t": "2026-12-01"
+},
+"https://offbeat.amsterdam/event/infocafe-bollox-13": {
+"p": null,
+"t": "2026-12-03"
 },
 "https://offbeat.amsterdam/event/infocafe-bollox-2": {
 "p": null,
@@ -10775,6 +10796,10 @@
 "p": "Donation",
 "t": "2026-11-27"
 },
+"https://radar.squat.net/en/event/amsterdam/mokum-kraakt/2026-12-10/book-launch-abolish-abortion-borders": {
+"p": "Free",
+"t": "2026-12-03"
+},
 "https://radar.squat.net/en/event/amsterdam/molli-chaoot/2026-10-20/mollis-mixed-media-mashup": {
 "p": null,
 "t": "2026-10-16"
@@ -11270,6 +11295,10 @@
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-05/kabra-acupuncture-cupping": {
 "p": null,
 "t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-06/zine-nites-gathering-sharing-zines-we-love": {
+"p": "Donation",
+"t": "2026-12-03"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-07/kabra-herbal-treatment-massage": {
 "p": null,
@@ -12991,6 +13020,11 @@
 "https://radion.amsterdam/program/aura/": {
 "p": "from €23",
 "t": "2026-11-19",
+"tk": "https://radionamsterdam.stager.co/shop/default"
+},
+"https://radion.amsterdam/program/baile-trama/": {
+"p": null,
+"t": "2026-12-03",
 "tk": "https://radionamsterdam.stager.co/shop/default"
 },
 "https://radion.amsterdam/program/beyond-the-dance-floor-ade-edition-2/": {
@@ -15663,6 +15697,10 @@
 "p": "€17,50",
 "t": "2026-11-28"
 },
+"https://www.cinetol.nl/events/modern-figure": {
+"p": "€13",
+"t": "2026-12-03"
+},
 "https://www.cinetol.nl/events/newbies3": {
 "p": "€13,75",
 "t": "2026-11-27"
@@ -15780,6 +15818,10 @@
 },
 "https://www.cinetol.nl/events/textures-3": {
 "p": "€15",
+"t": "2026-12-03"
+},
+"https://www.cinetol.nl/events/tom-forever": {
+"p": "€16,75",
 "t": "2026-12-03"
 },
 "https://www.cinetol.nl/events/velocity-made-good": {
@@ -16433,6 +16475,10 @@
 "p": "from €16",
 "t": "2026-11-07"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/amir-elsaffar-new-quartet": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/amistat": {
 "p": "from €31,30",
 "t": "2026-11-07"
@@ -16721,6 +16767,10 @@
 "p": "from €19",
 "t": "2026-10-16"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/beethovens-appassionata-nikola-meeuwsen": {
+"p": null,
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/beethovens-kreutzersonate-door-lgt-young-soloists": {
 "p": "from €25",
 "t": "2026-11-07"
@@ -16764,6 +16814,14 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bent-van-looy-x-baroque-orchestration-x-box": {
 "p": "from €19",
 "t": "2026-12-02"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bentu-badi-assad-and-sergio-perere": {
+"p": "from €13",
+"t": "2026-12-03"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bertolf": {
+"p": "from €26,20",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/beth-hart": {
 "p": "from €78,54",
@@ -16844,6 +16902,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bobo-stenson-trio": {
 "p": "from €20",
 "t": "2026-10-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/boi-akih-de-messiah-van-handel": {
+"p": "from €20",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/boi-akih-entangled-and-voices-of-the-moluccas": {
 "p": null,
@@ -17049,6 +17111,10 @@
 "p": "from €39,80",
 "t": "2026-11-27"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/christmas-a-gogo": {
+"p": "from €10,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/christmas-classics-at-the-movies": {
 "p": "from €29",
 "t": "2026-11-28"
@@ -17124,6 +17190,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/componistenportret-boris-bezemer-the-quiet-and-the-stormy-sea": {
 "p": "from €12,50",
 "t": "2026-10-17"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/componistenportret-cristiano-melli": {
+"p": "from €12,50",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concert-op-kerstavond": {
 "p": "from €10",
@@ -17305,6 +17375,10 @@
 "p": "from €34,50",
 "t": "2026-11-28"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/der-messias": {
+"p": "from €12,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/desinteresse": {
 "p": "from €20,20",
 "t": "2026-11-06"
@@ -17341,6 +17415,10 @@
 "p": "from €29,90",
 "t": "2026-11-28"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/disco-arabesquo": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/disco-bingo": {
 "p": null,
 "t": "2026-10-16"
@@ -17348,6 +17426,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dome-concerts-presents-einaudi-in-a-time-lapse": {
 "p": "from €29,50",
 "t": "2026-10-17"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/doodseskader": {
+"p": "from €21,20",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/douzi-live": {
 "p": "from €39,50",
@@ -17461,6 +17543,10 @@
 "p": "from €29,50",
 "t": "2026-12-02"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/eivind-aarset-4tet": {
+"p": "from €14",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ekep-nkwelle": {
 "p": "from €13",
 "t": "2026-11-06"
@@ -17513,6 +17599,14 @@
 "p": "from €16",
 "t": "2026-11-06"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/emma-rawicz-inkyra": {
+"p": "from €14",
+"t": "2026-12-03"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/enemy-downes-eldh-maddren": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/engelse-pracht-uit-de-zestiende-eeuw-tenebrae": {
 "p": null,
 "t": "2026-10-16"
@@ -17532,6 +17626,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/entree-study-sessions": {
 "p": "from €2,50",
 "t": "2026-11-25"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/eric-vloeimans-frank-woeste-and-franck-agulhon": {
+"p": "from €13",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/erika-baikoff-en-roman-borisov-schumann-barber-en-rachmaninoff": {
 "p": "from €37",
@@ -17597,6 +17695,10 @@
 "p": "from €19",
 "t": "2026-11-19"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-tim-kliphuis-trio": {
+"p": "from €10",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-tsjaikovskis-de-notenkraker-6": {
 "p": "from €25",
 "t": "2026-11-21"
@@ -17645,6 +17747,10 @@
 "p": "from €15",
 "t": "2026-10-23"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/feliz-navidad-cantoria": {
+"p": "from €12,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/felukah": {
 "p": "from €21,20",
 "t": "2026-10-19"
@@ -17688,6 +17794,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/floor-jansen": {
 "p": "from €44,40",
 "t": "2026-10-17"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/floris-kappeyne-trio": {
+"p": "from €11",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/flower-face": {
 "p": null,
@@ -17901,6 +18011,10 @@
 "p": null,
 "t": "2026-11-27"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/groove-beest-familieconcert-sanne-sanne": {
+"p": "from €10",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/groove-sessions-met-philip-lassiter-in-contra": {
 "p": null,
 "t": "2026-11-12"
@@ -17928,6 +18042,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/grote-pianisten-yunchan-lim-speelt-mozart": {
 "p": "from €25",
 "t": "2026-11-14"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/guillermo-celano-quartet-ft-alistair-payne": {
+"p": "from €13",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/gurriers": {
 "p": null,
@@ -17984,6 +18102,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/harawi": {
 "p": "from €5",
 "t": "2026-11-12"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/harmen-fraanje-solo": {
+"p": "from €10",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/harmoniumdag": {
 "p": "from €12,50",
@@ -18061,6 +18183,10 @@
 "p": "from €7,50",
 "t": "2026-11-16"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/het-goede-voornemen": {
+"p": "from €28,20",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/het-grote-klassieke-muziek-festijn-met-jamai": {
 "p": "from €29",
 "t": "2026-11-07"
@@ -18096,6 +18222,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/highguest": {
 "p": "from €22,45",
 "t": "2026-11-27"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/hiigo": {
+"p": "from €21,70",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/hiphop-is-erfgoed-femmes-in-hiphop": {
 "p": "from €12,50",
@@ -18209,6 +18339,10 @@
 "p": "from €14,25",
 "t": "2026-10-29"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/itamar-borochov-quartet": {
+"p": "from €14",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ivan-fischer-leidt-stravinskys-vuurvogel-bij-het-concertgebouworkest": {
 "p": "from €20",
 "t": "2026-11-28"
@@ -18277,6 +18411,10 @@
 "p": "from €22",
 "t": "2026-11-20"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jazzfest-minifest-zhin-hermine-deurloo-and-anton-goudsmit-nausyqa": {
+"p": "from €16",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jazzy-jewels-and-classical-pearls": {
 "p": "from €10",
 "t": "2026-10-16"
@@ -18304,6 +18442,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jett-rebel": {
 "p": null,
 "t": "2026-12-01"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jimmy-rosenberg-trio-david-bamps": {
+"p": "from €17",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/job-dutchtuber-and-billy-the-kit": {
 "p": "from €32,50",
@@ -18368,6 +18510,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jorge-drexler": {
 "p": "from €39",
 "t": "2026-12-01"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jorge-rossy-vibes-quartet": {
+"p": "from €13",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/joshua-bell-en-peter-dugan-spelen-beethoven-saint-saens-en-bach": {
 "p": "from €29",
@@ -18533,6 +18679,10 @@
 "p": "from €10",
 "t": "2026-11-19"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstconcert-van-het-dutch-string-collective": {
+"p": "from €10",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstgala-college-zuyd": {
 "p": null,
 "t": "2026-11-27"
@@ -18564,6 +18714,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kids-with-buns": {
 "p": "from €21,70",
 "t": "2026-11-30"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kika-sprangers-quintet-river-river": {
+"p": "from €13",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/king-no-one": {
 "p": "from €17,50",
@@ -18604,6 +18758,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/klaus-makela-leidt-het-concertgebouworkest-in-dvoraks-symfonie-nr-7": {
 "p": "from €20",
 "t": "2026-10-17"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/klee-droomt-bach": {
+"p": "from €12,50",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/klezmer-shual": {
 "p": "from €15",
@@ -18717,6 +18875,10 @@
 "p": "from €12,50",
 "t": "2026-11-25"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/latin-district": {
+"p": "from €17",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lauras-swinging-christmas": {
 "p": null,
 "t": "2026-11-19"
@@ -18724,6 +18886,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lauren-sanderson": {
 "p": "from €23",
 "t": "2026-11-28"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lecons-de-tenebres-van-couperin": {
+"p": "from €12,50",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ledenconcert-aisling-casey": {
 "p": "from €9,50",
@@ -18769,6 +18935,10 @@
 "p": "from €20,70",
 "t": "2026-11-04"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/liedcafe-a-la-carte": {
+"p": "from €10",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/liedfett": {
 "p": "from €18",
 "t": "2026-10-17"
@@ -18785,6 +18955,10 @@
 "p": "from €17,50",
 "t": "2026-11-07"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lina-and-marco-mezquida": {
+"p": "from €16",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/liturgy-solo-support-zemma": {
 "p": "from €16,25",
 "t": "2026-11-19"
@@ -18796,6 +18970,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/live-reeds-dianto-reed-quintet": {
 "p": "from €5",
 "t": "2026-11-12"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/loek-van-den-berg-quintet-daan-kluwer-quintet": {
+"p": "from €13",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lois-lane": {
 "p": "from €28,75",
@@ -18921,6 +19099,10 @@
 "p": null,
 "t": "2026-11-07"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maar-wat-er-ook-gebeurt-er-klinkt-muziek-olga-zuiderhoek-en-gerard-bouwhuis": {
+"p": null,
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maarten-koningsberger-and-ed-boekee-op-adem": {
 "p": "from €17,50",
 "t": "2026-11-14"
@@ -19025,6 +19207,10 @@
 "p": "from €12,50",
 "t": "2026-11-09"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/martin-fondse-ft-femi-dawkins-and-woodcraft-wild-card": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/martina-camargo-the-most-prominent-voice-of-tambora-colombia-teatro-munganga": {
 "p": "from €22,50",
 "t": "2026-11-02"
@@ -19061,6 +19247,10 @@
 "p": "from €10",
 "t": "2026-12-02"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mats-gustafsson-and-kimmo-pohjonen": {
+"p": "from €14",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/matthaus-passion-ton-koopman-en-amsterdam-baroque-orchestra-and-choir": {
 "p": "from €35",
 "t": "2026-11-24"
@@ -19072,6 +19262,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mayhem-death-over-europe-part-ii": {
 "p": "from €47,90",
 "t": "2026-10-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mazaher": {
+"p": "from €14",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mediterranean-world-music-by-ava-trio-teatro-munganga": {
 "p": "from €16",
@@ -19141,9 +19335,17 @@
 "p": "from €17",
 "t": "2026-11-30"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/michael-prins": {
+"p": "from €23,70",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/michael-varekamp-and-the-legends-miles-davis-celebrating-100-years": {
 "p": "from €24,50",
 "t": "2026-10-19"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/michelle-david-and-the-true-tones-festival": {
+"p": "from €30,30",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mick-flannery": {
 "p": "from €20,70",
@@ -19168,6 +19370,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mike-del-ferro-soloconcert": {
 "p": "from €9,50",
 "t": "2026-11-19"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/millennium-jazz-orchestra-ft-claron-mcfadden-and-manu-van-kersberge-de-drinkbare-rivier": {
+"p": null,
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/milolaathetlukken": {
 "p": null,
@@ -19209,6 +19415,10 @@
 "p": "from €39",
 "t": "2026-12-02"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/moor-mother-translations-ensemble": {
+"p": "from €16",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mortimer": {
 "p": "from €33,35",
 "t": "2026-12-02"
@@ -19248,6 +19458,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mulaa-joans": {
 "p": null,
 "t": "2026-11-30"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/multibeat": {
+"p": "from €20,70",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/muna": {
 "p": null,
@@ -19481,6 +19695,10 @@
 "p": "from €15,25",
 "t": "2026-10-26"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/oded-tzur-quartet": {
+"p": "from €16",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/odetari": {
 "p": "from €27,60",
 "t": "2026-11-21"
@@ -19640,6 +19858,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2": {
 "p": "from €18",
 "t": "2026-11-21"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/philipp-ruttgers-trio-re-satie-picturing-the-invisible": {
+"p": "from €11",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/philips-symfonie-orkest-en-akari-bastiaens-met-het-pianoconcert-van-grieg": {
 "p": "from €17,50",
@@ -19813,6 +20035,10 @@
 "p": "from €29",
 "t": "2026-11-28"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/rembrandt-quartet-featuring-jesse-schilderink": {
+"p": "from €12,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/requiem-mozart-met-groot-orkest-en-solisten": {
 "p": "from €10",
 "t": "2026-10-27"
@@ -19857,6 +20083,10 @@
 "p": "from €40,25",
 "t": "2026-11-28"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/river-adomeit-of-silver-and-salt": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/robert-finley": {
 "p": "from €32,20",
 "t": "2026-11-14"
@@ -19868,6 +20098,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/romantiek-ten-top-bob-kauffmann-and-remon-holsbergen": {
 "p": null,
 "t": "2026-10-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/romy-liz-rose-and-levi-boon": {
+"p": "from €17,50",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ronis-goliath": {
 "p": "from €19,20",
@@ -20032,6 +20266,14 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/schur": {
 "p": "from €23",
 "t": "2026-10-17"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/score-collective": {
+"p": "from €6,50",
+"t": "2026-12-03"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sean-morgan-rooney": {
+"p": "from €6,50",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/searching-for-home-10th-birthday-tour-teatro-munganga": {
 "p": "from €17,50",
@@ -20417,6 +20659,10 @@
 "p": "from €27,60",
 "t": "2026-10-17"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tessa-spaaij-trio-ft-aurore-voilque": {
+"p": "from €13",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-avalanches-dj-set-confidence-man-dj-set": {
 "p": null,
 "t": "2026-11-30"
@@ -20476,6 +20722,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-reytons": {
 "p": "from €36,80",
 "t": "2026-12-02"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-singing-room": {
+"p": "from €25",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-singing-room-pop-up-choir-experience-powered-by-zo-gospel-choir": {
 "p": "from €17,50",
@@ -20552,6 +20802,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tim-burtons-universe-by-mystery-ensemble": {
 "p": "from €25",
 "t": "2026-10-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tim-kliphuis-trio-hot-club-international": {
+"p": "from €21",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/timothy-banchet-piano-trio": {
 "p": "from €12,50",
@@ -20688,6 +20942,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/usko-nelsonmis": {
 "p": "from €10,50",
 "t": "2026-11-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/valentina-magaletti-and-upsammy": {
+"p": "from €19",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/valentine-classics-at-the-movies": {
 "p": "from €29",
@@ -24493,6 +24751,10 @@
 "p": "from €12",
 "t": "2026-10-26"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/fest-6-zonzo-compagnie": {
+"p": "from €12,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/festival-van-de-dood": {
 "p": "from €2,50",
 "t": "2026-10-27"
@@ -24564,6 +24826,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/furniture-boys-komedie-uit-new-york-city": {
 "p": "from €9,50",
 "t": "2026-11-10"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/furya": {
+"p": "from €14,25",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/fuse-alive-in-2027": {
 "p": null,
@@ -24821,6 +25087,10 @@
 "p": null,
 "t": "2026-10-17"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/icarus-8": {
+"p": "from €12,50",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/if-you-can-dream-it-be-it": {
 "p": "from €19,50",
 "t": "2026-10-22"
@@ -24988,6 +25258,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/julika-marijn-no-kidding": {
 "p": "from €14,50",
 "t": "2026-11-14"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/k-pop-holiday-camp-8-12-jaar-13": {
+"p": null,
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/kakek-opa-and-ik-studio-figur-and-dawn-collective": {
 "p": "from €3,50",
@@ -25317,6 +25591,10 @@
 "p": null,
 "t": "2026-11-02"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/mijn-liefste-vijand-connie-palmen-over-johnnie-walker-liefde-leven-en-verslaving": {
+"p": null,
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/mijn-moeder-is-een-mens-ik-ook-eigen-werk-theaterteam": {
 "p": "from €3,50",
 "t": "2026-10-16"
@@ -25524,6 +25802,14 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/oudejaars-met-rikkert-in-theater-de-landing": {
 "p": "from €18,50",
 "t": "2026-11-14"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/our-love-began-here-and-here-it-will-end-dimitra-sofroniou": {
+"p": "from €15",
+"t": "2026-12-03"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/outcast-poldertheater": {
+"p": "from €12",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/p4rty-gworlz-n3v4h-di3-vincent-riebeek": {
 "p": "from €13",
@@ -26409,6 +26695,10 @@
 "p": "from €22,50",
 "t": "2026-11-13"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winters-tale-een-klassiek-sprookje-voor-4": {
+"p": "from €15",
+"t": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/woezel-and-pip-de-musical": {
 "p": "from €19,50",
 "t": "2026-12-03"
@@ -26444,6 +26734,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/zingend-lezen-met-tante-jeritza-jeritza-toney": {
 "p": "from €2,50",
 "t": "2026-11-03"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/zondagse-voorleesmiddag-bob-popcorn-4-t-m-6-jaar": {
+"p": "from €5",
+"t": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/zuidpool": {
 "p": "from €16",

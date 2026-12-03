@@ -1285,6 +1285,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Cafe Conrad": {
+"lat": 52.37308,
+"lon": 4.89245,
+"q": "addr",
+"area": "Centrum"
+},
 "Cafe De Buurvrouw": {
 "lat": 52.37141,
 "lon": 4.8945,
@@ -2593,6 +2599,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Dynamo": {
+"skip": true,
+"q": "not found"
+},
 "EDGE Stadium": {
 "skip": true,
 "q": "not found"
@@ -2856,6 +2866,12 @@
 "lon": 4.88392,
 "q": "name",
 "area": "Centrum"
+},
+"Fletcher Hotel Amsterdam": {
+"lat": 52.29243,
+"lon": 4.94447,
+"q": "name",
+"area": "Zuidoost"
 },
 "FlexBieb IJburg": {
 "lat": 52.35705,
@@ -3745,6 +3761,12 @@
 "lon": 4.87278,
 "q": "addr",
 "area": "West"
+},
+"Jazzcafé NieuweMeer AALSMEER": {
+"lat": 52.35054,
+"lon": 4.84968,
+"q": "addr",
+"area": "Zuid"
 },
 "Jekkah": {
 "lat": 52.31354,
@@ -7145,6 +7167,12 @@
 "lon": 4.87504,
 "q": "name",
 "area": "West"
+},
+"Van Limmikhof": {
+"lat": 52.36524,
+"lon": 4.90423,
+"q": "name",
+"area": "Centrum"
 },
 "Van Puffelen": {
 "lat": 52.37169,
