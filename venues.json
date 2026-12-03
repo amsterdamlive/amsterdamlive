@@ -2781,6 +2781,12 @@
 "q": "addr",
 "area": "Oost"
 },
+"Fabrique des Lumieres": {
+"lat": 52.38611,
+"lon": 4.87214,
+"q": "name",
+"area": "West"
+},
 "Fabrique des Lumières": {
 "lat": 52.38611,
 "lon": 4.87214,
@@ -3485,6 +3491,12 @@
 "area": "Centrum"
 },
 "Huis van de Tijd": {
+"lat": 52.35294,
+"lon": 4.88166,
+"q": "name",
+"area": "Zuid"
+},
+"Huis van de Wijk Buitenveldert": {
 "lat": 52.35294,
 "lon": 4.88166,
 "q": "name",
@@ -6230,6 +6242,10 @@
 "q": "not found"
 },
 "Stations Almere Centrum, Amersfoort, Amsterdam CS, Arnhem, Assen, Culemborg, Deventer, Dordrecht, Ede/Wageningen, Enschede, Groningen (protestmars vanaf Grote Markt 17.30 uur, sit-in station 18.30 uur), Hengelo, Leiden, Lelystad (17.30 uur), Nijmegen, Tiel, Tilburg, Utrecht, Zaandam (17.00 uur), Zutphen": {
+"skip": true,
+"q": "not found"
+},
+"Stations Almere Centrum, Amersfoort, Amsterdam CS, Arnhem, Assen, Culemborg, Dordrecht, Driebergen-Zeist, Ede/Wageningen, Enschede, Groningen (protestmars vanaf Grote Markt 17.30 uur, sit-in station 18.30 uur), Hengelo (18.30 uur), Leiden, Rotterdam, Tiel, Tilburg, Veenendaal, Zaandam (17.00 uur), Zutphen": {
 "skip": true,
 "q": "not found"
 },
