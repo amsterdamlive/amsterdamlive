@@ -4873,11 +4873,23 @@
 "q": "name",
 "area": "West"
 },
+"OBA Next Kraaiennest": {
+"lat": 52.31671,
+"lon": 4.97983,
+"q": "name",
+"area": "Zuidoost"
+},
 "OBA Olympisch Kwartier": {
 "lat": 52.34528,
 "lon": 4.85589,
 "q": "name",
 "area": "Zuid"
+},
+"OBA Oosterdok": {
+"lat": 52.37625,
+"lon": 4.9082,
+"q": "name",
+"area": "Centrum"
 },
 "OBA Osdorp": {
 "lat": 52.35892,
@@ -6757,6 +6769,12 @@
 "lon": 4.88526,
 "q": "name",
 "area": "Centrum"
+},
+"The Extra Mile": {
+"lat": 52.30448,
+"lon": 4.94627,
+"q": "name",
+"area": "Zuidoost"
 },
 "The Famous Boom Chicago Comedy Show": {
 "skip": true,
