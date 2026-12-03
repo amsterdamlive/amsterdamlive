@@ -3395,6 +3395,19 @@
 },
 "chk": "2026-11-13"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/janine-jansen-en-concertgebouworkest-in-beethovens-vioolconcert": {
+"dates": {
+"2027-04-02": {
+"h": "20:15",
+"eh": "22:35"
+},
+"2027-04-04": {
+"h": "14:15",
+"eh": "16:35"
+}
+},
+"chk": "2026-12-03"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/john-craigie": {
 "dates": {
 "2026-10-20": {
@@ -4683,6 +4696,19 @@
 }
 },
 "chk": "2026-11-25"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/interstellar": {
+"dates": {
+"2026-12-09": {
+"h": "12:55",
+"eh": "15:44"
+},
+"2026-12-14": {
+"h": "10:20",
+"eh": "13:09"
+}
+},
+"chk": "2026-12-03"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/jimmy-nelson": {
 "dates": {
