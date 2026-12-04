@@ -4756,6 +4756,14 @@
 "tried": "2026-12-03",
 "v": 4
 },
+"dag van de korte film 2026 eng subs q a with silver tjepkema": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4
+},
 "dag van de korte film europees kinderprogramma 4 daar zit muziek in": {
 "tm5": true,
 "tm6": true,
@@ -11269,6 +11277,14 @@
 "v": 4,
 "yr": 2026
 },
+"in gesprek over femicide": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4
+},
 "in person ulrich seidl": {
 "tm5": true,
 "tmdb": true,
@@ -16953,6 +16969,8 @@
 "yr": 2013
 },
 "passion shin dejima japan film festival": {
+"bd": "/sL5D4VGH63JoTSgABiQZgsQvQ1V.jpg",
+"ca": "Rachel McAdams, Noomi Rapace, Karoline Herfurth, Paul Anderson",
 "dr": "Brian De Palma",
 "du": 101,
 "gn": [
@@ -16960,15 +16978,22 @@
 "Drama",
 "Crime"
 ],
+"im": "tt1829012",
 "lg": [
 "en",
 "de"
 ],
+"ol": "en",
+"pp": "/o9DoB4Rsuc8wdkSZCJWB6fq9QPP.jpg",
 "rt": 5.2,
+"sf": "The rivalry between the manipulative boss of an advertising agency and her talented protégée escalates from stealing credit to public humiliation to murder.",
 "sy": "The rivalry between the manipulative boss of an advertising agency and her talented protégée escalates from stealing credit to public humiliation to murder.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 109099,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2013
 },
@@ -24609,6 +24634,14 @@
 "tried": "2026-10-28",
 "v": 4
 },
+"vergeet ons niet terug naar de molukken": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4
+},
 "verhalen uit de magische tuin": {
 "tm4": true,
 "tm5": true,
@@ -25961,6 +25994,14 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2025
+},
+"zare 1926 armeense filmvertoning met livemuziek": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4
 },
 "zur lage": {
 "dr": "Barbara Albert, Michael Glawogger",

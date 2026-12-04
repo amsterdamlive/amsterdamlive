@@ -433,6 +433,12 @@
 "q": "name",
 "area": "West"
 },
+"Anne Frank Huis": {
+"lat": 52.37516,
+"lon": 4.88408,
+"q": "name",
+"area": "Centrum"
+},
 "Annie": {
 "lat": 52.32151,
 "lon": 4.97014,
@@ -3860,6 +3866,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"KZ - Kompaszaal": {
+"lat": 52.37724,
+"lon": 4.94007,
+"q": "name",
+"area": "Oost"
+},
 "Kaap Amsterdam": {
 "lat": 52.36979,
 "lon": 4.97733,
@@ -4003,6 +4015,12 @@
 "lon": 4.87849,
 "q": "name",
 "area": null
+},
+"Kringloop Muna": {
+"lat": 52.36327,
+"lon": 4.92952,
+"q": "name",
+"area": "Oost"
 },
 "Kriterion": {
 "lat": 52.36249,
@@ -4458,6 +4476,12 @@
 "Mindspace": {
 "skip": true,
 "q": "not found"
+},
+"Miniatuur Museum Amsterdam": {
+"lat": 52.37043,
+"lon": 4.89043,
+"q": "name",
+"area": "Centrum"
 },
 "Miuz Gelato De Pijp": {
 "lat": 52.3578,
@@ -6724,6 +6748,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"The Book Nook": {
+"lat": 52.37008,
+"lon": 4.89744,
+"q": "name",
+"area": "Centrum"
+},
 "The Bookshop": {
 "lat": 52.36734,
 "lon": 4.893,
@@ -6877,6 +6907,10 @@
 "lon": 4.89827,
 "q": "name",
 "area": "Centrum"
+},
+"The Science Camp": {
+"skip": true,
+"q": "not found"
 },
 "The Social Hub Amsterdam City": {
 "skip": true,

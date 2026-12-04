@@ -285,6 +285,19 @@
 "t": "Elmiene + Jahson Paynter",
 "u": "https://www.paradiso.nl/en/program/elmiene/2860874"
 },
+"2862255": {
+"chk": "2026-12-04",
+"d": "2026-11-21",
+"en": "2026-11-21T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-21T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Trixie Whitley",
+"u": "https://www.paradiso.nl/en/program/trixie-whitley/2862255"
+},
 "2865483": {
 "chk": "2026-11-29",
 "d": "2027-03-20",
@@ -1065,6 +1078,19 @@
 "t": "La La Brooks of The Crystals",
 "u": "https://www.paradiso.nl/en/program/la-la-brooks/2897371"
 },
+"2897509": {
+"chk": "2026-12-04",
+"d": "2026-11-22",
+"en": "2026-11-22T20:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-22T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "C.O.F.F.I.N",
+"u": "https://www.paradiso.nl/en/program/c-o-f-f-i-n/2897509"
+},
 "2898537": {
 "chk": "2026-12-04",
 "d": "2026-11-30",
@@ -1116,6 +1142,19 @@
 "status": "EventScheduled",
 "t": "Nederlands Blazers Ensemble- Raga & Rasa - van guru tot shishya",
 "u": "https://www.paradiso.nl/en/program/nederlands-blazers-ensemble-raga-rasa-van-guru-tot-shishya/2900616"
+},
+"2900846": {
+"chk": "2026-12-04",
+"d": "2026-11-22",
+"en": "2026-11-22T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-22T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Isabèl Usher",
+"u": "https://www.paradiso.nl/en/program/isabel-usher/2900846"
 },
 "2902321": {
 "chk": "2026-11-29",
@@ -1207,6 +1246,19 @@
 "status": "EventScheduled",
 "t": "NAFT",
 "u": "https://www.paradiso.nl/en/program/naft/2903089"
+},
+"2904235": {
+"chk": "2026-12-04",
+"d": "2026-11-21",
+"en": "2026-11-21T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-21T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "HEY, NOTHING - Hound World Tour + Aubory Bugg",
+"u": "https://www.paradiso.nl/en/program/hey-nothing-hound-world-tour/2904235"
 },
 "2904370": {
 "chk": "2026-12-04",
@@ -1377,6 +1429,58 @@
 "t": "The Coronas",
 "u": "https://www.paradiso.nl/en/program/the-coronas/2907771"
 },
+"2907930": {
+"chk": "2026-12-04",
+"d": "2026-11-20",
+"en": "2026-11-21T00:00:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-20T22:00:00+01:00",
+"status": "EventScheduled",
+"t": "Samba Roots  featuring Lucas Santana. · Super-Sonic Jazz Festival ·  Afterparty",
+"u": "https://www.paradiso.nl/en/program/afterparty-super-sonic-jazz-festival-friday/2907930"
+},
+"2907934": {
+"chk": "2026-12-04",
+"d": "2026-11-21",
+"en": "2026-11-21T20:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 1,
+"st": "2026-11-21T18:00:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Saturday",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-festival-saturday/2907934"
+},
+"2907943": {
+"chk": "2026-12-04",
+"d": "2026-11-22",
+"en": "2026-11-22T14:00:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-22T12:00:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Isaiah Collier plays Coltrane + Finn Streuper DJ Set",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-isaiah-collier-collier-plays-coltrane/2907943"
+},
+"2907947": {
+"chk": "2026-12-04",
+"d": "2026-11-22",
+"en": "2026-11-22T19:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 0,
+"st": "2026-11-22T17:00:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Sunday",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-festival-sunday/2907947"
+},
 "2908030": {
 "chk": "2026-11-29",
 "d": "2027-03-26",
@@ -1441,6 +1545,19 @@
 "status": "EventScheduled",
 "t": "Buffalo Traffic Jam - Across The Pond Tour ‘27",
 "u": "https://www.paradiso.nl/en/program/buffalo-traffic-jam-across-the-pond-27/2908586"
+},
+"2908751": {
+"chk": "2026-12-04",
+"d": "2026-11-21",
+"en": "2026-11-22T00:00:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-21T22:00:00+01:00",
+"status": "EventScheduled",
+"t": "Kurashi · Super-Sonic Jazz Festival ·  Afterparty",
+"u": "https://www.paradiso.nl/en/program/kurashi-super-sonic-jazz-festival-afterparty/2908751"
 },
 "2909713": {
 "chk": "2026-11-29",
@@ -4016,6 +4133,19 @@
 "t": "Irwans RnB Singalong",
 "u": "https://www.paradiso.nl/en/program/irwans-rnb-singalong/2945690"
 },
+"2946025": {
+"chk": "2026-12-04",
+"d": "2026-11-21",
+"en": "2026-11-22T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-21T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "La Casa Del Perreo",
+"u": "https://www.paradiso.nl/en/program/la-casa-del-perreo-parallel/2946025"
+},
 "2946315": {
 "chk": "2026-11-29",
 "d": "2026-12-15",
@@ -6121,5 +6251,18 @@
 "status": "EventScheduled",
 "t": "Piepend & krakend",
 "u": "https://www.paradiso.nl/en/program/piepend-krakend/2960375"
+},
+"2961000": {
+"chk": "2026-12-04",
+"d": "2027-03-22",
+"en": "2027-03-22T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "€21,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-03-22T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "She Keeps Bees",
+"u": "https://www.paradiso.nl/en/program/she-keeps-bees/2961000"
 }
 }

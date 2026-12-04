@@ -2965,6 +2965,10 @@
 "eh": "18:00",
 "chk": "2026-10-20"
 },
+"https://www.dehallen-amsterdam.nl/en/agenda/vinylmarkt": {
+"h": "11:00",
+"chk": "2026-12-04"
+},
 "https://www.dehallen-amsterdam.nl/en/agenda/vinylmarkt-the-vinyl-countdown-okt": {
 "h": "11:00",
 "eh": "17:00",
@@ -3878,6 +3882,19 @@
 },
 "chk": "2026-10-13"
 },
+"https://www.iamsterdam.com/uit/agenda/festivals/events/beat-it": {
+"dates": {
+"2026-12-19": {
+"h": "08:00",
+"eh": "21:00"
+},
+"2026-12-20": {
+"h": "09:00",
+"eh": "19:00"
+}
+},
+"chk": "2026-12-04"
+},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/belgium-booms-en-de-brakke-grond-op-amsterdam-dance-event-2026": {
 "dates": {
 "2026-10-22": {
@@ -3958,6 +3975,15 @@
 }
 },
 "chk": "2026-11-09"
+},
+"https://www.iamsterdam.com/uit/agenda/festivals/events/winteravonden-aan-de-amstel-proeverij-thee-en-chocolade-kerstspecial": {
+"dates": {
+"2026-12-19": {
+"h": "15:45",
+"eh": "16:15"
+}
+},
+"chk": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/workshops-palestine-design-market": {
 "dates": {
@@ -4208,6 +4234,23 @@
 }
 },
 "chk": "2026-11-18"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/apres-moi-le-deluge": {
+"dates": {
+"2027-01-29": {
+"h": "20:00",
+"eh": "21:15"
+},
+"2027-01-30": {
+"h": "20:00",
+"eh": "21:15"
+},
+"2027-01-31": {
+"h": "15:00",
+"eh": "16:15"
+}
+},
+"chk": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/back-to-the-future": {
 "dates": {
@@ -4873,6 +4916,15 @@
 },
 "chk": "2026-10-11"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/liefdesverklaring-4-jouw-eyes-only": {
+"dates": {
+"2027-01-30": {
+"h": "13:00",
+"eh": "14:00"
+}
+},
+"chk": "2026-12-04"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/love-22-love": {
 "dates": {
 "2026-10-27": {
@@ -4925,6 +4977,19 @@
 }
 },
 "chk": "2026-10-27"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/meiden-and-prinsen": {
+"dates": {
+"2027-03-29": {
+"h": "16:00",
+"eh": "17:10"
+},
+"2027-03-30": {
+"h": "10:00",
+"eh": "11:10"
+}
+},
+"chk": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/mirror": {
 "dates": {
