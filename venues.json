@@ -959,6 +959,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Blendn": {
+"skip": true,
+"q": "not found"
+},
 "Blue Tomato": {
 "lat": 52.36777,
 "lon": 4.89216,
@@ -1167,6 +1171,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Buurthuis NoLimit": {
+"lat": 52.32345,
+"lon": 4.97223,
+"q": "name",
+"area": "Zuidoost"
+},
 "Buurthuis Van der Pek": {
 "lat": 52.38919,
 "lon": 4.9083,
@@ -1222,6 +1232,12 @@
 "lon": 4.88394,
 "q": "name",
 "area": "Centrum"
+},
+"CBK Zuidoost": {
+"lat": 52.31482,
+"lon": 4.96023,
+"q": "name",
+"area": "Zuidoost"
 },
 "CC Amstel": {
 "lat": 52.35335,
