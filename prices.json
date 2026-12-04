@@ -450,6 +450,15 @@
 "t": "2026-11-29",
 "tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840025"
 },
+"https://debalie.nl/programma/reizen-naar-droomland-koerdistan-19-01-2027/": {
+"p": "€13,50",
+"pd": {
+"cjp": "€9",
+"stadspas": "€8"
+},
+"t": "2026-12-04",
+"tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840025"
+},
 "https://debalie.nl/programma/techdenkers-terug-naar-het-gezellige-internet-02-12-2026/": {
 "p": "from €12,95",
 "pd": {
@@ -907,6 +916,10 @@
 },
 "https://hipsy.nl/event/255425-ecstatic-dance-b-art": {
 "p": "from €21,80",
+"t": "2026-12-04"
+},
+"https://hipsy.nl/event/255426-cacao-ecstatic-dance-yarun-dee": {
+"p": "from €26,80",
 "t": "2026-12-04"
 },
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
@@ -1793,6 +1806,10 @@
 "p": null,
 "t": "2026-10-28"
 },
+"https://offbeat.amsterdam/event/15-years-of-vantara-vichitra-records": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/2030-sdg-game-experience-4-years-of-global-development-in-just-2-hours": {
 "p": null,
 "t": "2026-11-02"
@@ -2257,6 +2274,10 @@
 "p": null,
 "t": "2026-11-27"
 },
+"https://offbeat.amsterdam/event/aman-molli-practice-of-east-mediterranean-music-64": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/amanda-clay-in-ye-stomachs-by-olga-micinska": {
 "p": null,
 "t": "2026-10-27"
@@ -2513,6 +2534,10 @@
 "p": null,
 "t": "2026-11-17"
 },
+"https://offbeat.amsterdam/event/aura-4": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/aura-ade-special-with-hayes-collective": {
 "p": null,
 "t": "2026-10-23"
@@ -2596,6 +2621,10 @@
 "https://offbeat.amsterdam/event/baseyrd": {
 "p": null,
 "t": "2026-10-19"
+},
+"https://offbeat.amsterdam/event/bass-archipelago": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/basshall-presents-kybba-ade": {
 "p": null,
@@ -2969,6 +2998,10 @@
 "p": null,
 "t": "2026-10-24"
 },
+"https://offbeat.amsterdam/event/cafe-het-schuiven-4": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/cafe-van-dijk": {
 "p": null,
 "t": "2026-11-06"
@@ -3260,6 +3293,10 @@
 "https://offbeat.amsterdam/event/contra-x-color-in-the-yard-halloween-edition-spooky-boogie": {
 "p": null,
 "t": "2026-10-31"
+},
+"https://offbeat.amsterdam/event/contra-x-diana-dzhabbar": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/conversations-that-matter-what-do-we-leave-behind-online": {
 "p": null,
@@ -3556,6 +3593,10 @@
 "https://offbeat.amsterdam/event/de-republiek-15": {
 "p": null,
 "t": "2026-11-01"
+},
+"https://offbeat.amsterdam/event/de-reunie-2": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/de-serings-community-halloween-bash": {
 "p": null,
@@ -4029,6 +4070,10 @@
 "p": null,
 "t": "2026-11-21"
 },
+"https://offbeat.amsterdam/event/dusty-cabinets-1": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/dutch-prog-night": {
 "p": null,
 "t": "2026-10-27"
@@ -4076,6 +4121,10 @@
 "https://offbeat.amsterdam/event/eastern-margins-and-natural-mind-ade": {
 "p": null,
 "t": "2026-10-21"
+},
+"https://offbeat.amsterdam/event/echobox-55-jaar": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/eco-printing-workshop": {
 "p": null,
@@ -4212,6 +4261,10 @@
 "https://offbeat.amsterdam/event/encuentros-platform-fall-edition": {
 "p": null,
 "t": "2026-11-14"
+},
+"https://offbeat.amsterdam/event/energy-amsterdam-2-year-anniversary": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/erfgoed-tori-oso-_-van-huis-weggestuurd-naar-huis": {
 "p": null,
@@ -4541,6 +4594,10 @@
 "p": null,
 "t": "2026-10-25"
 },
+"https://offbeat.amsterdam/event/future-days-ii": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/gafieira-social-club-by-cabaret-brasil-13": {
 "p": null,
 "t": "2026-11-27"
@@ -4777,6 +4834,10 @@
 "p": null,
 "t": "2026-11-20"
 },
+"https://offbeat.amsterdam/event/grote-namen-kleine-booth-w-autotune-karaoke-hosted-by-acid-djbrittneysgat-tobias-camman-bby-kush-bibi-bubbling-baby-dj-deuroim-dj-nietschieten-and-dj-tourmanager": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/grrrimlach-theaterplay-4-by-teatro-munganga-10": {
 "p": null,
 "t": "2026-10-24"
@@ -4853,6 +4914,10 @@
 "p": null,
 "t": "2026-10-31"
 },
+"https://offbeat.amsterdam/event/hello-i-love-dolly": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/hellway-patrol-bra": {
 "p": null,
 "t": "2026-11-25"
@@ -4912,6 +4977,10 @@
 "https://offbeat.amsterdam/event/het-obesitas-debat": {
 "p": null,
 "t": "2026-11-22"
+},
+"https://offbeat.amsterdam/event/hey-desi-1": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/hey-nothing-hound-world-tour": {
 "p": null,
@@ -5212,6 +5281,10 @@
 "https://offbeat.amsterdam/event/its-getting-hot-in-here-or-comedy-opening-night-warming-up-festival": {
 "p": null,
 "t": "2026-11-18"
+},
+"https://offbeat.amsterdam/event/its-never-just-hair": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/its-never-just-hair-premiere": {
 "p": null,
@@ -5849,6 +5922,14 @@
 "p": null,
 "t": "2026-10-25"
 },
+"https://offbeat.amsterdam/event/kult-funktion": {
+"p": null,
+"t": "2026-12-04"
+},
+"https://offbeat.amsterdam/event/kult-funktion-x-bret-2": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/kulture-kitchen-kraft-korner-10": {
 "p": null,
 "t": "2026-11-08"
@@ -5900,6 +5981,10 @@
 "https://offbeat.amsterdam/event/kyra-khaldi-b2b-luna-ludmila-eljoenai-mallie": {
 "p": null,
 "t": "2026-11-07"
+},
+"https://offbeat.amsterdam/event/la-banda-fantastica-6": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/la-casa-del-perreo-14": {
 "p": null,
@@ -6209,6 +6294,10 @@
 "p": null,
 "t": "2026-11-24"
 },
+"https://offbeat.amsterdam/event/los-angles": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/lost-seasons": {
 "p": null,
 "t": "2026-11-14"
@@ -6349,6 +6438,10 @@
 "p": null,
 "t": "2026-12-04"
 },
+"https://offbeat.amsterdam/event/maar-wat-er-ook-gebeurt-er-klinkt-muziek-2": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/maatje-paatje-and-mokaiso": {
 "p": null,
 "t": "2026-10-16"
@@ -6476,6 +6569,10 @@
 "https://offbeat.amsterdam/event/melanie-c": {
 "p": null,
 "t": "2026-10-27"
+},
+"https://offbeat.amsterdam/event/melanz": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/melodies-around-the-world-by-susana-raya-and-jeroen-vierdag": {
 "p": null,
@@ -6821,9 +6918,17 @@
 "p": null,
 "t": "2026-11-23"
 },
+"https://offbeat.amsterdam/event/mosh-against-the-machine": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/moss-luistersessie": {
 "p": null,
 "t": "2026-11-05"
+},
+"https://offbeat.amsterdam/event/moxes-and-emvae-all-night": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/mp4all-nomadic-musical-archiving-and-shared-listening-sessions": {
 "p": null,
@@ -6957,6 +7062,10 @@
 "p": null,
 "t": "2026-11-20"
 },
+"https://offbeat.amsterdam/event/neefje-wentelteefje-and-de-paggareductie-nl-dino-dino-dynamite-nl-spinbinder-nl": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/nemzzz": {
 "p": null,
 "t": "2026-11-12"
@@ -7066,6 +7175,10 @@
 "t": "2026-11-15"
 },
 "https://offbeat.amsterdam/event/noisia": {
+"p": null,
+"t": "2026-12-04"
+},
+"https://offbeat.amsterdam/event/noisia-1": {
 "p": null,
 "t": "2026-12-04"
 },
@@ -7192,6 +7305,10 @@
 "https://offbeat.amsterdam/event/okvsho": {
 "p": null,
 "t": "2026-10-25"
+},
+"https://offbeat.amsterdam/event/ola-brazil-5": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/ola-rud-jazzdrama-featpietro-aloi-and-mauro-cottone": {
 "p": null,
@@ -7517,6 +7634,10 @@
 "p": null,
 "t": "2026-12-04"
 },
+"https://offbeat.amsterdam/event/pardon-10-years-radio-radio": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/paris-paloma": {
 "p": null,
 "t": "2026-11-29"
@@ -7753,6 +7874,10 @@
 "p": null,
 "t": "2026-11-07"
 },
+"https://offbeat.amsterdam/event/prateek-kuhad": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/prettyugly-goblin-band": {
 "p": null,
 "t": "2026-10-24"
@@ -7936,6 +8061,10 @@
 "https://offbeat.amsterdam/event/raum-invites-pax-romana-1": {
 "p": null,
 "t": "2026-11-21"
+},
+"https://offbeat.amsterdam/event/raum-invites-the-planet-x-me-siento-extrana": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/raving-charlie-14": {
 "p": null,
@@ -8173,6 +8302,10 @@
 "p": null,
 "t": "2026-10-25"
 },
+"https://offbeat.amsterdam/event/sack-blabbath-nl-nomansland-nl": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/saint-levant": {
 "p": null,
 "t": "2026-11-12"
@@ -8229,6 +8362,10 @@
 "p": null,
 "t": "2026-11-21"
 },
+"https://offbeat.amsterdam/event/sandrien-curates": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/santi-and-teuns-bday-bash": {
 "p": null,
 "t": "2026-11-21"
@@ -8236,6 +8373,10 @@
 "https://offbeat.amsterdam/event/sara-hebe": {
 "p": null,
 "t": "2026-11-18"
+},
+"https://offbeat.amsterdam/event/sarah-julia": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/satire-satire-satire-aflevering-1-het-interbellum": {
 "p": null,
@@ -8461,6 +8602,10 @@
 "p": null,
 "t": "2026-10-16"
 },
+"https://offbeat.amsterdam/event/sissis-saturday-with-connection-art-1": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/sissis-saturday-with-kyra-khaldi-invites-cozi": {
 "p": null,
 "t": "2026-10-16"
@@ -8621,6 +8766,10 @@
 "p": null,
 "t": "2026-10-21"
 },
+"https://offbeat.amsterdam/event/stay-away-from-dante-silk-cotton-tree-talks-lilo-soleil-en-meer-or-rightaboutnow-festival-zaterdag-programma": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/steebs-method": {
 "p": null,
 "t": "2026-11-27"
@@ -8644,6 +8793,10 @@
 "https://offbeat.amsterdam/event/stormy": {
 "p": null,
 "t": "2026-11-01"
+},
+"https://offbeat.amsterdam/event/stout": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/strampalati-trio-a-musical-adventure": {
 "p": null,
@@ -9037,6 +9190,10 @@
 "p": null,
 "t": "2026-11-01"
 },
+"https://offbeat.amsterdam/event/the-original-mezrab-comedy-night-17": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/the-power-of-platforms-and-maps": {
 "p": null,
 "t": "2026-10-26"
@@ -9181,6 +9338,10 @@
 "p": null,
 "t": "2026-11-20"
 },
+"https://offbeat.amsterdam/event/the-unexpected": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/the-veils": {
 "p": null,
 "t": "2026-11-28"
@@ -9321,6 +9482,10 @@
 "p": null,
 "t": "2026-11-20"
 },
+"https://offbeat.amsterdam/event/toy-tonics-1": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/transatlantic-voices-1": {
 "p": null,
 "t": "2026-10-20"
@@ -9404,6 +9569,10 @@
 "https://offbeat.amsterdam/event/tuinieren-green-ass-garden-34": {
 "p": null,
 "t": "2026-11-27"
+},
+"https://offbeat.amsterdam/event/uitzendbureau-presents-wrakavond": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://offbeat.amsterdam/event/underscores-1": {
 "p": null,
@@ -10237,6 +10406,10 @@
 "p": null,
 "t": "2026-10-16"
 },
+"https://offbeat.amsterdam/event/zwaareaarsbeving": {
+"p": null,
+"t": "2026-12-04"
+},
 "https://offbeat.amsterdam/event/zwart-licht-club-night-w-abstract-dj-jahwin-ella-john-itz3bby-cream-mc-lost-meta-yelyzaveta-noiz-boiz-shug-la-sheeda-southeast-hayes-sun-oc-grimey-hours-set-waxfiend-zed-bias": {
 "p": null,
 "t": "2026-11-27"
@@ -10496,6 +10669,10 @@
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2027-02-15/bpw-woonspreekuur": {
 "p": "Free",
 "t": "2026-11-27"
+},
+"https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2027-02-22/bpw-woonspreekuur": {
+"p": "Free",
+"t": "2026-12-04"
 },
 "https://radar.squat.net/en/event/amsterdam/cafe-gilde/2026-11-06/astrology-club": {
 "p": "Donation",
@@ -11048,6 +11225,10 @@
 "https://radar.squat.net/en/event/amsterdam/molli-chaoot/2027-02-16/mollis-mixed-media-mashup-open-craft-space": {
 "p": "Free",
 "t": "2026-11-28"
+},
+"https://radar.squat.net/en/event/amsterdam/molli-chaoot/2027-02-23/mollis-mixed-media-mashup-ocean-nights": {
+"p": null,
+"t": "2026-12-04"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-10-16/yoga": {
 "p": "Donation",
@@ -11848,6 +12029,18 @@
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-19/yoga-level-2-3-iyengar-yoga-practitioners": {
 "p": null,
 "t": "2026-11-29"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-22/yoga-all-levels-all-welcome": {
+"p": "€5",
+"t": "2026-12-04"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-22/yoga-level-2-3-iyengar-yoga-practitioners": {
+"p": "€5",
+"t": "2026-12-04"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-23/yoga-special-class-chronic-issues-injuries-etc": {
+"p": "€5",
+"t": "2026-12-04"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2026-10-16/stepmother-lukas-simonis-jeroen-visser-bill-gilonis-dirk-bruinsma": {
 "p": null,
@@ -13096,6 +13289,10 @@
 "https://radar.squat.net/en/node/598519": {
 "p": "Donation",
 "t": "2026-11-28"
+},
+"https://radar.squat.net/en/node/598520": {
+"p": "Donation",
+"t": "2026-12-04"
 },
 "https://radar.squat.net/en/node/600089": {
 "p": "Free",

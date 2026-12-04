@@ -363,6 +363,19 @@
 "t": "10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!",
 "u": "https://www.paradiso.nl/en/program/10-jaar-smartlappen-karaoke/2867814"
 },
+"2872231": {
+"chk": "2026-12-04",
+"d": "2026-11-19",
+"en": "2026-11-19T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-19T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Anda Morts",
+"u": "https://www.paradiso.nl/en/program/anda-morts/2872231"
+},
 "2874974": {
 "chk": "2026-12-04",
 "d": "2026-12-01",
@@ -479,6 +492,19 @@
 "status": "EventScheduled",
 "t": "Jett Rebel",
 "u": "https://www.paradiso.nl/en/program/jett-rebel/2885165"
+},
+"2885271": {
+"chk": "2026-12-04",
+"d": "2026-11-20",
+"en": "2026-11-20T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-20T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Rijck + DIM",
+"u": "https://www.paradiso.nl/en/program/rijck/2885271"
 },
 "2885344": {
 "chk": "2026-11-29",
@@ -4301,6 +4327,19 @@
 "status": "EventScheduled",
 "t": "Penelope Road",
 "u": "https://www.paradiso.nl/en/program/penelope-road/2947355"
+},
+"2947388": {
+"chk": "2026-12-04",
+"d": "2026-11-20",
+"en": "2026-11-20T18:30:00+01:00",
+"loc": "Rush Hour Store",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-20T16:30:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Instore Rush Hour",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-rush-hour-instore-with-isaiah-collier-maurice-vincent/2947388"
 },
 "2947396": {
 "chk": "2026-11-29",
