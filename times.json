@@ -237,6 +237,11 @@
 "eh": "15:00",
 "chk": "2026-11-29"
 },
+"https://hipsy.nl/event/255425-ecstatic-dance-b-art": {
+"h": "18:00",
+"eh": "22:00",
+"chk": "2026-12-04"
+},
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
 "h": "18:00",
 "eh": "23:00",
@@ -456,6 +461,11 @@
 "eh": "06:00",
 "chk": "2026-11-01"
 },
+"https://radion.amsterdam/program/aura-2/": {
+"h": "23:00",
+"eh": "07:00",
+"chk": "2026-12-04"
+},
 "https://radion.amsterdam/program/aura-ade-special-w-hayes-collective/": {
 "h": "23:00",
 "eh": "08:00",
@@ -585,6 +595,11 @@
 "eh": "07:00",
 "chk": "2026-10-31"
 },
+"https://radion.amsterdam/program/radion-resident-night/": {
+"h": "23:00",
+"eh": "07:00",
+"chk": "2026-12-04"
+},
 "https://radion.amsterdam/program/radion-x-acta-new-years-gathering/": {
 "h": "22:00",
 "eh": "05:00",
@@ -611,7 +626,7 @@
 },
 "https://radion.amsterdam/program/vault-sessions-x-bassiani-wkndr/": {
 "none": true,
-"chk": "2026-11-27"
+"chk": "2026-12-04"
 },
 "https://radion.amsterdam/program/void-by-orphic/": {
 "h": "20:00",
@@ -843,7 +858,7 @@
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25": {
 "none": true,
-"chk": "2026-11-27"
+"chk": "2026-12-04"
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -1533,7 +1548,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12": {
 "none": true,
-"chk": "2026-11-27"
+"chk": "2026-12-04"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -1541,7 +1556,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-13": {
 "none": true,
-"chk": "2026-11-27"
+"chk": "2026-12-04"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-8": {
 "none": true,
@@ -2502,6 +2517,10 @@
 "h": "20:30",
 "chk": "2026-10-11"
 },
+"https://www.cinetol.nl/events/formal-freak": {
+"h": "17:30",
+"chk": "2026-12-04"
+},
 "https://www.cinetol.nl/events/free-finga": {
 "h": "20:30",
 "chk": "2026-10-11"
@@ -2717,6 +2736,10 @@
 "https://www.cinetol.nl/events/sieps-cabaret-night": {
 "h": "21:00",
 "chk": "2026-11-27"
+},
+"https://www.cinetol.nl/events/sieps-super-cool-christmas-clothing-swap": {
+"h": "12:00",
+"chk": "2026-12-04"
 },
 "https://www.cinetol.nl/events/sign-this-3": {
 "h": "20:30",
@@ -3446,6 +3469,15 @@
 },
 "chk": "2026-11-19"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kinderen-voor-kinderen-zangworkshop-6": {
+"dates": {
+"2027-04-03": {
+"h": "11:30",
+"eh": "12:30"
+}
+},
+"chk": "2026-12-04"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kiwi-jr": {
 "dates": {
 "2026-11-10": {
@@ -4076,6 +4108,19 @@
 }
 },
 "chk": "2026-10-11"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/about-time": {
+"dates": {
+"2026-12-08": {
+"h": "10:35",
+"eh": "12:38"
+},
+"2026-12-15": {
+"h": "12:30",
+"eh": "14:33"
+}
+},
+"chk": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/ade-x-whynot-x-stadsherstel-disambiguation-by-elisa-zuppini": {
 "dates": {
@@ -4809,6 +4854,15 @@
 }
 },
 "chk": "2026-10-22"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/lennox-rightaboutnow-inc-en-de-nationale-opera": {
+"dates": {
+"2026-12-07": {
+"h": "10:00",
+"eh": "11:10"
+}
+},
+"chk": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/lenny-tosserams-puzzels": {
 "dates": {

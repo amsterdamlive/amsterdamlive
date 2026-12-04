@@ -1423,6 +1423,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Café Langereis": {
+"lat": 52.36612,
+"lon": 4.90017,
+"q": "addr",
+"area": "Centrum"
+},
 "Café Los": {
 "lat": 52.32356,
 "lon": 4.97121,

@@ -582,19 +582,28 @@
 "yr": 2013
 },
 "abschied von gestern": {
+"bd": "/gKNYytFLuh1uiLFxguojAfPoPgf.jpg",
+"ca": "Alexandra Kluge, Günter Mack, Eva Maria Meineke, Hans Korte",
 "dr": "Alexander Kluge",
 "du": 88,
 "gn": [
 "Drama"
 ],
+"im": "tt0060063",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/jNZE31JyFxGWbjgQ3ThAsFtGgfW.jpg",
 "rt": 6.5,
+"sf": "A young German woman searches for happiness, liberation, and independence in the illusive wake of a transformative national recovery.",
 "sy": "A young German woman searches for happiness, liberation, and independence in the illusive wake of a transformative national recovery.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tmid": 89785,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1967
 },
@@ -1124,6 +1133,8 @@
 "v": 4
 },
 "alice s adventures in wonderland": {
+"bd": "/uZfrViY3ag9Qz2dhtyoGWnIWoYd.jpg",
+"ca": "Fiona Fullerton, Michael Crawford, Robert Helpmann, Peter Sellers",
 "dr": "William Sterling",
 "du": 101,
 "gn": [
@@ -1131,14 +1142,21 @@
 "Fantasy",
 "Music"
 ],
+"im": "tt0068190",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/GaiN6EjIlY6wiPynV5XAG1mCrX.jpg",
 "rt": 6.2,
+"sf": "An all-star cast highlights this vibrant musical adaptation of Lewis Carroll's immortal tale. One day, plucky young Alice follows a white rabbit down a hole and discovers a world of bizarre characters.",
 "sy": "An all-star cast highlights this vibrant musical adaptation of Lewis Carroll's immortal tale. One day, plucky young Alice follows a white rabbit down a hole and discovers a world of bizarre characters.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-23",
+"tmid": 34461,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1972
 },
@@ -1885,20 +1903,29 @@
 "v": 4
 },
 "autumn sonata": {
+"bd": "/ozNapY9iczRr6FYKRbLLM00szCW.jpg",
+"ca": "Ingrid Bergman, Liv Ullmann, Lena Nyman, Halvar Björk",
 "dr": "Ingmar Bergman",
 "du": 93,
 "gn": [
 "Drama"
 ],
+"im": "tt0077711",
 "lg": [
 "en",
 "sv"
 ],
+"ol": "sv",
+"pp": "/6beNbtCXv3GkzHkxkGYf38ib7v8.jpg",
 "rt": 8.0,
+"sf": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva.",
 "sy": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 12761,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1978
 },
@@ -2295,15 +2322,17 @@
 "best of idfa on tour 2026": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "best of idfa on tour 2027": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "best of kaboom animation festival": {
@@ -3409,21 +3438,30 @@
 "yr": 2026
 },
 "cine of the times presents magic mike xxl 2015 incl pre show": {
+"bd": "/9w8jSvBN745BdgcB7VOz4AwsQAj.jpg",
+"ca": "Channing Tatum, Matt Bomer, Joe Manganiello, Kevin Nash",
 "dr": "Gregory Jacobs",
 "du": 115,
 "gn": [
 "Comedy",
 "Drama"
 ],
+"im": "tt2268016",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/jkuCNd3wOmf4sDlZ89HEt8jmsqr.jpg",
 "qr": 1,
 "rt": 6.1,
+"sf": "Three years after Mike bowed out of the stripper life at the top of his game, he and the remaining Kings of Tampa hit the road to Myrtle Beach to put on one last blow-out performance.",
 "sy": "Three years after Mike bowed out of the stripper life at the top of his game, he and the remaining Kings of Tampa hit the road to Myrtle Beach to put on one last blow-out performance.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 264999,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2015
 },
@@ -3544,21 +3582,29 @@
 "v": 4
 },
 "cinema mythologica ex machina 2014": {
+"bd": "/uqOuJ50EtTj7kkDIXP8LCg7G45D.jpg",
+"ca": "Domhnall Gleeson, Alicia Vikander, Oscar Isaac, Sonoya Mizuno",
 "dr": "Alex Garland",
 "du": 108,
 "gn": [
 "Drama",
 "Science Fiction"
 ],
+"im": "tt0470752",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
 "rt": 7.6,
+"sf": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the remote location he finds that he will have to participate in a strange and fascinating experiment in which he must interact with the world's first true artificial intelligence, housed in the body of a beautiful robot girl.",
 "sy": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tmid": 264660,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2015
 },
@@ -4344,8 +4390,10 @@
 ],
 "sy": "Who loves whom in Così fan tutte, Mozart’s and Da Ponte’s cruelly comic reflection on desire, fidelity and betrayal? Or have the confusions to which the main characters subject one another ensured that in…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-26",
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2013
 },
@@ -4468,6 +4516,8 @@
 "yr": 2026
 },
 "cowboy bebop the movie": {
+"bd": "/19EKawKy1Z7nUJMhQE28XBL6Guc.jpg",
+"ca": "Koichi Yamadera, Unsho Ishizuka, Aoi Tada, Ai Kobayashi",
 "dr": "Shinichiro Watanabe",
 "du": 115,
 "gn": [
@@ -4475,14 +4525,21 @@
 "Animation",
 "Science Fiction"
 ],
+"im": "tt0275277",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/34H5bsNc0EPILVr49TfOYXj50qV.jpg",
 "rt": 7.7,
+"sf": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The bounty hunter crew of the spaceship Bebop; Spike, Faye, Jet and Ed, take the case with hopes of cashing in the bounty. However, the mystery surrounding the man responsible, Vincent, goes deeper than they ever imagined, and they aren't the only ones hunting him.",
 "sy": "The year is 2071. Following a terrorist bombing, a deadly virus is released on the populace of Mars and the government has issued the largest bounty in history, for the capture of whoever is behind it. The…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 11299,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2001
 },
@@ -4596,6 +4653,8 @@
 "yr": 2016
 },
 "crouching tiger hidden dragon": {
+"bd": "/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
+"ca": "Chow Yun-Fat, Michelle Yeoh, Zhang Ziyi, Chang Chen",
 "dr": "Ang Lee",
 "du": 120,
 "gn": [
@@ -4603,15 +4662,21 @@
 "Drama",
 "Action"
 ],
+"im": "tt0190332",
 "lg": [
 "zh"
 ],
+"ol": "zh",
+"pp": "/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
 "rt": 7.4,
+"sf": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
 "sy": "Two warriors in pursuit of a stolen sword and a notorious fugitive are led to an impetuous, physically-skilled, teenage nobleman's daughter, who is at a crossroads in her life.",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tmid": 146,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2000
 },
@@ -4882,21 +4947,29 @@
 "yr": 1989
 },
 "de blanke slavin": {
+"ca": "Günther Ungeheuer, Andrea Domburg, Rijk de Gooyer, Ad Noyons",
 "dr": "René Daalder",
 "du": 105,
 "gn": [
 "Drama",
 "Thriller"
 ],
+"im": "tt0064095",
 "lg": [
 "de",
 "en",
 "nl"
 ],
+"ol": "nl",
+"pp": "/8jp15ei10X5Esffuwj7A7nPh7pW.jpg",
+"sf": "A man visits his girlfriend in Amsterdam after the war. He soon finds himself, for inexplicable reasons, in a country house where two women as 'white slaves' have to learn all kinds of erotic skills, and where a private detective, who has sold his own wife to an Arab in Tangier, comes to investigate.",
 "sy": "A man visits his girlfriend in Amsterdam after the war. He soon finds himself, for inexplicable reasons, in a country house where two women as 'white slaves' have to learn all kinds of erotic skills, and where…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tmid": 493834,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1969
 },
@@ -5081,18 +5154,26 @@
 "yr": 2026
 },
 "de minder gelukkige terugkeer van joszef katús naar het land van rembrandt": {
+"ca": "Rudolf Lucieer, Barbara Meter, Etha Coster, Nouchka van Brakel",
 "dr": "Wim Verstappen",
 "du": 96,
 "gn": [
 "Drama"
 ],
+"im": "tt0060699",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/eW2zyqPrp3rSpWBkwpSFbyCCWR4.jpg",
+"sf": "The dutchified Hungarian Joszef Katús returns, after a months-long absence, to Amsterdam on 29 April 1966. The arrival of the Provos changed a great deal in the Dutch capital. The film follows Katús, mostly roaming the streets, in a loose documentary style. The events are set against the backdrop of four national occasions - The Queen's Birthday, Labour Day, Liberation Day and Remembrance Day.",
 "sy": "The dutchified Hungarian Joszef Katús returns, after a months-long absence, to Amsterdam on 29 April 1966. The arrival of the Provos changed a great deal in the Dutch capital. The film follows Katús, mostly…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-19",
+"tmid": 318847,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1966
 },
@@ -5883,6 +5964,33 @@
 "v": 3,
 "yr": 1994
 },
+"dune": {
+"bd": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+"ca": "Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Jason Momoa",
+"dr": "Denis Villeneuve",
+"du": 155,
+"gn": [
+"Science Fiction",
+"Adventure"
+],
+"im": "tt1160419",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+"rt": 7.8,
+"sf": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+"sy": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 438631,
+"tried": "2026-12-04",
+"v": 4,
+"yr": 2021
+},
 "dune double bill part one two": {
 "tm5": true,
 "tm6": true,
@@ -5890,6 +5998,20 @@
 "tmdb": true,
 "tried": "2026-12-03",
 "v": 4
+},
+"dune part one": {
+"dr": "Denis Villeneuve",
+"du": 156,
+"lg": [
+"en"
+],
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4,
+"yr": 2020
 },
 "dune part one 2021": {
 "dr": "Denis Villeneuve",
@@ -6158,18 +6280,27 @@
 "v": 4
 },
 "een ochtend van zes weken": {
+"bd": "/AaghYUYDursEcrQNhmgHMJtx1Yc.jpg",
+"ca": "Hans Culeman, Anne Collette, Lily van den Bergh, Peter Bergman",
 "dr": "Nikolai van der Heyde",
 "du": 81,
 "gn": [
 "Drama"
 ],
+"im": "tt0060774",
 "lg": [
 "en"
 ],
+"ol": "nl",
+"pp": "/iiOeMwuMcSIMYqcSJz7blmAUIp9.jpg",
+"sf": "Racing driver Jimmy meets French model Annette at the racetrack, who is working in Amsterdam for a while. A romantic relationship develops between the two, but they are unable to continue their mutual feelings of love. Annette realizes this first and feels compelled to return to Paris. Now that he no longer has Annette, Jimmy loses control of himself, which makes him unsuitable for his work as a racing driver.",
 "sy": "Racing driver Jimmy meets French model Annette at the racetrack, who is working in Amsterdam for a while. A romantic relationship develops between the two, but they are unable to continue their mutual feelings…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 609936,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1966
 },
@@ -6614,18 +6745,27 @@
 "yr": 2025
 },
 "etwas ganz besonderes": {
+"bd": "/flLTAmi73guCfIDMktThnEv11fF.jpg",
+"ca": "Frida Hornemann, Eva Löbau, Rahel Ohm, Peter René Lüdicke",
 "dr": "Eva Trobisch",
 "du": 116,
 "gn": [
 "Drama"
 ],
+"im": "tt39382755",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/8csPkVGtYuaCOa4opwbCdFreSAT.jpg",
+"sf": "As a contestant in a singing casting show, Lea is asked by the TV team who she is and what makes her special. She doesn't know and begins to slip into different roles in her search for what makes her special, developing an unexpected fascination for her aunt Kati. Kati's return home as head architect for the renovation of the Residenzschloss after many years abroad reunites the family in one place. This reunion raises the hopes of grandparents Friedrich and Christel that they can join forces to give their pension, which has few visitors, a new lease of life.",
 "sy": "As a contestant in a singing casting show, Lea is asked by the TV team who she is and what makes her special. She doesn't know and begins to slip into different roles in her search for what makes her special…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1299061,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2026
 },
@@ -7517,8 +7657,9 @@
 "film lecture through a glass darkly the life and films of ingmar bergman": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-04",
 "v": 4
 },
 "film lecture time after time over herhaling in films en andere verhalen": {
@@ -7757,6 +7898,14 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 1992
+},
+"fleabag": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-04",
+"v": 4
 },
 "flesh and fuel roze filmdagen monthly special": {
 "dr": "Pierre le Gall",
@@ -8137,20 +8286,29 @@
 "yr": 2026
 },
 "gertrud 1964": {
+"bd": "/9g3D4uqDYeukbSGckW8khR4G93C.jpg",
+"ca": "Nina Pens Rode, Bendt Rothe, Ebbe Rode, Baard Owe",
 "dr": "Carl Dreyer",
 "du": 114,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt0058138",
 "lg": [
 "da"
 ],
+"ol": "da",
+"pp": "/kHjqxHcJlwd5fL8G6pDuLfOCaPW.jpg",
 "rt": 7.2,
+"sf": "Hopeless romantic Gertrud inhabits a turn-of-the-century milieu of artists and musicians, where she pursues an idealized notion of love that will always elude her. She abandons her distinguished husband and embraces an affair with a young concert pianist, who falls short of her desire for lasting affection. When an old lover returns to her life, fresh disappointments follow, and Gertrud must try to come to terms with reality.",
 "sy": "Hopeless romantic Gertrud inhabits a turn-of-the-century milieu of artists and musicians, where she pursues an idealized notion of love that will always elude her. She abandons her distinguished husband and…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tmid": 34181,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1964
 },
@@ -8632,19 +8790,26 @@
 "yr": 2026
 },
 "götterdämmerung": {
+"ca": "Deborah Voigt, Jay Hunter Morris, Hans-Peter König, Iain Paterson",
 "dr": "Gary Halvorson, Robert Lepage",
 "du": 350,
 "gn": [
 "Music"
 ],
+"im": "tt2101928",
 "lg": [
 "de"
 ],
+"ol": "en",
+"pp": "/jU2z34eG0U2hqW1OsmLDqqc1vBf.jpg",
+"sf": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into the river and torches the place.",
 "sy": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tmid": 248906,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2012
 },
@@ -8913,43 +9078,61 @@
 "het beste van het slechtste": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "het compromis": {
+"ca": "Gerben Hellinga, Marline Fritzius, John Thiel",
 "dr": "Philo Bregstein",
 "du": 90,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt0294469",
 "lg": [
 "en",
 "nl"
 ],
+"ol": "nl",
+"pp": "/40FSPGQx7mu9Bq1porRjKcG0Uno.jpg",
+"sf": "A group of expatriates living in Holland turn to sex, dope and music to augment their daily routines. One comes to resent a couple who becomes part of the exclusive social elite. An American actor muses over his draft notice, and he becomes jealous when a beautiful model he covets takes up with a radical writer.",
 "sy": "A group of expatriates living in Holland turn to sex, dope and music to augment their daily routines. One comes to resent a couple who becomes part of the exclusive social elite. An American actor muses over…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tmid": 522971,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1968
 },
 "het gangstermeisje": {
+"bd": "/4ZWPB0IfbqpXSj2z7zsSdpVfq8e.jpg",
+"ca": "Paolo Graziosi, Astrid Weyman, Gian Maria Volonté, Kitty Courbois",
 "dr": "Frans Weisz",
 "du": 90,
 "gn": [
 "Drama",
 "Thriller"
 ],
+"im": "tt0060447",
 "lg": [
 "nl"
 ],
+"ol": "nl",
+"pp": "/5HT7rKnOxXJUkD2wL2RaDTmJiqP.jpg",
 "qr": 1,
+"sf": "A successful young writer is in search of his true destiny. Is it the life with his wife and typewriter in Amsterdam or the offers to go to the dreamworld of the Italian film city Cinecittà which is luring him? Trying to find this out he goes into retreat in the house of a befriended gay couple in the south of France.",
 "sy": "A successful young writer is in search of his true destiny. Is it the life with his wife and typewriter in Amsterdam or the offers to go to the dreamworld of the Italian film city Cinecittà which is luring…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-14",
+"tmid": 99768,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1966
 },
@@ -11251,19 +11434,26 @@
 "yr": 2023
 },
 "inch forward shin dejima japan film festival": {
+"ca": "Nairu Yamamoto, Saori, Yukino Murakami, Aya Ayano",
 "dr": "Su Yu-Chun",
 "du": 82,
 "gn": [
 "Drama"
 ],
+"im": "tt31158123",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/vis9yBde9Yv0Wit46XO4lvdXu7M.jpg",
+"sf": "A film about making films, we follow the exploits of Kiriko, an indie film director who is struggling to make a road movie that ends on a beach. Why do so many independent films have to have a beach scene? That is a question that gets asked along the way but her journey to the location is beset with difficulties, from budget to casting. There is only so much she can do and so she inches forward making compromises and finding ways around problems to realise her dream, all while living in the real world and fulfilling obligations to others as best she can.",
 "sy": "A film about making films, we follow the exploits of Kiriko, an indie film director who is struggling to make a road movie that ends on a beach. Why do so many independent films have to have a beach scene?…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-29",
+"tmid": 1240381,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2023
 },
@@ -11932,8 +12122,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2025
 },
@@ -12354,8 +12545,9 @@
 "tm4": true,
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2026
 },
@@ -12440,23 +12632,32 @@
 "yr": 2026
 },
 "la bola negra rfd monthly special": {
+"bd": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+"ca": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Milo Quifes",
 "dr": "Javier Ambrossi, Javier Calvo",
 "du": 159,
 "gn": [
 "Drama",
 "War"
 ],
+"im": "tt35511966",
 "lg": [
 "es",
 "en",
 "it"
 ],
+"ol": "es",
+"pp": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
 "qr": 1,
 "rt": 8.0,
+"sf": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
 "sy": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 1422041,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2026
 },
@@ -13010,6 +13211,8 @@
 "yr": 1961
 },
 "le boucher": {
+"bd": "/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
+"ca": "Stéphane Audran, Jean Yanne, Roger Rudel, Antonio Passalia",
 "dr": "Claude Chabrol",
 "du": 93,
 "gn": [
@@ -13017,14 +13220,21 @@
 "Crime",
 "Drama"
 ],
+"im": "tt0064106",
 "lg": [
 "fr"
 ],
+"ol": "fr",
+"pp": "/An2gkXn5TATag9Adul2Zbq5Ndrv.jpg",
 "rt": 7.1,
+"sf": "An unlikely friendship between a dour, working class butcher and a repressed schoolteacher coincides with a grisly series of Ripper-type murders in a provincial French town.",
 "sy": "An unlikely friendship between a dour, working class butcher and a repressed schoolteacher coincides with a grisly series of Ripper-type murders in a provincial French town.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tmid": 2912,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1970
 },
@@ -13046,6 +13256,8 @@
 "yr": 2026
 },
 "le départ": {
+"bd": "/3pJdAGCH05s9kWSIJ0r1TJUcONj.jpg",
+"ca": "Jean-Pierre Léaud, Catherine-Isabelle Duport, Jacqueline Bir, Paul Roland",
 "dr": "Jerzy Skolimowski",
 "du": 90,
 "gn": [
@@ -13053,15 +13265,21 @@
 "Drama",
 "Romance"
 ],
+"im": "tt0061605",
 "lg": [
 "fr"
 ],
+"ol": "fr",
+"pp": "/m1GStQbRRRoepV5R4aGJbxYe7D3.jpg",
 "rt": 6.6,
+"sf": "A young Belgian car nut and hairdresser's apprentice attempts to get a Porsche by all means for his nearing debut race and meets a girl in the same time.",
 "sy": "A young Belgian car nut and hairdresser's apprentice attempts to get a Porsche by all means for his nearing debut race and meets a girl in the same time.",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tmid": 137726,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1967
 },
@@ -13788,20 +14006,29 @@
 "yr": 2011
 },
 "love letter 1995": {
+"bd": "/j0H799tVVLesjskDbL5FKcV5Nfr.jpg",
+"ca": "Miho Nakayama, Etsushi Toyokawa, Miki Sakai, Takashi Kashiwabara",
 "dr": "Shunji Iwai",
 "du": 117,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt0113703",
 "lg": [
 "ja"
 ],
+"ol": "ja",
+"pp": "/ux1pNQKM3MP2mdOENEXf41UU08b.jpg",
 "rt": 7.8,
+"sf": "After losing her fiance in a fatal accident, Hiroko was devastated. She comes across his old school address and decides to write to him. But what happens when she receives a reply for her letter?",
 "sy": "After losing her fiance in a fatal accident, Hiroko was devastated. She comes across his old school address and decides to write to him. But what happens when she receives a reply for her letter?",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-28",
+"tmid": 47002,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1995
 },
@@ -15061,8 +15288,9 @@
 "mtm on tour 80 angry journalists": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "mtm on tour molly vs the machines": {
@@ -16641,8 +16869,10 @@
 "rt": 5.7,
 "sy": "An entry-level employee at a powerful corporation finds himself occupying a corner office, but at a dangerous price—he must spy on his boss's old mentor to secure for him a multi-billion dollar advantage.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2022
 },
@@ -18000,6 +18230,8 @@
 "yr": 1996
 },
 "rose hoe lees ik een film": {
+"bd": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+"ca": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek",
 "dr": "Markus Schleinzer",
 "du": 93,
 "gn": [
@@ -18007,19 +18239,27 @@
 "History",
 "War"
 ],
+"im": "tt25399154",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
 "rt": 7.7,
+"sf": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions about his identity grow and they force a reckoning.",
 "sy": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers’ suspicions…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tmid": 1176962,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2026
 },
 "roter himmel psychoanalyse film": {
+"bd": "/wbW4w4HvvzDavQCjUKtLMosyNn5.jpg",
+"ca": "Thomas Schubert, Paula Beer, Langston Uibel, Enno Trebs",
 "dr": "Christian Petzold",
 "du": 103,
 "gn": [
@@ -18027,15 +18267,22 @@
 "Romance",
 "Comedy"
 ],
+"im": "tt26440619",
 "lg": [
 "de"
 ],
+"ol": "de",
+"pp": "/k8NYzD01zAUsdqocjhLXbO9BSS8.jpg",
 "qr": 1,
 "rt": 6.8,
+"sf": "Self-important author Leon joins his best friend on a summer holiday near the Baltic Sea to complete his novel. When they arrive, they find their house is already occupied by a carefree woman who challenges Leon to open up. Meanwhile, forest wildfires rage around them and impending disaster looms.",
 "sy": "Self-important author Leon joins his best friend on a summer holiday near the Baltic Sea to complete his novel. When they arrive, they find their house is already occupied by a carefree woman who challenges…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-15",
+"tmid": 900379,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2023
 },
@@ -18118,19 +18365,26 @@
 "yr": 2026
 },
 "royal ballet opera götterdämmerung": {
+"ca": "Deborah Voigt, Jay Hunter Morris, Hans-Peter König, Iain Paterson",
 "dr": "Gary Halvorson, Robert Lepage",
 "du": 350,
 "gn": [
 "Music"
 ],
+"im": "tt2101928",
 "lg": [
 "de"
 ],
+"ol": "en",
+"pp": "/jU2z34eG0U2hqW1OsmLDqqc1vBf.jpg",
+"sf": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into the river and torches the place.",
 "sy": "Ring Cycle, pt 4. Siegfried is drugged and tricked into kidnapping his wife, since she has the Ring now. More double-crossings, Siegfried ends up dead. Brunnhilde has had enough of this, tosses the Ring into…",
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tmid": 248906,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2012
 },
@@ -18233,22 +18487,31 @@
 "yr": 2026
 },
 "salò or the 120 days of sodom 1975": {
+"bd": "/agwkvkJTJrpRlheTn1Qe1qEgJh4.jpg",
+"ca": "Paolo Bonacelli, Giorgio Cataldi, Uberto Paolo Quintavalle, Aldo Valletti",
 "dr": "Pier Paolo Pasolini",
 "du": 117,
 "gn": [
 "Horror",
 "Drama"
 ],
+"im": "tt0073650",
 "lg": [
 "de",
 "fr",
 "it"
 ],
+"ol": "it",
+"pp": "/xnaDdiRfZlJaTf6JRc4in40eaeI.jpg",
 "rt": 6.3,
+"sf": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
 "sy": "Four corrupted fascist libertines round up 9 teenage boys and girls and subject them to 120 days of sadistic physical, mental and sexual torture.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-27",
+"tmid": 5336,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1976
 },
@@ -18356,20 +18619,29 @@
 "yr": 1974
 },
 "scenes from a marriage 1974": {
+"bd": "/prQE97Ds6ElKtTuemJRCvGJFlZz.jpg",
+"ca": "Liv Ullmann, Erland Josephson, Bibi Andersson, Jan Malmsjö",
 "dr": "Ingmar Bergman",
 "du": 169,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt6725014",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/ArKEdvJesIktFX8OAhcdKAOLl6I.jpg",
 "rt": 8.0,
+"sf": "Johan and Marianne are married and seem to have it all. Their happiness, however, is a façade for a troubled relationship, which becomes even rockier when Johan admits that he's having an affair. Before long, the spouses separate and move towards finalizing their divorce, but they make attempts at reconciling. Even as they pursue other relationships, Johan and Marianne realize that they have a significant bond, but also many issues that hinder that connection.",
 "sy": "Johan and Marianne are married and seem to have it all. Their happiness, however, is a façade for a troubled relationship, which becomes even rockier when Johan admits that he's having an affair. Before long…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-17",
+"tmid": 133919,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1974
 },
@@ -19574,20 +19846,29 @@
 "yr": 1953
 },
 "summer with monika 1953": {
+"bd": "/kF5UhtIbadVqR0sfhzBBmwq8ToG.jpg",
+"ca": "Harriet Andersson, Lars Ekborg, Dagmar Ebbesen, Åke Fridell",
 "dr": "Ingmar Bergman",
 "du": 98,
 "gn": [
 "Drama",
 "Romance"
 ],
+"im": "tt0046345",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/82hLsn67V9TjgrLOZCFL7247pJd.jpg",
 "rt": 7.3,
+"sf": "One summer day, two teens begin a reckless affair and abandon their families to be with one another.",
 "sy": "One summer day, two teens begin a reckless affair and abandon their families to be with one another.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 47735,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1953
 },
@@ -19751,19 +20032,28 @@
 "yr": 2008
 },
 "sátántangó": {
+"bd": "/5a4Gmk2HNeefI4Rmwdmbyoy79oy.jpg",
+"ca": "Mihály Víg, Putyi Horváth, Székely B. Miklós, Erika Bók",
 "dr": "Béla Tarr",
 "du": 439,
 "gn": [
 "Drama"
 ],
+"im": "tt0111341",
 "lg": [
 "hu"
 ],
+"ol": "hu",
+"pp": "/hySy5g6xncM3U1iRsdPgYyahXM0.jpg",
 "rt": 8.1,
+"sf": "Inhabitants of a small village in Hungary deal with the effects of the fall of Communism. The town's source of revenue, a factory, has closed, and the locals, who include a doctor and three couples, await a cash payment offered in the wake of the shuttering. Irimias, a villager thought to be dead, returns and, unbeknownst to the locals, is a police informant. In a scheme, he persuades the villagers to form a commune with him.",
 "sy": "Inhabitants of a small village in Hungary deal with the effects of the fall of Communism. The town's source of revenue, a factory, has closed, and the locals, who include a doctor and three couples, await a…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tmid": 31414,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1994
 },
@@ -20819,6 +21109,8 @@
 "v": 4
 },
 "the decameron 1971": {
+"bd": "/9CbH2EktREWAur7XLBeFNFNr5BQ.jpg",
+"ca": "Franco Citti, Ninetto Davoli, Jovan Jovanović, Angela Luce",
 "dr": "Pier Paolo Pasolini",
 "du": 111,
 "gn": [
@@ -20826,15 +21118,22 @@
 "Drama",
 "Comedy"
 ],
+"im": "tt0065622",
 "lg": [
 "de",
 "it"
 ],
+"ol": "it",
+"pp": "/iL5mmuIL6fqFSWJeHE417WWrocz.jpg",
 "rt": 6.8,
+"sf": "A young Sicilian is swindled twice, but ends up rich; a man poses as a deaf-mute in a convent of curious nuns; a woman must hide her lover when her husband comes home early; a scoundrel fools a priest on his deathbed; three brothers take revenge on their sister's lover; a young girl sleeps on the roof to meet her boyfriend at night; a group of painters wait for inspiration; a crafty priest attempts to seduce his friend's wife; and two friends make a pact to find out what happens after death.",
 "sy": "A young Sicilian is swindled twice, but ends up rich; a man poses as a deaf-mute in a convent of curious nuns; a woman must hide her lover when her husband comes home early; a scoundrel fools a priest on his…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-20",
+"tmid": 33583,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1971
 },
@@ -22438,38 +22737,56 @@
 "yr": 1957
 },
 "the seventh seal 1957": {
+"bd": "/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+"ca": "Gunnar Björnstrand, Bengt Ekerot, Nils Poppe, Max von Sydow",
 "dr": "Ingmar Bergman",
 "du": 96,
 "gn": [
 "Fantasy",
 "Drama"
 ],
+"im": "tt0050976",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg",
 "rt": 8.1,
+"sf": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, and becoming determined to evade Death long enough to commit one redemptive act while he still lives.",
 "sy": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-19",
+"tmid": 490,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1957
 },
 "the seventh seal 4k restoration": {
+"bd": "/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+"ca": "Gunnar Björnstrand, Bengt Ekerot, Nils Poppe, Max von Sydow",
 "dr": "Ingmar Bergman",
 "du": 96,
 "gn": [
 "Fantasy",
 "Drama"
 ],
+"im": "tt0050976",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/wcZ21zrOsy0b52AfAF50XpTiv75.jpg",
 "rt": 8.1,
+"sf": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, and becoming determined to evade Death long enough to commit one redemptive act while he still lives.",
 "sy": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tmid": 490,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1957
 },
@@ -22992,20 +23309,29 @@
 "yr": 1995
 },
 "the virgin spring": {
+"bd": "/pcBIabUibUmpOBggWckkjohXtiP.jpg",
+"ca": "Max von Sydow, Birgitta Valberg, Gunnel Lindblom, Birgitta Pettersson",
 "dr": "Ingmar Bergman",
 "du": 90,
 "gn": [
 "Drama",
 "History"
 ],
+"im": "tt0053976",
 "lg": [
 "sv"
 ],
+"ol": "sv",
+"pp": "/z70YM3Y4pNYZATMhFMKonngaeMC.jpg",
 "rt": 7.8,
+"sf": "Devout Christians Töre and Märeta send their only daughter, the virginal Karin, and their foster daughter, the unrepentant Ingeri, to deliver candles to a distant church. On their way through the woods, the girls encounter a group of savage goat herders who brutally rape and murder Karin as Ingeri remains hidden. When the killers unwittingly seek refuge in the farmhouse of Töre and Märeta, Töre plots a fitting revenge.",
 "sy": "Devout Christians Töre and Märeta send their only daughter, the virginal Karin, and their foster daughter, the unrepentant Ingeri, to deliver candles to a distant church. On their way through the woods, the…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 11656,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 1960
 },
@@ -23228,8 +23554,9 @@
 "three by atom egoyan speaking parts 1989": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "through a glass darkly": {
@@ -24719,27 +25046,37 @@
 "yr": 2026
 },
 "werwulf": {
+"bd": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+"ca": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach",
 "dr": "Robert Eggers",
 "du": 120,
 "gn": [
 "Horror",
 "Fantasy"
 ],
+"im": "tt35514120",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+"sf": "A harrowing tale of devotion, damnation and the devil within.",
 "sy": "A harrowing tale of devotion, damnation and the devil within.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-24",
+"tmid": 1421903,
+"tried": "2026-12-04",
 "v": 4,
 "yr": 2026
 },
 "wes craven night": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "whalefall": {
@@ -25342,8 +25679,9 @@
 "yellow fever with kiriko mechanicus": {
 "tm5": true,
 "tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-30",
+"tried": "2026-12-04",
 "v": 4
 },
 "yellow kid": {
