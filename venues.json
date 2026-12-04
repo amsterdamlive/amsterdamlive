@@ -3876,6 +3876,12 @@
 "skip": true,
 "q": "not found"
 },
+"Kantine Sporthal Gaasperdam": {
+"lat": 52.29677,
+"lon": 4.97826,
+"q": "name",
+"area": "Zuidoost"
+},
 "Karavaan": {
 "lat": 52.3691,
 "lon": 4.87051,
