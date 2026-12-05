@@ -4687,6 +4687,18 @@
 },
 "chk": "2026-11-14"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/glodi-lugungu-in-de-hemel-ken-ik-jullie-niet-premiere": {
+"dates": {
+"2026-12-10": {
+"h": "20:15"
+},
+"2026-12-12": {
+"h": "20:15",
+"eh": "21:55"
+}
+},
+"chk": "2026-12-05"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/hedda-gabler": {
 "dates": {
 "2027-03-19": {
