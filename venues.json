@@ -2853,6 +2853,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Ferment Wine & Coffee": {
+"lat": 52.38163,
+"lon": 4.87118,
+"q": "name",
+"area": "West"
+},
 "Fifth Origins": {
 "skip": true,
 "q": "not found"
@@ -3454,6 +3460,10 @@
 "lon": 4.89339,
 "q": "name",
 "area": "Zuid"
+},
+"Hoekenrode 10A": {
+"skip": true,
+"q": "not found"
 },
 "Hoekenrodeplein": {
 "skip": true,
