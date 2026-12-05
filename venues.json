@@ -125,6 +125,10 @@
 "q": "name",
 "area": "Zuidoost"
 },
+"AI AM": {
+"skip": true,
+"q": "not found"
+},
 "AI House": {
 "lat": 52.29113,
 "lon": 4.72039,
