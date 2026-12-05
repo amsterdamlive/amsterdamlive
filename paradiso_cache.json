@@ -272,6 +272,19 @@
 "t": "Trentemøller",
 "u": "https://www.paradiso.nl/en/program/trentemoller/2856950"
 },
+"2860814": {
+"chk": "2026-12-05",
+"d": "2026-11-17",
+"en": "2026-11-17T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-17T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "CHINCHILLA",
+"u": "https://www.paradiso.nl/en/program/chinchilla/2860814"
+},
 "2860874": {
 "chk": "2026-12-05",
 "d": "2026-11-28",
@@ -362,6 +375,32 @@
 "status": "EventScheduled",
 "t": "10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!",
 "u": "https://www.paradiso.nl/en/program/10-jaar-smartlappen-karaoke/2867814"
+},
+"2871965": {
+"chk": "2026-12-05",
+"d": "2026-11-18",
+"en": "2026-11-18T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-11-18T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Bleachers + Blu DeTiger",
+"u": "https://www.paradiso.nl/en/program/bleachers/2871965"
+},
+"2872231": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-19T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Anda Morts",
+"u": "https://www.paradiso.nl/en/program/anda-morts/2872231"
 },
 "2874974": {
 "chk": "2026-12-05",
@@ -492,6 +531,19 @@
 "status": "EventScheduled",
 "t": "Jett Rebel",
 "u": "https://www.paradiso.nl/en/program/jett-rebel/2885165"
+},
+"2885271": {
+"chk": "2026-12-05",
+"d": "2026-11-20",
+"en": "2026-11-20T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-20T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Rijck + DIM",
+"u": "https://www.paradiso.nl/en/program/rijck/2885271"
 },
 "2885344": {
 "chk": "2026-11-29",
@@ -688,6 +740,19 @@
 "t": "Customs",
 "u": "https://www.paradiso.nl/en/program/customs/2889452"
 },
+"2889499": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-19T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Charlot",
+"u": "https://www.paradiso.nl/en/program/charlot/2889499"
+},
 "2890460": {
 "chk": "2026-12-05",
 "d": "2026-11-29",
@@ -883,6 +948,19 @@
 "t": "Rodrigo y Gabriela",
 "u": "https://www.paradiso.nl/en/program/rodrigo-y-gabriela/2895335"
 },
+"2895905": {
+"chk": "2026-12-05",
+"d": "2026-11-18",
+"en": "2026-11-18T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-11-18T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Zinadelphia",
+"u": "https://www.paradiso.nl/en/program/zinadelphia/2895905"
+},
 "2895991": {
 "chk": "2026-12-05",
 "d": "2026-11-26",
@@ -895,6 +973,19 @@
 "status": "EventScheduled",
 "t": "Seb Lowe + Kate couriel",
 "u": "https://www.paradiso.nl/en/program/seb-lowe/2895991"
+},
+"2896204": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-11-19T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "aupinard",
+"u": "https://www.paradiso.nl/en/program/aupinard/2896204"
 },
 "2896215": {
 "chk": "2026-11-29",
@@ -1117,6 +1208,19 @@
 "t": "Haunt Me",
 "u": "https://www.paradiso.nl/en/program/haunt-me/2898537"
 },
+"2898554": {
+"chk": "2026-12-05",
+"d": "2026-11-18",
+"en": "2026-11-18T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-18T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Ares + Kruzer",
+"u": "https://www.paradiso.nl/en/program/ares/2898554"
+},
 "2900348": {
 "chk": "2026-11-29",
 "d": "2027-03-03",
@@ -1259,6 +1363,19 @@
 "status": "EventScheduled",
 "t": "NAFT",
 "u": "https://www.paradiso.nl/en/program/naft/2903089"
+},
+"2904235": {
+"chk": "2026-12-05",
+"d": "2026-11-21",
+"en": "2026-11-21T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-21T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "HEY, NOTHING - Hound World Tour + Aubory Bugg",
+"u": "https://www.paradiso.nl/en/program/hey-nothing-hound-world-tour/2904235"
 },
 "2904370": {
 "chk": "2026-12-05",
@@ -1429,6 +1546,32 @@
 "t": "The Coronas",
 "u": "https://www.paradiso.nl/en/program/the-coronas/2907771"
 },
+"2907930": {
+"chk": "2026-12-05",
+"d": "2026-11-20",
+"en": "2026-11-21T00:00:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-20T22:00:00+01:00",
+"status": "EventScheduled",
+"t": "Samba Roots  featuring Lucas Santana. · Super-Sonic Jazz Festival ·  Afterparty",
+"u": "https://www.paradiso.nl/en/program/afterparty-super-sonic-jazz-festival-friday/2907930"
+},
+"2907934": {
+"chk": "2026-12-05",
+"d": "2026-11-21",
+"en": "2026-11-21T20:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 1,
+"st": "2026-11-21T18:00:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Saturday",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-festival-saturday/2907934"
+},
 "2907943": {
 "chk": "2026-12-05",
 "d": "2026-11-22",
@@ -1533,6 +1676,19 @@
 "t": "Buffalo Traffic Jam - Across The Pond Tour ‘27",
 "u": "https://www.paradiso.nl/en/program/buffalo-traffic-jam-across-the-pond-27/2908586"
 },
+"2908663": {
+"chk": "2026-12-05",
+"d": "2026-11-18",
+"en": "2026-11-18T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-18T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Pan Amsterdam",
+"u": "https://www.paradiso.nl/en/program/pan/2908663"
+},
 "2908751": {
 "chk": "2026-12-05",
 "d": "2026-11-21",
@@ -1545,6 +1701,19 @@
 "status": "EventScheduled",
 "t": "Kurashi · Super-Sonic Jazz Festival ·  Afterparty",
 "u": "https://www.paradiso.nl/en/program/kurashi-super-sonic-jazz-festival-afterparty/2908751"
+},
+"2908928": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T21:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-19T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Kölsch & the Machine + Karina Anek",
+"u": "https://www.paradiso.nl/en/program/kolsch-live/2908928"
 },
 "2909713": {
 "chk": "2026-11-29",
@@ -1675,6 +1844,19 @@
 "status": "EventScheduled",
 "t": "Hang Youth: Hardkoor Nachtmis",
 "u": "https://www.paradiso.nl/en/program/hang-youth-hardkoor-nachtmis/2913084"
+},
+"2913104": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-19T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Gareth - Halfway Home Tour 2026 + Niklas Juritsch",
+"u": "https://www.paradiso.nl/en/program/gareth-halfway-home-tour-2026/2913104"
 },
 "2914450": {
 "chk": "2026-11-29",
@@ -4315,6 +4497,19 @@
 "t": "Penelope Road",
 "u": "https://www.paradiso.nl/en/program/penelope-road/2947355"
 },
+"2947388": {
+"chk": "2026-12-05",
+"d": "2026-11-20",
+"en": "2026-11-20T18:30:00+01:00",
+"loc": "Rush Hour Store",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-20T16:30:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Instore Rush Hour",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-rush-hour-instore-with-isaiah-collier-maurice-vincent/2947388"
+},
 "2947396": {
 "chk": "2026-11-29",
 "d": "2027-01-19",
@@ -4561,6 +4756,19 @@
 "status": "EventScheduled",
 "t": "uwase",
 "u": "https://www.paradiso.nl/en/program/uwase/2949421"
+},
+"2949469": {
+"chk": "2026-12-05",
+"d": "2026-11-19",
+"en": "2026-11-19T21:00:00+01:00",
+"loc": "murmur",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-19T19:00:00+01:00",
+"status": "EventScheduled",
+"t": "Super-Sonic Jazz Festival · Thursday",
+"u": "https://www.paradiso.nl/en/program/super-sonic-jazz-festival-thursday/2949469"
 },
 "2949479": {
 "chk": "2026-12-04",
