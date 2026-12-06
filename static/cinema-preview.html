@@ -1371,6 +1371,31 @@ body.mapopen #totop{display:none}
 @media(max-width:640px){.apn{grid-template-columns:1fr;gap:10px}.alist{grid-template-columns:1fr 1fr;column-gap:14px}}
 #map .leaflet-tile-pane,#exmap .leaflet-tile-pane,#map .leaflet-tile,#exmap .leaflet-tile{filter:none}
 #map .leaflet-overlay-pane .leaflet-tile,#exmap .leaflet-overlay-pane .leaflet-tile{opacity:.85}
+
+/* drawer: with many cinemas, film info on top and the times in two columns across the full width */
+.zd.many{grid-template-columns:1fr}
+.zd.many .zdh{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px 28px;align-items:start}
+.zd.many .zdh h3,.zd.many .zdh .zdm{grid-column:1}
+.zd.many .zdh .syn{grid-column:2;grid-row:1/span 3;max-width:68ch}
+.zd.many .zds .shows2{display:grid;grid-template-columns:repeat(auto-fill,minmax(430px,1fr));column-gap:32px}
+.zd.many .cin{grid-template-columns:150px 1fr}
+@media(max-width:760px){.zd.many .zdh{grid-template-columns:1fr}.zd.many .zdh .syn{grid-column:1;grid-row:auto}.zd.many .zds .shows2{grid-template-columns:1fr}}
+/* map: vector basemap, trip times */
+#map .maplibregl-canvas,#exmap .maplibregl-canvas{filter:none}
+#map::after,#exmap::after{content:none}
+.trip{color:var(--hred);font-weight:800;white-space:nowrap}
+.vcm .trip{display:block;margin-bottom:2px}
+.mls{display:inline-flex;gap:4px;margin-left:8px;vertical-align:1px}
+.mls button{all:unset;cursor:pointer;font:700 11px var(--body);padding:2px 7px;border:1px solid var(--ctlb,#BDB6AC)}
+.mls button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* area panel: keep it in proportion on wide screens */
+.ddp.on:has(.apn){width:min(100%,600px)}
+.apn{grid-template-columns:minmax(0,340px) minmax(180px,1fr);gap:22px}
+.ddp.on:has(.apn){width:min(100%,640px)}
+.apn{grid-template-columns:minmax(0,1fr) 190px;gap:20px}
+.apn .amap .nm{font-size:11px}
+.apn .amap text.n{font-size:22px}
+.zd.many .zdh .syn{padding-right:34px}
 </style>
 </head>
 <body>
@@ -1939,7 +1964,7 @@ function render(){
 let qTimer; $("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{state.q=e.target.value.trim();render();},150);});
 
 let MAP=null, ME=null;
-const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null };
+const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null, near:false };
 /* ---------- Map: map on the left, a list on the right that follows it. Tap a venue for its card. ----------
    Phones: the list sits under the map and a venue card slides up over the map. */
 const TILESETS = {
@@ -1949,19 +1974,42 @@ const TILESETS = {
 };
 const MAP_TILES = "gray";   // grey tiles from Esri: no CSS filter needed, so zooming stays smooth   // CARTO's light tiles now need an account, so the map stays on OpenStreetMap, shown in grey
 const mapHtml = id => `<div class="mapwrap" id="${id}-wrap"><div id="${id}" class="mapbox"></div><aside class="mapside"><div id="${id}-list" class="maplist"></div></aside></div>`;
+/* Basemap: a vector map (OpenFreeMap, drawn by MapLibre) so zooming is smooth and never waits for new pictures.
+   Loaded the first time a map opens. No WebGL or no network: grey picture tiles instead. */
+const GL_JS=["https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js","https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"];
+let GL_P=null;
+const loadJs=u=>new Promise((ok,no)=>{ const s=document.createElement("script"); s.src=u; s.onload=ok; s.onerror=no; document.head.appendChild(s); });
+function loadGL(){
+  if(GL_P) return GL_P;
+  const c=document.createElement("canvas"); const gl=c.getContext&&(c.getContext("webgl2")||c.getContext("webgl"));
+  if(!gl) return GL_P=Promise.reject("no webgl");
+  const css=document.createElement("link"); css.rel="stylesheet"; css.href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"; document.head.appendChild(css);
+  return GL_P=loadJs(GL_JS[0]).then(()=>loadJs(GL_JS[1]));
+}
+function addBase(map){
+  const raster=()=>{ const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:18,maxNativeZoom:T.mz||19,subdomains:T.sub||"abc",attribution:T.att,keepBuffer:4}).addTo(map);
+    if(T.ref) L.tileLayer(T.ref,{maxZoom:18,maxNativeZoom:T.mz||19,keepBuffer:4,pane:"overlayPane"}).addTo(map); };
+  loadGL().then(()=>{ if(map!==MAP) return;
+    L.maplibreGL({style:"https://tiles.openfreemap.org/styles/positron",attribution:'<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',interactive:false}).addTo(map);
+  }).catch(()=>{ if(map===MAP) raster(); });
+}
+/* Amsterdam is small: with Near me on, every place gets its bike and walk time (straight line, bike 15 km/h, walk 5 km/h) */
+const kmTo=(a,b)=>{ const R=6371, r=Math.PI/180, dl=(b[0]-a[0])*r, dn=(b[1]-a[1])*r, x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2; return 2*R*Math.asin(Math.sqrt(x)); };
+const tripH=(la,lo,full)=>{ if(!MAPV.me) return ""; const k=kmTo(MAPV.me,[la,lo]), b=Math.max(1,Math.round(k/15*60)), w=Math.max(1,Math.round(k/5*60));
+  return full?`<span class="trip">${b} min by bike · ${w<60?w+" min walk":(k.toFixed(1)+" km")}</span>`:` · <span class="trip">${b} min bike</span>`; };
 function drawMap(list,id="map"){
   if(MAP){ MAP.remove(); MAP=null; }
   document.body.classList.remove("mapopen");
   const box=$("#"+id), wrap=$("#"+id+"-wrap"), lst=$("#"+id+"-list");
   if(!window.L){ box.innerHTML='<div class="empty">The map could not load. Check your connection.</div>'; return; }
   const wide=()=>innerWidth>900;
-  MAP=L.map(id,{scrollWheelZoom:false,zoomControl:false,tap:true}).setView([52.3676,4.9041],13);
+  MAP=L.map(id,{scrollWheelZoom:false,zoomControl:false,tap:true,minZoom:10,maxZoom:18}).setView([52.3676,4.9041],13);
   L.control.zoom({position:"topright"}).addTo(MAP);
-  const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:18,maxNativeZoom:T.mz||19,subdomains:T.sub||"abc",attribution:T.att,keepBuffer:4}).addTo(MAP);
-  if(T.ref) L.tileLayer(T.ref,{maxZoom:18,maxNativeZoom:T.mz||19,keepBuffer:4,pane:"overlayPane"}).addTo(MAP);   // street and place names on top
+  addBase(MAP);
+  if(0){ const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:18,maxNativeZoom:T.mz||19,subdomains:T.sub||"abc",attribution:T.att,keepBuffer:4}).addTo(MAP);
+  if(T.ref) L.tileLayer(T.ref,{maxZoom:18,maxNativeZoom:T.mz||19,keepBuffer:4,pane:"overlayPane"}).addTo(MAP); }
   box.classList.toggle("t-light",MAP_TILES==="light");
-  const wheel=document.createElement("div"); wheel.className="mwheel"; wheel.textContent="Click the map to zoom with your mouse wheel"; box.appendChild(wheel);
-  box.addEventListener("click",()=>{ if(MAP){ MAP.scrollWheelZoom.enable(); wheel.remove(); } },{once:true});
+  box.addEventListener("click",()=>{ if(MAP) MAP.scrollWheelZoom.enable(); },{once:true});   // the wheel scrolls the page until you click the map
   const now=new Date(), nowHM=pad(now.getHours())+":"+pad(now.getMinutes()), todayISO=iso(now);
   const mins=h=>{ const [a,b]=h.split(":").map(Number); return a*60+b; }, nowM=now.getHours()*60+now.getMinutes();
   /* on now: started and not over (no end time: assume 2 hours), or starting within the next 2 hours */
@@ -2010,7 +2058,7 @@ function drawMap(list,id="map"){
     const route=`https://www.google.com/maps/dir/?api=1&destination=${x.la},${x.lo}`;
     return `<div class="vcard"><div class="vch"><button type="button" class="vback" data-m="back" aria-label="Back to the list">&larr; ${wide()?"All in view":"Close"}</button></div>
       <a class="vcn" href="venue.html#${encodeURIComponent(x.full)}">${esc(x.venue)}</a>
-      <div class="vcm">${x.ar?`${esc(x.ar)} · `:""}${x.evs.length} ${id==="exmap"?(x.evs.length===1?"exhibition":"exhibitions"):(x.evs.length===1?"event":"events")}</div>
+      <div class="vcm">${tripH(x.la,x.lo,true)}${x.ar?`${esc(x.ar)} · `:""}${x.evs.length} ${id==="exmap"?(x.evs.length===1?"exhibition":"exhibitions"):(x.evs.length===1?"event":"events")}</div>
       <ul class="vcl">${x.evs.map(e=>{ const [pt]=priceBits(e); return `<li class="${isNow(e)?"now":past(e)?"past":""}"><b>${tm(e)}</b><span><a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a><small>${typeWord(e)}${pt?` · ${esc(pt)}`:""}${isNow(e)?' · <em>on now</em>':""}</small></span></li>`; }).join("")}</ul>
       <div class="vcf"><a href="venue.html#${encodeURIComponent(x.full)}">Venue page</a><a href="${route}" target="_blank" rel="noopener">Directions &#8599;</a>${x.ar&&id==="map"?`<button type="button" data-m="area" data-v="${esc(x.ar)}">Only ${esc(x.ar)}</button>`:""}</div></div>`;
   };
@@ -2044,18 +2092,20 @@ function drawMap(list,id="map"){
   const follow=()=>{ if(!MAP||(focus&&wide())) return; const bd=MAP.getBounds(); const vis=marks.filter(x=>bd.contains([x.la,x.lo]));
     const rows=[]; vis.forEach(x=>x.evs.forEach(e=>rows.push({e,x})));
     rows.sort((a,b)=>(a.e.h||"99").localeCompare(b.e.h||"99"));
+    if(MAPV.me&&MAPV.near) rows.sort((a,b)=>kmTo(MAPV.me,[a.x.la,a.x.lo])-kmTo(MAPV.me,[b.x.la,b.x.lo]));
     const hidden=list.length-list.filter(e=>e.la).length, noun=id==="exmap"?(rows.length===1?"exhibition":"exhibitions"):(rows.length===1?"event":"events");
-    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${noun} in view${MAPV.now?" · on now or soon":""}<small>${hidden&&!MAPV.now?`${hidden} without a location are only in the list view`:"Move or zoom the map and this list follows"}</small></div>`+
-      (rows.length?`<ul>${rows.slice(0,120).map(r=>{ const [pt]=priceBits(r.e); return `<li data-i="${marks.indexOf(r.x)}" class="${isNow(r.e)?"now":past(r.e)?"past":""}"><b>${tm(r.e)}</b><span><a href="${esc(r.e.u||"#")}" target="_blank" rel="noopener">${esc(r.e.t)}</a><small>${typeWord(r.e)} · <button type="button" class="mv" data-m="venue">${esc(r.x.venue)}</button>${pt?` · ${esc(pt)}`:""}</small></span></li>`; }).join("")}</ul>${rows.length>120?`<div class="mlh"><small>Zoom in to see the rest.</small></div>`:""}`
+    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${noun} in view${MAPV.now?" · on now or soon":""}${MAPV.me?`<span class="mls"><button type="button" data-m="sort" class="${MAPV.near?"":"on"}">By time</button><button type="button" data-m="sort" class="${MAPV.near?"on":""}">Nearest first</button></span>`:""}<small>${hidden&&!MAPV.now?`${hidden} without a location are only in the list view`:"Move or zoom the map and this list follows"}</small></div>`+
+      (rows.length?`<ul>${rows.slice(0,120).map(r=>{ const [pt]=priceBits(r.e); return `<li data-i="${marks.indexOf(r.x)}" class="${isNow(r.e)?"now":past(r.e)?"past":""}"><b>${tm(r.e)}</b><span><a href="${esc(r.e.u||"#")}" target="_blank" rel="noopener">${esc(r.e.t)}</a><small>${typeWord(r.e)} · <button type="button" class="mv" data-m="venue">${esc(r.x.venue)}</button>${tripH(r.x.la,r.x.lo)}${pt?` · ${esc(pt)}`:""}</small></span></li>`; }).join("")}</ul>${rows.length>120?`<div class="mlh"><small>Zoom in to see the rest.</small></div>`:""}`
       :`<div class="mlh"><small>${MAPV.now?"Nothing on right now in this part of the map.":"Nothing in this part of the map. Zoom out or move it."}</small></div>`);
   };
   const onBtn=ev=>{ const b=ev.target.closest("button[data-m]"); if(!b) return; const k=b.dataset.m;
     if(k==="near"){ if(!navigator.geolocation){b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);return;} b.textContent="Finding you…";
-      navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); b.innerHTML='<i class="ico me"></i>Near me';},
+      navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); MAPV.near=true; b.innerHTML='<i class="ico me"></i>Near me'; follow(); if(focus) showVenue(focus,true);},
         ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);},{timeout:8000,maximumAge:60000}); }
     if(k==="now"){ MAPV.now=!MAPV.now; b.classList.toggle("on",MAPV.now); build(); if(focus) back();
       if(MAPV.now&&marks.length) MAP.fitBounds(marks.map(x=>[x.la,x.lo]),{padding:[60,60],maxZoom:15}); follow(); }
     if(k==="full") setFull(!MAPV.full);
+    if(k==="sort"){ MAPV.near=b.textContent.startsWith("Near"); follow(); }
     if(k==="back") back();
     if(k==="venue"){ const li=b.closest("li[data-i]"); const x=li&&marks[+li.dataset.i]; if(x) showVenue(x,false); }
     if(k==="area"){ if(MAPV.full) setFull(false); window.__pickF&&window.__pickF("area",b.dataset.v); }
@@ -2259,7 +2309,8 @@ function filmZine(f){
 function zDrawer(f){
   const {gs,line}=factsOf(f);
   const had=cinState.exp.has(f.k); cinState.exp.add(f.k); const sh=showsH(f); if(!had) cinState.exp.delete(f.k);   // the drawer lists every cinema
-  return `<div class="zd" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zx" data-a="cin.zclose" aria-label="Close">&times;</button>
+  const nv=new Set(f.s.map(e=>e.v)).size;
+  return `<div class="zd${nv>3?" many":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zx" data-a="cin.zclose" aria-label="Close">&times;</button>
     <div class="zdh"><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
     <p class="zdm">${gs.length?`<b>${esc(gs.join(" / "))}</b>`:""}${line?` ${esc(line)}`:""}${f.dr?` · ${esc(f.dr)}`:""}</p>
     ${f.sy?`<p class="syn">${esc(sent(f.sy))}</p>`:""}</div>
