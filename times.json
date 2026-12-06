@@ -5,7 +5,7 @@
 },
 "https://gashouder.nl/programma/ziggy-alberts": {
 "none": true,
-"chk": "2026-11-29"
+"chk": "2026-12-06"
 },
 "https://hipsy.nl/event/225976-ecstatic-dance-ci-teaser-yarun-dee-alon-ritter": {
 "h": "17:00",
@@ -256,6 +256,11 @@
 "h": "16:00",
 "eh": "18:30",
 "chk": "2026-11-28"
+},
+"https://hipsy.nl/event/271222-acroyoga-at-odessa-fairy-dragon": {
+"h": "16:00",
+"eh": "18:30",
+"chk": "2026-12-06"
 },
 "https://likeminds.nl/voorstellingen/likeminded/": {
 "h": "19:30",
@@ -1844,6 +1849,11 @@
 "eh": null,
 "chk": "2026-12-02"
 },
+"https://tolhuistuin.nl/en/events/the-space-choir/25": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-06"
+},
 "https://tolhuistuin.nl/en/events/the-space-choir/28": {
 "h": "20:00",
 "eh": null,
@@ -2286,15 +2296,15 @@
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-10/": {
 "none": true,
-"chk": "2026-11-29"
+"chk": "2026-12-06"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-11/": {
 "none": true,
-"chk": "2026-11-29"
+"chk": "2026-12-06"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-12/": {
 "none": true,
-"chk": "2026-11-29"
+"chk": "2026-12-06"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-9/": {
 "none": true,
@@ -2837,12 +2847,12 @@
 "chk": "2026-11-29"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-312": {
-"none": true,
-"chk": "2026-11-29"
+"h": "17:00",
+"chk": "2026-12-06"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-313": {
-"none": true,
-"chk": "2026-11-29"
+"h": "17:00",
+"chk": "2026-12-06"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/de-na-zit-vrijmibo-met-vinyl-djs-314": {
 "h": "17:00",
@@ -2883,8 +2893,8 @@
 "chk": "2026-10-29"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/haydn-op-zondag": {
-"none": true,
-"chk": "2026-11-29"
+"h": "10:00",
+"chk": "2026-12-06"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/het-danspaleis-okt": {
 "h": "14:00",
@@ -5684,6 +5694,6 @@
 },
 "https://www.winternights.nl/": {
 "none": true,
-"chk": "2026-11-29"
+"chk": "2026-12-06"
 }
 }
