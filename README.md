@@ -66,7 +66,7 @@ Film screenings also carry: lg spoken languages, sb subtitle languages, dub dubb
   previous `films.json`.
 - `filmmeta.py` also saves TMDB's poster, backdrop, IMDb id, cast and full synopsis (`tm7`), at most 120 older titles per
   full refresh, and only from a TMDB film whose year matches (give or take one), so a remake never lends its poster.
-- `static/film.html#<film key>` is the film page. `static/cinema-preview.html` is the Cinema tab preview with pictures
+- `static/film.html#<film key>` is the film page. The Cinema tab (Zine wall, posters, drawer, pass filter) and the vector map live in `template.html`; the hidden preview page was removed on 7 Dec
   (not linked from the site until approved).
 
 ## Luma

@@ -1123,6 +1123,267 @@ body.mapopen #totop{display:none}
   html #fsh-foot{background:var(--card);border-top:1px solid var(--line)}
   html #fsh-foot button{background:var(--ink);color:#fff}
 }
+
+/* ===== CINEMA v2: pictures, film page links, full synopsis, subtitle badges, area filter ===== */
+.film{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"body" "shows"}
+.film .fbody{grid-area:body;min-width:0}
+.film .shows2,.film .morec{grid-column:1/-1}
+.film .shows2{grid-area:shows}
+.film .morec{justify-self:start}
+.film.has-pic{grid-template-columns:var(--pw) minmax(0,1fr);grid-template-areas:"pic body" "shows shows";column-gap:16px}
+.fpic{grid-area:pic;display:block;align-self:start;position:relative;border:1.5px solid var(--ink);background:#E9E3D9;overflow:hidden;aspect-ratio:var(--pr);text-decoration:none}
+.fpic img{display:block;width:100%;height:100%;object-fit:cover}
+.pic-still{--pw:200px;--pr:16/9}
+.pic-poster{--pw:104px;--pr:2/3}
+/* photocopy: black and white, hard contrast, printed onto the card's paper, a faint dot screen */
+.look-copy .fpic img{filter:grayscale(1) contrast(1.45) brightness(1.08);mix-blend-mode:multiply;transition:filter .25s}
+.look-copy .fpic::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(21,18,19,.22) .8px,transparent 1.1px) 0 0/3px 3px;mix-blend-mode:multiply;pointer-events:none}
+@media(hover:hover){.look-copy .film:hover .fpic img{filter:none;mix-blend-mode:normal}.look-copy .film:hover .fpic::after{opacity:0}}
+.ftl{margin:0;font:800 18px/1.3 var(--body);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ftl a{color:inherit;text-decoration:none;border-bottom:1.5px solid transparent}
+.ftl a:hover{border-bottom-color:var(--ink)}
+.ftl a::after{content:" \203A";color:var(--soft);font-weight:700}
+.film .syn{display:block;max-width:none;color:#4f4a45;font-size:13.5px;line-height:1.5;margin:8px 0 2px}
+.cin a.st em.sub{font:800 9px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin-top:2px}
+.cin a.st em.sub.dub{color:var(--hred)}
+.cin a.st:hover em.sub{color:#fff}
+.cnote.how{margin:6px 0 0}
+.qmk{all:unset;box-sizing:border-box;cursor:pointer;display:inline-grid;place-items:center;width:22px;height:22px;border:1.5px solid var(--ctlb,#BDB6AC);font:800 12px/1 var(--body);color:var(--soft)}
+.qmk:hover,.qmk[aria-expanded=true]{border-color:var(--ink);color:var(--ink)}
+.qmk:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
+.tfrom{display:inline-flex;align-items:center;gap:6px}
+.tfrom span{font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.tfrom input{font:700 13px var(--body);width:76px;padding:7px 10px;border:1px solid var(--ctlb,#BDB6AC);background:var(--card);color:var(--ink);border-radius:0}
+.tfrom input:focus{outline:none;border-color:var(--ink)}
+.tfrom input.on{background:var(--ink);border-color:var(--ink);color:#fff}
+@media(max-width:600px){
+  .pic-still{--pw:112px}
+  .pic-poster{--pw:76px}
+  .film.has-pic{column-gap:12px}
+  .ftl{font-size:16.5px}
+}
+
+
+/* ===== preview: two other layouts to compare (Sharper list, Zine wall) ===== */
+/* Sharper list: poster, title, one line of facts, two lines of story, every cinema on one line with its times */
+.films.lay-sharp{gap:0;border:1.5px solid var(--ink);background:var(--card)}
+.sf{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 16px;padding:14px 16px;border-top:1px solid var(--line);position:relative}
+.sf:first-child{border-top:0}
+.sf::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gc,#8A857F)}
+.sf .sp{grid-row:1/span 4;display:block;position:relative;aspect-ratio:2/3;border:1.5px solid var(--ink);background:#E9E3D9;overflow:hidden;text-decoration:none}
+.sf .sp img{width:100%;height:100%;object-fit:cover;display:block}
+.sf .sp .ph,.zt .ph{position:absolute;inset:0;display:grid;place-items:center;padding:6px;text-align:center;font:400 13px/1 var(--display);text-transform:uppercase;color:#6b6760;background:repeating-linear-gradient(45deg,#E9E3D9 0 6px,#E1DACF 6px 12px)}
+.sf h3{margin:0;font:800 17px/1.25 var(--body);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.sf h3 a{text-decoration:none;color:inherit}.sf h3 a:hover{text-decoration:underline}
+.sf .nx{margin-left:auto;font:400 20px/1 var(--display);color:var(--hred);white-space:nowrap}
+.sf .nx small{font:800 9px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-right:5px;vertical-align:3px}
+.sf .sm{margin:0;font:600 12.5px/1.4 var(--body);color:var(--mute)}
+.sf .sm i{font-style:normal;font:800 10.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gc)}
+.sf .ss{margin:2px 0 0;font:500 13px/1.5 var(--body);color:#5b5650;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.sf .ss.open{display:block;-webkit-line-clamp:unset}
+.sf .sr{display:grid;gap:3px;margin-top:6px}
+.sf .sv{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;font:600 13px/1.6 var(--body)}
+.sf .sv .vn{font:800 10.5px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);text-decoration:none;min-width:150px;border-bottom:1px solid #CFC8BD}
+.sf .sv .vn small{font:600 10.5px var(--body);letter-spacing:0;text-transform:none;color:var(--soft);margin-left:4px}
+.sf .sv .t{font:700 14px var(--body);text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums;border-bottom:1.5px solid transparent}
+.sf .sv .t:hover{border-color:var(--hred);color:var(--hred)}
+.sf .sv .t sup{font:800 8.5px var(--body);letter-spacing:.04em;color:var(--soft);margin-left:2px;vertical-align:4px}
+.sf .sv .t sup.d{color:var(--hred)}
+.sf .smore{all:unset;grid-column:2;cursor:pointer;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);justify-self:start;margin-top:2px}
+.sf .smore:hover{color:var(--ink)}
+@media(max-width:600px){.sf{grid-template-columns:60px minmax(0,1fr);padding:12px}.sf .sp{grid-row:1/span 2}.sf .ss,.sf .sr,.sf .smore{grid-column:1/-1}.sf .sv .vn{min-width:0;width:100%}}
+/* Zine wall v3 */
+.films.lay-zine{display:block;padding:0 2px}
+.zbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--paper,#DFDBD5);padding:8px 0;margin:0 0 6px;border-bottom:1.5px solid var(--ink)}
+.zbar .zl{font:800 10.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-right:2px}
+.zbar .zsep{width:1px;height:20px;background:var(--ctlb,#BDB6AC);margin:0 6px}
+.zbar button{all:unset;cursor:pointer;font:700 12.5px var(--body);padding:5px 10px;border:1px solid var(--ctlb,#BDB6AC);background:var(--card);color:var(--ink)}
+.zbar button em{font-style:normal;font:400 13px var(--display);color:var(--hred);margin-left:6px}
+.zbar button:hover{border-color:var(--ink)}
+.zbar button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.zbar button:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
+.zband{scroll-margin-top:110px;margin:18px 0 8px}
+.zbh{margin:0 0 14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:4px}
+.zbh span{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.zbh small{font:700 12px var(--body);color:var(--soft)}
+.zgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 16px}
+.zt{position:relative;display:grid;gap:6px;align-content:start;min-width:0}
+.zp{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;aspect-ratio:2/3;border:1.5px solid var(--ink);background:#E9E3D9;box-shadow:2px 2px 0 var(--ink);overflow:hidden;transition:transform .12s,box-shadow .12s;container-type:inline-size}
+.zt:nth-child(4n+1) .zp{transform:rotate(-.5deg)}.zt:nth-child(4n+3) .zp{transform:rotate(.4deg)}
+.zp:hover,.zp:focus-visible{transform:translate(-2px,-2px)!important;box-shadow:4px 4px 0 var(--ink);outline:none}
+.zt.on .zp{transform:none!important;box-shadow:4px 4px 0 var(--hred);border-color:var(--hred)}
+.zp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.45) brightness(1.08)}
+.zp::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(21,18,19,.2) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.zp:hover>img,.zt.on .zp>img{filter:none}
+.zp .zn{position:absolute;right:0;bottom:0;z-index:2;background:var(--hred);color:#fff;font:400 19px/1 var(--display);padding:5px 7px 4px;letter-spacing:.02em}
+.zt h3{margin:0;font:800 14px/1.25 var(--body)}
+.zt h3 a{color:inherit;text-decoration:none}.zt h3 a:hover{text-decoration:underline}
+.zt .zm{margin:0;font:600 11.5px/1.35 var(--body);color:var(--soft)}
+.zt .zm b{color:var(--gc);font:800 10px var(--body);letter-spacing:.06em;text-transform:uppercase}
+/* our own poster, for films the cinemas give no poster for */
+.np{position:absolute;inset:0;display:flex;flex-direction:column;background:#EDE8DF;color:var(--ink);text-align:left}
+.np::before{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:radial-gradient(rgba(21,18,19,.5) 1px,transparent 1.3px) 0 0/5px 5px;-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
+.np .npg{position:relative;background:var(--gc);color:#fff;font:800 7.5cqw/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:5cqw 6cqw 4cqw}
+.np img{position:relative;display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) contrast(1.5) brightness(1.08);border-bottom:1.5px solid var(--ink)}
+.np .npt{position:relative;margin:auto 0;font:400 calc(var(--fs)*1cqw)/.9 var(--display);text-transform:uppercase;padding:0 7cqw;overflow-wrap:anywhere;hyphens:auto}
+.np.ns .npt{font-size:calc(var(--fs)*.8cqw)}
+.np .npt::after{content:"";display:block;width:28cqw;height:3cqw;background:var(--gc);margin-top:5cqw}
+.np.ns .npt{margin:6cqw 0 auto}
+.np .npm{position:relative;margin-top:auto;font:700 6.5cqw/1.2 var(--body);padding:0 6cqw 7cqw;color:#3b3835}
+/* the drawer */
+.zd{grid-column:1/-1;position:relative;background:var(--card);border:1.5px solid var(--ink);border-top:5px solid var(--gc);box-shadow:4px 4px 0 var(--ink);padding:18px 20px 16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 26px;animation:zin .16s ease-out}
+.zd::before{content:"";position:absolute;top:-14px;left:calc(var(--cx,40px) - 9px);border:9px solid transparent;border-bottom-color:var(--gc);border-top:0}
+@keyframes zin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.zd .zx{all:unset;cursor:pointer;position:absolute;top:6px;right:8px;width:34px;height:34px;display:grid;place-items:center;font:400 28px/1 var(--body);color:var(--soft)}
+.zd .zx:hover{color:var(--hred)}.zd .zx:focus-visible{outline:2px solid var(--hred)}
+.zd h3{margin:0 30px 4px 0;font:400 32px/.98 var(--display);text-transform:uppercase}
+.zd h3 a{color:inherit;text-decoration:none}.zd h3 a:hover{color:var(--hred)}
+.zd h3 .rt{font:700 12px var(--body);color:var(--soft);margin-left:8px;vertical-align:middle}
+.zd .zdm{margin:0 0 8px;font:600 12.5px/1.4 var(--body);color:var(--mute)}
+.zd .zdm b{color:var(--gc);font:800 10.5px var(--body);letter-spacing:.06em;text-transform:uppercase}
+.zd .syn{display:block;margin:0;font:500 14px/1.55 var(--body);color:#4f4a45}
+.zd .zds{min-width:0}
+.zd .zds .shows2{margin:0}
+.zd .fl{grid-column:1/-1;justify-self:start;font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--hred);text-decoration:none;padding-bottom:1px}
+.zd .fl:hover{color:var(--hred)}
+@media(max-width:760px){.zd{grid-template-columns:1fr;padding:16px 14px 14px}.zd h3{font-size:26px}}
+@media(max-width:600px){.zgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.zbh span{font-size:24px}.zbar{gap:5px}.zbar button{padding:5px 8px;font-size:12px}.zbar .zsep{display:none}}
+/* Top picks as a bill */
+.tpk{margin:0 0 4px}
+.tph{margin:0 0 10px;font:400 30px/1 var(--display);text-transform:uppercase;border-bottom:3px solid var(--ink);padding-bottom:4px}
+.tpl{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px;align-items:start}
+.tp{position:relative;background:var(--card);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:grid;grid-template-rows:auto 1fr;min-width:0}
+.tpi{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;border-bottom:1.5px solid var(--ink);background:var(--gc)}
+.tpi img{display:block;width:100%;height:100%;object-fit:cover}
+.tpi img.tall{object-position:50% 22%}
+.pc img{filter:grayscale(1) contrast(1.45) brightness(1.08)}
+.pc::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(21,18,19,.22) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.tp:hover .pc img{filter:none}
+.tpn{position:absolute;inset:0;display:grid;place-items:center;font:400 34px var(--display);text-transform:uppercase;color:rgba(255,255,255,.85)}
+.tp .why{position:absolute;left:-6px;top:12px;z-index:2;background:var(--hred);color:#fff;font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;transform:rotate(-2deg);box-shadow:2px 2px 0 var(--ink)}
+.tpb{padding:10px 12px 12px;display:grid;gap:4px;align-content:start}
+.tp h4{margin:0;font:400 22px/1 var(--display);text-transform:uppercase}
+.tp.big h4{font-size:30px}
+.tp h4 a{color:inherit;text-decoration:none}.tp h4 a:hover{color:var(--hred)}
+.tpm{margin:0;font:600 12px/1.35 var(--body);color:var(--soft)}
+.tpt{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tpt a{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--ctlb,#BDB6AC);padding:4px 8px;font:600 11.5px var(--body);color:var(--mute);text-decoration:none}
+.tpt a b{font:400 16px/1 var(--display);color:var(--ink)}
+.tpt a:hover{border-color:var(--hred);color:var(--hred)}.tpt a:hover b{color:var(--hred)}
+.tpt a.mo{font-weight:800;color:var(--ink)}
+@media(max-width:760px){.tpl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 4px 8px 6px;margin:0 -4px}.tp{flex:0 0 78%;scroll-snap-align:start}.tp.big h4{font-size:24px}}
+
+/* own poster v2: dark like a photocopied poster, picture full bleed, billing line, big title at the bottom */
+.np{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;background:#1b1819;color:#EFEAE2;text-align:left;overflow:hidden;container-type:inline-size}
+.np::before{content:none}
+.np>img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border:0;filter:grayscale(1) contrast(1.6) brightness(.95)}
+.np::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,18,19,0) 30%,rgba(21,18,19,.92) 78%),radial-gradient(rgba(21,18,19,.35) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.np .npd{position:absolute;left:-20%;top:-12%;width:120%;aspect-ratio:1;border-radius:50%;background:radial-gradient(var(--gc) 1.4px,transparent 1.8px) 0 0/6px 6px;-webkit-mask:radial-gradient(circle,#000 25%,transparent 70%);mask:radial-gradient(circle,#000 25%,transparent 70%);opacity:.9}
+.np .npb,.np .npt,.np .npm{position:relative;z-index:1}
+.np .npb{order:1;font:800 5.6cqw/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#cfc8be;padding:0 7cqw 2cqw}
+.np .npt{order:2;margin:0;font:400 calc(var(--fs)*1cqw)/.9 var(--display);text-transform:uppercase;padding:0 7cqw;overflow-wrap:anywhere;color:#fff;text-wrap:balance}
+.np.ns .npt{font-size:calc(var(--fs)*1cqw)}
+.np .npt::after{content:"";display:block;width:22cqw;height:2.4cqw;background:var(--gc);margin-top:4cqw}
+.np .npm{order:3;margin:0;font:700 5.6cqw/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:#a9a29a;padding:3cqw 7cqw 8cqw}
+.np .npg{display:none}
+.zp:hover .np>img,.zt.on .np>img{filter:grayscale(1) contrast(1.6) brightness(.95)}
+
+/* area panel: bigger map with the list beside it on laptops */
+.ddp.on:has(.amap){width:min(100%,800px);max-height:none;overflow:visible}
+.aside{display:grid;gap:10px}
+.amap{width:100%;height:auto;max-height:none;aspect-ratio:494/354;margin:0}
+.amap .ar{cursor:pointer}
+.amap .nm{font-size:10px}
+.amap text.n{font-size:17px}
+.apick{font:600 12.5px var(--body);color:var(--soft);margin:0}
+@media(min-width:700px){
+  .aside{grid-template-columns:minmax(0,1fr) 200px;gap:22px;align-items:center}
+  .achips{grid-template-columns:1fr;gap:0;border-top:1.5px solid var(--ink);padding-top:0}
+  .achips button{height:36px;font:700 14px var(--body);padding:0 4px}
+  .achips button em{font:400 17px var(--display);color:var(--ink)}
+  .achips button.z em{color:#B9B2A8}
+}
+
+/* map: smoother zoom. The grey goes on each tile (kept by the browser) instead of the whole moving layer; the dot screen has no blend mode, so nothing is repainted per frame */
+#map .leaflet-tile-pane,#exmap .leaflet-tile-pane{filter:none}
+#map .leaflet-tile,#exmap .leaflet-tile{filter:grayscale(1) contrast(1.18) brightness(1.06)}
+#map::after,#exmap::after{mix-blend-mode:normal;background-image:radial-gradient(rgba(21,18,19,.09) .75px,transparent 1px)}
+.mapbox.ready .pin2,.mapbox.ready .clu{animation:none}
+.mapbox.ready .pin2.live{animation:pulse 1.8s ease-out infinite}
+.aside .amap{height:auto;max-height:440px;aspect-ratio:494/354;width:100%}
+.amap .nm{font-size:12.5px}
+.amap text.n{font-size:21px}
+.amap .ar path{stroke-width:1.4}
+/* pass chooser: one small dropdown instead of a switch per pass */
+.passsel{display:inline-flex;align-items:center;gap:6px;position:relative}
+.passsel span{font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.passsel select{appearance:none;-webkit-appearance:none;font:700 13px var(--body);color:var(--ink);background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23151213'/%3E%3C/svg%3E") no-repeat right 10px center;border:1px solid var(--ctlb,#BDB6AC);border-radius:0;padding:6px 30px 6px 10px;cursor:pointer}
+.passsel select:hover{border-color:var(--ink)}
+.passsel select:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
+.passsel select.on{background-color:#FFD500;border-color:var(--ink)}
+#cvinfo,.pinfo.pass{grid-template-columns:auto 1fr auto}
+#cvinfo{display:grid;gap:4px 12px;align-items:baseline}#cvinfo>span:nth-child(3n+1){font-weight:800;color:var(--ink)}
+.pnb:has(.amap),.ddp.on:has(.amap){max-height:none;overflow:visible}
+.aside .amap{max-height:none;max-width:560px;height:auto}
+.amap .nm{transform:translateY(-6px)}
+.amap text.n{transform:translateY(7px)}
+
+/* ===== area panel v3 ===== */
+.ddp.on:has(.apn){width:min(100%,660px);max-height:none;overflow:visible}
+.pnb:has(.apn){max-height:none;overflow:visible}
+.apn{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:18px;align-items:center}
+.apn .amap{width:100%;height:auto;max-height:none;max-width:none;aspect-ratio:494/354;margin:0;overflow:visible}
+.apn .amap .ar{cursor:pointer}
+.apn .amap .ar path{stroke:#151213;stroke-width:1.6;stroke-linejoin:round;transition:fill .15s}
+.apn .amap .ar.h0 path{fill:#F7F2EB}.apn .amap .ar.h1 path{fill:#F0DED7}.apn .amap .ar.h2 path{fill:#E7C2B9}.apn .amap .ar.h3 path{fill:#DC9A8F}
+.apn .amap .ar.z path{fill:#F4F1EC;stroke:#BDB6AC;stroke-dasharray:4 3}
+.apn .amap .ar.dim path{fill:#F6F3EE;stroke:#9C958C}
+.apn .amap .ar:hover path{stroke:var(--hred);stroke-width:2.6}
+.apn .amap .ar.on path{fill:var(--hred);stroke:#151213}
+.apn .amap .ar:focus-visible path{stroke:var(--hred);stroke-width:3}
+.apn .amap text{transform:none;text-anchor:middle;paint-order:stroke;stroke:rgba(253,252,250,.9);stroke-width:3px;stroke-linejoin:round}
+.apn .amap .nm{font:800 9.5px var(--body);letter-spacing:.07em;text-transform:uppercase;fill:#3b3835}
+.apn .amap text.n{font:400 19px var(--display);fill:var(--ink)}
+.apn .amap .lb.on text{fill:#fff;stroke:none}
+.apn .amap .lb.z text,.apn .amap .lb.dim text{fill:#A9A299}
+.alist{display:grid;border-top:2px solid var(--ink)}
+.arow{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;padding:7px 8px 7px;border-bottom:1px solid var(--line);align-items:baseline}
+.arow .an{font:700 13.5px var(--body)}
+.arow em{font:400 17px/1 var(--display);font-style:normal;text-align:right}
+.arow .ab{grid-column:1/-1;height:3px;background:#ECE6DD;position:relative}
+.arow .ab i{position:absolute;inset:0 auto 0 0;background:#DC9A8F}
+.arow:hover{background:#F6F1EA}
+.arow.on{background:var(--ink);color:#fff}.arow.on .ab{background:#3d3839}.arow.on .ab i{background:var(--hred)}
+.arow.z{color:#A9A299}
+.arow:focus-visible{outline:2px solid var(--hred);outline-offset:-2px}
+@media(max-width:640px){.apn{grid-template-columns:1fr;gap:10px}.alist{grid-template-columns:1fr 1fr;column-gap:14px}}
+#map .leaflet-tile-pane,#exmap .leaflet-tile-pane,#map .leaflet-tile,#exmap .leaflet-tile{filter:none}
+#map .leaflet-overlay-pane .leaflet-tile,#exmap .leaflet-overlay-pane .leaflet-tile{opacity:.85}
+
+/* drawer: with many cinemas, film info on top and the times in two columns across the full width */
+.zd.many{grid-template-columns:1fr}
+.zd.many .zdh{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:4px 28px;align-items:start}
+.zd.many .zdh h3,.zd.many .zdh .zdm{grid-column:1}
+.zd.many .zdh .syn{grid-column:2;grid-row:1/span 3;max-width:68ch}
+.zd.many .zds .shows2{display:grid;grid-template-columns:repeat(auto-fill,minmax(430px,1fr));column-gap:32px}
+.zd.many .cin{grid-template-columns:150px 1fr}
+@media(max-width:760px){.zd.many .zdh{grid-template-columns:1fr}.zd.many .zdh .syn{grid-column:1;grid-row:auto}.zd.many .zds .shows2{grid-template-columns:1fr}}
+/* map: vector basemap, trip times */
+#map .maplibregl-canvas,#exmap .maplibregl-canvas{filter:none}
+#map::after,#exmap::after{content:none}
+.trip{color:var(--hred);font-weight:800;white-space:nowrap}
+.vcm .trip{display:block;margin-bottom:2px}
+.mls{display:inline-flex;gap:4px;margin-left:8px;vertical-align:1px}
+.mls button{all:unset;cursor:pointer;font:700 11px var(--body);padding:2px 7px;border:1px solid var(--ctlb,#BDB6AC)}
+.mls button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* area panel: keep it in proportion on wide screens */
+.ddp.on:has(.apn){width:min(100%,600px)}
+.apn{grid-template-columns:minmax(0,340px) minmax(180px,1fr);gap:22px}
+.ddp.on:has(.apn){width:min(100%,640px)}
+.apn{grid-template-columns:minmax(0,1fr) 190px;gap:20px}
+.apn .amap .nm{font-size:11px}
+.apn .amap text.n{font-size:22px}
+.zd.many .zdh .syn{padding-right:34px}
 </style>
 </head>
 <body>
@@ -1155,7 +1416,7 @@ body.mapopen #totop{display:none}
   </section>
 
   <section id="view-cin" hidden>
-    <div class="daybar"><button class="arr" data-a="day.prev" data-for="cindays" aria-label="Earlier days">‹</button><div class="days" id="cindays" role="listbox" aria-label="Pick a day"></div><button class="arr" data-a="day.next" data-for="cindays" aria-label="Later days">›</button></div>
+        <div class="daybar"><button class="arr" data-a="day.prev" data-for="cindays" aria-label="Earlier days">‹</button><div class="days" id="cindays" role="listbox" aria-label="Pick a day"></div><button class="arr" data-a="day.next" data-for="cindays" aria-label="Later days">›</button></div>
     <div class="dayhead"><h2 id="cintitle">Cinema</h2><span class="hr"><span class="n" id="cincount"></span><button type="button" class="clr" id="cinclr" data-a="clr.cin" hidden>Clear filters</button><input type="search" id="cinq" placeholder="Search" aria-label="Search films"></span></div>
     <div id="cinfilters"></div>
     <div id="cinpicks"></div>
@@ -1299,17 +1560,18 @@ const pnH = (title,sub,clearA,body,foot) => `<div class="ddp on" role="dialog" a
 const optH = (a,v,label,on,n,z) => `<label class="opt${z?" z":""}" data-q="${esc(label.toLowerCase())}"><input type="checkbox" data-a="${a}" data-v="${esc(v)}"${on?" checked":""}><span>${esc(label)}</span>${n!=null?`<em>${n}</em>`:""}</label>`;
 const panelH = (a,clearA,groups,sel,open,title="Choose",counts=null) => !open ? "" : pnH(title, sel.size?`${sel.size} chosen`:"", sel.size?clearA:"", groups.map(([h,vals])=>(h?`<div class="gh">${esc(h)}</div>`:"")+vals.map(v=>optH(a,v,v,sel.has(v),counts?counts[v]||0:null)).join("")).join(""));
 const AREA_MAP = {"w":480,"h":340,"p":{"Zuidoost":"M347,273L347,274L345,275L347,275L347,277L347,279L351,283L344,288L340,295L339,295L338,300L336,300L336,307L330,315L311,313L292,329L292,332L289,337L288,336L287,334L286,335L282,335L280,340L275,339L273,340L245,287L238,275L238,270L247,263L245,260L250,258L249,254L252,252L252,248L253,247L252,242L249,239L249,237L252,234L262,229L269,241L290,230L293,233L300,223L303,222L312,223L319,229L321,232L330,252L330,259L331,260L330,261L336,267L344,269L347,273Z","Centrum":"M242,134L240,143L234,143L227,149L225,150L222,152L209,156L206,158L195,162L183,160L176,154L173,153L167,143L163,130L170,110L170,109L176,94L187,94L187,95L191,94L193,102L199,109L205,112L212,113L214,120L229,124L238,128L241,131L242,134Z","Noord":"M358,26L361,24L363,21L366,23L371,24L373,26L374,33L382,28L403,34L412,31L419,32L424,30L435,38L425,103L388,121L353,136L329,139L319,138L309,134L279,108L271,107L240,108L209,113L203,112L197,108L193,102L187,81L161,50L148,38L137,32L143,23L140,14L146,4L147,2L152,0L156,2L157,1L161,3L162,6L167,11L185,11L195,13L202,17L216,27L217,27L225,31L239,42L245,42L257,36L262,21L267,19L267,17L269,16L270,19L273,18L274,19L297,18L310,9L316,17L319,16L320,14L320,12L334,12L358,26Z","West":"M168,116L163,131L169,148L172,151L173,153L167,156L166,155L166,156L162,155L158,156L158,157L136,165L135,165L136,162L134,162L128,162L128,148L130,148L130,146L127,136L119,136L120,131L120,130L109,128L115,107L115,102L122,102L122,79L142,79L146,81L149,84L151,83L153,83L158,79L159,80L165,80L178,70L187,81L191,94L187,95L187,94L176,94L170,109L170,110L168,116Z","Nieuw-West":"M117,130L120,130L119,136L127,136L130,146L130,148L128,148L128,168L122,168L124,187L122,189L118,189L118,190L119,204L122,206L125,206L124,215L114,221L110,222L91,223L85,231L58,213L48,198L1,166L0,161L5,132L4,124L2,118L6,114L5,95L4,75L5,70L6,71L7,68L22,72L21,74L25,80L27,70L51,70L62,68L64,70L69,81L74,79L78,84L83,86L109,86L110,86L110,79L113,79L114,77L118,79L117,81L122,79L122,102L115,102L115,107L109,128L117,130Z","Zuid":"M213,204L208,207L206,212L204,216L198,217L196,218L196,224L191,238L192,241L139,243L137,224L127,223L126,224L123,225L121,224L115,226L115,230L100,233L86,234L85,231L91,223L110,222L114,221L124,215L125,206L122,206L119,204L118,190L118,189L122,189L124,187L122,168L128,168L128,162L134,162L136,162L135,165L136,165L158,157L158,156L162,155L166,156L166,155L167,156L173,153L176,154L185,161L195,162L204,159L206,168L212,180L218,197L217,201L213,204Z","Oost":"M351,191L350,195L346,198L339,196L334,197L333,199L299,169L292,166L292,168L288,170L287,169L279,187L270,201L265,206L254,210L254,212L251,212L247,214L246,212L236,210L232,212L230,212L228,217L215,223L216,236L211,239L213,240L212,242L217,246L214,251L210,251L208,248L201,244L194,242L191,238L196,224L196,218L204,216L206,212L208,207L215,203L218,198L215,186L211,177L206,168L204,159L209,156L222,152L225,150L227,149L234,143L240,143L242,137L241,131L239,128L229,124L214,120L212,113L240,108L277,107L281,110L306,132L315,137L322,139L332,139L353,136L385,123L387,170L355,184L351,191Z","Weesp":"M464,280L465,289L467,293L472,296L478,295L480,297L478,303L474,303L469,307L468,309L468,312L476,323L476,326L475,329L472,332L472,336L453,332L448,337L438,340L421,340L420,339L422,336L420,336L421,334L423,335L423,324L422,324L420,320L414,315L405,321L402,318L398,325L392,330L389,327L387,328L375,317L367,333L364,331L363,286L350,283L348,280L347,280L347,275L345,275L347,274L345,271L337,268L330,261L337,254L355,237L356,239L358,240L359,239L357,224L363,222L374,223L389,227L393,229L395,231L401,231L417,238L417,243L411,247L413,252L413,255L418,252L422,249L423,246L422,242L423,242L427,243L428,243L433,247L438,250L447,253L449,255L460,260L459,262L470,268L465,275L464,280Z"},"c":{"Zuidoost":[299,276],"Centrum":[204,130],"Noord":[271,42],"West":[151,121],"Nieuw-West":[81,128],"Zuid":[153,196],"Oost":[256,184],"Weesp":[415,284]}};
-function areaPanelH(open,counts){
+function areaPanelH(open,counts,sel=state.areas,act="ag.area",clr="ag.clrarea",unit="events"){   // area panel v3: heat-shaded map (darker = more on) and a compact list with share bars
   if(!open) return "";
-  const sel=state.areas, any=sel.size>0, nudge={Centrum:[14,10],West:[-20,-22],Zuid:[-10,8],Oost:[22,6],"Nieuw-West":[-14,6],Noord:[0,4],Zuidoost:[0,6],Weesp:[2,0]};
+  const any=sel.size>0, max=Math.max(1,...AREAS.map(a=>counts[a]||0)), nudge={Centrum:[12,8],West:[-18,-20],Zuid:[-10,6],Oost:[22,6],"Nieuw-West":[-12,4],Noord:[0,4],Zuidoost:[0,4],Weesp:[2,0]};
   const shown=AREAS.filter(a=>AREA_MAP.p[a]);
   const lab=a=>{ const [x,y]=AREA_MAP.c[a], [dx,dy]=nudge[a]||[0,0]; return [x+dx,y+dy]; };
-  const cls=a=>(sel.has(a)?"on":any?"dim":"")+((counts[a]||0)?"":" z");
+  const heat=a=>{ const n=counts[a]||0; return n?Math.min(3,Math.floor(n/max*4)):-1; };
+  const cls=a=>(sel.has(a)?"on":any?"dim":"")+(heat(a)<0?" z":" h"+heat(a));
   const svg=`<svg class="amap" viewBox="-6 -6 ${AREA_MAP.w+14} ${AREA_MAP.h+14}" role="group" aria-label="Map of Amsterdam's areas">
-    ${shown.map(a=>{ const n=counts[a]||0; return `<g class="ar ${cls(a)}" data-a="ag.area" data-v="${esc(a)}" role="checkbox" aria-checked="${sel.has(a)}" tabindex="0" aria-label="${esc(a)}, ${n} events"><path d="${AREA_MAP.p[a]}"/></g>`; }).join("")}
-    <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0, c=cls(a); return `<g class="lb ${c}"><text class="nm" x="${x}" y="${y-2}">${esc(a)}</text><text class="n" x="${x}" y="${y+12}">${n}</text></g>`; }).join("")}</g></svg>`;
-  const chips=`<div class="achips">${AREAS.map(a=>{ const n=counts[a]||0; return `<button type="button" class="${sel.has(a)?"on":""}${n?"":" z"}" data-a="ag.area" data-v="${esc(a)}" aria-pressed="${sel.has(a)}">${esc(a)}<em>${n}</em></button>`; }).join("")}</div>`;
-  return pnH("Area", any?`${sel.size} chosen`:"", any?"ag.clrarea":"", `<div class="aside">${svg}${chips}</div>`);
+    ${shown.map(a=>{ const n=counts[a]||0; return `<g class="ar ${cls(a)}" data-a="${act}" data-v="${esc(a)}" role="checkbox" aria-checked="${sel.has(a)}" tabindex="0" aria-label="${esc(a)}, ${n} ${unit}"><path d="${AREA_MAP.p[a]}"/></g>`; }).join("")}
+    <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0; return `<g class="lb ${cls(a)}"><text class="nm" x="${x}" y="${y-7}">${esc(a)}</text><text class="n" x="${x}" y="${y+12}">${n}</text></g>`; }).join("")}</g></svg>`;
+  const rows=[...AREAS].sort((a,b)=>(counts[b]||0)-(counts[a]||0)).map(a=>{ const n=counts[a]||0; return `<button type="button" class="arow${sel.has(a)?" on":""}${n?"":" z"}" data-a="${act}" data-v="${esc(a)}" aria-pressed="${sel.has(a)}"><span class="an">${esc(a)}</span><em>${n}</em><span class="ab"><i style="width:${Math.round(n/max*100)}%"></i></span></button>`; }).join("");
+  return pnH("Area", any?`${sel.size} chosen`:"Tap to choose, several allowed", any?clr:"", `<div class="apn">${svg}<div class="alist">${rows}</div></div>`);
 }
 let VQ="";
 function venuePanelH(open,counts){
@@ -1562,7 +1824,7 @@ function metaLine(e,tl,tc){
 }
 function rowEv(e){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s];
-  let tm = e.h ? `${e.h}${e.eh&&!span(e)?`<small>to ${e.eh}</small>`:""}` : (e.ad ? `<small>All day</small>` : `<small>Time not listed</small>`);
+  let tm = e.h ? `${e.h}${e.eh&&!span(e)?`<small>to ${e.eh}</small>`:(!span(e)&&typeOf(e)==="club"?`<small>to late</small>`:"")}` : (e.ad ? `<small>All day</small>` : `<small>Time not listed</small>`);
   if(span(e) && !e.h) tm=`<small>until</small>${fmt(e.ed)}`;
   else if(span(e)) tm+=`<small>until ${fmt(e.ed)}</small>`;
   const pr=labelsOf(e).includes("protest"), [tl,tc]=pr?["! Protest",LABELS.find(x=>x[0]==="protest")[2]]:tagFor(e);   // protests show as Protest, like their tag
@@ -1689,27 +1951,52 @@ function render(){
 let qTimer; $("#q").addEventListener("input",e=>{clearTimeout(qTimer);qTimer=setTimeout(()=>{state.q=e.target.value.trim();render();},150);});
 
 let MAP=null, ME=null;
-const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null };
+const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null, near:false };
 /* ---------- Map: map on the left, a list on the right that follows it. Tap a venue for its card. ----------
    Phones: the list sits under the map and a venue card slides up over the map. */
 const TILESETS = {
   light:{url:"https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",att:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',sub:"abcd"},
+  gray:{url:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",ref:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",mz:16,att:'Tiles &copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
   osm:{url:"https://tile.openstreetmap.org/{z}/{x}/{y}.png",att:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',sub:"abc"}
 };
-const MAP_TILES = "osm";   // CARTO's light tiles now need an account, so the map stays on OpenStreetMap, shown in grey
+const MAP_TILES = "gray";   // grey tiles from Esri: no CSS filter needed, so zooming stays smooth   // CARTO's light tiles now need an account, so the map stays on OpenStreetMap, shown in grey
 const mapHtml = id => `<div class="mapwrap" id="${id}-wrap"><div id="${id}" class="mapbox"></div><aside class="mapside"><div id="${id}-list" class="maplist"></div></aside></div>`;
+/* Basemap: a vector map (OpenFreeMap, drawn by MapLibre) so zooming is smooth and never waits for new pictures.
+   Loaded the first time a map opens. No WebGL or no network: grey picture tiles instead. */
+const GL_JS=["https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js","https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"];
+let GL_P=null;
+const loadJs=u=>new Promise((ok,no)=>{ const s=document.createElement("script"); s.src=u; s.onload=ok; s.onerror=no; document.head.appendChild(s); });
+function loadGL(){
+  if(GL_P) return GL_P;
+  const c=document.createElement("canvas"); const gl=c.getContext&&(c.getContext("webgl2")||c.getContext("webgl"));
+  if(!gl) return GL_P=Promise.reject("no webgl");
+  const css=document.createElement("link"); css.rel="stylesheet"; css.href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css"; document.head.appendChild(css);
+  return GL_P=loadJs(GL_JS[0]).then(()=>loadJs(GL_JS[1]));
+}
+function addBase(map){
+  const raster=()=>{ const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:18,maxNativeZoom:T.mz||19,subdomains:T.sub||"abc",attribution:T.att,keepBuffer:4}).addTo(map);
+    if(T.ref) L.tileLayer(T.ref,{maxZoom:18,maxNativeZoom:T.mz||19,keepBuffer:4,pane:"overlayPane"}).addTo(map); };
+  loadGL().then(()=>{ if(map!==MAP) return;
+    L.maplibreGL({style:"https://tiles.openfreemap.org/styles/positron",attribution:'<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',interactive:false}).addTo(map);
+  }).catch(()=>{ if(map===MAP) raster(); });
+}
+/* Amsterdam is small: with Near me on, every place gets its bike and walk time (straight line, bike 15 km/h, walk 5 km/h) */
+const kmTo=(a,b)=>{ const R=6371, r=Math.PI/180, dl=(b[0]-a[0])*r, dn=(b[1]-a[1])*r, x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2; return 2*R*Math.asin(Math.sqrt(x)); };
+const tripH=(la,lo,full)=>{ if(!MAPV.me) return ""; const k=kmTo(MAPV.me,[la,lo]), b=Math.max(1,Math.round(k/15*60)), w=Math.max(1,Math.round(k/5*60));
+  return full?`<span class="trip">${b} min by bike · ${w<60?w+" min walk":(k.toFixed(1)+" km")}</span>`:` · <span class="trip">${b} min bike</span>`; };
 function drawMap(list,id="map"){
   if(MAP){ MAP.remove(); MAP=null; }
   document.body.classList.remove("mapopen");
   const box=$("#"+id), wrap=$("#"+id+"-wrap"), lst=$("#"+id+"-list");
   if(!window.L){ box.innerHTML='<div class="empty">The map could not load. Check your connection.</div>'; return; }
   const wide=()=>innerWidth>900;
-  MAP=L.map(id,{scrollWheelZoom:false,zoomControl:false,tap:true}).setView([52.3676,4.9041],13);
+  MAP=L.map(id,{scrollWheelZoom:false,zoomControl:false,tap:true,minZoom:10,maxZoom:18}).setView([52.3676,4.9041],13);
   L.control.zoom({position:"topright"}).addTo(MAP);
-  const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:19,subdomains:T.sub,attribution:T.att}).addTo(MAP);
+  addBase(MAP);
+  if(0){ const T=TILESETS[MAP_TILES]; L.tileLayer(T.url,{maxZoom:18,maxNativeZoom:T.mz||19,subdomains:T.sub||"abc",attribution:T.att,keepBuffer:4}).addTo(MAP);
+  if(T.ref) L.tileLayer(T.ref,{maxZoom:18,maxNativeZoom:T.mz||19,keepBuffer:4,pane:"overlayPane"}).addTo(MAP); }
   box.classList.toggle("t-light",MAP_TILES==="light");
-  const wheel=document.createElement("div"); wheel.className="mwheel"; wheel.textContent="Click the map to zoom with your mouse wheel"; box.appendChild(wheel);
-  box.addEventListener("click",()=>{ if(MAP){ MAP.scrollWheelZoom.enable(); wheel.remove(); } },{once:true});
+  box.addEventListener("click",()=>{ if(MAP) MAP.scrollWheelZoom.enable(); },{once:true});   // the wheel scrolls the page until you click the map
   const now=new Date(), nowHM=pad(now.getHours())+":"+pad(now.getMinutes()), todayISO=iso(now);
   const mins=h=>{ const [a,b]=h.split(":").map(Number); return a*60+b; }, nowM=now.getHours()*60+now.getMinutes();
   /* on now: started and not over (no end time: assume 2 hours), or starting within the next 2 hours */
@@ -1718,7 +2005,7 @@ function drawMap(list,id="map"){
   const hasToday=list.some(e=>e.d===todayISO&&e.h&&!e.ed);
   if(!hasToday) MAPV.now=false;
   const types=[...new Map(list.filter(e=>e.la&&tagFor(e)[0]).map(e=>{const t=tagFor(e);return [t[0],t[1]];})).entries()];
-  const layer=(L.markerClusterGroup?L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:42,spiderfyOnMaxZoom:true,
+  const layer=(L.markerClusterGroup?L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:42,spiderfyOnMaxZoom:true,chunkedLoading:true,removeOutsideVisibleBounds:true,
       iconCreateFunction:c=>{ /* the ring shows the mix of types inside, like a tiny pie chart */
         const cnt={}; let n=0; c.getAllChildMarkers().forEach(m=>{const k=m.options.col, w=m.options.n||1; cnt[k]=(cnt[k]||0)+w; n+=w;});
         let acc=0; const stops=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([col,v])=>{const a=acc; acc+=v/n*360; return `${col} ${a}deg ${acc}deg`;}).join(",");
@@ -1745,7 +2032,7 @@ function drawMap(list,id="map"){
       layer.addLayer(m); marks.push(x);
     }
   };
-  build();
+  build(); setTimeout(()=>box.classList.add("ready"),700);   // pins pop in once, not again on every zoom
   const pts=list.filter(e=>e.la).map(e=>[e.la,e.lo]);
   if(MAPV.view&&MAPV.view.id===id){ MAP.setView(MAPV.view.c,MAPV.view.z); }
   else if(pts.length>1){ const q=(a,f)=>{const x=[...a].sort((m,n)=>m-n);return x[Math.min(x.length-1,Math.max(0,Math.round(f*(x.length-1))))];};
@@ -1758,9 +2045,9 @@ function drawMap(list,id="map"){
     const route=`https://www.google.com/maps/dir/?api=1&destination=${x.la},${x.lo}`;
     return `<div class="vcard"><div class="vch"><button type="button" class="vback" data-m="back" aria-label="Back to the list">&larr; ${wide()?"All in view":"Close"}</button></div>
       <a class="vcn" href="venue.html#${encodeURIComponent(x.full)}">${esc(x.venue)}</a>
-      <div class="vcm">${x.ar?`${esc(x.ar)} · `:""}${x.evs.length} ${id==="exmap"?(x.evs.length===1?"exhibition":"exhibitions"):(x.evs.length===1?"event":"events")}</div>
+      <div class="vcm">${tripH(x.la,x.lo,true)}${x.ar?`${esc(x.ar)} · `:""}${x.evs.length} ${id==="exmap"?(x.evs.length===1?"exhibition":"exhibitions"):(x.evs.length===1?"event":"events")}</div>
       <ul class="vcl">${x.evs.map(e=>{ const [pt]=priceBits(e); return `<li class="${isNow(e)?"now":past(e)?"past":""}"><b>${tm(e)}</b><span><a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a><small>${typeWord(e)}${pt?` · ${esc(pt)}`:""}${isNow(e)?' · <em>on now</em>':""}</small></span></li>`; }).join("")}</ul>
-      <div class="vcf"><a href="venue.html#${encodeURIComponent(x.full)}">Venue page</a><a href="${route}" target="_blank" rel="noopener">Directions &#8599;</a>${x.ar&&id==="map"?`<button type="button" data-m="area" data-v="${esc(x.ar)}">Only ${esc(x.ar)}</button>`:""}</div></div>`;
+      <div class="vcf"><a href="venue.html#${encodeURIComponent(x.full)}">Venue page</a><a href="${route}" target="_blank" rel="noopener">Directions &#8599;</a></div></div>`;
   };
   const setHot=x=>{ document.querySelectorAll(".leaflet-marker-icon.hot").forEach(i=>i.classList.remove("hot")); const ic=x&&iconOf(x); if(ic) ic.classList.add("hot"); };
   const iconOf=x=>{ const v=layer.getVisibleParent?layer.getVisibleParent(x.m):x.m; return v&&v._icon; };
@@ -1792,18 +2079,20 @@ function drawMap(list,id="map"){
   const follow=()=>{ if(!MAP||(focus&&wide())) return; const bd=MAP.getBounds(); const vis=marks.filter(x=>bd.contains([x.la,x.lo]));
     const rows=[]; vis.forEach(x=>x.evs.forEach(e=>rows.push({e,x})));
     rows.sort((a,b)=>(a.e.h||"99").localeCompare(b.e.h||"99"));
+    if(MAPV.me&&MAPV.near) rows.sort((a,b)=>kmTo(MAPV.me,[a.x.la,a.x.lo])-kmTo(MAPV.me,[b.x.la,b.x.lo]));
     const hidden=list.length-list.filter(e=>e.la).length, noun=id==="exmap"?(rows.length===1?"exhibition":"exhibitions"):(rows.length===1?"event":"events");
-    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${noun} in view${MAPV.now?" · on now or soon":""}<small>${hidden&&!MAPV.now?`${hidden} without a location are only in the list view`:"Move or zoom the map and this list follows"}</small></div>`+
-      (rows.length?`<ul>${rows.slice(0,120).map(r=>{ const [pt]=priceBits(r.e); return `<li data-i="${marks.indexOf(r.x)}" class="${isNow(r.e)?"now":past(r.e)?"past":""}"><b>${tm(r.e)}</b><span><a href="${esc(r.e.u||"#")}" target="_blank" rel="noopener">${esc(r.e.t)}</a><small>${typeWord(r.e)} · <button type="button" class="mv" data-m="venue">${esc(r.x.venue)}</button>${pt?` · ${esc(pt)}`:""}</small></span></li>`; }).join("")}</ul>${rows.length>120?`<div class="mlh"><small>Zoom in to see the rest.</small></div>`:""}`
+    lst.innerHTML=`<div class="mlh"><b>${rows.length}</b> ${noun} in view${MAPV.now?" · on now or soon":""}${MAPV.me?`<span class="mls"><button type="button" data-m="sort" class="${MAPV.near?"":"on"}">By time</button><button type="button" data-m="sort" class="${MAPV.near?"on":""}">Nearest first</button></span>`:""}<small>${hidden&&!MAPV.now?`${hidden} without a location are only in the list view`:"Move or zoom the map and this list follows"}</small></div>`+
+      (rows.length?`<ul>${rows.slice(0,120).map(r=>{ const [pt]=priceBits(r.e); return `<li data-i="${marks.indexOf(r.x)}" class="${isNow(r.e)?"now":past(r.e)?"past":""}"><b>${tm(r.e)}</b><span><a href="${esc(r.e.u||"#")}" target="_blank" rel="noopener">${esc(r.e.t)}</a><small>${typeWord(r.e)} · <button type="button" class="mv" data-m="venue">${esc(r.x.venue)}</button>${tripH(r.x.la,r.x.lo)}${pt?` · ${esc(pt)}`:""}</small></span></li>`; }).join("")}</ul>${rows.length>120?`<div class="mlh"><small>Zoom in to see the rest.</small></div>`:""}`
       :`<div class="mlh"><small>${MAPV.now?"Nothing on right now in this part of the map.":"Nothing in this part of the map. Zoom out or move it."}</small></div>`);
   };
   const onBtn=ev=>{ const b=ev.target.closest("button[data-m]"); if(!b) return; const k=b.dataset.m;
     if(k==="near"){ if(!navigator.geolocation){b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);return;} b.textContent="Finding you…";
-      navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); b.innerHTML='<i class="ico me"></i>Near me';},
+      navigator.geolocation.getCurrentPosition(p=>{const ll=[p.coords.latitude,p.coords.longitude]; MAPV.me=ll; MAPV.view={id,c:L.latLng(ll),z:15}; if(ME) ME.remove(); ME=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="medot"></div>',iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(MAP); MAP.flyTo(ll,15,{duration:.8}); MAPV.near=true; b.innerHTML='<i class="ico me"></i>Near me'; follow(); if(focus) showVenue(focus,true);},
         ()=>{b.textContent="Location off";setTimeout(()=>b.innerHTML='<i class="ico me"></i>Near me',3000);},{timeout:8000,maximumAge:60000}); }
     if(k==="now"){ MAPV.now=!MAPV.now; b.classList.toggle("on",MAPV.now); build(); if(focus) back();
       if(MAPV.now&&marks.length) MAP.fitBounds(marks.map(x=>[x.la,x.lo]),{padding:[60,60],maxZoom:15}); follow(); }
     if(k==="full") setFull(!MAPV.full);
+    if(k==="sort"){ MAPV.near=b.textContent.startsWith("Near"); follow(); }
     if(k==="back") back();
     if(k==="venue"){ const li=b.closest("li[data-i]"); const x=li&&marks[+li.dataset.i]; if(x) showVenue(x,false); }
     if(k==="area"){ if(MAPV.full) setFull(false); window.__pickF&&window.__pickF("area",b.dataset.v); }
@@ -1871,12 +2160,20 @@ const filmKey = t => t.toLowerCase().replace(/\([^)]*\)|\[[^\]]*\]/g," ").replac
 const CINEMA_RX = /cinema|film|kino|lab111|kriterion|rialto|\beye\b|uitkijk|studio\/?k|cavia|ventilator|cinetol|the movies|path[eé]|\bvue\b|bioscoop|movie|bijlmerbios|cinecenter|vlugt|pulse|omval|hyena|ketelhuis|documentaire paviljoen|melkweg cinema/i;
 // Cineville pass: Amsterdam partner cinemas (list supplied by Gil)
 const CINEVILLE_RX = /bijlmerbios|cinecenter|cinema amstelveen|de vlugt|the pulse|de balie|omval|uitkijk|\beye\b|hyena|filmhallen|cavia|documentaire paviljoen|ketelhuis|kriterion|lab111|melkweg cinema|rialto|studio\/?k|the movies|ventilator/i;
+/* Passes people may have. rx: the cinemas where the pass works, by name */
+const CPASS={cv:{n:"Cineville",d:"Monthly pass: unlimited films at the independent member cinemas",u:"https://www.cineville.nl",l:"cineville.nl",rx:CINEVILLE_RX},
+  pathe:{n:"Pathé Unlimited",d:"Pathé's monthly pass, for Pathé cinemas",u:"https://www.pathe.nl",l:"pathe.nl",rx:/^path[eé]/i},
+  vue:{n:"Vue Movie Pass",d:"Vue's own pass, for Vue cinemas",u:"https://www.vuecinemas.nl",l:"vuecinemas.nl",rx:/^vue\b/i}};
+const passSelH=(a,cur)=>`<label class="passsel"><span>My pass</span><select data-a="${a}" class="${cur?"on":""}" aria-label="Only cinemas where my pass works"><option value="">No pass</option>${Object.entries(CPASS).map(([k,p])=>`<option value="${k}"${cur===k?" selected":""}>${p.n}</option>`).join("")}</select></label>`;
+const passInfoH=()=>Object.values(CPASS).map(p=>`<span>${p.n}</span><span>${p.d}</span><span><a href="${p.u}" target="_blank" rel="noopener">${p.l}</a></span>`).join("");
 const isCinemaVenue = v => CINEMA_RX.test(v||"");
 const OTHER_PLACES = "Other places (occasional screenings)";
 const CIN = FILMS.filter(e=>e.d>=todayIso);
+let FI = {};   // films.json: one entry per film (pictures, cast, IMDb, Cineville page), keyed like fk()
+fetch("films.json").then(r=>r.ok?r.json():{}).then(d=>{ FI=d||{}; if(CUR==="cin") renderCin(); }).catch(()=>{});
 const fk = e => filmKey(e.t)||e.t;
-// "Mainstream" is decided per film: anything that plays at Pathé or Vue (the big chains) in the current listings
-const CHAIN_KEYS = new Set(CIN.filter(e=>e.ch).map(fk));
+// "Mainstream" is decided per film: a film is Mainstream when most of its screenings in the current listings are at Pathé or Vue (the big chains)
+const CHAIN_KEYS = (()=>{ const n=new Map(), c=new Map(); CIN.forEach(e=>{ const k=fk(e); n.set(k,(n.get(k)||0)+1); if(e.ch) c.set(k,(c.get(k)||0)+1); }); return new Set([...c].filter(([k,x])=>x*2>n.get(k)).map(([k])=>k)); })();
 const CHAIN_LAST = CIN.filter(e=>e.ch||e.s==="filmladder").reduce((m,e)=>e.d>m?e.d:m,"");   // last day the weekly programmes reach
 const GMAP={"Drama":"Drama","Comedy":"Comedy","Horror":"Horror","Thriller":"Thriller","Crime":"Thriller","Mystery":"Thriller","Documentary":"Documentary","Animation":"Animation","Family":"Family","Science Fiction":"Sci-fi","Fantasy":"Sci-fi","Romance":"Romance","Music":"Music","War":"History","History":"History","Action":"Action","Adventure":"Action","Western":"Action"};
 const GCOL={"Drama":"#775A8E","Comedy":"#4F7A68","Horror":"#A8504B","Thriller":"#55524F","Documentary":"#46698F","Animation":"#A06A32","Family":"#45808A","Sci-fi":"#A04A6C","Romance":"#C0687A","Music":"#8A4B6B","History":"#7A6A3F","Queer":"#8E4C8A","Action":"#B0763C","Stage on screen":"#8C3F5E","Shorts":"#1F7A8C","Special screening":"#B5522E","Film":"#8A857F"};
@@ -1892,7 +2189,7 @@ const G_GUESS=[[/sinterklaas|pieten|peppa|cinemini|cinebaby|gruffalo|shaun het s
 const gOf=e=>{ const g=new Set([...((e.qr||isQueer(e))?["Queer"]:[]),...(e.gn||[]).map(x=>GMAP[x]).filter(Boolean)]);
   if(!g.size){ const hit=G_GUESS.find(([rx])=>rx.test(e.t||"")); g.add(hit?hit[1]:"Film"); }
   return g; };
-const cinState = {day:"", q:"", kind:"all", venues:new Set(), cv:false, en:false, gn:null, tfrom:0, panel:"", open:new Set(), exp:new Set()};
+const cinState = {day:"", q:"", kind:"all", venues:new Set(), areas:new Set(), cv:false, en:false, gn:null, tfrom:0, panel:"", open:new Set(), exp:new Set()};
 function cinGenres(){   // the ten most common genres, with Queer always included when there is any
   const gc={}; CIN.forEach(e=>gOf(e).forEach(g=>gc[g]=(gc[g]||0)+1));
   const top=Object.keys(gc).filter(g=>g!=="Queer").sort((a,b)=>gc[b]-gc[a]).slice(0,gc.Queer?9:10);
@@ -1900,20 +2197,21 @@ function cinGenres(){   // the ten most common genres, with Queer always include
 }
 const parseT = s => { const m=/^\s*(\d{1,2})(?:[:.hH]?(\d{2}))?\s*$/.exec(s||""); if(!m) return NaN; const h=+m[1], mi=+(m[2]||0); return h>23||mi>59 ? NaN : h*60+mi; };
 const minOf = h => +h.slice(0,2)*60 + +h.slice(3,5);
-function cinOk(e, ignoreQ){
+function cinOk(e, ignoreQ, ignoreArea){
   if(gone(e,true)) return false;   // showtime already started today
   const main=CHAIN_KEYS.has(fk(e));
   if(cinState.kind==="independent" && main) return false;
   if(cinState.kind==="mainstream" && !main) return false;
-  if(cinState.cv && !CINEVILLE_RX.test(e.v||"")) return false;
+  if(cinState.cv && !CPASS[cinState.cv].rx.test(e.v||"")) return false;   // cv: "" or the chosen pass
   if(cinState.en && e.nl) return false;
   if(cinState.gn){ const g=gOf(e); if(![...cinState.gn].some(x=>g.has(x))) return false; }
   if(cinState.tfrom){ if(!e.h || minOf(e.h)<cinState.tfrom) return false; }
   if(cinState.venues.size){ const key=isCinemaVenue(e.v)?e.v:OTHER_PLACES; if(!cinState.venues.has(key)) return false; }
+  if(!ignoreArea && cinState.areas.size && !cinState.areas.has(e.ar||"")) return false;
   if(!ignoreQ && cinState.q && !(e.t+" "+e.v).toLowerCase().includes(cinState.q.toLowerCase())) return false;
   return true;
 }
-const CIN_STARTS=[[0,"Any"],[1020,"17:00"],[1140,"19:00"],[1260,"21:00"]];
+const CIN_STARTS=[[0,"Any time"],[1020,"From 17:00"],[1140,"From 19:00"],[1260,"From 21:00"]];
 const fmtT = m => `${pad(Math.floor(m/60))}:${pad(m%60)}`;
 function cinVenueGroups(){
   const ind=[...new Set(CIN.filter(e=>isCinemaVenue(e.v)&&!e.ch).map(e=>e.v))].sort((a,b)=>a.localeCompare(b));
@@ -1923,6 +2221,11 @@ function cinVenueGroups(){
   if(cinState.kind!=="mainstream") g.push(["Independent",[...ind,...(other?[OTHER_PLACES]:[])]]);
   if(cinState.kind!=="independent") g.push(["Big chains",big]);
   return g;
+}
+function cinAreaPanelH(open){   // screenings per area on this day, with the other filters on
+  if(!open) return "";
+  const c={}; CIN.filter(e=>e.d===cinState.day&&cinOk(e,true,true)).forEach(e=>{ if(e.ar) c[e.ar]=(c[e.ar]||0)+1; });
+  return areaPanelH(true,c,cinState.areas,"cin.area","cin.clrarea","screenings");
 }
 function cinVenueCounts(){ const c={}; CIN.filter(e=>e.d===cinState.day&&cinOk(e,true)).forEach(e=>{ const k=isCinemaVenue(e.v)?e.v:OTHER_PLACES; c[k]=(c[k]||0)+1; }); return c; }
 function cinPicks(arr, weekCount){
@@ -1936,24 +2239,118 @@ function cinPicks(arr, weekCount){
   return picks;
 }
 const CIN_SHOWN=3;
+/* What you hear and read at this screening: Dutch dub, or the subtitle language(s). Nothing when there are no subtitles. */
+const subH = e => e.dub ? '<em class="sub dub" title="Dubbed into Dutch">NL dub</em>' : (e.sb&&e.sb.length ? `<em class="sub" title="Subtitles: ${esc(langNames(e.sb))}">${esc(e.sb.map(x=>x.toUpperCase()).join("+"))} subs</em>` : "");
+const sent = t => { t=(t||"").trim(); if(!/(\.\.\.|…)$/.test(t)) return t; const i=Math.max(t.lastIndexOf(". "),t.lastIndexOf("! "),t.lastIndexOf("? ")); return i>40?t.slice(0,i+1):t; };   // a cut-off synopsis ends at its last full sentence
+const filmUrl = k => "film.html#"+encodeURIComponent(k);
+const imgUrl = (u,w) => !u ? "" : /imgix\.net/.test(u) ? `${u}?w=${w}&auto=format,compress` : u;
+/* Pictures on the cards. PIC: "" (none), "still" or "poster". LOOK: "copy" (photocopy) or "colour". */
+let PIC="poster", LOOK="copy";   // Gil's pick (2 Dec): poster, photocopy
 function showsH(f){
   const by=new Map(); f.s.forEach(e=>{ const v=e.v||"Unknown"; if(!by.has(v)) by.set(v,[]); by.get(v).push(e); });
   const rows=[...by.entries()];   // already in order of each cinema's first showing
   const exp=cinState.exp.has(f.k), vis=exp?rows:rows.slice(0,CIN_SHOWN);
-  const row=([v,list])=>`<div class="cin"><b>${v==="Unknown"?esc(v):`<a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>`}</b><div>${list.map(e=>{ const [pt]=priceBits(e); return `<a class="st" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"Time?"}${pt?`<span>${esc(pt.replace(/^from /,""))}</span>`:""}${e.sb&&e.sb.includes("en")?`<em>EN subs</em>`:""}</a>`; }).join("")}</div></div>`;
+  const row=([v,list])=>`<div class="cin"><b>${v==="Unknown"?esc(v):`<a href="venue.html#${encodeURIComponent(v)}">${esc(v)}</a>`}</b><div>${list.map(e=>{ const [pt]=priceBits(e); return `<a class="st" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"Time?"}${pt?`<span>${esc(pt.replace(/^from /,""))}</span>`:""}${subH(e)}</a>`; }).join("")}</div></div>`;
   return `<div class="shows2">${vis.map(row).join("")}</div>${!exp&&rows.length>CIN_SHOWN?`<button class="morec" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-CIN_SHOWN} more cinemas</button>`:""}`;
 }
 let lastFilms=new Map();
+/* ---------- preview only: two other layouts to compare ---------- */
+let LAYOUT="zine";   // Gil likes the Zine wall (6 Dec): it opens first
+const shortV = v => (v||"").replace(/^Path[eé]\s+/i,"Pathé ").replace(/ Filmmuseum$/,"");
+const posterOf = f => { const i=FI[f.k]||{}; return i.ps||i.st||""; };
+const nextOf = f => f.s.find(e=>e.h)||null;
+const supH = e => e.dub?'<sup class="d">DUB</sup>':(e.sb&&e.sb.length?`<sup>${esc(e.sb.map(x=>x.toUpperCase()).join("+"))}</sup>`:"");
+function factsOf(f){
+  const lg=(f.lg||[]).filter(x=>x!=="xx");
+  const gq=f.g&&f.g.has("Queer"), gs=[...(f.g||[])].filter(x=>x!=="Queer").slice(0,2).concat(gq?["Queer"]:[]);
+  return {gs, line:[f.yr,f.du?f.du+" min":"",lg.length?langNames(lg):""].filter(Boolean).join(" · ")};
+}
+function filmSharp(f){
+  const {gs,line}=factsOf(f), pu=posterOf(f), nx=nextOf(f), open=cinState.open.has(f.k);
+  const by=new Map(); f.s.forEach(e=>{ const v=e.v||"Unknown"; if(!by.has(v)) by.set(v,[]); by.get(v).push(e); });
+  const rows=[...by.entries()], exp=cinState.exp.has(f.k), vis=exp?rows:rows.slice(0,4);
+  const pr=l=>{ const [pt]=priceBits(l[0]); return pt?`<small>${esc(pt.replace(/^from /,""))}</small>`:""; };
+  return `<article class="sf" data-k="${esc(f.k)}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="sp" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,200))}" alt="">`:`<span class="ph">${esc(f.t)}</span>`}</a>
+    <h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}${nx?`<span class="nx"><small>next</small>${nx.h}</span>`:""}</h3>
+    <p class="sm">${gs.map(x=>`<i style="--gc:${GCOL[x]||"#8A857F"}">${esc(x)}</i>`).join(" ")}${line?` · ${esc(line)}`:""}</p>
+    ${f.sy?`<p class="ss${open?" open":""}" data-a="cin.open" data-v="${esc(f.k)}" title="Show the whole description">${esc(sent(f.sy))}</p>`:""}
+    <div class="sr">${vis.map(([v,l])=>`<div class="sv"><a class="vn" href="venue.html#${encodeURIComponent(v)}">${esc(shortV(v))}${pr(l)}</a>${l.map(e=>`<a class="t" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"?"}${supH(e)}</a>`).join("")}</div>`).join("")}</div>
+    ${!exp&&rows.length>4?`<button class="smore" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-4} more cinemas</button>`:""}</article>`;
+}
+/* ===== Zine wall v3: start-time bands, a drawer under the poster's row, our own poster when there is none ===== */
+let ZSORT="time";   // time | az | most
+const BANDS=[["day","Daytime","before 17:00"],["eve","Evening","17:00 to 21:00"],["late","Late","21:00 and later"]];
+const minsOf=h=>h?+h.slice(0,2)*60+ +h.slice(3,5):9999;
+const zFs=t=>{ const n=t.length; return n<=8?24:n<=14?19:n<=24?15:n<=40?12:10; };   // title size on our own poster, % of its width
+function npH(f,info,gs){   // a photocopied poster we print ourselves: genre band, big title, director and year, the still if there is one
+  const st=info.st;
+  return `<span class="np${st?" ns":""}" style="--gc:${GCOL[gs[0]]||"#C23A35"}">${st?`<img loading="lazy" decoding="async" src="${esc(imgUrl(st,480))}" alt="">`:`<i class="npd"></i>`}<span class="npb">${esc(f.dr?"A film by "+f.dr:(gs[0]||"Film"))}</span><span class="npt" style="--fs:${zFs(f.t)}">${esc(f.t)}</span><span class="npm">${esc([gs[0],f.yr].filter(Boolean).join(" · "))}</span></span>`;
+}
+function filmZine(f){
+  const {gs}=factsOf(f), info=FI[f.k]||{}, nx=nextOf(f), on=cinState.open.has(f.k);
+  const nv=new Set(f.s.map(e=>e.v)).size, n=f.s.length;
+  return `<article class="zt${on?" on":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zp" data-a="cin.zopen" data-v="${esc(f.k)}" aria-expanded="${on}" aria-label="${esc(f.t)}: times and cinemas">${info.ps?`<img loading="lazy" decoding="async" src="${esc(imgUrl(info.ps,360))}" alt="">`:npH(f,info,gs)}${nx?`<span class="zn">${nx.h}</span>`:""}</button>
+    <h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h3>
+    <p class="zm">${gs[0]?`<b>${esc(gs[0])}</b> · `:""}${n} ${n===1?"time":"times"}${nv>1?`, ${nv} cinemas`:""}</p></article>`;
+}
+function zDrawer(f){
+  const {gs,line}=factsOf(f);
+  const had=cinState.exp.has(f.k); cinState.exp.add(f.k); const sh=showsH(f); if(!had) cinState.exp.delete(f.k);   // the drawer lists every cinema
+  const nv=new Set(f.s.map(e=>e.v)).size;
+  return `<div class="zd${nv>3?" many":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zx" data-a="cin.zclose" aria-label="Close">&times;</button>
+    <div class="zdh"><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
+    <p class="zdm">${gs.length?`<b>${esc(gs.join(" / "))}</b>`:""}${line?` ${esc(line)}`:""}${f.dr?` · ${esc(f.dr)}`:""}</p>
+    ${f.sy?`<p class="syn">${esc(sent(f.sy))}</p>`:""}</div>
+    <div class="zds">${sh}</div><a class="fl" href="${filmUrl(f.k)}">Every day, trailer and links on the film page &rsaquo;</a></div>`;
+}
+function zineH(arr){
+  if(!arr.length) return "";
+  const ord=`<span class="zl">Order</span>${[["time","By start time"],["az","A to Z"],["most","Most screenings"]].map(([v,l])=>`<button type="button" data-a="cin.zsort" data-v="${v}" aria-pressed="${ZSORT===v}">${l}</button>`).join("")}`;
+  if(ZSORT!=="time"){
+    const s=[...arr].sort(ZSORT==="az"?(a,b)=>a.t.localeCompare(b.t):(a,b)=>b.s.length-a.s.length||a.t.localeCompare(b.t));
+    return `<div class="zbar">${ord}</div><div class="zgrid">${s.map(filmZine).join("")}</div>`;
+  }
+  return `<div class="zbar">${ord}</div><div class="zgrid">${arr.map(filmZine).join("")}</div>`;   // arr is already in start-time order
+}
+function zMark(){ document.querySelectorAll("#cinlist .zt").forEach(a=>{ const on=cinState.open.has(a.dataset.k); a.classList.toggle("on",on); const b=a.querySelector(".zp"); if(b) b.setAttribute("aria-expanded",on); }); }
+function zPlace(){   // the open film's drawer goes right under the row its poster is in, so the wall does not reshuffle
+  document.querySelectorAll("#cinlist .zd").forEach(x=>x.remove());
+  const k=[...cinState.open][0]; if(LAYOUT!=="zine"||!k) return null;
+  const tile=[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k), f=lastFilms.get(k); if(!tile||!f) return null;
+  const grid=tile.parentElement, tiles=[...grid.querySelectorAll(":scope>.zt")], cols=Math.max(1,getComputedStyle(grid).gridTemplateColumns.split(" ").length);
+  const i=tiles.indexOf(tile), end=tiles[Math.min(tiles.length-1,Math.floor(i/cols)*cols+cols-1)];
+  end.insertAdjacentHTML("afterend",zDrawer(f));
+  const d=end.nextElementSibling, r=tile.getBoundingClientRect(), g=grid.getBoundingClientRect();
+  d.style.setProperty("--cx",Math.round(r.left-g.left+r.width/2)+"px");
+  return d;
+}
+addEventListener("resize",()=>{ clearTimeout(zPlace.t); zPlace.t=setTimeout(()=>{ if(cinState.open.size) zPlace(); },150); });
+document.addEventListener("keydown",ev=>{ if(ev.key==="Escape"&&LAYOUT==="zine"&&cinState.open.size&&document.querySelector("#cinlist .zd")) ACT["cin.zclose"](); });
+const pickPic=f=>{ const i=FI[f.k]||{}; return i.st||i.ps||""; };
+function picksH(picks){   // top picks as a bill: picture, a red label, big title, the first times as ticket links
+  if(!picks.length) return "";
+  return `<div class="tpk"><h3 class="tph">Top picks</h3><div class="tpl">${picks.map(({label,f},i)=>{ const {gs}=factsOf(f), pu=pickPic(f), info=FI[f.k]||{};
+    return `<article class="tp${i===0?" big":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="tpi pc" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,i===0?900:600))}" alt=""${!info.st?' class="tall"':""}>`:`<span class="tpn">${esc(gs[0]||"Film")}</span>`}</a><span class="why">${esc(label)}</span>
+      <div class="tpb"><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p class="tpm">${esc([gs.slice(0,2).join(" / "),f.yr,f.du?f.du+" min":""].filter(Boolean).join(" · "))}</p>
+      <div class="tpt">${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener"><b>${e.h||"TBC"}</b>${esc(shortV(e.v).split(" · ")[0])}</a>`).join("")}${f.s.length>3?`<a class="mo" href="${filmUrl(f.k)}">+${f.s.length-3}</a>`:""}</div></div></article>`; }).join("")}</div></div>`;
+}
+const cardOf = f => LAYOUT==="sharp"?filmSharp(f):LAYOUT==="zine"?filmZine(f):filmCard(f);
+
 function swapCard(k){   // redraw one card in place so the page does not jump
   const f=lastFilms.get(k); if(!f) return;
-  for(const a of document.querySelectorAll("#cinlist .film")) if(a.dataset.k===k){ a.outerHTML=filmCard(f); break; }
+  for(const a of document.querySelectorAll("#cinlist [data-k]")) if(a.dataset.k===k){ a.outerHTML=cardOf(f); break; }
 }
 function filmCard(f){
-  const open=cinState.open.has(f.k), m=[f.yr,f.du?f.du+" min":"",f.dr,f.lg?langNames(f.lg):""].filter(Boolean);
-  const gs=[...(f.g||[])].sort((a,b)=>(a==="Queer")-(b==="Queer")).slice(0,2), g=gs[0];
-  return `<article class="film${open?" open":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[g]||"#8A857F"}"><button class="ttl${f.sy?"":" nochev"}" data-a="${f.sy?"cin.open":"noop"}" data-v="${esc(f.k)}" aria-expanded="${open}"><h3>${esc(f.t)}${f.rt?`<span class="rt">${f.rt}</span>`:""}${f.sy?'<span class="chev">▾</span>':""}</h3></button>
+  const info=FI[f.k]||{};
+  const lg=(f.lg||info.lg||[]).filter(x=>x!=="xx"), mute=(f.lg||info.lg||[]).includes("xx")&&!lg.length;
+  const m=[f.yr,f.du?f.du+" min":"",f.dr,lg.length?langNames(lg):mute?"No dialogue":""].filter(Boolean);
+  const gq=f.g&&f.g.has("Queer"), gs=[...(f.g||[])].filter(x=>x!=="Queer").slice(0,2).concat(gq?["Queer"]:[]), g=gs[0];
+  const pu=PIC==="still"?(info.st||info.ps||""):PIC==="poster"?(info.ps||info.st||""):"";   // no poster yet: the still, cropped to the same shape
+  const pic=pu?`<a class="fpic" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="${esc(imgUrl(pu,PIC==="still"?420:240))}" alt=""></a>`:"";
+  return `<article class="film${pic?" has-pic":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[g]||"#8A857F"}">${pic}<div class="fbody">
+    <h3 class="ftl"><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
     ${m.length?`<p class="fm">${esc(m.join(" · "))}</p>`:""}<div class="gts">${gs.map(x=>`<span class="gtag" style="--gc:${GCOL[x]||"#8A857F"}"><i></i>${esc(x)}</span>`).join("")}</div>
-    ${f.sy?`<p class="syn">${esc(f.sy)}</p>`:""}
+    ${f.sy?`<p class="syn">${esc(sent(f.sy))}</p>`:""}</div>
     ${showsH(f)}</article>`;
 }
 function renderCin(){
@@ -1966,7 +2363,7 @@ function renderCin(){
   const gOn=cinState.gn||new Set(genres);
   const list=CIN.filter(e=>e.d===cinState.day && cinOk(e));
   const films=new Map();
-  list.forEach(e=>{ const k=fk(e); if(!films.has(k)) films.set(k,{t:e.t,k,s:[],g:new Set()}); const f=films.get(k); f.s.push(e); gOf(e).forEach(x=>f.g.add(x)); for(const x of ["yr","du","dr","rt","sy"]) if(e[x]&&!f[x]) f[x]=e[x]; if(e.lg&&!e.dub&&!f.lg) f.lg=e.lg; });   // language from a screening that is not dubbed
+  list.forEach(e=>{ const k=fk(e); if(!films.has(k)) films.set(k,{t:e.t.replace(/\s*\((?:OV|NL)\)\s*$/i,""),k,s:[],g:new Set()}); const f=films.get(k); f.s.push(e); gOf(e).forEach(x=>f.g.add(x)); for(const x of ["yr","du","dr","rt","sy"]) if(e[x]&&!f[x]) f[x]=e[x]; if(e.lg&&!e.dub&&!f.lg) f.lg=e.lg; });   // language from a screening that is not dubbed
   const arr=[...films.values()].map(f=>({...f,s:f.s.sort((a,b)=>(a.h||"99").localeCompare(b.h||"99"))}))
     .sort((a,b)=>(a.s[0].h||"99").localeCompare(b.s[0].h||"99")||a.t.localeCompare(b.t));
   // how many times each film plays over the 7 days from the chosen day, with the current filters
@@ -1974,22 +2371,24 @@ function renderCin(){
   const weekCount=new Map(); CIN.filter(e=>e.d>=cinState.day&&e.d<=endIso&&cinOk(e)).forEach(e=>weekCount.set(fk(e),(weekCount.get(fk(e))||0)+1));
   const d0=parse(cinState.day);
   $("#cintitle").textContent=`${DWL[d0.getDay()]} ${d0.getDate()} ${MON[d0.getMonth()]}`;
-  $("#cincount").textContent=`${arr.length} films · ${list.length} screenings on ${DW[d0.getDay()]} ${d0.getDate()} ${MON[d0.getMonth()]}`;
+  $("#cincount").textContent=`${arr.length} films · ${list.length} screenings${cinState.tfrom?` from ${fmtT(cinState.tfrom)}`:""} on ${DW[d0.getDay()]} ${d0.getDate()} ${MON[d0.getMonth()]}`;
   $("#cindays").innerHTML=dayStripHtml(countsBy(dayList),cinState.day,"cin.day");
   const custom = cinState.tfrom && !CIN_STARTS.some(([m])=>m===cinState.tfrom);
   setFilters("#cinfilters",`<div class="fpanel">
-    <div class="row"><span class="lab">Starting from</span><div class="seg">${CIN_STARTS.map(([m,l])=>`<button data-a="cin.start" data-v="${m}" aria-pressed="${cinState.tfrom===m}">${l}</button>`).join("")}<input type="text" inputmode="numeric" data-a="cin.tcustom" placeholder="18:30" aria-label="Custom start time" class="${custom?"on":""}" value="${custom?fmtT(cinState.tfrom):""}"></div></div>
+    <div class="row"><span class="lab">Starts</span><div class="seg">${CIN_STARTS.map(([m,l])=>`<button data-a="cin.start" data-v="${m}" aria-pressed="${cinState.tfrom===m}">${l}</button>`).join("")}</div><label class="tfrom"><span>or from</span><input type="text" inputmode="numeric" data-a="cin.tcustom" placeholder="18:30" aria-label="Films starting at this time or later" class="${custom?"on":""}" value="${custom?fmtT(cinState.tfrom):""}"></label></div>
     ${genres.length?`<div class="row"><span class="lab">Genre</span>${genres.map(g=>chipH(g,gOn.has(g),"cin.genre",g,GCOL[g]||"#55524F")).join("")}${allNoneH("cin.genreall",genres.every(g=>gOn.has(g)))}</div>`:""}
-    <div class="row"><span class="lab">Cinemas</span><span class="kind-wrap"><div class="kind" id="cinkind" data-v="${cinState.kind}">${[["all","All"],["independent","Independent"],["mainstream","Mainstream"]].map(([k,l])=>`<button data-a="cin.kind" data-v="${k}" class="${cinState.kind===k?"on":""}">${l}</button>`).join("")}<span class="thumb"></span></div>${ddH("cin.panel","venue","Choose cinemas",cinState.venues.size,cinState.panel==="venue")}</span></div>
+    <div class="row"><span class="lab">Cinemas</span><span class="kind-wrap"><div class="kind" id="cinkind" data-v="${cinState.kind}">${[["all","All"],["independent","Independent"],["mainstream","Mainstream"]].map(([k,l])=>`<button data-a="cin.kind" data-v="${k}" class="${cinState.kind===k?"on":""}">${l}</button>`).join("")}<span class="thumb"></span></div>${ddH("cin.panel","area","Area",cinState.areas.size,cinState.panel==="area")}${ddH("cin.panel","venue","Choose cinemas",cinState.venues.size,cinState.panel==="venue")}</span></div>
     ${panelH("cin.venue","cin.clrvenue",cinVenueGroups(),cinState.venues,cinState.panel==="venue","Cinemas",cinVenueCounts())}
-    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${swH("cin.cv","Cineville only",cinState.cv,"yel")}<button type="button" class="qlink" data-a="cin.cvinfo">What is Cineville?</button></div><div class="pinfo" id="cvinfo" hidden><span>Cineville</span><span>Monthly pass for unlimited films at independent cinemas</span><span><a href="https://www.cineville.nl" target="_blank" rel="noopener">cineville.nl</a></span></div>
+    ${cinAreaPanelH(cinState.panel==="area")}
+    <div class="row"><span class="lab">Show</span>${swH("cin.en","English-friendly",cinState.en)}${passSelH("cin.pass",cinState.cv)}<button type="button" class="qmk" data-a="cin.cvinfo" aria-label="About these passes" title="About these passes" aria-expanded="false">?</button></div><div class="pinfo" id="cvinfo" hidden>${passInfoH()}</div>
   </div>`);
   lastFilms=new Map(arr.map(f=>[f.k,f]));
   const picks=cinPicks(arr,weekCount);
-  $("#cinpicks").innerHTML=picks.length?`<div class="pickbox"><h3>Top picks</h3><div class="picks">${picks.map(({label,f})=>`<div class="pick"><span class="why">${esc(label)}</span><h4>${esc(f.t)}</h4><p>${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"TBC"} ${esc((e.v||"").split(" · ")[0])}</a>`).join(" · ")}</p></div>`).join("")}</div></div>`:"";
+  $("#cinpicks").innerHTML=picksH(picks); if(0) $("#cinpicks").innerHTML=picks.length?`<div class="pickbox"><h3>Top picks</h3><div class="picks">${picks.map(({label,f})=>`<div class="pick"><span class="why">${esc(label)}</span><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p>${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"TBC"} ${esc((e.v||"").split(" · ")[0])}</a>`).join(" · ")}</p></div>`).join("")}</div></div>`:"";
   const wk=CHAIN_LAST && cinState.day>CHAIN_LAST ? `<div class="cnote"><b>Why so few?</b> Most cinemas publish their programme one week at a time, usually on Monday or Tuesday. After ${fmt(CHAIN_LAST)} you only see screenings planned early, like specials and festivals. This day fills up as cinemas publish.</div>` : "";
-  $("#cinlist").innerHTML=wk+`<div class="films">${arr.map(filmCard).join("")||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
-  scrollDay("#cindays"); positionThumbs(); route(false);
+  $("#cinlist").className=(PIC?"pic-"+PIC:"")+" look-"+LOOK;
+  $("#cinlist").innerHTML=wk+`<div class="films lay-${LAYOUT}">${(LAYOUT==="zine"?zineH(arr):arr.map(cardOf).join(""))||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
+  scrollDay("#cindays"); positionThumbs(); route(false); zPlace();
 }
 let cinTimer; $("#cinq").addEventListener("input",e=>{ clearTimeout(cinTimer); cinTimer=setTimeout(()=>{ cinState.q=e.target.value.trim(); renderCin(); },200); });
 
@@ -2069,7 +2468,7 @@ function clrCount(tab){
     if(state.q) n++; if(!shown.every(c=>state.cats.has(c[0]))) n++; if(state.areas.size) n++; if(state.venues.size) n++;
     if(state.en) n++; if(state.price!==null) n++; if(state.tod!=="all") n++;
   } else if(tab==="cin"){
-    if(cinState.q) n++; if(cinState.kind!=="all") n++; if(cinState.venues.size) n++; if(cinState.cv) n++; if(cinState.en) n++;
+    if(cinState.q) n++; if(cinState.kind!=="all") n++; if(cinState.venues.size) n++; if(cinState.areas.size) n++; if(cinState.cv) n++; if(cinState.en) n++;
     if(cinState.gn) n++; if(cinState.tfrom) n++;
   } else if(tab==="ex"){
     if(exState.q) n++; if(exState.status!=="any") n++; if(exState.sub) n++;
@@ -2086,7 +2485,7 @@ function updateClr(tab){
 }
 const CLR = {
   ag:()=>{ state.q=""; $("#q").value=""; state.cats=new Set(CATS.map(c=>c[0])); state.areas.clear(); state.venues.clear(); state.en=false; state.price=null; state.tod="all"; state.panel=""; egg=false; save(); render(); },
-  cin:()=>{ cinState.q=""; $("#cinq").value=""; cinState.kind="all"; cinState.venues.clear(); cinState.cv=false; cinState.en=false; cinState.gn=null; cinState.tfrom=0; cinState.panel=""; renderCin(); },
+  cin:()=>{ cinState.q=""; $("#cinq").value=""; cinState.kind="all"; cinState.venues.clear(); cinState.areas.clear(); cinState.cv=false; cinState.en=false; cinState.gn=null; cinState.tfrom=0; cinState.panel=""; renderCin(); },
   ex:()=>{ exState.q=""; $("#exq").value=""; exState.status="any"; exState.sub=null; renderExh(); },
   ade:()=>{ adeState.q=""; $("#adeq").value=""; adeState.venues.clear(); adeState.hideSold=false; adeState.tod="all"; adeState.kinds=null; adeState.genres=null; adeState.panel=""; renderAde(); }
 };
@@ -2159,10 +2558,17 @@ const ACT = {
   "cin.panel":v=>{ cinState.panel=cinState.panel===v?"":v; renderCin(); },
   "cin.venue":v=>{ toggleIn(cinState.venues,v); renderCin(); },
   "cin.clrvenue":()=>{ cinState.venues.clear(); renderCin(); },
+  "cin.area":v=>{ toggleIn(cinState.areas,v); renderCin(); },
+  "cin.clrarea":()=>{ cinState.areas.clear(); renderCin(); },
   "cin.en":(v,el)=>{ cinState.en=el.checked; renderCin(); },
-  "cin.cv":(v,el)=>{ cinState.cv=el.checked; renderCin(); },
+  "cin.cv":(v,el)=>{ cinState.cv=el.checked?"cv":""; renderCin(); },
+  "cin.pass":(v,el)=>{ cinState.cv=el.value; renderCin(); },
   "cin.more":v=>{ cinState.exp.add(v); swapCard(v); },
   "cin.open":v=>{ toggleIn(cinState.open,v); swapCard(v); },
+  "cin.zopen":v=>{ const was=cinState.open.has(v); cinState.open.clear(); if(!was) cinState.open.add(v); zMark(); const d=zPlace(); if(d){ const r=d.getBoundingClientRect(); if(r.bottom>innerHeight) d.scrollIntoView({block:r.height>innerHeight*.8?"start":"end",behavior:"smooth"}); } },
+  "cin.zclose":()=>{ const k=[...cinState.open][0]; cinState.open.clear(); zMark(); zPlace(); const t=k&&[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k); if(t){ t.querySelector(".zp").focus({preventScroll:true}); const r=t.getBoundingClientRect(); if(r.top<0) t.scrollIntoView({block:"center",behavior:"smooth"}); } },
+  "cin.zsort":v=>{ ZSORT=v; cinState.open.clear(); renderCin(); },
+  "cin.zjump":v=>{ const b=document.getElementById("zb-"+v); if(b) b.scrollIntoView({behavior:"smooth",block:"start"}); },
 
   "ex.mode":v=>{ exState.view=v==="mine"?"mine":"all"; exState.map=v==="map"; renderExh(); route(false); },
   "ex.status":v=>{ exState.status=v; renderExh(); },
@@ -2203,7 +2609,7 @@ document.addEventListener("input",ev=>{
 document.addEventListener("change",ev=>{
   if(ev.target.id==="prr"){ render(); return; }
   const t=ev.target; if(!t.dataset || !t.dataset.a) return;
-  if(t.type==="checkbox"||t.type==="text") ACT[t.dataset.a]?.(t.dataset.v,t,ev);
+  if(t.type==="checkbox"||t.type==="text"||t.tagName==="SELECT") ACT[t.dataset.a]?.(t.dataset.v,t,ev);
 });
 
 /* ---------- Sources page, footer ---------- */
