@@ -250,6 +250,54 @@ h3.sh small{font:700 12px var(--body);text-transform:none;color:var(--soft)}
 @media(max-width:760px){.hero.has-poster{grid-template-columns:140px minmax(0,1fr)}.hero .poster{margin:16px 0 14px 14px}.hero.has-still .poster{margin-top:-70px}.hero .hl{padding:16px 16px 18px 18px}}
 @media(max-width:600px){.hero.has-poster{grid-template-columns:110px minmax(0,1fr)}.hero .still{height:190px}.hero .hl{grid-column:1/-1;padding-top:6px}.hero .poster{grid-row:2}.hero.has-still .poster{margin-top:-60px}
   .hero.has-poster .hl{grid-row:2/4;grid-column:2;padding-left:14px}.dbtn{grid-template-columns:54px minmax(0,1fr) 20px}.dbtn .dm{grid-column:2;grid-row:1}.dbtn .chev{grid-column:3;grid-row:1}.next{padding:12px 14px}.hl h2{font-size:30px}}
+
+/* own poster v2: dark like a photocopied poster, picture full bleed, billing line, big title at the bottom */
+.np{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;background:#1b1819;color:#EFEAE2;text-align:left;overflow:hidden;container-type:inline-size}
+.np::before{content:none}
+.np>img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border:0;filter:grayscale(1) contrast(1.6) brightness(.95)}
+.np::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,18,19,0) 30%,rgba(21,18,19,.92) 78%),radial-gradient(rgba(21,18,19,.35) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.np .npd{position:absolute;left:-20%;top:-12%;width:120%;aspect-ratio:1;border-radius:50%;background:radial-gradient(var(--gc) 1.4px,transparent 1.8px) 0 0/6px 6px;-webkit-mask:radial-gradient(circle,#000 25%,transparent 70%);mask:radial-gradient(circle,#000 25%,transparent 70%);opacity:.9}
+.np .npb,.np .npt,.np .npm{position:relative;z-index:1}
+.np .npb{order:1;font:800 5.6cqw/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#cfc8be;padding:0 7cqw 2cqw}
+.np .npt{order:2;margin:0;font:400 calc(var(--fs)*1cqw)/.9 var(--display);text-transform:uppercase;padding:0 7cqw;overflow-wrap:anywhere;color:#fff;text-wrap:balance}
+.np.ns .npt{font-size:calc(var(--fs)*1cqw)}
+.np .npt::after{content:"";display:block;width:22cqw;height:2.4cqw;background:var(--gc);margin-top:4cqw}
+.np .npm{order:3;margin:0;font:700 5.6cqw/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:#a9a29a;padding:3cqw 7cqw 8cqw}
+.np .npg{display:none}
+.zp:hover .np>img,.zt.on .np>img{filter:grayscale(1) contrast(1.6) brightness(.95)}
+
+/* area panel: bigger map with the list beside it on laptops */
+.ddp.on:has(.amap){width:min(100%,800px);max-height:none;overflow:visible}
+.aside{display:grid;gap:10px}
+.amap{width:100%;height:auto;max-height:none;aspect-ratio:494/354;margin:0}
+.amap .ar{cursor:pointer}
+.amap .nm{font-size:10px}
+.amap text.n{font-size:17px}
+.apick{font:600 12.5px var(--body);color:var(--soft);margin:0}
+@media(min-width:700px){
+  .aside{grid-template-columns:minmax(0,1fr) 200px;gap:22px;align-items:center}
+  .achips{grid-template-columns:1fr;gap:0;border-top:1.5px solid var(--ink);padding-top:0}
+  .achips button{height:36px;font:700 14px var(--body);padding:0 4px}
+  .achips button em{font:400 17px var(--display);color:var(--ink)}
+  .achips button.z em{color:#B9B2A8}
+}
+.aside .amap{height:auto;max-height:440px;aspect-ratio:494/354;width:100%}
+.amap .nm{font-size:12.5px}
+.amap text.n{font-size:21px}
+.amap .ar path{stroke-width:1.4}
+/* pass chooser: one small dropdown instead of a switch per pass */
+.passsel{display:inline-flex;align-items:center;gap:6px;position:relative}
+.passsel span{font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.passsel select{appearance:none;-webkit-appearance:none;font:700 13px var(--body);color:var(--ink);background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23151213'/%3E%3C/svg%3E") no-repeat right 10px center;border:1px solid var(--ctlb,#BDB6AC);border-radius:0;padding:6px 30px 6px 10px;cursor:pointer}
+.passsel select:hover{border-color:var(--ink)}
+.passsel select:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
+.passsel select.on{background-color:#FFD500;border-color:var(--ink)}
+#cvinfo,.pinfo.pass{grid-template-columns:auto 1fr auto}
+#cvinfo{display:grid;gap:4px 12px;align-items:baseline}#cvinfo>span:nth-child(3n+1){font-weight:800;color:var(--ink)}
+.pnb:has(.amap),.ddp.on:has(.amap){max-height:none;overflow:visible}
+.aside .amap{max-height:none;max-width:560px;height:auto}
+.amap .nm{transform:translateY(-6px)}
+.amap text.n{transform:translateY(7px)}
 </style></head><body><div class="wrap">
 <header class="flag"><div class="rs"></div><div class="bs"><h1 aria-label="Amsterdam Live"><a href="index.html"><em>amsterdam</em>live</a></h1><a class="abt" href="about.html">About</a></div><div class="rs"></div></header>
 <nav class="tabs" aria-label="Sections"><a href="index.html#agenda">Agenda</a><a class="on" href="index.html#cinema">Cinema</a><a href="index.html#exhibitions">Exhibitions</a></nav>
@@ -292,6 +340,12 @@ function calUrl(e,title,du){ if(!e.h) return '';
 const AREAS=["Centrum","West","Noord","Oost","Zuid","Nieuw-West","Zuidoost","Weesp"];
 // Cineville pass: Amsterdam partner cinemas (same list as the Cinema tab)
 const CINEVILLE_RX=/bijlmerbios|cinecenter|cinema amstelveen|de vlugt|the pulse|de balie|omval|uitkijk|\beye\b|hyena|filmhallen|cavia|documentaire paviljoen|ketelhuis|kriterion|lab111|melkweg cinema|rialto|studio\/?k|the movies|ventilator/i;
+/* Passes people may have. rx: the cinemas where the pass works, by name */
+const CPASS={cv:{n:"Cineville",d:"Monthly pass: unlimited films at the independent member cinemas",u:"https://www.cineville.nl",l:"cineville.nl",rx:CINEVILLE_RX},
+  pathe:{n:"Pathé Unlimited",d:"Pathé's monthly pass, for Pathé cinemas",u:"https://www.pathe.nl",l:"pathe.nl",rx:/^path[eé]/i},
+  vue:{n:"Vue Movie Pass",d:"Vue's own pass, for Vue cinemas",u:"https://www.vuecinemas.nl",l:"vuecinemas.nl",rx:/^vue\b/i}};
+const passSelH=(a,cur)=>`<label class="passsel"><span>My pass</span><select data-a="${a}" class="${cur?"on":""}" aria-label="Only cinemas where my pass works"><option value="">No pass</option>${Object.entries(CPASS).map(([k,p])=>`<option value="${k}"${cur===k?" selected":""}>${p.n}</option>`).join("")}</select></label>`;
+const passInfoH=()=>Object.values(CPASS).map(p=>`<span>${p.n}</span><span>${p.d}</span><span><a href="${p.u}" target="_blank" rel="noopener">${p.l}</a></span>`).join("");
 const ddH = (a,key,label,n,open) => `<button class="ddb${open?" on":""}${n?" has":""}" data-a="${a}" data-v="${key}" aria-expanded="${open}">${label}${n?` <span class="cnt">${n}</span>`:""}</button>`;
 const pnH = (title,sub,clearA,body,foot) => `<div class="ddp on" role="dialog" aria-label="${esc(title)}"><div class="pnh"><b>${esc(title)}</b>${sub?`<span>${sub}</span>`:""}${clearA?`<button type="button" data-a="${clearA}">Clear</button>`:""}</div><div class="pnb">${body}</div>${foot?`<div class="pnf">${foot}</div>`:""}</div>`;
 const AREA_MAP = {"w":480,"h":340,"p":{"Zuidoost":"M347,273L347,274L345,275L347,275L347,277L347,279L351,283L344,288L340,295L339,295L338,300L336,300L336,307L330,315L311,313L292,329L292,332L289,337L288,336L287,334L286,335L282,335L280,340L275,339L273,340L245,287L238,275L238,270L247,263L245,260L250,258L249,254L252,252L252,248L253,247L252,242L249,239L249,237L252,234L262,229L269,241L290,230L293,233L300,223L303,222L312,223L319,229L321,232L330,252L330,259L331,260L330,261L336,267L344,269L347,273Z","Centrum":"M242,134L240,143L234,143L227,149L225,150L222,152L209,156L206,158L195,162L183,160L176,154L173,153L167,143L163,130L170,110L170,109L176,94L187,94L187,95L191,94L193,102L199,109L205,112L212,113L214,120L229,124L238,128L241,131L242,134Z","Noord":"M358,26L361,24L363,21L366,23L371,24L373,26L374,33L382,28L403,34L412,31L419,32L424,30L435,38L425,103L388,121L353,136L329,139L319,138L309,134L279,108L271,107L240,108L209,113L203,112L197,108L193,102L187,81L161,50L148,38L137,32L143,23L140,14L146,4L147,2L152,0L156,2L157,1L161,3L162,6L167,11L185,11L195,13L202,17L216,27L217,27L225,31L239,42L245,42L257,36L262,21L267,19L267,17L269,16L270,19L273,18L274,19L297,18L310,9L316,17L319,16L320,14L320,12L334,12L358,26Z","West":"M168,116L163,131L169,148L172,151L173,153L167,156L166,155L166,156L162,155L158,156L158,157L136,165L135,165L136,162L134,162L128,162L128,148L130,148L130,146L127,136L119,136L120,131L120,130L109,128L115,107L115,102L122,102L122,79L142,79L146,81L149,84L151,83L153,83L158,79L159,80L165,80L178,70L187,81L191,94L187,95L187,94L176,94L170,109L170,110L168,116Z","Nieuw-West":"M117,130L120,130L119,136L127,136L130,146L130,148L128,148L128,168L122,168L124,187L122,189L118,189L118,190L119,204L122,206L125,206L124,215L114,221L110,222L91,223L85,231L58,213L48,198L1,166L0,161L5,132L4,124L2,118L6,114L5,95L4,75L5,70L6,71L7,68L22,72L21,74L25,80L27,70L51,70L62,68L64,70L69,81L74,79L78,84L83,86L109,86L110,86L110,79L113,79L114,77L118,79L117,81L122,79L122,102L115,102L115,107L109,128L117,130Z","Zuid":"M213,204L208,207L206,212L204,216L198,217L196,218L196,224L191,238L192,241L139,243L137,224L127,223L126,224L123,225L121,224L115,226L115,230L100,233L86,234L85,231L91,223L110,222L114,221L124,215L125,206L122,206L119,204L118,190L118,189L122,189L124,187L122,168L128,168L128,162L134,162L136,162L135,165L136,165L158,157L158,156L162,155L166,156L166,155L167,156L173,153L176,154L185,161L195,162L204,159L206,168L212,180L218,197L217,201L213,204Z","Oost":"M351,191L350,195L346,198L339,196L334,197L333,199L299,169L292,166L292,168L288,170L287,169L279,187L270,201L265,206L254,210L254,212L251,212L247,214L246,212L236,210L232,212L230,212L228,217L215,223L216,236L211,239L213,240L212,242L217,246L214,251L210,251L208,248L201,244L194,242L191,238L196,224L196,218L204,216L206,212L208,207L215,203L218,198L215,186L211,177L206,168L204,159L209,156L222,152L225,150L227,149L234,143L240,143L242,137L241,131L239,128L229,124L214,120L212,113L240,108L277,107L281,110L306,132L315,137L322,139L332,139L353,136L385,123L387,170L355,184L351,191Z","Weesp":"M464,280L465,289L467,293L472,296L478,295L480,297L478,303L474,303L469,307L468,309L468,312L476,323L476,326L475,329L472,332L472,336L453,332L448,337L438,340L421,340L420,339L422,336L420,336L421,334L423,335L423,324L422,324L420,320L414,315L405,321L402,318L398,325L392,330L389,327L387,328L375,317L367,333L364,331L363,286L350,283L348,280L347,280L347,275L345,275L347,274L345,271L337,268L330,261L337,254L355,237L356,239L358,240L359,239L357,224L363,222L374,223L389,227L393,229L395,231L401,231L417,238L417,243L411,247L413,252L413,255L418,252L422,249L423,246L422,242L423,242L427,243L428,243L433,247L438,250L447,253L449,255L460,260L459,262L470,268L465,275L464,280Z"},"c":{"Zuidoost":[299,276],"Centrum":[204,130],"Noord":[271,42],"West":[151,121],"Nieuw-West":[81,128],"Zuid":[153,196],"Oost":[256,184],"Weesp":[415,284]}};
@@ -305,7 +359,7 @@ function areaPanelH(open,counts,sel){
     ${shown.map(a=>{ const n=counts[a]||0; return `<g class="ar ${cls(a)}" data-a="f.area" data-v="${esc(a)}" role="checkbox" aria-checked="${sel.has(a)}" tabindex="0" aria-label="${esc(a)}, ${n} screenings"><path d="${AREA_MAP.p[a]}"/></g>`; }).join("")}
     <g class="labs" aria-hidden="true">${shown.map(a=>{ const [x,y]=lab(a), n=counts[a]||0, c=cls(a); return `<g class="lb ${c}"><text class="nm" x="${x}" y="${y-2}">${esc(a)}</text><text class="n" x="${x}" y="${y+12}">${n}</text></g>`; }).join("")}</g></svg>`;
   const chips=`<div class="achips">${AREAS.map(a=>{ const n=counts[a]||0; return `<button type="button" class="${sel.has(a)?"on":""}${n?"":" z"}" data-a="f.area" data-v="${esc(a)}" aria-pressed="${sel.has(a)}">${esc(a)}<em>${n}</em></button>`; }).join("")}</div>`;
-  return pnH("Area", any?`${sel.size} chosen`:"", any?"f.clrarea":"", `<div class="aside">${svg}${chips}</div>`);
+  return pnH("Area", any?`${sel.size} chosen`:"", any?"f.clrarea":"", `<div class="aside">${svg}<div>${chips}</div></div><p class="apick">Tap areas on the map or in the list. Pick several to combine them.</p>`);
 }
 const subH=e=>e.dub?'<em class="dub">NL dub</em>':(e.sb&&e.sb.length?`<em>${esc(e.sb.map(x=>x.toUpperCase()).join('+'))} subs</em>`:'');
 
@@ -339,8 +393,8 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
   if(still){ hero.classList.add('has-still'); pics+=`<div class="still pic"><img src="${esc(imgUrl(still,1400))}" alt=""></div>`; }
   hero.classList.add('has-poster');
   if(poster) pics+=`<div class="poster pic"><img src="${esc(imgUrl(poster,460))}" alt="Poster"></div>`;
-  else{ const n=title.length, fs=n<=9?23:n<=16?18:n<=28?14.5:n<=44?12:10;   // no poster from the cinemas: we print our own
-    pics+=`<div class="poster pic own"><span class="np" style="--gc:${GCOL[gn[0]]||'#151213'}"><b class="npg">${esc(gn[0]||'Film')}</b><span class="npt" style="--fs:${fs}">${esc(title)}</span><span class="npm">${esc([pick('dr'),pick('yr')].filter(Boolean).join(' · '))}</span></span></div>`; }
+  else{ const n=title.length, fs=n<=8?24:n<=14?19:n<=24?15:n<=40?12:10;   // no poster from the cinemas: we print our own
+    pics+=`<div class="poster pic own"><span class="np${still?' ns':''}" style="--gc:${GCOL[gn[0]]||'#C23A35'}">${still?`<img src="${esc(imgUrl(still,600))}" alt="">`:'<i class="npd"></i>'}<span class="npb">${esc(pick('dr')?'A film by '+pick('dr'):(gn[0]||'Film'))}</span><span class="npt" style="--fs:${fs}">${esc(title)}</span><span class="npm">${esc([gn[0],pick('yr')].filter(Boolean).join(' · '))}</span></span></div>`; }
   hero.innerHTML=pics+`<div class="hl"><h2 id="fn">${$('#fn').innerHTML}</h2>
     ${meta.length?`<div class="fm">${meta.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}
     ${gn.length?`<div class="gts">${gn.slice(0,3).map(x=>`<span class="gtag" style="--gc:${GCOL[x]||'#8A857F'}"><i></i>${esc(x)}</span>`).join('')}</div>`:''}
@@ -349,9 +403,9 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
     <div class="btns">${info.tr?`<button type="button" class="pri" id="trb">Watch the trailer</button>`:''}${info.cv?`<a href="https://www.cineville.nl/films/${encodeURIComponent(info.cv)}" target="_blank" rel="noopener">Cineville &#8599;</a>`:''}<a href="${im}" target="_blank" rel="noopener">IMDb &#8599;</a><a href="${lb}" target="_blank" rel="noopener">Letterboxd &#8599;</a></div></div>`;
   const trb=$('#trb'); if(trb) trb.onclick=()=>{ let t=$('#trailer'); if(t){ t.remove(); trb.textContent='Watch the trailer'; return; } t=document.createElement('div'); t.id='trailer'; t.innerHTML=`<video controls autoplay playsinline src="${esc(info.tr)}"></video>`; hero.appendChild(t); trb.textContent='Close the trailer'; };
   // screenings, by day, then cinema
-  let en=false, cv=false, panel=false, cvi=false; const OPEN=new Set(), AR=new Set();   // days start folded: you see when it is on, tap a day for the times
+  let en=false, cv='', panel=false, cvi=false; const OPEN=new Set(), AR=new Set();   // days start folded: you see when it is on, tap a day for the times
   const draw=()=>{
-    const base=up.filter(e=>(!en||!e.nl)&&(!cv||CINEVILLE_RX.test(e.v||'')));   // same rules as the Cinema tab
+    const base=up.filter(e=>(!en||!e.nl)&&(!cv||CPASS[cv].rx.test(e.v||'')));   // same rules as the Cinema tab
     const list=base.filter(e=>!AR.size||AR.has(e.ar||''));
     const ac={}; base.forEach(e=>{ if(e.ar) ac[e.ar]=(ac[e.ar]||0)+1; });
     if(!up.length){ $('#main').innerHTML=`<h3 class="sh">Screenings</h3><div class="empty">No more screenings in the current listings.</div>`; return; }
@@ -361,8 +415,8 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
     const nx=list[0], then=list.slice(1,4);
     const nxt=nx?`<section class="next"><span class="nl">Next screening</span><div class="nb"><div class="nw"><b>${dayLabel(nx.d)}${nx.h?' '+nx.h:''}</b><span><a href="venue.html#${encodeURIComponent(nx.v||'')}">${esc(nx.v||'')}</a>${nx.ar?' · '+esc(nx.ar):''}${nx.p?' · '+esc(nx.p.replace(/^from /i,'')):''}${subH(nx)}</span></div><div class="na"><a class="tk" href="${esc(nx.u||'#')}" target="_blank" rel="noopener">Tickets &#8599;</a>${nx.h?`<a class="cal" href="${esc(calUrl(nx,title,pick('du')))}" target="_blank" rel="noopener" aria-label="Add to calendar" title="Add to calendar">${CAL}</a>`:''}</div></div>${then.length?`<p class="then"><span>Then</span>${then.map(e=>`<a href="${esc(e.u||'#')}" target="_blank" rel="noopener"><b>${e.d===today?'Today':e.d===iso(new Date(Date.now()+864e5))?'Tmrw':DWL[pd(e.d).getDay()].slice(0,3)+' '+pd(e.d).getDate()} ${e.h||''}</b> ${esc((e.v||'').replace(/^Path[eé]\s+/i,'Pathé '))}</a>`).join('')}</p>`:''}</section>`:'';
     let h=nxt+`<h3 class="sh">Screenings <small>${list.length} coming up at ${nc} ${nc===1?'cinema':'cinemas'}</small></h3>
-      <div class="tools"><label class="sw"><input type="checkbox" id="enf"${en?' checked':''}><span class="trk"><i></i></span>English-friendly</label><label class="sw"><input type="checkbox" id="cvf"${cv?' checked':''}><span class="trk"><i></i></span>Cineville only</label><button type="button" class="qmk" data-a="f.cvinfo" aria-label="What is Cineville?" title="What is Cineville?" aria-expanded="${cvi}">?</button>${ddH("f.panel","area","Area",AR.size,panel)}</div>
-      ${cvi?`<div class="pinfo" id="cvinfo"><span>Cineville</span><span>Monthly pass for unlimited films at independent cinemas</span><span><a href="https://www.cineville.nl" target="_blank" rel="noopener">cineville.nl</a></span></div>`:''}
+      <div class="tools"><label class="sw"><input type="checkbox" id="enf"${en?' checked':''}><span class="trk"><i></i></span>English-friendly</label>${passSelH("f.pass",cv)}<button type="button" class="qmk" data-a="f.cvinfo" aria-label="About these passes" title="About these passes" aria-expanded="${cvi}">?</button>${ddH("f.panel","area","Area",AR.size,panel)}</div>
+      ${cvi?`<div class="pinfo pass" id="cvinfo">${passInfoH()}</div>`:''}
       ${panel?areaPanelH(true,ac,AR):''}`;
     h+=`<div class="days">`+days.map(d=>{ const cm=new Map(); by[d].forEach(e=>{ if(!cm.has(e.v)) cm.set(e.v,[]); cm.get(e.v).push(e); });
       const open=OPEN.has(d), times=by[d].map(e=>e.h).filter(Boolean).sort(), span=times.length?(times[0]===times[times.length-1]?times[0]:times[0]+' to '+times[times.length-1]):'';
@@ -372,7 +426,7 @@ Promise.all([fetch('events.json').then(r=>r.json()),fetch('films.json').then(r=>
     h+=`<p class="legend"><b>NL subs, EN subs:</b> subtitles as the cinema lists them. <b>NL dub:</b> dubbed into Dutch. No label: the cinema does not say. <b>English-friendly only:</b> hides screenings we know have no English (not spoken in English, no English subtitles). The calendar button saves the screening with the film's length${up.some(e=>e.ch)?' (plus about 20 minutes of ads at Pathé and Vue)':''}.</p>`;
     $('#main').innerHTML=h;
     $('#enf').onchange=ev=>{ en=ev.target.checked; draw(); };
-    $('#cvf').onchange=ev=>{ cv=ev.target.checked; draw(); };
+    { const ps=document.querySelector('select[data-a="f.pass"]'); if(ps) ps.onchange=ev=>{ cv=ev.target.value; draw(); }; }
     document.querySelectorAll('.dbtn').forEach(b=>b.onclick=()=>{ const d=b.dataset.d; OPEN.has(d)?OPEN.delete(d):OPEN.add(d); const y=b.getBoundingClientRect().top; draw(); const nb=document.querySelector(`.dbtn[data-d="${d}"]`); if(nb) window.scrollBy(0,nb.getBoundingClientRect().top-y); });
   };
   const ACT={"f.panel":()=>{ panel=!panel; draw(); },"f.area":v=>{ AR.has(v)?AR.delete(v):AR.add(v); draw(); },"f.clrarea":()=>{ AR.clear(); draw(); },"f.cvinfo":()=>{ cvi=!cvi; draw(); }};
