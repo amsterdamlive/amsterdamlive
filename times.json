@@ -247,6 +247,11 @@
 "eh": "23:00",
 "chk": "2026-12-04"
 },
+"https://hipsy.nl/event/255427-ecstatic-journey-leon": {
+"h": "18:00",
+"eh": "23:00",
+"chk": "2026-12-06"
+},
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
 "h": "18:00",
 "eh": "23:00",
@@ -574,6 +579,11 @@
 "h": "23:00",
 "eh": "10:00",
 "chk": "2026-11-03"
+},
+"https://radion.amsterdam/program/poing-the-planet/": {
+"h": "23:00",
+"eh": "07:00",
+"chk": "2026-12-06"
 },
 "https://radion.amsterdam/program/radion-invites-fever-dream-x-patchwork-family/": {
 "h": "23:00",

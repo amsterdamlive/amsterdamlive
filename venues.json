@@ -2121,6 +2121,12 @@
 "q": "name",
 "area": null
 },
+"De Boule De Boule": {
+"lat": 52.36845,
+"lon": 4.90179,
+"q": "addr",
+"area": "Centrum"
+},
 "De Bouwput": {
 "lat": 52.38307,
 "lon": 4.8428,
@@ -6077,6 +6083,12 @@
 "lat": 52.36562,
 "lon": 4.89623,
 "q": "name",
+"area": "Centrum"
+},
+"Snob Amsterdam": {
+"lat": 52.36512,
+"lon": 4.89614,
+"q": "addr",
 "area": "Centrum"
 },
 "So Studio Amsterdam": {

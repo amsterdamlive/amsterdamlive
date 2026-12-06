@@ -480,6 +480,19 @@
 "t": "Doodseskader + Nemode",
 "u": "https://www.paradiso.nl/en/program/doodseskader/2885344"
 },
+"2885768": {
+"chk": "2026-12-06",
+"d": "2026-11-23",
+"en": "2026-11-23T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-23T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "SLIFT + Yoo Doo Right",
+"u": "https://www.paradiso.nl/en/program/slift/2885768"
+},
 "2886729": {
 "chk": "2026-12-06",
 "d": "2026-12-02",
@@ -3340,6 +3353,19 @@
 "t": "Keshavara",
 "u": "https://www.paradiso.nl/en/program/keshavara/2942229"
 },
+"2942418": {
+"chk": "2026-12-06",
+"d": "2026-11-24",
+"en": "2026-11-24T15:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-24T13:00:00+01:00",
+"status": "EventScheduled",
+"t": "Raymond van het Groenewoud - albumpresentatie",
+"u": "https://www.paradiso.nl/en/program/raymond-van-het-groenwoud-albumpresentatie/2942418"
+},
 "2942831": {
 "chk": "2026-11-29",
 "d": "2027-03-02",
@@ -4866,7 +4892,7 @@
 "d": "2026-12-05",
 "en": "2026-12-06T00:59:00+01:00",
 "loc": "Paradiso",
-"p": "€23,15",
+"p": "Free",
 "room": "Main Hall",
 "so": 0,
 "st": "2026-12-05T22:59:00+01:00",
