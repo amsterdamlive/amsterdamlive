@@ -1203,29 +1203,86 @@ body.mapopen #totop{display:none}
 .sf .smore{all:unset;grid-column:2;cursor:pointer;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);justify-self:start;margin-top:2px}
 .sf .smore:hover{color:var(--ink)}
 @media(max-width:600px){.sf{grid-template-columns:60px minmax(0,1fr);padding:12px}.sf .sp{grid-row:1/span 2}.sf .ss,.sf .sr,.sf .smore{grid-column:1/-1}.sf .sv .vn{min-width:0;width:100%}}
-/* Zine wall: posters pasted up like a cinema lobby, the next start in big red; tap a poster for its times */
-.films.lay-zine{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));grid-auto-flow:row dense;gap:22px 18px;padding:8px 2px}
-.zt{position:relative;display:grid;gap:8px;align-content:start}
-.zt:nth-child(3n+1) .zp{transform:rotate(-.8deg)}.zt:nth-child(3n+2) .zp{transform:rotate(.6deg)}.zt:nth-child(3n) .zp{transform:rotate(-.3deg)}
-.zp{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;aspect-ratio:2/3;border:1.5px solid var(--ink);background:#E9E3D9;box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
-.zp:hover,.zp:focus-visible{transform:rotate(0) translate(-2px,-2px)!important;box-shadow:5px 5px 0 var(--hred);outline:none}
-.zp::before{content:"";position:absolute;left:50%;top:-9px;width:54px;height:16px;transform:translateX(-50%) rotate(-3deg);background:rgba(233,227,217,.82);border:1px solid rgba(21,18,19,.15);z-index:2}
-.zp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.look-copy .zp img{filter:grayscale(1) contrast(1.45) brightness(1.08)}
-.look-copy .zp:hover img{filter:none}
-.zp .zn{position:absolute;left:-6px;bottom:10px;z-index:2;background:var(--hred);color:#fff;font:400 22px/1 var(--display);padding:5px 8px 4px;letter-spacing:.02em;box-shadow:2px 2px 0 var(--ink)}
-.zp .zn small{display:block;font:800 8px var(--body);letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:2px}
-.zt h3{margin:0;font:400 19px/1.02 var(--display);text-transform:uppercase;letter-spacing:.01em}
-.zt h3 a{color:inherit;text-decoration:none}.zt h3 a:hover{color:var(--hred)}
-.zt .zm{margin:0;font:600 11.5px/1.35 var(--body);color:var(--mute)}
+/* Zine wall v3 */
+.films.lay-zine{display:block;padding:0 2px}
+.zbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--paper,#DFDBD5);padding:8px 0;margin:0 0 6px;border-bottom:1.5px solid var(--ink)}
+.zbar .zl{font:800 10.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-right:2px}
+.zbar .zsep{width:1px;height:20px;background:var(--ctlb,#BDB6AC);margin:0 6px}
+.zbar button{all:unset;cursor:pointer;font:700 12.5px var(--body);padding:5px 10px;border:1px solid var(--ctlb,#BDB6AC);background:var(--card);color:var(--ink)}
+.zbar button em{font-style:normal;font:400 13px var(--display);color:var(--hred);margin-left:6px}
+.zbar button:hover{border-color:var(--ink)}
+.zbar button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.zbar button:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
+.zband{scroll-margin-top:110px;margin:18px 0 8px}
+.zbh{margin:0 0 14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:4px}
+.zbh span{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.zbh small{font:700 12px var(--body);color:var(--soft)}
+.zgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 16px}
+.zt{position:relative;display:grid;gap:6px;align-content:start;min-width:0}
+.zp{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;aspect-ratio:2/3;border:1.5px solid var(--ink);background:#E9E3D9;box-shadow:2px 2px 0 var(--ink);overflow:hidden;transition:transform .12s,box-shadow .12s;container-type:inline-size}
+.zt:nth-child(4n+1) .zp{transform:rotate(-.5deg)}.zt:nth-child(4n+3) .zp{transform:rotate(.4deg)}
+.zp:hover,.zp:focus-visible{transform:translate(-2px,-2px)!important;box-shadow:4px 4px 0 var(--ink);outline:none}
+.zt.on .zp{transform:none!important;box-shadow:4px 4px 0 var(--hred);border-color:var(--hred)}
+.zp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.45) brightness(1.08)}
+.zp::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(21,18,19,.2) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.zp:hover>img,.zt.on .zp>img{filter:none}
+.zp .zn{position:absolute;right:0;bottom:0;z-index:2;background:var(--hred);color:#fff;font:400 19px/1 var(--display);padding:5px 7px 4px;letter-spacing:.02em}
+.zt h3{margin:0;font:800 14px/1.25 var(--body)}
+.zt h3 a{color:inherit;text-decoration:none}.zt h3 a:hover{text-decoration:underline}
+.zt .zm{margin:0;font:600 11.5px/1.35 var(--body);color:var(--soft)}
 .zt .zm b{color:var(--gc);font:800 10px var(--body);letter-spacing:.06em;text-transform:uppercase}
-.zt.open{grid-column:1/-1;grid-template-columns:200px minmax(0,1fr);column-gap:22px;background:var(--card);border:1.5px solid var(--ink);padding:18px;box-shadow:4px 4px 0 var(--ink)}
-.zt.open .zp{grid-row:1/span 4;transform:none!important}
-.zt.open h3{font-size:30px}
-.zt .zx{display:grid;gap:8px}
-.zt .zx .syn{display:block;margin:0;font:500 14px/1.55 var(--body);color:#4f4a45}
-.zt .zx .fl{font:800 11px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--ink)}
-@media(max-width:600px){.films.lay-zine{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.zt.open{grid-template-columns:1fr}.zt.open .zp{width:60%;grid-row:auto}.zt h3{font-size:16px}}
+/* our own poster, for films the cinemas give no poster for */
+.np{position:absolute;inset:0;display:flex;flex-direction:column;background:#EDE8DF;color:var(--ink);text-align:left}
+.np::before{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:radial-gradient(rgba(21,18,19,.5) 1px,transparent 1.3px) 0 0/5px 5px;-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
+.np .npg{position:relative;background:var(--gc);color:#fff;font:800 7.5cqw/1 var(--body);letter-spacing:.1em;text-transform:uppercase;padding:5cqw 6cqw 4cqw}
+.np img{position:relative;display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) contrast(1.5) brightness(1.08);border-bottom:1.5px solid var(--ink)}
+.np .npt{position:relative;margin:auto 0;font:400 calc(var(--fs)*1cqw)/.9 var(--display);text-transform:uppercase;padding:0 7cqw;overflow-wrap:anywhere;hyphens:auto}
+.np.ns .npt{font-size:calc(var(--fs)*.8cqw)}
+.np .npt::after{content:"";display:block;width:28cqw;height:3cqw;background:var(--gc);margin-top:5cqw}
+.np.ns .npt{margin:6cqw 0 auto}
+.np .npm{position:relative;margin-top:auto;font:700 6.5cqw/1.2 var(--body);padding:0 6cqw 7cqw;color:#3b3835}
+/* the drawer */
+.zd{grid-column:1/-1;position:relative;background:var(--card);border:1.5px solid var(--ink);border-top:5px solid var(--gc);box-shadow:4px 4px 0 var(--ink);padding:18px 20px 16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px 26px;animation:zin .16s ease-out}
+.zd::before{content:"";position:absolute;top:-14px;left:calc(var(--cx,40px) - 9px);border:9px solid transparent;border-bottom-color:var(--gc);border-top:0}
+@keyframes zin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.zd .zx{all:unset;cursor:pointer;position:absolute;top:6px;right:8px;width:34px;height:34px;display:grid;place-items:center;font:400 28px/1 var(--body);color:var(--soft)}
+.zd .zx:hover{color:var(--hred)}.zd .zx:focus-visible{outline:2px solid var(--hred)}
+.zd h3{margin:0 30px 4px 0;font:400 32px/.98 var(--display);text-transform:uppercase}
+.zd h3 a{color:inherit;text-decoration:none}.zd h3 a:hover{color:var(--hred)}
+.zd h3 .rt{font:700 12px var(--body);color:var(--soft);margin-left:8px;vertical-align:middle}
+.zd .zdm{margin:0 0 8px;font:600 12.5px/1.4 var(--body);color:var(--mute)}
+.zd .zdm b{color:var(--gc);font:800 10.5px var(--body);letter-spacing:.06em;text-transform:uppercase}
+.zd .syn{display:block;margin:0;font:500 14px/1.55 var(--body);color:#4f4a45}
+.zd .zds{min-width:0}
+.zd .zds .shows2{margin:0}
+.zd .fl{grid-column:1/-1;justify-self:start;font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--hred);text-decoration:none;padding-bottom:1px}
+.zd .fl:hover{color:var(--hred)}
+@media(max-width:760px){.zd{grid-template-columns:1fr;padding:16px 14px 14px}.zd h3{font-size:26px}}
+@media(max-width:600px){.zgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.zbh span{font-size:24px}.zbar{gap:5px}.zbar button{padding:5px 8px;font-size:12px}.zbar .zsep{display:none}}
+/* Top picks as a bill */
+.tpk{margin:0 0 4px}
+.tph{margin:0 0 10px;font:400 30px/1 var(--display);text-transform:uppercase;border-bottom:3px solid var(--ink);padding-bottom:4px}
+.tpl{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px;align-items:start}
+.tp{position:relative;background:var(--card);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:grid;grid-template-rows:auto 1fr;min-width:0}
+.tpi{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;border-bottom:1.5px solid var(--ink);background:var(--gc)}
+.tpi img{display:block;width:100%;height:100%;object-fit:cover}
+.tpi img.tall{object-position:50% 22%}
+.pc img{filter:grayscale(1) contrast(1.45) brightness(1.08)}
+.pc::after{content:"";position:absolute;inset:0;background:radial-gradient(rgba(21,18,19,.22) .8px,transparent 1.1px) 0 0/3px 3px;pointer-events:none}
+.tp:hover .pc img{filter:none}
+.tpn{position:absolute;inset:0;display:grid;place-items:center;font:400 34px var(--display);text-transform:uppercase;color:rgba(255,255,255,.85)}
+.tp .why{position:absolute;left:-6px;top:12px;z-index:2;background:var(--hred);color:#fff;font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;transform:rotate(-2deg);box-shadow:2px 2px 0 var(--ink)}
+.tpb{padding:10px 12px 12px;display:grid;gap:4px;align-content:start}
+.tp h4{margin:0;font:400 22px/1 var(--display);text-transform:uppercase}
+.tp.big h4{font-size:30px}
+.tp h4 a{color:inherit;text-decoration:none}.tp h4 a:hover{color:var(--hred)}
+.tpm{margin:0;font:600 12px/1.35 var(--body);color:var(--soft)}
+.tpt{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.tpt a{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--ctlb,#BDB6AC);padding:4px 8px;font:600 11.5px var(--body);color:var(--mute);text-decoration:none}
+.tpt a b{font:400 16px/1 var(--display);color:var(--ink)}
+.tpt a:hover{border-color:var(--hred);color:var(--hred)}.tpt a:hover b{color:var(--hred)}
+.tpt a.mo{font-weight:800;color:var(--ink)}
+@media(max-width:760px){.tpl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 4px 8px 6px;margin:0 -4px}.tp{flex:0 0 78%;scroll-snap-align:start}.tp.big h4{font-size:24px}}
 #pvbar .g.lay button{font-weight:800}
 </style>
 </head>
@@ -2064,7 +2121,7 @@ function showsH(f){
 }
 let lastFilms=new Map();
 /* ---------- preview only: two other layouts to compare ---------- */
-let LAYOUT="list";
+let LAYOUT="zine";   // Gil likes the Zine wall (6 Dec): it opens first
 const shortV = v => (v||"").replace(/^Path[eé]\s+/i,"Pathé ").replace(/ Filmmuseum$/,"");
 const posterOf = f => { const i=FI[f.k]||{}; return i.ps||i.st||""; };
 const nextOf = f => f.s.find(e=>e.h)||null;
@@ -2086,13 +2143,64 @@ function filmSharp(f){
     <div class="sr">${vis.map(([v,l])=>`<div class="sv"><a class="vn" href="venue.html#${encodeURIComponent(v)}">${esc(shortV(v))}${pr(l)}</a>${l.map(e=>`<a class="t" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"?"}${supH(e)}</a>`).join("")}</div>`).join("")}</div>
     ${!exp&&rows.length>4?`<button class="smore" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-4} more cinemas</button>`:""}</article>`;
 }
+/* ===== Zine wall v3: start-time bands, a drawer under the poster's row, our own poster when there is none ===== */
+let ZSORT="time";   // time | az | most
+const BANDS=[["day","Daytime","before 17:00"],["eve","Evening","17:00 to 21:00"],["late","Late","21:00 and later"]];
+const minsOf=h=>h?+h.slice(0,2)*60+ +h.slice(3,5):9999;
+const zFs=t=>{ const n=t.length; return n<=9?23:n<=16?18:n<=28?14.5:n<=44?12:10; };   // title size on our own poster, % of its width
+function npH(f,info,gs){   // a photocopied poster we print ourselves: genre band, big title, director and year, the still if there is one
+  const st=info.st;
+  return `<span class="np${st?" ns":""}" style="--gc:${GCOL[gs[0]]||"#151213"}">${st?`<img loading="lazy" decoding="async" src="${esc(imgUrl(st,420))}" alt="">`:""}<b class="npg">${esc(gs[0]||"Film")}</b><span class="npt" style="--fs:${zFs(f.t)}">${esc(f.t)}</span><span class="npm">${esc([f.dr,f.yr].filter(Boolean).join(" · "))}</span></span>`;
+}
 function filmZine(f){
-  const {gs,line}=factsOf(f), pu=posterOf(f), nx=nextOf(f), open=cinState.open.has(f.k);
-  const nv=new Set(f.s.map(e=>e.v)).size;
-  return `<article class="zt${open?" open":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zp" data-a="cin.zopen" data-v="${esc(f.k)}" aria-expanded="${open}" aria-label="${esc(f.t)}: times">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,360))}" alt="">`:`<span class="ph">${esc(f.t)}</span>`}${nx?`<span class="zn"><small>next</small>${nx.h}</span>`:""}</button>
-    <div><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h3>
-    <p class="zm"><b>${esc(gs.join(" / "))}</b>${line?`<br>${esc(line)}`:""}<br>${f.s.length} ${f.s.length===1?"screening":"screenings"} · ${nv} ${nv===1?"cinema":"cinemas"}</p></div>
-    ${open?`<div class="zx">${f.sy?`<p class="syn">${esc(f.sy)}</p>`:""}${showsH(f)}<a class="fl" href="${filmUrl(f.k)}">Film page, every day &rsaquo;</a></div>`:""}</article>`;
+  const {gs}=factsOf(f), info=FI[f.k]||{}, nx=nextOf(f), on=cinState.open.has(f.k);
+  const nv=new Set(f.s.map(e=>e.v)).size, n=f.s.length;
+  return `<article class="zt${on?" on":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zp" data-a="cin.zopen" data-v="${esc(f.k)}" aria-expanded="${on}" aria-label="${esc(f.t)}: times and cinemas">${info.ps?`<img loading="lazy" decoding="async" src="${esc(imgUrl(info.ps,360))}" alt="">`:npH(f,info,gs)}${nx?`<span class="zn">${nx.h}</span>`:""}</button>
+    <h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h3>
+    <p class="zm">${gs[0]?`<b>${esc(gs[0])}</b> · `:""}${n} ${n===1?"time":"times"}${nv>1?`, ${nv} cinemas`:""}</p></article>`;
+}
+function zDrawer(f){
+  const {gs,line}=factsOf(f);
+  const had=cinState.exp.has(f.k); cinState.exp.add(f.k); const sh=showsH(f); if(!had) cinState.exp.delete(f.k);   // the drawer lists every cinema
+  return `<div class="zd" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zx" data-a="cin.zclose" aria-label="Close">&times;</button>
+    <div class="zdh"><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
+    <p class="zdm">${gs.length?`<b>${esc(gs.join(" / "))}</b>`:""}${line?` ${esc(line)}`:""}${f.dr?` · ${esc(f.dr)}`:""}</p>
+    ${f.sy?`<p class="syn">${esc(f.sy)}</p>`:""}</div>
+    <div class="zds">${sh}</div><a class="fl" href="${filmUrl(f.k)}">Every day, trailer and links on the film page &rsaquo;</a></div>`;
+}
+function zineH(arr){
+  if(!arr.length) return "";
+  const ord=`<span class="zl">Order</span>${[["time","By start time"],["az","A to Z"],["most","Most screenings"]].map(([v,l])=>`<button type="button" data-a="cin.zsort" data-v="${v}" aria-pressed="${ZSORT===v}">${l}</button>`).join("")}`;
+  if(ZSORT!=="time"){
+    const s=[...arr].sort(ZSORT==="az"?(a,b)=>a.t.localeCompare(b.t):(a,b)=>b.s.length-a.s.length||a.t.localeCompare(b.t));
+    return `<div class="zbar">${ord}</div><div class="zgrid">${s.map(filmZine).join("")}</div>`;
+  }
+  const band=f=>{ const m=minsOf(f.s[0].h); return m>=1260?2:m>=1020?1:0; };
+  const groups=BANDS.map((b,i)=>[b,arr.filter(f=>band(f)===i)]).filter(([,l])=>l.length);
+  const jump=groups.length>1?`<span class="zl">Jump to</span>${groups.map(([b,l])=>`<button type="button" data-a="cin.zjump" data-v="${b[0]}">${b[1]}<em>${l.length}</em></button>`).join("")}<span class="zsep"></span>`:"";
+  return `<div class="zbar">${jump}${ord}</div>`+groups.map(([b,l])=>`<section class="zband" id="zb-${b[0]}"><h4 class="zbh"><span>${b[1]}</span><small>first screening ${b[2]} · ${l.length} ${l.length===1?"film":"films"}</small></h4><div class="zgrid">${l.map(filmZine).join("")}</div></section>`).join("");
+}
+function zMark(){ document.querySelectorAll("#cinlist .zt").forEach(a=>{ const on=cinState.open.has(a.dataset.k); a.classList.toggle("on",on); const b=a.querySelector(".zp"); if(b) b.setAttribute("aria-expanded",on); }); }
+function zPlace(){   // the open film's drawer goes right under the row its poster is in, so the wall does not reshuffle
+  document.querySelectorAll("#cinlist .zd").forEach(x=>x.remove());
+  const k=[...cinState.open][0]; if(LAYOUT!=="zine"||!k) return null;
+  const tile=[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k), f=lastFilms.get(k); if(!tile||!f) return null;
+  const grid=tile.parentElement, tiles=[...grid.querySelectorAll(":scope>.zt")], cols=Math.max(1,getComputedStyle(grid).gridTemplateColumns.split(" ").length);
+  const i=tiles.indexOf(tile), end=tiles[Math.min(tiles.length-1,Math.floor(i/cols)*cols+cols-1)];
+  end.insertAdjacentHTML("afterend",zDrawer(f));
+  const d=end.nextElementSibling, r=tile.getBoundingClientRect(), g=grid.getBoundingClientRect();
+  d.style.setProperty("--cx",Math.round(r.left-g.left+r.width/2)+"px");
+  return d;
+}
+addEventListener("resize",()=>{ clearTimeout(zPlace.t); zPlace.t=setTimeout(()=>{ if(cinState.open.size) zPlace(); },150); });
+document.addEventListener("keydown",ev=>{ if(ev.key==="Escape"&&LAYOUT==="zine"&&cinState.open.size&&document.querySelector("#cinlist .zd")) ACT["cin.zclose"](); });
+const pickPic=f=>{ const i=FI[f.k]||{}; return i.st||i.ps||""; };
+function picksH(picks){   // top picks as a bill: picture, a red label, big title, the first times as ticket links
+  if(!picks.length) return "";
+  return `<div class="tpk"><h3 class="tph">Top picks</h3><div class="tpl">${picks.map(({label,f},i)=>{ const {gs}=factsOf(f), pu=pickPic(f), info=FI[f.k]||{};
+    return `<article class="tp${i===0?" big":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="tpi pc" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,i===0?900:600))}" alt=""${!info.st?' class="tall"':""}>`:`<span class="tpn">${esc(gs[0]||"Film")}</span>`}</a><span class="why">${esc(label)}</span>
+      <div class="tpb"><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p class="tpm">${esc([gs.slice(0,2).join(" / "),f.yr,f.du?f.du+" min":""].filter(Boolean).join(" · "))}</p>
+      <div class="tpt">${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener"><b>${e.h||"TBC"}</b>${esc(shortV(e.v).split(" · ")[0])}</a>`).join("")}${f.s.length>3?`<a class="mo" href="${filmUrl(f.k)}">+${f.s.length-3}</a>`:""}</div></div></article>`; }).join("")}</div></div>`;
 }
 const cardOf = f => LAYOUT==="sharp"?filmSharp(f):LAYOUT==="zine"?filmZine(f):filmCard(f);
 
@@ -2144,11 +2252,11 @@ function renderCin(){
   </div>`);
   lastFilms=new Map(arr.map(f=>[f.k,f]));
   const picks=cinPicks(arr,weekCount);
-  $("#cinpicks").innerHTML=picks.length?`<div class="pickbox"><h3>Top picks</h3><div class="picks">${picks.map(({label,f})=>`<div class="pick"><span class="why">${esc(label)}</span><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p>${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"TBC"} ${esc((e.v||"").split(" · ")[0])}</a>`).join(" · ")}</p></div>`).join("")}</div></div>`:"";
+  $("#cinpicks").innerHTML=picksH(picks); if(0) $("#cinpicks").innerHTML=picks.length?`<div class="pickbox"><h3>Top picks</h3><div class="picks">${picks.map(({label,f})=>`<div class="pick"><span class="why">${esc(label)}</span><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p>${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"TBC"} ${esc((e.v||"").split(" · ")[0])}</a>`).join(" · ")}</p></div>`).join("")}</div></div>`:"";
   const wk=CHAIN_LAST && cinState.day>CHAIN_LAST ? `<div class="cnote"><b>Why so few?</b> Most cinemas publish their programme one week at a time, usually on Monday or Tuesday. After ${fmt(CHAIN_LAST)} you only see screenings planned early, like specials and festivals. This day fills up as cinemas publish.</div>` : "";
   $("#cinlist").className=(PIC?"pic-"+PIC:"")+" look-"+LOOK;
-  $("#cinlist").innerHTML=wk+`<div class="films lay-${LAYOUT}">${arr.map(cardOf).join("")||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
-  scrollDay("#cindays"); positionThumbs(); route(false);
+  $("#cinlist").innerHTML=wk+`<div class="films lay-${LAYOUT}">${(LAYOUT==="zine"?zineH(arr):arr.map(cardOf).join(""))||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
+  scrollDay("#cindays"); positionThumbs(); route(false); zPlace();
 }
 /* preview switches */
 (()=>{ const q=new URLSearchParams(location.search); if(q.has("pic")) PIC=q.get("pic")==="off"?"":q.get("pic"); if(q.has("look")) LOOK=q.get("look"); if(q.has("layout")) LAYOUT=q.get("layout");
@@ -2333,7 +2441,10 @@ const ACT = {
   "cin.cv":(v,el)=>{ cinState.cv=el.checked; renderCin(); },
   "cin.more":v=>{ cinState.exp.add(v); swapCard(v); },
   "cin.open":v=>{ toggleIn(cinState.open,v); swapCard(v); },
-  "cin.zopen":v=>{ const was=cinState.open.has(v); cinState.open.clear(); if(!was) cinState.open.add(v); renderCin(); const a=document.querySelector(`#cinlist [data-k="${CSS.escape(v)}"]`); if(a&&!was) a.scrollIntoView({block:"nearest",behavior:"smooth"}); },
+  "cin.zopen":v=>{ const was=cinState.open.has(v); cinState.open.clear(); if(!was) cinState.open.add(v); zMark(); const d=zPlace(); if(d){ const r=d.getBoundingClientRect(); if(r.bottom>innerHeight) d.scrollIntoView({block:r.height>innerHeight*.8?"start":"end",behavior:"smooth"}); } },
+  "cin.zclose":()=>{ const k=[...cinState.open][0]; cinState.open.clear(); zMark(); zPlace(); const t=k&&[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k); if(t){ t.querySelector(".zp").focus({preventScroll:true}); const r=t.getBoundingClientRect(); if(r.top<0) t.scrollIntoView({block:"center",behavior:"smooth"}); } },
+  "cin.zsort":v=>{ ZSORT=v; cinState.open.clear(); renderCin(); },
+  "cin.zjump":v=>{ const b=document.getElementById("zb-"+v); if(b) b.scrollIntoView({behavior:"smooth",block:"start"}); },
 
   "ex.mode":v=>{ exState.view=v==="mine"?"mine":"all"; exState.map=v==="map"; renderExh(); route(false); },
   "ex.status":v=>{ exState.status=v; renderExh(); },
