@@ -2602,6 +2602,10 @@
 "p": null,
 "t": "2026-11-16"
 },
+"https://offbeat.amsterdam/event/backroom-blues-live": {
+"p": null,
+"t": "2026-12-06"
+},
 "https://offbeat.amsterdam/event/baile-da-galecta-1": {
 "p": null,
 "t": "2026-11-07"
@@ -4605,6 +4609,10 @@
 "https://offbeat.amsterdam/event/fornax-collective-at-bret": {
 "p": null,
 "t": "2026-11-21"
+},
+"https://offbeat.amsterdam/event/foto-expositie-voor-haar": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://offbeat.amsterdam/event/foto-expositie-voor-haar-1": {
 "p": null,
@@ -7018,6 +7026,10 @@
 "p": null,
 "t": "2026-11-28"
 },
+"https://offbeat.amsterdam/event/mkz-studycafe-4": {
+"p": null,
+"t": "2026-12-06"
+},
 "https://offbeat.amsterdam/event/mnek-the-bulldozer-tour": {
 "p": null,
 "t": "2026-11-28"
@@ -7085,6 +7097,10 @@
 "https://offbeat.amsterdam/event/mollis-open-table-1": {
 "p": null,
 "t": "2026-11-28"
+},
+"https://offbeat.amsterdam/event/mollis-open-table-2": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://offbeat.amsterdam/event/monday-morning-portrait-club-exposeert": {
 "p": null,
@@ -7450,6 +7466,10 @@
 "p": null,
 "t": "2026-11-08"
 },
+"https://offbeat.amsterdam/event/off-the-page-12": {
+"p": null,
+"t": "2026-12-06"
+},
 "https://offbeat.amsterdam/event/offline-hangout-speedfriending-or-genz-editie-or-live-piano-or": {
 "p": null,
 "t": "2026-11-30"
@@ -7537,6 +7557,10 @@
 "https://offbeat.amsterdam/event/onda-forte-vira-clubnight": {
 "p": null,
 "t": "2026-10-21"
+},
+"https://offbeat.amsterdam/event/onder-hoogspanning-doelen-gemist-records-verbroken": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://offbeat.amsterdam/event/ondertussen-joost-ii-sickenga": {
 "p": null,
@@ -10899,12 +10923,12 @@
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-09/vegan-taalcafe": {
-"p": null,
-"t": "2026-11-29"
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-16/vegan-taalcafe": {
 "p": "Free",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2026-10-19/bpw-woonspreekuur": {
 "p": null,
@@ -10940,7 +10964,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2026-12-14/bpw-woonspreekuur": {
 "p": "Free",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2026-12-21/bpw-woonspreekuur": {
 "p": "Free",
@@ -11024,7 +11048,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-01-14/chaos-amsterdam": {
 "p": "Free",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-01-28/chaos-amsterdam": {
 "p": "Free",
@@ -11033,6 +11057,10 @@
 "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-02-11/chaos-amsterdam": {
 "p": "Free",
 "t": "2026-11-27"
+},
+"https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2027-02-25/chaos-amsterdam": {
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/collective-grond-amsterdam/2026-10-31/benefit-event-grond-aka-day-debt": {
 "p": null,
@@ -11048,7 +11076,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/collective-grond-amsterdam/2026-12-12/happily-ever-after-grounding-continues": {
 "p": "Donation",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/dirty-immigrant-amsterdam/2026-10-30/punk-and-chaos-adm-noord-het-groene-veld": {
 "p": "Donation",
@@ -11069,6 +11097,10 @@
 "https://radar.squat.net/en/event/amsterdam/disobedient-art-school/2027-01-29/open-session-disobedient-art-school": {
 "p": "Free",
 "t": "2026-11-21"
+},
+"https://radar.squat.net/en/event/amsterdam/disobedient-art-school/2027-02-26/open-session-disobedient-art-school": {
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/dyke-march-amsterdam/2026-11-08/dyke-march-book-club-nov-8": {
 "p": "Free",
@@ -11167,12 +11199,12 @@
 "t": "2026-11-15"
 },
 "https://radar.squat.net/en/event/amsterdam/huis-vrederiks-begane-grond/2026-12-07/het-vrije-taalcafe": {
-"p": null,
-"t": "2026-11-29"
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/huis-vrederiks-begane-grond/2026-12-14/het-vrije-taalcafe": {
 "p": "Free",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-10-21/joes-salon": {
 "p": null,
@@ -11240,11 +11272,11 @@
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/dutch-language-exchange-class": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/joes-salon": {
-"p": null,
-"t": "2026-11-29"
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-09/tech-workers-coalition-public-gathering": {
 "p": "Free",
@@ -11256,7 +11288,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-16/joes-salon": {
 "p": "Free",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-17/voku-solidarity-eleonas-four-support-appeal": {
 "p": "Donation",
@@ -11264,7 +11296,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-23/dutch-language-exchange-class": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-23/joes-salon": {
 "p": "Free",
@@ -11272,11 +11304,11 @@
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-27/cleaning-day": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-30/joes-salon": {
-"p": null,
-"t": "2026-11-29"
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2027-01-06/joes-salon": {
 "p": "Free",
@@ -11424,7 +11456,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/lag/2026-12-07/anarchist-repair-cafe-end-10": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/lag/2026-12-11/lag-social-evening": {
 "p": "Donation",
@@ -11948,35 +11980,35 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-07/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-07/yoga-all-levels-all-welcome": {
 "p": null,
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-07/yoga-level-2-3-iyengar-yoga-practitioners": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-08/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-08/yoga-special-class-chronic-issues-injuries-etc": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-09/verzet-couplet-strijdliederenkoor-protest-song-choir": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-09/yoga-all-levels-all-welcome": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-10/kabra-acupuncture-cupping": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-11/good-morning-yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -12008,27 +12040,27 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-14/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-14/yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-14/yoga-level-2-3-iyengar-yoga-practitioners": {
 "p": "€5",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-15/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-15/yoga-special-class-chronic-issues-injuries-etc": {
 "p": "€5",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-16/yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-16/zine-nites-amsterdam-come-make-zines": {
 "p": "Free",
@@ -12056,11 +12088,11 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-19/kabra-acupuncture-cupping": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-21/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-21/yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -12072,7 +12104,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-22/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-22/yoga-special-class-chronic-issues-injuries-etc": {
 "p": "€5",
@@ -12112,7 +12144,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-28/kabra-herbal-treatment-massage": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-28/yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -12127,28 +12159,28 @@
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-29/yoga-special-class-chronic-issues-injuries-etc": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-30/yoga-all-levels-all-welcome": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-31/kabra-acupuncture-cupping": {
 "p": null,
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-01/good-morning-yoga-all-levels-all-welcome": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-01/queer-latin-dance-night": {
 "p": "Free",
 "t": "2026-12-01"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-01/yoga-level-2-3-iyengar-yoga-practitioners": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-04/yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -12196,15 +12228,15 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-15/good-morning-yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-15/yoga-level-2-3-iyengar-yoga-practitioners": {
 "p": "€5",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-18/yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-18/yoga-level-2-3-iyengar-yoga-practitioners": {
 "p": "€5",
@@ -12212,7 +12244,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-19/yoga-special-class-chronic-issues-injuries-etc": {
 "p": "€5",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-20/verzet-couplet-strijdliederenkoor-protest-song-choir": {
 "p": null,
@@ -12331,12 +12363,12 @@
 "t": "2026-11-28"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-19/good-morning-yoga-all-levels-all-welcome": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-19/yoga-level-2-3-iyengar-yoga-practitioners": {
-"p": null,
-"t": "2026-11-29"
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-22/yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -12349,6 +12381,18 @@
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-23/yoga-special-class-chronic-issues-injuries-etc": {
 "p": "€5",
 "t": "2026-12-04"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-24/yoga-all-levels-all-welcome": {
+"p": "€5",
+"t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-26/good-morning-yoga-all-levels-all-welcome": {
+"p": "€5",
+"t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/nieuwland/2027-02-26/yoga-level-2-3-iyengar-yoga-practitioners": {
+"p": "€5",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2026-10-16/stepmother-lukas-simonis-jeroen-visser-bill-gilonis-dirk-bruinsma": {
 "p": null,
@@ -12482,6 +12526,10 @@
 "p": null,
 "t": "2026-11-29"
 },
+"https://radar.squat.net/en/event/amsterdam/occii/2026-12-06/pretty-ontregeld-findom-london-blanco-teta-buenos-aires-dj-kleine": {
+"p": null,
+"t": "2026-12-06"
+},
 "https://radar.squat.net/en/event/amsterdam/occii/2026-12-07/zach-rowden-us-eli-wendler-us-urall-be-maj-rachel": {
 "p": null,
 "t": "2026-12-01"
@@ -12504,11 +12552,15 @@
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2026-12-19/neptune-us-sgg-records-polarized": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/occii/2027-01-15/ver-hu-retorsion-hu-bloed-imra": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2027-01-16/wrong-man-be-fear-sin-de-exhale-leap-faith-de-flyssa-flys": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2027-01-23/ragdawl-presents-split-tape-album-release-w-medicines-lifeless-past": {
 "p": null,
@@ -12529,6 +12581,14 @@
 "https://radar.squat.net/en/event/amsterdam/occii/2027-02-20/minute-made-music-3-w-ibelisse-guardia-ferragutti-mola-sylla": {
 "p": null,
 "t": "2026-12-04"
+},
+"https://radar.squat.net/en/event/amsterdam/occii/2027-02-26/burca-death-wrath-los-anus-ep-release-live-burca-show-pony-tzu-ni": {
+"p": null,
+"t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/occii/2027-02-27/pretty-ugly-lionstorm-pretty-ugly-sweetened-iced-tea": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/ot301-studio/2026-10-16/zoutmus-album-release-party": {
 "p": "€5",
@@ -12783,12 +12843,12 @@
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-06/vlaggen-voor-palestina-oost": {
-"p": null,
-"t": "2026-11-29"
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-09/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-13/vlaggen-voor-palestina-oost": {
 "p": "Free",
@@ -12796,7 +12856,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-16/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-20/vlaggen-voor-palestina-oost": {
 "p": "Free",
@@ -12812,7 +12872,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2026-12-30/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-03/vlaggen-voor-palestina-oost": {
 "p": "Free",
@@ -12832,11 +12892,11 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-17/vlaggen-voor-palestina-oost": {
 "p": "Free",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-20/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-24/vlaggen-voor-palestina-oost": {
 "p": "Free",
@@ -12852,7 +12912,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-03/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-07/vlaggen-voor-palestina-oost": {
 "p": "Free",
@@ -12868,11 +12928,19 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-17/vlaggen-voor-palestina-west": {
 "p": null,
-"t": "2026-11-28"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-21/vlaggen-voor-palestina-oost": {
 "p": "Free",
 "t": "2026-12-04"
+},
+"https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-24/vlaggen-voor-palestina-west": {
+"p": null,
+"t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-28/vlaggen-voor-palestina-oost": {
+"p": "Free",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vondelbunker/2026-10-16/genre-bending-evening": {
 "p": "Free",
@@ -13084,7 +13152,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-15/abc-community-bike-repair": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-16/wtf-queer-wednesday": {
 "p": null,
@@ -13092,7 +13160,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-16/wtf-queer-wednesday-community-strip-night": {
 "p": null,
-"t": "2026-11-28"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-17/aaah-anarchist-action-assistance-hour": {
 "p": null,
@@ -13100,7 +13168,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-21/amsterdam-street-medics": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-23/wtf-queer-wednesday": {
 "p": null,
@@ -13112,7 +13180,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-28/amsterdam-street-medics": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/vrije-bond-amsterdam/2026-10-22/amsterdam-stad-van-rebellen-bloednacht-van": {
 "p": "Free",
@@ -13151,12 +13219,12 @@
 "t": "2026-11-29"
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2026-12-07/we-are-backgood-yoga": {
-"p": null,
-"t": "2026-11-29"
+"p": "Donation",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2026-12-14/we-are-backgood-yoga": {
-"p": "Donation",
-"t": "2026-11-14"
+"p": null,
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2026-12-21/we-are-backgood-yoga": {
 "p": "Donation",
@@ -13176,7 +13244,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2027-01-18/we-are-backgood-yoga": {
 "p": "Donation",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2027-01-25/we-are-backgood-yoga": {
 "p": "Donation",
@@ -13228,7 +13296,7 @@
 },
 "https://radar.squat.net/en/event/littleelfevents/2026-12-13/ironic-curtain-comedy-club": {
 "p": "Free",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/event/littleelfevents/2026-12-20/nutty-anitas-presents-amsterdam-magic-show": {
 "p": "€5",
@@ -13340,7 +13408,7 @@
 },
 "https://radar.squat.net/en/node/585688": {
 "p": "Donation",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/585689": {
 "p": "Donation",
@@ -13362,13 +13430,17 @@
 "p": "Donation",
 "t": "2026-11-28"
 },
+"https://radar.squat.net/en/node/585694": {
+"p": "Donation",
+"t": "2026-12-06"
+},
 "https://radar.squat.net/en/node/586340": {
 "p": null,
 "t": "2026-11-07"
 },
 "https://radar.squat.net/en/node/586341": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/587930": {
 "p": null,
@@ -13408,11 +13480,11 @@
 },
 "https://radar.squat.net/en/node/587939": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/587940": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/587941": {
 "p": null,
@@ -13424,7 +13496,7 @@
 },
 "https://radar.squat.net/en/node/587943": {
 "p": null,
-"t": "2026-11-29"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/587944": {
 "p": null,
@@ -13432,7 +13504,7 @@
 },
 "https://radar.squat.net/en/node/587945": {
 "p": null,
-"t": "2026-11-28"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/587946": {
 "p": null,
@@ -13445,6 +13517,10 @@
 "https://radar.squat.net/en/node/587948": {
 "p": null,
 "t": "2026-12-04"
+},
+"https://radar.squat.net/en/node/587949": {
+"p": null,
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/596391": {
 "p": null,
@@ -13520,11 +13596,11 @@
 },
 "https://radar.squat.net/en/node/598500": {
 "p": "Donation",
-"t": "2026-11-14"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/598501": {
 "p": "Donation",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/598502": {
 "p": "Donation",
@@ -13560,7 +13636,7 @@
 },
 "https://radar.squat.net/en/node/598510": {
 "p": "Donation",
-"t": "2026-11-15"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/598511": {
 "p": "Donation",
@@ -13601,6 +13677,10 @@
 "https://radar.squat.net/en/node/598520": {
 "p": "Donation",
 "t": "2026-12-04"
+},
+"https://radar.squat.net/en/node/598521": {
+"p": "Donation",
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/600089": {
 "p": "Free",
@@ -13672,7 +13752,7 @@
 },
 "https://radar.squat.net/en/node/604583": {
 "p": null,
-"t": "2026-11-28"
+"t": "2026-12-06"
 },
 "https://radar.squat.net/en/node/604893": {
 "p": "Free",
