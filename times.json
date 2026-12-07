@@ -3,6 +3,10 @@
 "h": "20:00",
 "chk": "2026-11-29"
 },
+"https://gashouder.nl/programma/liquicity": {
+"none": true,
+"chk": "2026-12-07"
+},
 "https://gashouder.nl/programma/ziggy-alberts": {
 "none": true,
 "chk": "2026-12-06"
@@ -2458,6 +2462,10 @@
 "https://www.cinetol.nl/events/abel-ghekiere": {
 "h": "20:00",
 "chk": "2026-10-11"
+},
+"https://www.cinetol.nl/events/alexander-stewart": {
+"h": "20:30",
+"chk": "2026-12-07"
 },
 "https://www.cinetol.nl/events/alexandra-alden-hana-fatur": {
 "h": "20:00",
@@ -5475,6 +5483,19 @@
 },
 "chk": "2026-11-27"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/the-tree-of-life": {
+"dates": {
+"2026-12-16": {
+"h": "11:45",
+"eh": "14:03"
+},
+"2026-12-21": {
+"h": "12:00",
+"eh": "14:18"
+}
+},
+"chk": "2026-12-07"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/then-now-next": {
 "dates": {
 "2026-10-23": {
@@ -5547,6 +5568,19 @@
 }
 },
 "chk": "2026-11-09"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/uncle-boonmee-who-can-recall-his-past-lives": {
+"dates": {
+"2026-12-14": {
+"h": "10:00",
+"eh": "11:54"
+},
+"2026-12-16": {
+"h": "10:15",
+"eh": "12:09"
+}
+},
+"chk": "2026-12-07"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/under-the-flags-the-sun": {
 "dates": {
@@ -5633,6 +5667,15 @@
 }
 },
 "chk": "2026-11-29"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winters-tale-een-klassiek-sprookje-voor-4-1": {
+"dates": {
+"2026-12-14": {
+"h": "18:00",
+"eh": "19:00"
+}
+},
+"chk": "2026-12-07"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/woezel-and-pip-de-musical": {
 "dates": {

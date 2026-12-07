@@ -1437,19 +1437,28 @@
 "v": 4
 },
 "amongst friends": {
+"bd": "/mNPvFuHp4OBMYk0kNN3yuv04PnU.jpg",
+"ca": "Steve Parlavecchio, Joseph Lindsey, Patrick McGaw, Mira Sorvino",
 "dr": "Rob Weiss",
 "du": 88,
 "gn": [
 "Crime",
 "Drama"
 ],
+"im": "tt0106264",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/8m5sVAIu1zKX1JWXM4Zio9IzhXI.jpg",
+"sf": "Andy, Billy and Trevor are three friends living the life of privilege on Long Island. Out of boredom, the inseparable trio are drawn into the action of the of the gangster criminal world inhabited by Andy's bookie grandfather.",
 "sy": "Andy, Billy and Trevor are three friends living the life of privilege on Long Island. Out of boredom, the inseparable trio are drawn into the action of the of the gangster criminal world inhabited by Andy's…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-09",
+"tmid": 77041,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 1993
 },
@@ -1746,6 +1755,18 @@
 "tmdb": true,
 "tried": "2026-12-03",
 "v": 4
+},
+"andré rieu s 2026 christmas concert let it snow": {
+"dr": "",
+"du": 162,
+"lg": [],
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
 },
 "anomalisa 2015 strings of imagination": {
 "tm4": true,
@@ -2990,20 +3011,29 @@
 "yr": 2026
 },
 "böse spiele rimini sparta": {
+"ca": "Georg Friedrich, Hans-Michael Rehberg, Michael Thomas",
 "dr": "Ulrich Seidl",
 "du": 205,
 "gn": [
 "Drama"
 ],
+"im": "tt26083046",
 "lg": [
 "de",
 "it",
 "ro"
 ],
+"ol": "de",
+"pp": "/7V8U8hiLlwyjOmsGgvy7KlrQxTR.jpg",
+"sf": "In Rimini (2022) and Sparta (2022), Ulrich Seidl followed the lives of two brothers, Richie and Ewald, respectively. The former is a crooner long past his prime yet still beloved by hordes of late-middle-aged female fans who can also buy his sexual attention; the latter is a technician living in Romania and wrestling with his pedophile desires. These two tales were supposed to be told in one film – and now they finally are! The result offers a staggeringly different experience of the narrative(s). It's far more cerebral, above all a work of ideas.",
 "sy": "In Rimini (2022) and Sparta (2022), Ulrich Seidl followed the lives of two brothers, Richie and Ewald, respectively. The former is a crooner long past his prime yet still beloved by hordes of late-middle-aged…",
 "tm4": true,
+"tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-14",
+"tmid": 1073451,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 2023
 },
@@ -5027,8 +5057,10 @@
 },
 "de burgermeester halsema en de hoofdstad": {
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tried": "2026-12-07",
 "v": 4
 },
 "de club van sinterklaas film paniek in het pietendorp": {
@@ -5495,6 +5527,14 @@
 "tried": "2026-12-02",
 "v": 4,
 "yr": 2026
+},
+"dikke dik 3 dikkie dik krijgt bezoek": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
 },
 "dikkie dik 3 dikkie dik krijgt bezoek": {
 "bd": "/sEIuh01YzU02OHjJxCqAkPOu28q.jpg",
@@ -6705,6 +6745,31 @@
 "v": 4,
 "yr": 2025
 },
+"eng subs violette": {
+"bd": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+"ca": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud, Anouk Grinberg",
+"dr": "Jean-Pierre Jeunet",
+"du": 138,
+"gn": [
+"Drama"
+],
+"im": "tt29122074",
+"lg": [
+"fr"
+],
+"ol": "fr",
+"pp": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+"sf": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+"sy": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1421967,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
+},
 "eng subs yellow letters": {
 "dr": "Ilker Çatak",
 "du": 127,
@@ -7101,6 +7166,34 @@
 "tmdb": true,
 "tried": "2026-11-10",
 "v": 4
+},
+"expat meetup the diary of a chambermaid": {
+"bd": "/maVfxNUGus0zp91UahYt9GGpZO1.jpg",
+"ca": "Ana Dumitrașcu, Mélanie Thierry, Arnaud Baudoin, Marie Rivière",
+"dr": "Radu Jude",
+"du": 94,
+"gn": [
+"Drama",
+"Comedy"
+],
+"im": "tt38785098",
+"lg": [
+"en",
+"fr",
+"ro"
+],
+"ol": "fr",
+"pp": "/vktQLUEEjg1KZhXfDINqxZNB29x.jpg",
+"sf": "A young Romanian woman living in France works for a French family and joins a theatre company who are adapting Octave Mirbeau's The Diary of a Chambermaid.",
+"sy": "A young Romanian woman living in France works for a French family and joins a theatre company who are adapting Octave Mirbeau's The Diary of a Chambermaid.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1472813,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
 },
 "eye art film prize": {
 "tm5": true,
@@ -7964,6 +8057,34 @@
 "v": 4,
 "yr": 2026
 },
+"fjord english subs": {
+"bd": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+"ca": "Sebastian Stan, Renate Reinsve, Lisa Carlehed, Ellen Dorrit Petersen",
+"dr": "Cristian Mungiu",
+"du": 146,
+"gn": [
+"Drama"
+],
+"im": "tt35410859",
+"lg": [
+"en",
+"no",
+"ro"
+],
+"ol": "ro",
+"pp": "/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+"rt": 7.3,
+"sf": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+"sy": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1401459,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
+},
 "flamenco sketches": {
 "tm5": true,
 "tmdb": true,
@@ -8535,6 +8656,34 @@
 "tried": "2026-11-13",
 "v": 4,
 "yr": 1956
+},
+"girly pop presents 13 going on 30 2004 incl introduction": {
+"bd": "/ld7UTOGzZSxIMbuYsb6eQ6QdN4h.jpg",
+"ca": "Jennifer Garner, Mark Ruffalo, Judy Greer, Andy Serkis",
+"dr": "Gary Winick",
+"du": 98,
+"gn": [
+"Comedy",
+"Fantasy",
+"Romance"
+],
+"im": "tt0337563",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/iNZdSIfhSCMtRILDNyhLn8UKeSG.jpg",
+"rt": 6.8,
+"sf": "After total humiliation at her thirteenth birthday party, Jenna Rink wants to just hide until she's thirty. Thanks to some magic wishing dust, Jenna's prayer has been answered. With a knockout body, a fabulous wardrobe, an athlete boyfriend, a dream job, and superstar friends, this can't be a better life. But soon Jenna realizes that adult life isn’t as easy as she hoped for.",
+"sy": "After total humiliation at her thirteenth birthday party, Jenna Rink wants to just hide until she's thirty. Thanks to some magic wishing dust, Jenna's prayer has been answered. With a knockout body, a fabulous…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 10096,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2004
 },
 "girly pop presents jennifer s body 2009 incl introduction": {
 "dr": "Karyn Kusama",
@@ -11619,6 +11768,32 @@
 "v": 3,
 "yr": 2026
 },
+"ink": {
+"bd": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+"ca": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison",
+"dr": "Danny Boyle",
+"du": 116,
+"gn": [
+"Drama",
+"History"
+],
+"im": "tt37967547",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+"sf": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+"sy": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1532610,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
+},
 "insidious out of the further": {
 "dr": "Jacob Chase",
 "du": 106,
@@ -12152,6 +12327,33 @@
 "tmdb": true,
 "tried": "2026-12-03",
 "v": 4
+},
+"jumanji open world": {
+"bd": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+"ca": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan",
+"dr": "Jake Kasdan",
+"du": 121,
+"gn": [
+"Adventure",
+"Comedy",
+"Fantasy"
+],
+"im": "tt26735127",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+"sf": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+"sy": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1260649,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
 },
 "just look up": {
 "dr": "Emma Wall, Betsy Hershey",
@@ -14081,6 +14283,14 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-10-28",
+"v": 4
+},
+"louis hothothot two family portraits": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
 "v": 4
 },
 "love": {
@@ -17508,6 +17718,34 @@
 "v": 4,
 "yr": 1990
 },
+"preview a talent for murder": {
+"bd": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+"ca": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson",
+"dr": "Anton Corbijn",
+"du": 106,
+"gn": [
+"Thriller",
+"Drama",
+"Crime"
+],
+"im": "tt14129116",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+"rt": 7.2,
+"sf": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
+"sy": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1084409,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
+},
 "preview amarga navidad": {
 "tm5": true,
 "tmdb": true,
@@ -17904,6 +18142,14 @@
 "tried": "2026-12-03",
 "v": 4,
 "yr": 2001
+},
+"racing johnny": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
 },
 "radiant mountain": {
 "dr": "Miguel Moraes Cabral",
@@ -18918,6 +19164,14 @@
 "v": 4,
 "yr": 2022
 },
+"scream behemoth": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
+},
 "scream coward": {
 "tm5": true,
 "tmdb": true,
@@ -19259,6 +19513,32 @@
 "tried": "2026-11-09",
 "v": 4,
 "yr": 2026
+},
+"sherman s march": {
+"bd": "/ce8iO3sSv4CCoesn3uiSQXofkbM.jpg",
+"ca": "Ross McElwee, Dede McElwee, Patricia Rendleman, Charleen Swansea",
+"dr": "Ross McElwee",
+"du": 155,
+"gn": [
+"Documentary"
+],
+"im": "tt0091943",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/55YscDYNXdffYwDGMrpveqnsa9d.jpg",
+"rt": 6.3,
+"sf": "Documentarian Ross McElwee originally set out to make a travelogue of sorts tracing General William T. Sherman's infamous scorched-earth march through the Confederacy in the latter stages of the Civil War. Instead, haunted by a recent breakup with a girlfriend, McElwee ends up documenting his progress -- or lack thereof -- in starting a new relationship. His journey then becomes one of self-reflection and self-discovery rather than a historical/sociological exploration.",
+"sy": "Documentarian Ross McElwee originally set out to make a travelogue of sorts tracing General William T. Sherman's infamous scorched-earth march through the Confederacy in the latter stages of the Civil War.…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 41480,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 1985
 },
 "short": {
 "tm4": true,
@@ -19745,6 +20025,14 @@
 "v": 4,
 "yr": 2022
 },
+"special youri": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
+},
 "species": {
 "dr": "Roger Donaldson",
 "du": 108,
@@ -20151,6 +20439,14 @@
 "tried": "2026-12-03",
 "v": 4,
 "yr": 1996
+},
+"surprise classic": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
 },
 "surprise screening 2": {
 "tm5": true,
@@ -22503,6 +22799,34 @@
 "v": 4,
 "yr": 2002
 },
+"the machine girl": {
+"bd": "/iHwZL5pehrFhSISA9pXFErrLuNf.jpg",
+"ca": "Minase Yashiro, Asami, Yuya Ishikawa, Kentarō Shimazu",
+"dr": "Noboru Iguchi",
+"du": 96,
+"gn": [
+"Action",
+"Adventure",
+"Comedy"
+],
+"im": "tt1050160",
+"lg": [
+"ja"
+],
+"ol": "ja",
+"pp": "/ln2ld7e5BwNqcBgUO7lqaBtAsuh.jpg",
+"rt": 6.0,
+"sf": "The life of a young, Japanese schoolgirl is destroyed when her family is killed by a Ninja-Yakuza family. Her hand cut off, she replaces it with various machines-of-death, and seeks revenge.",
+"sy": "The life of a young, Japanese schoolgirl is destroyed when her family is killed by a Ninja-Yakuza family. Her hand cut off, she replaces it with various machines-of-death, and seeks revenge.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 13964,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2008
+},
 "the magic city birmingham according to sun ra 2025": {
 "dr": "Guillaume Maupin, Pablo Guarise",
 "du": 97,
@@ -22559,6 +22883,8 @@
 "yr": 1999
 },
 "the mayor halsema amsterdam": {
+"bd": "/cFxF8zRbsv2CcICYpFIOa7K4Oqw.jpg",
+"ca": "Femke Halsema",
 "dr": "Mijke de Jong",
 "du": 79,
 "gn": [
@@ -22568,10 +22894,16 @@
 "nl",
 "en"
 ],
+"ol": "nl",
+"pp": "/mSJR3BHWAOlwkmTi17eV4TdESgy.jpg",
+"sf": "Amsterdam mayor Femke Halsema was followed for a year by filmmaker Mijke de Jong, from crisis meetings to television interviews and from public appearances to closed-door sessions, as the right to protest clashed with public safety.",
 "sy": "Amsterdam mayor Femke Halsema was followed for a year by filmmaker Mijke de Jong, from crisis meetings to television interviews and from public appearances to closed-door sessions, as the right to protest…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-28",
+"tmid": 1796430,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 2026
 },
@@ -22599,6 +22931,34 @@
 "tmdb": true,
 "tried": "2026-11-07",
 "v": 4
+},
+"the moment": {
+"bd": "/lQUsfSUcai6ZOHQHgobSlF0IDUV.jpg",
+"ca": "Charli xcx, Alexander Skarsgård, Rosanna Arquette, Hailey Benton Gates",
+"dr": "Aidan Zamiri",
+"du": 103,
+"gn": [
+"Music",
+"Comedy",
+"Thriller"
+],
+"im": "tt35524793",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/dYgCgTqqMnWdsnP2XirdcFB28ch.jpg",
+"rt": 6.2,
+"sf": "A rising pop sensation navigates fame and industry pressures while preparing for her arena tour debut, revealing the transformation of underground culture into mainstream success.",
+"sy": "A rising pop sensation navigates fame and industry pressures while preparing for her arena tour debut, revealing the transformation of underground culture into mainstream success.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1422562,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
 },
 "the moths the flame": {
 "dr": "Kevin Contento",
@@ -22804,6 +23164,32 @@
 "v": 4,
 "yr": 2026
 },
+"the pearl button": {
+"bd": "/yfk8GEw5AflJUeuPagD2478lGhY.jpg",
+"ca": "Patricio Guzmán, Martín G. Calderón, Gabriela Paterito, Gabriel Salazar",
+"dr": "Patricio Guzmán",
+"du": 82,
+"gn": [
+"Documentary"
+],
+"im": "tt4377864",
+"lg": [
+"es"
+],
+"ol": "es",
+"pp": "/g0Vwz4s8Uhm2M9QhA95oh307Mke.jpg",
+"rt": 6.9,
+"sf": "The ocean contains the history of all humanity. The sea holds all the voices of the earth and those that come from outer space. Water receives impetus from the stars and transmits it to living creatures. Water, the longest border in Chile, also holds the secret of two mysterious buttons which were found on its ocean floor. Chile, with its 2,670 miles of coastline and the largest archipelago in the world, presents a supernatural landscape. In it are volcanoes, mountains and glaciers. In it are the voices of the Patagonian Indigenous people, the first English sailors and also those of its political prisoners. Some say that water has memory. This film shows that it also has a voice.",
+"sy": "The ocean contains the history of all humanity. The sea holds all the voices of the earth and those that come from outer space. Water receives impetus from the stars and transmits it to living creatures.…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 319994,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2015
+},
 "the plague": {
 "dr": "Charlie Polinger",
 "du": 95,
@@ -22840,6 +23226,29 @@
 "tried": "2026-11-02",
 "v": 4,
 "yr": 2004
+},
+"the ponds": {
+"dr": "Patrick McLennan, Samuel Smith",
+"du": 76,
+"gn": [
+"Documentary"
+],
+"im": "tt7702314",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/hlBRy7EyebGqJU7HM7XZpD20fkc.jpg",
+"sf": "Twelve months spent following the year-round swimmers who frequent the Men's, Ladies' and Mixed Ponds on Hampstead Heath, London - unique bathing spots in which people have taken the waters since the days of Byron, Keats and John Constable.",
+"sy": "Twelve months spent following the year-round swimmers who frequent the Men's, Ladies' and Mixed Ponds on Hampstead Heath, London - unique bathing spots in which people have taken the waters since the days of…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 576896,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2019
 },
 "the portrait of a lady": {
 "bd": "/8Dc6WVeJjJcl9muNJmuuoOgkiB7.jpg",
@@ -23206,6 +23615,42 @@
 "tried": "2026-12-03",
 "v": 4,
 "yr": 2019
+},
+"the snowman magisch familieconcert met live orkest 4": {
+"bd": "/rfBUlspOpxPavxrhkhvzlBlwfD8.jpg",
+"ca": "Michael Fassbender, Rebecca Ferguson, Charlotte Gainsbourg, Jonas Karlsson",
+"dr": "Tomas Alfredson",
+"du": 119,
+"gn": [
+"Crime",
+"Thriller",
+"Mystery"
+],
+"im": "tt1758810",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/mKsQ8KMOk0VBX26Ev0Lj6EmfGJu.jpg",
+"rt": 5.2,
+"sf": "Detective Harry Hole investigates the disappearance of a woman whose pink scarf is found wrapped around an ominous looking snowman.",
+"sy": "Detective Harry Hole investigates the disappearance of a woman whose pink scarf is found wrapped around an ominous looking snowman.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 372343,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2017
+},
+"the snowman met live muziek 4 in de duif": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
 },
 "the social reckoning": {
 "dr": "Aaron Sorkin",
@@ -23798,6 +24243,33 @@
 "tried": "2026-11-09",
 "v": 4
 },
+"this is spinal tap": {
+"bd": "/a3FaHEGActk76BeCBingyOvEqnm.jpg",
+"ca": "Christopher Guest, Michael McKean, Harry Shearer, Rob Reiner",
+"dr": "Rob Reiner",
+"du": 82,
+"gn": [
+"Comedy",
+"Music"
+],
+"im": "tt0088258",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+"rt": 7.4,
+"sf": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real.",
+"sy": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 11031,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 1984
+},
 "this is spinal tap 1984": {
 "dr": "Rob Reiner",
 "du": 82,
@@ -23965,18 +24437,27 @@
 "yr": 1982
 },
 "tin castle": {
+"bd": "/Akqa9HFQA7PeVbX6BaG1eKP4kQL.jpg",
+"ca": "Pa O’Reilly, Lisa O’Reilly, Sean O’Reilly, Paddy O’Reilly",
 "dr": "Alexander Murphy",
 "du": 106,
 "gn": [
 "Documentary"
 ],
+"im": "tt42053546",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/lP7zQ5kahNSjRvNy6tCiUcN4xHP.jpg",
+"sf": "Along a long-forgotten road, the O’Reillys live in a rundown trailer stranded in the middle of the fields. Pa’, Lisa, and their ten children weather the seasons in their tin castle, heirs to a way of life on borrowed time. Under threat of eviction, their tenuous balance falters, yet – steadfast in their tradition – they resist. The children laugh, the dogs bark, the trailer holds on – but for how long?",
 "sy": "Along a long-forgotten road, the O’Reillys live in a rundown trailer stranded in the middle of the fields. Pa’, Lisa, and their ten children weather the seasons in their tin castle, heirs to a way of life on…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-25",
+"tmid": 1666146,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 2026
 },
@@ -25144,18 +25625,27 @@
 "yr": 2026
 },
 "violette": {
+"bd": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+"ca": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud, Anouk Grinberg",
 "dr": "Jean-Pierre Jeunet",
 "du": 138,
 "gn": [
 "Drama"
 ],
+"im": "tt29122074",
 "lg": [
 "fr"
 ],
+"ol": "fr",
+"pp": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+"sf": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
 "sy": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-11-16",
+"tmid": 1421967,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 2026
 },
@@ -26310,6 +26800,31 @@
 "tmdb": true,
 "tried": "2026-12-04",
 "v": 4
+},
+"zejtune": {
+"bd": "/rA1r1uxD6bTtd7IbvBe5DoOvM2g.jpg",
+"ca": "Michela Farrugia, Nenu Borg, Frida Cauchi, Michael Azzopardi",
+"dr": "Alex Camilleri",
+"du": 108,
+"gn": [
+"Drama"
+],
+"im": "tt35746577",
+"lg": [
+"mt"
+],
+"ol": "mt",
+"pp": "/LocCeo7mZ0PBibKioNjJwPHihb.jpg",
+"sf": "Mar is ready to leave the tiny island of Malta behind, and her estranged mother's death gives her the perfect way out: an inheritance of valuable farmland that she can sell. But when greedy relatives contest her claim, Mar's plans hit a snag. As she fights to secure her future, Mar meets Nenu, a spirited troubadour whose vibrant folk songs, rooted in Malta's ancient għana tradition, awaken emotions she's long buried.",
+"sy": "Mar is ready to leave the tiny island of Malta behind, and her estranged mother's death gives her the perfect way out: an inheritance of valuable farmland that she can sell. But when greedy relatives contest…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1611903,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
 },
 "zur lage": {
 "dr": "Barbara Albert, Michael Glawogger",

@@ -3960,6 +3960,12 @@
 "q": "name",
 "area": "West"
 },
+"Kazerne Reigersbos": {
+"lat": 52.29565,
+"lon": 4.97442,
+"q": "name",
+"area": "Zuidoost"
+},
 "Keizersgracht 127": {
 "skip": true,
 "q": "not found"
@@ -4353,6 +4359,10 @@
 "q": "addr",
 "area": "Zuid"
 },
+"MS De Jordaan": {
+"skip": true,
+"q": "not found"
+},
 "MUD Jeans Brandstore": {
 "lat": 52.37443,
 "lon": 4.88993,
@@ -4576,6 +4586,10 @@
 "lon": 4.87707,
 "q": "name",
 "area": "Zuid"
+},
+"Moychay Tea Culture Club": {
+"skip": true,
+"q": "not found"
 },
 "Mozes en Aäronkerk": {
 "lat": 52.36826,
@@ -5945,6 +5959,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Salonboot Prins van Oranje": {
+"lat": 52.40017,
+"lon": 4.87711,
+"q": "name",
+"area": "West"
+},
 "Sample": {
 "skip": true,
 "q": "not found"
@@ -6138,6 +6158,10 @@
 "lon": 4.8835,
 "q": "name",
 "area": "Centrum"
+},
+"Soeverein": {
+"skip": true,
+"q": "not found"
 },
 "Sofitel Legend The Grand Amsterdam": {
 "skip": true,
@@ -6434,6 +6458,12 @@
 "lon": 4.89247,
 "q": "name",
 "area": "Zuid"
+},
+"Stones Cafe Leidseplein": {
+"lat": 52.3639,
+"lon": 4.88366,
+"q": "addr",
+"area": "Centrum"
 },
 "Stoom (aan boord van de Kapitein Anna)": {
 "skip": true,
@@ -7009,6 +7039,10 @@
 "lon": 4.91071,
 "q": "name",
 "area": "Noord"
+},
+"The Tunnel & Co.": {
+"skip": true,
+"q": "not found"
 },
 "The Village": {
 "skip": true,
