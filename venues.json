@@ -1175,6 +1175,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Buurthuis Lydia": {
+"lat": 52.39658,
+"lon": 4.91657,
+"q": "name",
+"area": "Noord"
+},
 "Buurthuis NoLimit": {
 "lat": 52.32345,
 "lon": 4.97223,
@@ -3095,6 +3101,12 @@
 "q": "name",
 "area": "Noord"
 },
+"Garage Notweg": {
+"lat": 52.36306,
+"lon": 4.80118,
+"q": "name",
+"area": "Nieuw-West"
+},
 "Garnalenkerk": {
 "skip": true,
 "q": "not found"
@@ -4898,6 +4910,12 @@
 "lon": 4.91871,
 "q": "name",
 "area": "Noord"
+},
+"Notweg Garage": {
+"lat": 52.36306,
+"lon": 4.80118,
+"q": "name",
+"area": "Nieuw-West"
 },
 "Nowhere": {
 "skip": true,
