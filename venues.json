@@ -8038,6 +8038,12 @@
 "q": "name",
 "area": "Nieuw-West"
 },
+"in- Amsterdam Centraal": {
+"lat": 52.3789,
+"lon": 4.90058,
+"q": "name",
+"area": "Centrum"
+},
 "in- Station Amsterdam": {
 "lat": 52.36093,
 "lon": 4.93324,
