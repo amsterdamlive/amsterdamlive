@@ -332,6 +332,14 @@
 "t": "2026-11-29",
 "tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11839699"
 },
+"https://debalie.nl/programma/gedaagd-voor-genocide-12-01-2027/": {
+"p": "from €11,50",
+"pd": {
+"stadspas": "€9,75"
+},
+"t": "2026-12-07",
+"tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840184"
+},
 "https://debalie.nl/programma/israels-landgrab-in-lebanon-10-12-2026/": {
 "p": "from €11",
 "pd": {
@@ -552,6 +560,14 @@
 "https://desering.org/event/de-serings-community-halloween-bash": {
 "p": null,
 "t": "2026-10-24"
+},
+"https://desering.org/event/de-serings-holiday-dinner": {
+"p": null,
+"t": "2026-12-07"
+},
+"https://desering.org/event/de-serings-holiday-dinner---copy": {
+"p": null,
+"t": "2026-12-07"
 },
 "https://desering.org/event/dreaming--worldbuilding": {
 "p": null,
@@ -1165,6 +1181,10 @@
 "https://mezrab.nl/events/beatskebab/": {
 "p": "€10",
 "t": "2026-11-14"
+},
+"https://mezrab.nl/events/bohemian-balkannight/": {
+"p": null,
+"t": "2026-12-07"
 },
 "https://mezrab.nl/events/book-launch-rasha-hilwi/": {
 "p": null,
@@ -16619,6 +16639,10 @@
 "p": "€17,50",
 "t": "2026-11-21"
 },
+"https://www.cinetol.nl/events/louk-cato-bonny-blaring": {
+"p": "€11,50",
+"t": "2026-12-07"
+},
 "https://www.cinetol.nl/events/loveth-besamoh-i-love-you-honey-bunny": {
 "p": "€18",
 "t": "2026-11-07"
@@ -20053,6 +20077,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/leenalchi": {
 "p": "from €23,20",
 "t": "2026-11-07"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/legendes-muziek-en-wijn-uit-de-bergen-van-noord-italie": {
+"p": "from €5",
+"t": "2026-12-07"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lelo": {
 "p": null,

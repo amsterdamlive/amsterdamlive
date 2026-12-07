@@ -4436,19 +4436,28 @@
 "yr": 2023
 },
 "control 2007": {
+"bd": "/dwxdn3ppDAn7QtaLlhGDEErWfg9.jpg",
+"ca": "Sam Riley, Samantha Morton, Alexandra Maria Lara, Joe Anderson",
 "dr": "Anton Corbijn",
 "du": 122,
 "gn": [
 "Drama"
 ],
+"im": "tt0421082",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/jOJiaOhwrDdwqTRZvZOhbndqHGp.jpg",
 "rt": 7.5,
+"sf": "The story of Joy Division’s lead singer Ian Curtis, from his schoolboy days in 1973 to his suicide on the eve of the band's first American tour in 1980.",
 "sy": "The story of Joy Division’s lead singer Ian Curtis, from his schoolboy days in 1973 to his suicide on the eve of the band's first American tour in 1980.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
 "tmdb": true,
-"tried": "2026-10-28",
+"tmid": 5708,
+"tried": "2026-12-07",
 "v": 4,
 "yr": 2007
 },
@@ -15982,6 +15991,33 @@
 "tried": "2026-10-22",
 "v": 4
 },
+"national theatre live fleabag": {
+"bd": "/h3StNE0j4jc1qFt88t7IR2w4wVm.jpg",
+"ca": "Phoebe Waller-Bridge",
+"dr": "Vicky Jones",
+"du": 80,
+"gn": [
+"Comedy",
+"Drama"
+],
+"im": "tt10702760",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/oW2pgmj05KsXDNHRpQDm7YZWuEv.jpg",
+"rt": 7.8,
+"sf": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag suddenly finds herself with nothing to lose.",
+"sy": "Fleabag may seem oversexed, emotionally unfiltered and self-obsessed, but that's just the tip of the iceberg. With family and friendships under strain and a guinea pig café struggling to keep afloat, Fleabag…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 620350,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2019
+},
 "nature": {
 "dr": "Artavazd Peleshian",
 "du": 62,
@@ -25625,6 +25661,31 @@
 "yr": 2026
 },
 "violette": {
+"bd": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+"ca": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud, Anouk Grinberg",
+"dr": "Jean-Pierre Jeunet",
+"du": 138,
+"gn": [
+"Drama"
+],
+"im": "tt29122074",
+"lg": [
+"fr"
+],
+"ol": "fr",
+"pp": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
+"sf": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
+"sy": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 1421967,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2026
+},
+"violette eng subs": {
 "bd": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
 "ca": "Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud, Anouk Grinberg",
 "dr": "Jean-Pierre Jeunet",

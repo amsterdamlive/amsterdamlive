@@ -818,6 +818,19 @@
 "t": "Rodrigo y Gabriela",
 "u": "https://www.paradiso.nl/en/program/rodrigo-y-gabriela/2895335"
 },
+"2895991": {
+"chk": "2026-12-07",
+"d": "2026-11-26",
+"en": "2026-11-26T20:45:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-26T18:45:00+01:00",
+"status": "EventScheduled",
+"t": "Seb Lowe + Kate couriel",
+"u": "https://www.paradiso.nl/en/program/seb-lowe/2895991"
+},
 "2896215": {
 "chk": "2026-11-29",
 "d": "2027-04-09",
@@ -921,6 +934,19 @@
 "status": "EventPostponed",
 "t": "Pongo",
 "u": "https://www.paradiso.nl/en/program/pongo/2896697"
+},
+"2896732": {
+"chk": "2026-12-07",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Genesis Owusu + MAHA",
+"u": "https://www.paradiso.nl/en/program/genesis-owusu/2896732"
 },
 "2896797": {
 "chk": "2026-11-29",
@@ -1130,6 +1156,19 @@
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
 },
+"2903089": {
+"chk": "2026-12-07",
+"d": "2026-11-25",
+"en": "2026-11-25T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-25T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "NAFT",
+"u": "https://www.paradiso.nl/en/program/naft/2903089"
+},
 "2904370": {
 "chk": "2026-12-07",
 "d": "2026-11-27",
@@ -1286,6 +1325,19 @@
 "t": "Dubioza Kolektiv",
 "u": "https://www.paradiso.nl/en/program/dubioza-kolektiv/2908030"
 },
+"2908034": {
+"chk": "2026-12-07",
+"d": "2026-11-25",
+"en": "2026-11-25T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-25T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Greek",
+"u": "https://www.paradiso.nl/en/program/greek/2908034"
+},
 "2908360": {
 "chk": "2026-12-07",
 "d": "2026-12-04",
@@ -1441,6 +1493,19 @@
 "status": "EventPostponed",
 "t": "Tonique & Man",
 "u": "https://www.paradiso.nl/en/program/tonique-man/2912968"
+},
+"2913007": {
+"chk": "2026-12-07",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Boy Harsher + Choir Boy, Curses",
+"u": "https://www.paradiso.nl/en/program/boy-harsher/2913007"
 },
 "2913084": {
 "chk": "2026-11-29",
@@ -3222,6 +3287,19 @@
 "status": "EventScheduled",
 "t": "Thijs Boontjes",
 "u": "https://www.paradiso.nl/en/program/thijs-boontjes/2942861"
+},
+"2942875": {
+"chk": "2026-12-07",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Luca St",
+"u": "https://www.paradiso.nl/en/program/luca-st/2942875"
 },
 "2942879": {
 "chk": "2026-11-29",
@@ -5497,6 +5575,19 @@
 "status": "EventScheduled",
 "t": "TIF",
 "u": "https://www.paradiso.nl/en/program/tif/2956088"
+},
+"2956092": {
+"chk": "2026-12-07",
+"d": "2027-02-06",
+"en": "2027-02-06T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": "€25,70",
+"room": null,
+"so": 0,
+"st": "2027-02-06T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Kuru",
+"u": "https://www.paradiso.nl/en/program/kuru/2956092"
 },
 "2956126": {
 "chk": "2026-12-02",
