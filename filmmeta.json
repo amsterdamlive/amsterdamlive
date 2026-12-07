@@ -17592,6 +17592,32 @@
 "v": 4,
 "yr": 1966
 },
+"persona re release": {
+"bd": "/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg",
+"ca": "Bibi Andersson, Liv Ullmann, Margaretha Krook, Gunnar Björnstrand",
+"dr": "Ingmar Bergman",
+"du": 85,
+"gn": [
+"Drama"
+],
+"im": "tt0060827",
+"lg": [
+"sv"
+],
+"ol": "sv",
+"pp": "/cl0HEZT8UfzLqaMrYTvGNHOfPYj.jpg",
+"rt": 8.1,
+"sf": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never receiving any answer.",
+"sy": "A young nurse, Alma, is put in charge of Elisabeth Vogler: an actress who is seemingly healthy in all respects, but will not talk. As they spend time together, Alma speaks to Elisabeth constantly, never…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 797,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 1966
+},
 "pesta babi kolonialisme in onze tijd": {
 "tm5": true,
 "tmdb": true,
@@ -24792,6 +24818,14 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2026
+},
+"traces of hope": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
 },
 "trainspotting": {
 "bd": "/Aw0z8bUhGljT0ots6udf1MTLEMi.jpg",

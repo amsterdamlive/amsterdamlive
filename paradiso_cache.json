@@ -766,6 +766,19 @@
 "t": "Tramhaus",
 "u": "https://www.paradiso.nl/en/program/tramhaus/2893793"
 },
+"2894184": {
+"chk": "2026-12-07",
+"d": "2026-11-25",
+"en": "2026-11-25T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-25T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Koosje",
+"u": "https://www.paradiso.nl/en/program/koosje-joao/2894184"
+},
 "2894261": {
 "chk": "2026-11-29",
 "d": "2027-03-23",
@@ -1884,6 +1897,19 @@
 "t": "Ibibio Sound Machine",
 "u": "https://www.paradiso.nl/en/program/ibibio-sound-machine/2924678"
 },
+"2925090": {
+"chk": "2026-12-07",
+"d": "2026-11-25",
+"en": "2026-11-25T20:15:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-25T18:15:00+01:00",
+"status": "EventScheduled",
+"t": "Peper & Zuur?! Srefidensi editie",
+"u": "https://www.paradiso.nl/en/program/peper-zuur-srefidensi-editie/2925090"
+},
 "2925145": {
 "chk": "2026-11-29",
 "d": "2027-03-05",
@@ -2871,6 +2897,19 @@
 "status": "EventScheduled",
 "t": "Joy Oladokun",
 "u": "https://www.paradiso.nl/en/program/joy-oladokun/2938675"
+},
+"2938680": {
+"chk": "2026-12-07",
+"d": "2026-11-24",
+"en": "2026-11-24T22:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-24T20:00:00+01:00",
+"status": "EventScheduled",
+"t": "Yaeger",
+"u": "https://www.paradiso.nl/en/program/yaeger/2938680"
 },
 "2938868": {
 "chk": "2026-11-29",
@@ -5640,6 +5679,19 @@
 "status": "EventScheduled",
 "t": "Priya Ragu MADRAS Tour",
 "u": "https://www.paradiso.nl/en/program/priya-ragu-madras-tour/2956258"
+},
+"2956279": {
+"chk": "2026-12-07",
+"d": "2027-03-17",
+"en": "2027-03-17T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": "€24,70",
+"room": null,
+"so": 0,
+"st": "2027-03-17T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Absolutely: Paracosm the Tour + special guest NOAH NOAH",
+"u": "https://www.paradiso.nl/en/program/absolutely/2956279"
 },
 "2956373": {
 "chk": "2026-11-29",

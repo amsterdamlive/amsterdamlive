@@ -5497,6 +5497,12 @@
 "q": "addr",
 "area": "Oost"
 },
+"Pong Amsterdam": {
+"lat": 52.37175,
+"lon": 4.84565,
+"q": "name",
+"area": "West"
+},
 "Pong: Pingpongbar": {
 "lat": 52.37175,
 "lon": 4.84565,
