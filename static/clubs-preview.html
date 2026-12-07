@@ -1394,62 +1394,32 @@ body.mapopen #totop{display:none}
 #pvbar button{all:unset;cursor:pointer;padding:4px 8px;border:1.5px solid var(--ink);background:#fff;font:700 12px var(--body)}
 #pvbar button.on{background:var(--ink);color:#fff}
 #pvbar small{flex-basis:100%;font:600 11.5px/1.35 var(--body)}
-/* ===== line-up you can play ===== */
+/* ===== line-up ===== */
 .ev .lu{display:block;margin-top:4px;font:700 12.5px/1.4 var(--body);color:var(--soft)}
-.ev .lu .ln{all:unset;cursor:default;white-space:nowrap;display:inline;margin-right:11px}
-.ev .lu button.ln{cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:5px;flex:none;width:auto;min-width:0;vertical-align:baseline}
-.ev .lu button.ln::before{content:"";width:0;height:0;border-left:7px solid var(--hred);border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
-.ev .lu button.ln:hover{color:var(--hred)}
-.ev .lu button.ln.now{color:var(--hred)}
-.ev .lu button.ln.now::before{border:0;width:7px;height:9px;background:linear-gradient(90deg,var(--hred) 0 2.5px,transparent 2.5px 4.5px,var(--hred) 4.5px)}
-.ev .lu button.ln:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
-body.pv-flyer .ev .lu{font:400 15px/1.35 var(--display);letter-spacing:.02em;text-transform:uppercase;color:#8a847c}
-body.pv-flyer .ev .lu .ln+.ln::after{content:none}
-body.pv-flyer .ev .lu .ln{margin-right:0}body.pv-flyer .ev .lu .sl{display:inline!important;color:#c9c2b7;margin:0 8px}
-body:not(.pv-flyer) .ev .lu .sl{display:none}
-/* ===== night bar ===== */
+.ev .lu .ln{white-space:nowrap;margin-right:11px}
+.ev .lu .sl{display:none}
+body.pv-flyer .ev .lu{margin-top:5px;font:400 16px/1.3 var(--display);letter-spacing:.025em;text-transform:uppercase;color:var(--ink)}
+body.pv-flyer .ev .lu .ln{margin-right:0}
+body.pv-flyer .ev .lu .sl{display:inline;color:var(--hred);margin:0 7px}
+/* ===== club title ===== */
+body.pv-ttl .ev.clubn .tt{font:400 20px/1.08 var(--display);text-transform:uppercase;letter-spacing:.015em}
+/* ===== night bar: line ===== */
 .ev .nb{display:none}
-body.pv-bar .ev .nb{display:block;position:relative;height:6px;margin-top:8px;max-width:340px;background:repeating-linear-gradient(90deg,#e3ddd4 0 1px,transparent 1px 12.5%),#f1ede6}
-.ev .nb i{position:absolute;top:0;bottom:0;background:var(--ink)}
-.ev .nb i.open{background:linear-gradient(90deg,var(--ink) 70%,transparent)}
-.ev .nb em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--hred)}
-.ev .nb u{position:absolute;top:9px;font:700 9.5px/1 var(--body);color:var(--soft);text-decoration:none;transform:translateX(-50%)}
-body.pv-bar .ev.clubn .mid{padding-bottom:10px}
-/* ===== after dark ===== */
-body.pv-dark .ev.clubn{background:var(--ink)!important;border-top-color:#333}
-body.pv-dark .ev.clubn .tt,body.pv-dark .ev.clubn .lu button.ln{color:#fff}
-body.pv-dark .ev.clubn .t{color:#FF5A4F}
-body.pv-dark .ev.clubn p,body.pv-dark .ev.clubn .lu{color:#b9b2a8}
-body.pv-dark .ev.clubn .vlink{text-decoration-color:#666}
-body.pv-dark .ev.clubn .pr{color:#fff}
-body.pv-dark .ev.clubn .ib svg{stroke:#fff;color:#fff}
-body.pv-dark .ev.clubn .lu button.ln::before{border-left-color:#FF5A4F}
-body.pv-dark .ev.clubn .nb{background:repeating-linear-gradient(90deg,#3a3634 0 1px,transparent 1px 12.5%),#2a2625}
-body.pv-dark .ev.clubn .nb i{background:#fff}
-body.pv-dark .ev.clubn .nb i.open{background:linear-gradient(90deg,#fff 70%,transparent)}
-/* ===== the player ===== */
-#lplay{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);color:#fff;border-top:4px solid var(--hred);padding:10px 14px 12px;display:none;box-shadow:0 -4px 0 rgba(0,0,0,.08)}
-#lplay.on{display:block;animation:lpin .18s ease-out}
-@keyframes lpin{from{transform:translateY(100%)}to{transform:none}}
-#lplay .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
-#lplay .who{min-width:0}
-#lplay .who small{display:block;font:800 10px/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#FF5A4F}
-#lplay .who b{display:block;font:400 26px/1.02 var(--display);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#lplay .who span{display:block;font:600 12px/1.4 var(--body);color:#b9b2a8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#lplay .ctl{display:flex;gap:6px;align-items:center}
-#lplay .ctl button,#lplay .ctl a{all:unset;cursor:pointer;height:34px;padding:0 10px;display:grid;place-items:center;border:1.5px solid #fff;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff}
-#lplay .ctl button:hover,#lplay .ctl a:hover{background:#fff;color:var(--ink)}
-#lplay .ctl .x{border:0;font:400 30px/1 var(--body);padding:0 4px}
-#lplay .ctl .x:hover{background:none;color:#FF5A4F}
-#lplay .fr{grid-column:1/-1;background:#fff;height:20px}
-#lplay iframe{display:block;width:100%;height:20px;border:0}
-#lplay .cr{grid-column:1/-1;font:600 11px var(--body);color:#8f887f}
-#lplay .cr a{color:#d8d1c7}
-body.lp-on{padding-bottom:120px}body.lp-on #totop{display:none}
-@media(max-width:700px){html.agbar #lplay{bottom:var(--barh,46px)}}
-@media(max-width:600px){#lplay .who b{font-size:22px}#lplay .ctl a{display:none}}
+body.pv-bar-line .ev .nb.nl{display:block;position:relative;height:3px;margin:10px 0 16px;max-width:300px;background:#e9e3da}
+.ev .nb.nl i{position:absolute;top:-1.5px;bottom:-1.5px;background:var(--ink)}
+.ev .nb.nl i.open{background:linear-gradient(90deg,var(--ink) 55%,rgba(21,18,19,0))}
+.ev .nb.nl em{position:absolute;top:-4px;height:10px;width:2px;margin-left:-1px;background:var(--hred)}
+.ev .nb.nl u{position:absolute;top:10px;font:700 9px/1 var(--body);letter-spacing:.04em;color:#a39c92;text-decoration:none;transform:translateX(-50%)}
+.ev .nb.nl u.m{color:var(--hred)}
+/* ===== night bar: blocks, one per hour ===== */
+body.pv-bar-blocks .ev .nb.nk{display:flex;align-items:center;gap:2px;margin:8px 0 1px;font:700 9px/1 var(--body);letter-spacing:.04em;color:#a39c92}
+.ev .nb.nk s{display:block;width:9px;height:9px;background:#ece6dd;text-decoration:none}
+.ev .nb.nk s.on{background:var(--ink)}
+.ev .nb.nk s.fade{background:repeating-linear-gradient(135deg,var(--ink) 0 1.5px,#ece6dd 1.5px 3.5px)}
+.ev .nb.nk em{display:block;width:2px;height:13px;background:var(--hred);margin:0 2px}
+.ev .nb.nk b{font-weight:700;margin-right:5px}.ev .nb.nk b+s{margin-left:0}.ev .nb.nk s+b{margin:0 0 0 5px}
 /* ===== film door ===== */
-.zd .zst{grid-column:1/-1;display:none;position:relative;aspect-ratio:21/8;background:#000 center/cover no-repeat;border:1.5px solid var(--ink);text-decoration:none;filter:grayscale(.15) contrast(1.05)}
+.zd .zst{grid-column:1/-1;display:none;position:relative;aspect-ratio:3/1;max-height:270px;background:#000 center/cover no-repeat;border:1.5px solid var(--ink);text-decoration:none;filter:grayscale(.15) contrast(1.05)}
 body.pv-door-still .zd .zst{display:block}
 .zd .zst span{position:absolute;left:14px;bottom:12px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:7px 12px 7px 10px;font:400 19px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
 .zd .zst span::before{content:"";border-left:13px solid var(--hred);border-top:8px solid transparent;border-bottom:8px solid transparent}
@@ -1529,7 +1499,7 @@ body.pv-door-still .zd .fl,body.pv-door-stamp .zd .fl{display:none}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
 <script type="module">
-const PV={flyer:false,bar:false,dark:false,door:"now",club:true}; let SC={}; const PLAY={ev:null,names:[],k:-1};   /* preview only */
+const PV={flyer:false,ttl:false,bar:"off",door:"still",club:true};   /* preview only */
 const CONTACT_EMAIL = "__CONTACT__";
 const DATA = await fetch("events.json", {cache:"no-cache"}).then(r=>r.json());
 const ALLEV = DATA.events.filter(e => /[\p{L}\p{N}]/u.test(e.t || ""));
@@ -2318,7 +2288,7 @@ const CIN_SHOWN=3;
 /* What you hear and read at this screening: Dutch dub, or the subtitle language(s). Nothing when there are no subtitles. */
 const subH = e => e.dub ? '<em class="sub dub" title="Dubbed into Dutch">NL dub</em>' : (e.sb&&e.sb.length ? `<em class="sub" title="Subtitles: ${esc(langNames(e.sb))}">${esc(e.sb.map(x=>x.toUpperCase()).join("+"))} subs</em>` : "");
 const sent = t => { t=(t||"").trim(); if(!/(\.\.\.|…)$/.test(t)) return t; const i=Math.max(t.lastIndexOf(". "),t.lastIndexOf("! "),t.lastIndexOf("? ")); return i>40?t.slice(0,i+1):t; };   // a cut-off synopsis ends at its last full sentence
-const filmUrl = k => "film.html#"+encodeURIComponent(k);
+const filmUrl = k => "film-preview.html#"+encodeURIComponent(k);
 const imgUrl = (u,w) => !u ? "" : /imgix\.net/.test(u) ? `${u}?w=${w}&auto=format,compress` : u;
 /* Pictures on the cards. PIC: "" (none), "still" or "poster". LOOK: "copy" (photocopy) or "colour". */
 let PIC="poster", LOOK="copy";   // Gil's pick (2 Dec): poster, photocopy
@@ -2837,7 +2807,6 @@ setTimeout(refresh,300);
 
 
 /* ===== preview only ===== */
-fetch("sc-preview.json").then(r=>r.ok?r.json():{}).then(d=>{ SC=d||{}; render(); }).catch(()=>{});
 function lineup(e){
   let raw="";
   if(e.s==="ra" && e.b) raw=e.b;
@@ -2848,56 +2817,46 @@ function lineup(e){
 function luH(e,i){
   const names=lineup(e);
   if(!names.length) return e.b?`<p class="bl">${esc(e.b)}</p>`:"";
-  const playing=PLAY.ev===e;
-  return `<p class="lu">${names.map((n,j)=>(j?'<span class="sl">/</span>':"")+(SC[n]?`<button type="button" class="ln${playing&&PLAY.names[PLAY.k]===n?" now":""}" data-a="pv.play" data-v="${i}|${esc(n)}" aria-label="Listen to ${esc(n)}">${esc(n)}</button>`:`<span class="ln">${esc(n)}</span>`)).join("")}</p>`;
+  return `<p class="lu">${names.map((n,j)=>(j?'<span class="sl">/</span>':"")+`<span class="ln">${esc(n)}</span>`).join("")}</p>`;
 }
 function nbH(e){
   if(typeOf(e)!=="club" || !e.h) return "";
-  const m=h=>{ let x=+h.slice(0,2)*60+ +h.slice(3,5); if(x<600) x+=1440; return x; };   // the bar runs 18:00 to 10:00
+  const m=h=>{ let x=+h.slice(0,2)*60+ +h.slice(3,5); if(x<600) x+=1440; return x; };   // the night runs 18:00 to 10:00
   const a=m(e.h), b=e.eh?Math.max(m(e.eh),a+30):null, L=1080, W=960;
   const l=Math.max(0,(a-L)/W*100), r=b?Math.min(100,(b-L)/W*100):Math.min(100,l+22);
-  return `<div class="nb" aria-hidden="true"><i class="${b?"":"open"}" style="left:${l}%;width:${r-l}%"></i><em style="left:37.5%"></em><u style="left:0">18</u><u style="left:37.5%">00</u><u style="left:75%">06</u><u style="left:100%">10</u></div>`;
+  const line=`<div class="nb nl" aria-hidden="true"><i class="${b?"":"open"}" style="left:${l}%;width:${r-l}%"></i><em style="left:37.5%"></em><u style="left:0">18</u><u class="m" style="left:37.5%">00</u><u style="left:75%">06</u><u style="left:100%">10</u></div>`;
+  const h0=Math.min(18,Math.floor(a/60)), cells=[];
+  for(let h=h0; h<34; h++){
+    const s0=h*60, cov=Math.max(0,Math.min(b??a+60,s0+60)-Math.max(a,s0));
+    let c=cov>=30?"on":"";
+    if(!b && s0>=a+60 && s0<a+240) c="fade";
+    if(h===24) cells.push("<em></em>");
+    cells.push(`<s class="${c}"></s>`);
+  }
+  const blocks=`<div class="nb nk" aria-hidden="true"><b>${String(h0).padStart(2,"0")}</b>${cells.join("")}<b>10</b></div>`;
+  return line+blocks;
 }
 function doorStill(f){
   const info=FI[f.k]||{}, pic=info.st||info.ps;
   if(!pic) return "";
   return `<a class="zst" href="${filmUrl(f.k)}" style="background-image:url('${esc(imgUrl(pic,900))}')"><span>${info.tr?"Trailer":"Film page"}</span></a>`;
 }
-function lpDraw(){
-  const box=$("#lplay"), e=PLAY.ev, n=PLAY.names[PLAY.k];
-  if(!e||!n){ box.classList.remove("on"); document.body.classList.remove("lp-on"); box.innerHTML=""; return; }
-  const url=SC[n], more=PLAY.names.length>1;
-  const src="https://w.soundcloud.com/player/?url="+encodeURIComponent(url)+"&color=%23c23a35&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false";
-  const d=parse(e.d);
-  box.innerHTML=`<div class="in"><div class="who"><small>Listen</small><b>${esc(n)}</b><span>${esc(e.t)} · ${esc(e.v.split(" · ")[0])} · ${DW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}</span></div>
-    <div class="ctl"><a href="${esc(url)}" target="_blank" rel="noopener">SoundCloud &#8599;</a>${more?`<button type="button" data-a="pv.next" aria-label="Next artist of this night">Next &rsaquo;</button>`:""}<button type="button" class="x" data-a="pv.stop" aria-label="Close player">&times;</button></div>
-    <div class="fr"><iframe allow="autoplay" title="${esc(n)} on SoundCloud" src="${src}"></iframe></div></div>`;
-  box.classList.add("on"); document.body.classList.add("lp-on");
-}
 function pvApply(){
-  const b=document.body; b.classList.toggle("pv-flyer",PV.flyer); b.classList.toggle("pv-bar",PV.bar); b.classList.toggle("pv-dark",PV.dark);
-  b.classList.remove("pv-door-now","pv-door-still","pv-door-stamp"); b.classList.add("pv-door-"+PV.door);
+  const b=document.body; b.classList.toggle("pv-flyer",PV.flyer); b.classList.toggle("pv-ttl",PV.ttl);
+  b.classList.remove("pv-bar-off","pv-bar-line","pv-bar-blocks","pv-door-now","pv-door-still","pv-door-stamp"); b.classList.add("pv-bar-"+PV.bar); b.classList.add("pv-door-"+PV.door);
   document.querySelectorAll("#pvbar button[data-pv]").forEach(x=>{ const [k,v]=x.dataset.pv.split(":"); x.classList.toggle("on", v===undefined?!!PV[k]:String(PV[k])===v); });
 }
 document.addEventListener("click",ev=>{
   const p=ev.target.closest("#pvbar button[data-pv]");
   if(p){ const [k,v]=p.dataset.pv.split(":"); if(v===undefined) PV[k]=!PV[k]; else PV[k]=v==="true"?true:v==="false"?false:v; pvApply(); if(k==="club") render(); return; }
-  const a=ev.target.closest("[data-a^='pv.']"); if(!a) return;
-  ev.preventDefault(); ev.stopPropagation();
-  if(a.dataset.a==="pv.play"){ const [i,n]=a.dataset.v.split("|"); const e=VISIBLE[+i]; PLAY.ev=e; PLAY.names=lineup(e).filter(x=>SC[x]); PLAY.k=PLAY.names.indexOf(n); }
-  else if(a.dataset.a==="pv.next"){ PLAY.k=(PLAY.k+1)%PLAY.names.length; }
-  else { PLAY.ev=null; PLAY.names=[]; PLAY.k=-1; }
-  lpDraw(); document.querySelectorAll(".ev .lu button.ln.now").forEach(x=>x.classList.remove("now"));
-  if(PLAY.ev){ const cur=PLAY.names[PLAY.k]; document.querySelectorAll(".ev .lu button.ln").forEach(x=>{ const [i,n]=x.dataset.v.split("|"); if(VISIBLE[+i]===PLAY.ev && n===cur) x.classList.add("now"); }); }
 },true);
 document.body.insertAdjacentHTML("afterbegin",`<div id="pvbar"><b>Preview</b>
   <span class="g"><span>Show</span><button data-pv="club:true">Club nights only</button><button data-pv="club:false">Everything</button></span>
+  <span class="g"><span>Club title</span><button data-pv="ttl:false">As now</button><button data-pv="ttl:true">Flyer</button></span>
   <span class="g"><span>Line-up</span><button data-pv="flyer:false">Plain</button><button data-pv="flyer:true">Flyer</button></span>
-  <span class="g"><span>Night bar</span><button data-pv="bar:false">Off</button><button data-pv="bar:true">On</button></span>
-  <span class="g"><span>Club rows</span><button data-pv="dark:false">Light</button><button data-pv="dark:true">Black</button></span>
-  <span class="g"><span>Film page way in</span><button data-pv="door:now">As now</button><button data-pv="door:still">Big still</button><button data-pv="door:stamp">Stamp</button></span>
-  <small>Tap a name with a red ▶ to listen. Line-ups are RA's. SoundCloud matches here are guessed by name for this preview only; the real version uses the SoundCloud link on each RA artist profile.</small></div>`);
-document.body.insertAdjacentHTML("beforeend",`<div id="lplay" aria-live="polite"></div>`);
+  <span class="g"><span>Night bar</span><button data-pv="bar:off">Off</button><button data-pv="bar:line">Line</button><button data-pv="bar:blocks">Blocks</button></span>
+  <span class="g"><span>Film page way in</span><button data-pv="door:now">As now</button><button data-pv="door:still">Big still</button></span>
+  <small>Line-ups are RA's. Film pages open the new version: poster in colour, the still stays photocopy.</small></div>`);
 pvApply();
 </script>
 <script>
