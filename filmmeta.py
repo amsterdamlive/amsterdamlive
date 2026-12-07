@@ -85,21 +85,41 @@ def _queer(d):
     return any(k.get("name", "").lower() in QUEER_KW for k in kws)
 
 
-def from_tmdb(title, key, year=None):
+VIDEO_LANGS = "en,null,nl,fr,de,es,it,pt,ja,ko,zh,tr,hi,da,sv,no,fi,pl,ru,ar,fa,he"
+
+
+def _trailer(vids, lang=None):
+    """YouTube key of the best trailer: a trailer before a teaser, official first, English, then the film's own language."""
+    rs = [v for v in (vids or {}).get("results", []) if v.get("site") == "YouTube" and v.get("key") and v.get("type") in ("Trailer", "Teaser")]
+    if not rs: return None
+    rank = lambda v: (v["type"] != "Trailer", not v.get("official"), {"en": 0, lang: 1}.get(v.get("iso_639_1"), 2))
+    return sorted(rs, key=rank)[0]["key"]
+
+
+def tmdb_trailer(tmid, key, lang=None):
+    """Only the trailer, for films matched before trailers were looked up (tm8)."""
+    hdr = [f"Authorization: Bearer {key}"] if len(key) > 40 else []
+    q = "" if hdr else f"&api_key={key}"
+    return _trailer(_get(f"https://api.themoviedb.org/3/movie/{tmid}/videos?include_video_language={VIDEO_LANGS}{q}", hdr), lang)
+
+
+def from_tmdb(title, key, year=None, dutch_only=False):
     """TMDB facts for an exact title match. With a known year, only a film from that year (give or take one) is taken,
     so a remake or a namesake never lends its poster or synopsis."""
     hdr = [f"Authorization: Bearer {key}"] if len(key) > 40 else []
     q = "" if hdr else f"&api_key={key}"
     base = "https://api.themoviedb.org/3"
-    for v in variants(title):
-        s = _get(f"{base}/search/movie?query={urllib.parse.quote(v)}{q}", hdr)
+    # English titles first, then Dutch ones (a Dutch release is listed under its Dutch title: Juf Braaksel, Bumba, ...)
+    tries = ([] if dutch_only else [(v, "") for v in variants(title)]) + [(v, "&language=nl-NL") for v in variants(title)]
+    for v, lang in tries:
+        s = _get(f"{base}/search/movie?query={urllib.parse.quote(v)}{lang}{q}", hdr)
         want = norm(v)
         hits = [m for m in (s.get("results") or [])[:6] if want in (norm(m.get("title", "")), norm(m.get("original_title", "")))]
         if year:
             hits = [m for m in hits if (m.get("release_date") or "")[:4].isdigit() and abs(int(m["release_date"][:4]) - int(year)) <= 1]
         hit = hits[0] if hits else None
         if not hit: time.sleep(0.25); continue
-        d = _get(f"{base}/movie/{hit['id']}?append_to_response=credits,keywords{q}", hdr)
+        d = _get(f"{base}/movie/{hit['id']}?append_to_response=credits,keywords,videos&include_video_language={VIDEO_LANGS}{q}", hdr)
         yr = (d.get("release_date") or "")[:4]
         dirs = [c["name"] for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"][:2]
         if d.get("runtime") and yr:
@@ -117,6 +137,7 @@ def from_tmdb(title, key, year=None):
                     **({"sf": _short(d["overview"], 900)} if d.get("overview") else {}),
                     **({"ca": ", ".join(cast)} if cast else {}),
                     **({"ol": d["original_language"]} if d.get("original_language") else {}),
+                    **({"yt": t} if (t := _trailer(d.get("videos"), d.get("original_language"))) else {}),
                     "tmid": d.get("id")}
         time.sleep(0.25)
     return None
@@ -130,8 +151,9 @@ def _short(t, n=210):
 
 
 FIELDS = ("yr", "du", "dr", "lg", "gn", "rt", "sy", "qr")
-EXTRAS = ("pp", "bd", "im", "sf", "ca", "ol", "tmid")   # film page only: poster, still, IMDb id, full synopsis, cast, original language
+EXTRAS = ("pp", "bd", "im", "sf", "ca", "ol", "tmid", "yt")   # film page only: poster, still, IMDb id, full synopsis, cast, original language, YouTube trailer
 EXTRA_MAX = int(os.environ.get("FILMMETA_EXTRA_MAX", "120"))   # older titles get the extras a batch per full refresh (tm7)
+TM8_MAX = int(os.environ.get("FILMMETA_TM8_MAX", "150"))       # older titles: trailer, or a second search under the Dutch title (tm8)
 
 
 def enrich(events, today):
@@ -140,7 +162,7 @@ def enrich(events, today):
     except Exception: cache = {}
     key = os.environ.get("TMDB_API_KEY", "").strip()
     now = today.isoformat()
-    todo, seen, nregen, nextra = [], set(), 0, 0
+    todo, seen, nregen, nextra, n8 = [], set(), 0, 0, 0
     run = lambda e: e.get("ed") and e["ed"] != e["d"]   # a festival or long run, not one film: no film info (it matched the wrong film)
     for e in events:
         if e.get("c") != "film" or run(e): continue
@@ -151,7 +173,9 @@ def enrich(events, today):
         nregen += 1 if regen else 0
         extra = bool(key and c and c.get("tmdb") and not c.get("tm7") and nextra < EXTRA_MAX)   # poster, IMDb id, full synopsis
         nextra += 1 if extra else 0
-        if c and not regen and not extra and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
+        tm8 = bool(key and c and c.get("tmdb") and c.get("tm7") and not c.get("tm8") and n8 < TM8_MAX)   # trailer, or the Dutch title
+        n8 += 1 if tm8 else 0
+        if c and not regen and not extra and not tm8 and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
             if c.get("yr") or (today - datetime.date.fromisoformat(c.get("tried", now))).days < RETRY_AFTER_DAYS: continue
         seen.add(k); todo.append((k, e["t"]))
     done = 0
@@ -167,8 +191,20 @@ def enrich(events, today):
                     if m.get(f) and not c.get(f): c[f] = m[f]
                 for f in EXTRAS:
                     if m.get(f): c[f] = m[f]
+        elif key and not c.get("tm8"):
+            if c.get("tmid"):
+                t = tmdb_trailer(c["tmid"], key, c.get("ol"))
+                if t: c["yt"] = t
+            else:
+                m = from_tmdb(title, key, c.get("yr"), dutch_only=True)
+                if m:
+                    for f in FIELDS:
+                        if m.get(f) and not c.get(f): c[f] = m[f]
+                    for f in EXTRAS:
+                        if m.get(f): c[f] = m[f]
+            time.sleep(0.25)
         c.update({"tried": now, "tmdb": bool(key), "v": 4})
-        if key: c["tm5"] = c["tm6"] = c["tm7"] = True
+        if key: c["tm5"] = c["tm6"] = c["tm7"] = c["tm8"] = True
         cache[k] = c
         done += 1
     for e in events:

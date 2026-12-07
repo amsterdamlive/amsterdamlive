@@ -174,13 +174,15 @@ DUTCH_ALWAYS = {"delamar"}
 
 def clean(e):
     e["t"] = re.sub(r"\]?\s*\((?:/|https?://)[^)]*\)", "", e.get("t", "")).strip().rstrip("]").lstrip("[").strip()
+    e["t"] = re.sub(r"(?i)^(.+?)\s+(?:w/|with)\s*(?:\1|tba|tbc|tbd)\.?$", r"\1", e["t"])     # 'Ambrosia w/ Ambrosia', 'TWOFACED w/ TBA'
     if e.get("v"): e["v"] = re.split(r"\*\*|\n", e["v"])[0].strip()
     if e.get("p") in ("€0", "€ 0", "€0,-", "0"): e["p"] = "Free"
     for k in list(e):
         if e[k] in (None, "", []): del e[k]
     return e
 
-CANCELLED = re.compile(r"\((?:cancelled|canceled|geannuleerd|afgelast)\)|\b(?:cancelled|geannuleerd|afgelast)\s*[:!]", re.I)
+CANCELLED = re.compile(r"\((?:cancelled|canceled|geannuleerd|afgelast)\)|\b(?:cancelled|canceled|geannuleerd|afgelast)\s*[:!]"
+                       r"|^\W*(?:cancelled|canceled|geannuleerd|afgelast)\b\W|\W(?:cancelled|canceled|geannuleerd|afgelast)\W*$", re.I)
 
 def run(key, fn, *args):
     try:
@@ -400,6 +402,94 @@ def merge_protests(out):
     if merged: print(f"  merged {merged} protests listed by more than one agenda")
     return keep
 
+# One event listed by two sources: RA and the club's own site, or I amsterdam and the theatre ('Pornceptual' 23:59
+# and 'Pornceptual w/ I-RO, Nene H & Tekna' 23:00 at Parallel). Same day, same venue, overlapping times and clearly
+# the same title = one event. The venue's own listing is kept; RA, then the alternative agendas, then I amsterdam fill gaps.
+RANK = {"ra": 1, "iamsterdam": 3}
+NIGHT_NOISE = TITLE_NOISE | set("club night nights nacht party feest invites invite all long allnight b2b dj djs and en or of for by on to "
+                                 "edition editie friday saturday sunday vrijdag zaterdag zondag vol part guests guest records sessions session tour album release "
+                                 "hosted host bar40 concert show voorstelling sold out uitverkocht new".split())
+VENUE_NOISE = set("the de het theater theatre club cafe café bar amsterdam zaal hall room main grote kleine studio studios koninklijk noord oost west zuid zuidoost "
+                  "centrum nieuw nieuwe bijlmer huis house galerie gallery museum kerk church library bibliotheek centre center space stage podium garden tuin park".split())
+
+def _night_words(t): return {w for w in re.findall(r"[a-z0-9à-ÿ]+", t.lower()) if w not in NIGHT_NOISE and (len(w) >= 3 or w.isdigit())}
+def _segs(v): return {x for x in (re.sub(r"[^a-z0-9]", "", w.lower()) for w in v.split(" · ")) if x}
+def _venue_words(v): return {w for w in re.findall(r"[a-z0-9à-ÿ]+", v.lower()) if w not in VENUE_NOISE and len(w) >= 4}
+
+def same_venue(a, b):
+    sa, sb = _segs(a.get("v", "")), _segs(b.get("v", ""))
+    if not sa or not sb: return False
+    if sa & sb: return 2
+    if any(len(x) >= 6 and len(y) >= 6 and (x in y or y in x) for x in sa for y in sb): return 2      # 'concertgebouw' in 'hetkoninklijkconcertgebouw'
+    if _venue_words(a["v"]) & _venue_words(b["v"]): return 2
+    if a.get("la") and b.get("la") and abs(a["la"] - b["la"]) < 0.0006 and abs(a["lo"] - b["lo"]) < 0.0009: return 1   # same spot, other name
+    return 0
+
+def _mins(h): return int(h[:2]) * 60 + int(h[3:5])
+def _span(e):
+    s = _mins(e["h"]); s += 1440 if s < 360 else 0              # 00:30 belongs to the night before
+    if e.get("eh"):
+        x = _mins(e["eh"])
+        while x <= s: x += 1440
+    else: x = s + (420 if e.get("c") == "club" else 120)
+    return s, x
+
+def night_match(a, b):
+    """0 = different events, else a score (higher = surer)."""
+    if a["d"] != b["d"]: return 0
+    sv = same_venue(a, b)
+    if not sv: return 0
+    ta, tb = norm(a["t"]), norm(b["t"])
+    na = {w for w in _night_words(a["t"]) if w.isdigit()}; nb = {w for w in _night_words(b["t"]) if w.isdigit()}
+    if na and nb and not na & nb and ta != tb: return 0             # 'Concert 2' and 'Concert 3'
+    if a["s"] == b["s"]:                                          # one source listing a show twice
+        if ta == tb: return 9 if (a.get("h") or "") == (b.get("h") or "") else 0   # same title, other time = another session
+        wa, wb = _night_words(a["t"]), _night_words(b["t"])
+        if not (a.get("h") and b.get("h")) or not wa or not wb: return 0
+        sa, sb = _span(a), _span(b)
+        return 5 if len(wa & wb) / len(wa | wb) >= 0.6 and sa[0] < sb[1] and sb[0] < sa[1] else 0
+    both = a.get("h") and b.get("h")
+    if both:
+        sa, sb = _span(a), _span(b)
+        if not (sa[0] < sb[1] and sb[0] < sa[1]): return 0
+        gap = abs(sa[0] - sb[0])
+    else: gap = 0
+    if ta == tb: return 8
+    wa, wb = _night_words(a["t"]), _night_words(b["t"])
+    common = wa & wb
+    if not common: return 0
+    small = wa if len(wa) <= len(wb) else wb
+    if small <= common or len(common) >= 2 or len(common) / len(wa | wb) >= 0.5: return 6 - gap / 600
+    return 3 if both and gap <= 30 and sv == 2 else 0             # one shared word: only same venue name and (nearly) the same start
+
+def merge_same_night(events):
+    rank = lambda e: RANK.get(e["s"], 2 if e["s"] in AGG else 0)
+    skip = lambda e: e.get("c") in ("film", "exhibition") or not e.get("v")
+    order = sorted(range(len(events)), key=lambda i: (rank(events[i]), i))
+    by_day, gone, n = {}, set(), 0
+    for i in order:
+        e = events[i]
+        if skip(e): continue
+        best, bs = None, 0
+        for x in by_day.get(e["d"], []):
+            sc = night_match(x, e)
+            if sc and e.get("h") and x.get("h"): sc -= abs(_mins(x["h"]) - _mins(e["h"])) / 1000   # the closest session wins
+            if sc > bs: best, bs = x, sc
+        if not best:
+            by_day.setdefault(e["d"], []).append(e); continue
+        gone.add(i); n += 1
+        for f in ("h", "eh", "p", "pd", "b", "ed"):
+            if e.get(f) and not best.get(f) and not (f == "eh" and best.get("h") and e.get("h") != best.get("h")): best[f] = e[f]
+        for f in ("nl", "ef", "fest"):
+            if e.get(f) and not best.get(f): best[f] = e[f]
+        if e["s"] != best["s"]:
+            a = best.setdefault("a", [])
+            for s2 in [e["s"]] + e.get("a", []):
+                if s2 != best["s"] and s2 not in a: a.append(s2)
+    if n: print(f"  merged {n} events listed twice (same day and venue, overlapping times, the same title)")
+    return [e for i, e in enumerate(events) if i not in gone]
+
+
 # Festivals spread over several venues: each event stays on its own day and gets a small festival label ("fest").
 # Known festivals by name; others when the title starts with "<Name> Festival:" (or "<Name> Festival –", "x", "presents").
 FESTIVALS = [("Humans of Film Festival", r"humans of film"), ("Anarchist Film Festival", r"anarchist film festival|\bAFF 20\d\d\b"),
@@ -463,8 +553,9 @@ def merge(per):
     allev = [e for k in per for e in per[k]]
     for e in allev:
         v = e.get("v", "")
+        v = e["v"] = re.sub(r"^(Volkshotel · )+", "Volkshotel · ", v)   # events kept from a failed fetch already carry the room prefix
         if e["s"] == "ot301" and v and not v.startswith("OT301"): e["v"] = f"OT301 · {v}"
-        elif e["s"] == "volkshotel" and v and v != "Volkshotel": e["v"] = f"Volkshotel · {v}"
+        elif e["s"] == "volkshotel" and v and not v.startswith("Volkshotel"): e["v"] = f"Volkshotel · {v}"
         elif e["s"] == "deceuvel": e["v"] = "De Ceuvel"
         e["v"] = re.sub(r"^OT301-", "OT301 · ", e.get("v", ""))
         if re.fullmatch(r"(?i)de nieuwe anita", e["v"]): e["v"] = "De Nieuwe Anita"
@@ -612,6 +703,7 @@ def main():
     except Exception as ex: print(f"  !! stadspas deals skipped ({ex})")
     import geo
     looked = geo.enrich(events)
+    events = merge_same_night(events)
     src = {k: {"name": n, "url": u, "agg": k in AGG, **({"note": NOTES[k]} if k in NOTES else {})} for k, (n, u) in SOURCES.items()}
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     json.dump({"updated": stamp, "events": events, "sources": src}, open(os.path.join(out, "events.json"), "w"),

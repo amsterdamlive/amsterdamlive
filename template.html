@@ -1246,6 +1246,14 @@ body.mapopen #totop{display:none}
 .zd .zds .shows2{margin:0}
 .zd .fl{grid-column:1/-1;justify-self:start;font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--hred);text-decoration:none;padding-bottom:1px}
 .zd .fl:hover{color:var(--hred)}
+.zd .zst{grid-column:1/-1;display:block;position:relative;aspect-ratio:21/8;background:#000 center/cover no-repeat;border:1.5px solid var(--ink);text-decoration:none;filter:grayscale(.15) contrast(1.05)}
+.zd .zst.np{background:var(--gc) radial-gradient(rgba(21,18,19,.28) .9px,transparent 1.2px) 0 0/4px 4px;filter:none}
+.zd .zst span{position:absolute;left:14px;bottom:12px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:7px 12px 7px 10px;font:400 19px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+.zd .zst span::before{content:"";border-left:13px solid var(--hred);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.zd .zst:hover span{background:var(--hred);color:#fff}.zd .zst:hover span::before{border-left-color:#fff}
+.ev .lu{display:block;margin-top:4px;font:700 12.5px/1.4 var(--body);color:var(--soft)}
+.ev .lu .ln{display:inline;white-space:nowrap;margin-right:11px}
+
 @media(max-width:760px){.zd{grid-template-columns:1fr;padding:16px 14px 14px}.zd h3{font-size:26px}}
 @media(max-width:600px){.zgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.zbh span{font-size:24px}.zbar{gap:5px}.zbar button{padding:5px 8px;font-size:12px}.zbar .zsep{display:none}}
 /* Top picks as a bill */
@@ -1822,6 +1830,19 @@ function metaLine(e,tl,tc){
   const bits=[head, venueLink(e.v), areaLink(e.ar)].filter(Boolean);
   return bits.join(sep) + (who==="stadspas"&&e.spu?` <a class="spd" href="${esc(e.spu)}" target="_blank" rel="noopener">deal &#8599;</a>`:"") + (e.fest?`<button type="button" class="fest" data-fest="${esc(e.fest)}" style="--fc:${festCol(e.fest)}" title="Show only ${esc(e.fest)}"><i></i>${esc(e.fest.replace(/\s+festival$/i,""))}</button>`:"");
 }
+function doorStill(f){   // every opened film starts with its still (or poster), linking to the film page
+  const info=FI[f.k]||{}, pic=info.st||info.ps;
+  return `<a class="zst${pic?"":" np"}" href="${filmUrl(f.k)}"${pic?` style="background-image:url('${esc(imgUrl(pic,900))}')"`:""}><span>${info.tr?"Trailer":"Film page"}</span></a>`;
+}
+function lineup(e){   // RA's line-up, one name each
+  if(e.s!=="ra" || !e.b) return [];
+  return e.b.split(/\s*(?:,|&|\+|\bb2b\b|·)\s*/i).map(x=>x.trim()).filter(x=>x && x.length<40 && !/^(tba|tbc|more|and more|\+?\d+ more|hosted by.*)$/i.test(x));
+}
+function luH(e){
+  const names=lineup(e);
+  if(!names.length) return e.b?`<p class="bl">${esc(e.b)}</p>`:"";
+  return `<p class="lu">${names.map(n=>`<span class="ln">${esc(n)}</span>`).join("")}</p>`;
+}
 function rowEv(e){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s];
   let tm = e.h ? `${e.h}${e.eh&&!span(e)?`<small>to ${e.eh}</small>`:(!span(e)&&typeOf(e)==="club"?`<small>to late</small>`:"")}` : (e.ad ? `<small>All day</small>` : `<small>Time not listed</small>`);
@@ -1829,7 +1850,7 @@ function rowEv(e){
   else if(span(e)) tm+=`<small>until ${fmt(e.ed)}</small>`;
   const pr=labelsOf(e).includes("protest"), [tl,tc]=pr?["! Protest",LABELS.find(x=>x[0]==="protest")[2]]:tagFor(e);   // protests show as Protest, like their tag
   const [pt,pn,pc]=priceBits(e);
-  return `<div class="ev st${e.so?" soldout":""}" style="--tc:${tc}"><div class="t${span(e)&&!e.h?" sp":""}">${tm}${pt?`<span class="pp${pc}">${esc(pt)}</span>`:""}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a>${e.so?'<span class="sold">Sold out</span>':""}<p>${metaLine(e,tl,tc)}${e.lb?` <span class="lbl">${esc(e.lb)}</span>`:""}</p>${e.b?`<p class="bl">${esc(e.b)}</p>`:""}</div><div class="pr${pc}">${pt?esc(pt)+(pn?`<small>${esc(pn)}</small>`:""):(state.price!==null?'<span class="np">No price</span>':"")}</div><a class="ib cal" href="#" data-i="${i}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${CAL_ICON}</a></div>`;
+  return `<div class="ev st${e.so?" soldout":""}" style="--tc:${tc}"><div class="t${span(e)&&!e.h?" sp":""}">${tm}${pt?`<span class="pp${pc}">${esc(pt)}</span>`:""}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a>${e.so?'<span class="sold">Sold out</span>':""}<p>${metaLine(e,tl,tc)}${e.lb?` <span class="lbl">${esc(e.lb)}</span>`:""}</p>${luH(e)}</div><div class="pr${pc}">${pt?esc(pt)+(pn?`<small>${esc(pn)}</small>`:""):(state.price!==null?'<span class="np">No price</span>':"")}</div><a class="ib cal" href="#" data-i="${i}" target="_blank" rel="noopener" title="Add to calendar" aria-label="Add to calendar">${CAL_ICON}</a></div>`;
 }
 const daysLeft = (endIso) => Math.round((parse(endIso)-parse(todayIso))/864e5);
 function leftText(e){
@@ -2298,10 +2319,10 @@ function zDrawer(f){
   const had=cinState.exp.has(f.k); cinState.exp.add(f.k); const sh=showsH(f); if(!had) cinState.exp.delete(f.k);   // the drawer lists every cinema
   const nv=new Set(f.s.map(e=>e.v)).size;
   return `<div class="zd${nv>3?" many":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><button type="button" class="zx" data-a="cin.zclose" aria-label="Close">&times;</button>
-    <div class="zdh"><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
+    ${doorStill(f)}<div class="zdh"><h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
     <p class="zdm">${gs.length?`<b>${esc(gs.join(" / "))}</b>`:""}${line?` ${esc(line)}`:""}${f.dr?` · ${esc(f.dr)}`:""}</p>
     ${f.sy?`<p class="syn">${esc(sent(f.sy))}</p>`:""}</div>
-    <div class="zds">${sh}</div><a class="fl" href="${filmUrl(f.k)}">Every day, trailer and links on the film page &rsaquo;</a></div>`;
+    <div class="zds">${sh}</div></div>`;
 }
 function zineH(arr){
   if(!arr.length) return "";

@@ -7,13 +7,17 @@ groups screenings (filmKey in template.html: lower case, no bracketed bits, lett
 Where a picture comes from, in order:
   still   Cineville's cover image, else TMDB's backdrop
   poster  Cineville's poster, else TMDB's poster
-A quick or design-only refresh has no fresh Cineville data, so missing film facts are carried over from the
-previous films.json.
+  trailer Cineville's, else TMDB's YouTube trailer (played only after a tap)
+Versions of one film (Amélie, Amélie | Cinebaby, Amélie - 25th Anniversary) share what one of them is missing,
+matched by TMDB or IMDb id. A quick or design-only refresh has no fresh Cineville data, so missing film facts are
+carried over from the previous films.json.
 """
 import json, re, subprocess
 
 MOVE = ("cv", "ps", "st", "tr", "cs")          # per-film facts that leave events.json
 TMDB_IMG = "https://image.tmdb.org/t/p/"
+YT = "https://www.youtube-nocookie.com/embed/"
+SHARE = ("cv", "ps", "st", "tr", "cs", "yr", "du", "dr", "gn", "rt", "sy", "sf", "im", "ol")   # not lg: a dubbed version speaks another language
 
 
 def key(t):
@@ -56,9 +60,21 @@ def build(events, meta, previous=None, norm=None):
             if m.get("ca") and not f.get("cs"): f["cs"] = m["ca"]
             if m.get("pp") and not f.get("pt"): f["pt"] = TMDB_IMG + "w342" + m["pp"]
             if m.get("bd") and not f.get("bt"): f["bt"] = TMDB_IMG + "w780" + m["bd"]
+            if m.get("yt") and not f.get("yt"): f["yt"] = m["yt"]
     for e in events:
         if e.get("c") == "film":
             for x in MOVE: e.pop(x, None)
+    groups = {}
+    for f in out.values():
+        g = ("tm", f["tm"]) if f.get("tm") else ("im", f["im"]) if f.get("im") else None
+        if g: groups.setdefault(g, []).append(f)
+    for fs in groups.values():                       # versions of one film fill each other's gaps
+        if len(fs) < 2: continue
+        for x in SHARE:
+            have = next((f[x] for f in fs if f.get(x)), None)
+            if have:
+                for f in fs:
+                    if not f.get(x): f[x] = have
     for k, f in out.items():
         p = previous.get(k) or {}
         for x in ("cv", "ps", "st", "tr", "cs", "im", "sf", "tm"):
@@ -66,6 +82,7 @@ def build(events, meta, previous=None, norm=None):
         # one picture of each kind, Cineville first
         if not f.get("ps") and f.get("pt"): f["ps"] = f["pt"]
         if not f.get("st") and f.get("bt"): f["st"] = f["bt"]
+        if not f.get("tr") and f.get("yt"): f["tr"] = YT + f["yt"]
         if f.get("sf") and f.get("sy") and f["sf"] == f["sy"]: f.pop("sf")
-        f.pop("pt", None); f.pop("bt", None)
+        f.pop("pt", None); f.pop("bt", None); f.pop("yt", None)
     return out
