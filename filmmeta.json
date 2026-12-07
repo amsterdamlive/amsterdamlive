@@ -255,11 +255,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 428449,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2017
+"yr": 2017,
+"yt": "c_3NMtxeyfk"
 },
 "a heart in winter 1992": {
 "bd": "/rWkuu1S6oAE6OPA1KtwdXP61NFL.jpg",
@@ -336,11 +338,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1480419,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "WCM0-cPtoGE"
 },
 "a little gray wolf will come q a": {
 "tm5": true,
@@ -575,11 +579,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 122906,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2013
+"yr": 2013,
+"yt": "7OIFdWk83no"
 },
 "abschied von gestern": {
 "bd": "/gKNYytFLuh1uiLFxguojAfPoPgf.jpg",
@@ -978,8 +984,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -1183,11 +1190,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1476614,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "2AxtdPvDojA"
 },
 "all of a sudden shin dejima japan film festival": {
 "bd": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
@@ -1537,9 +1546,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1710570,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -1565,11 +1575,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 194,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "555A7T_kmIc"
 },
 "amélie 25th anniversary": {
 "bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
@@ -1593,11 +1605,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 194,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "555A7T_kmIc"
 },
 "amélie 25th anniversary eng subs": {
 "bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
@@ -1649,11 +1663,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 194,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "555A7T_kmIc"
 },
 "an incomplete calendar": {
 "dr": "Sanaz Sohrabi",
@@ -1721,8 +1737,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4
 },
 "ando": {
@@ -1805,8 +1822,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "ares": {
@@ -1913,12 +1931,33 @@
 "yr": 1958
 },
 "asterix het koninkrijk van nubië": {
+"bd": "/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+"ca": "Christian Clavier, François-Xavier Demaison, Bernard Alane, Issa Doumbia",
+"dr": "Alexandre Heboyan",
+"du": 86,
+"gn": [
+"Animation",
+"Adventure",
+"Comedy"
+],
+"im": "tt32243339",
+"lg": [
+"fr"
+],
+"ol": "fr",
+"pp": "/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+"sf": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and Obelix embark on a crazy journey to the far away Kingdom of Nubia.",
+"sy": "The irreductible Gauls are turned into harmless children after a rare youth elixir accidentally ends up into the magic potion. To find the antidote and save the village from the Romans attack, Asterix and…",
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
-"v": 4
+"tmid": 1084728,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 2026,
+"yt": "aLascH50G9E"
 },
 "at night": {
 "dr": "Beatrice Gibson",
@@ -1943,6 +1982,15 @@
 "tm4": true,
 "tmdb": true,
 "tried": "2026-10-14",
+"v": 4
+},
+"atomic cafe cinema vondelbunker": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tmdb": true,
+"tried": "2026-12-08",
 "v": 4
 },
 "austrian night": {
@@ -2069,8 +2117,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -2308,11 +2357,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1452168,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "I6tMFYT9s7E"
 },
 "being john malkovich": {
 "dr": "Spike Jonze",
@@ -2606,11 +2657,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1391239,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "lF9n06SMDPU"
 },
 "boyhood": {
 "bd": "/qRwkMMZhQRKM4uDaXpd2XbZZmkE.jpg",
@@ -2632,11 +2685,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 85350,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2014
+"yr": 2014,
+"yt": "oNC3NYWh1vI"
 },
 "brainwash festival 2026": {
 "tm4": true,
@@ -2945,8 +3000,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2018
 },
@@ -2972,8 +3028,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4
 },
 "bush mama": {
@@ -3106,22 +3163,33 @@
 "v": 4
 },
 "calle malaga": {
+"bd": "/81jteI5xIztDCFPhMXBTmT5MdW9.jpg",
+"ca": "Carmen Maura, Marta Etura, Ahmed Boulane, Miguel Garcés",
 "dr": "Maryam Touzani",
 "du": 116,
 "gn": [
 "Drama"
 ],
+"im": "tt32429174",
 "lg": [
 "ar",
 "es"
 ],
+"ol": "es",
+"pp": "/fWagBXNDk44UaupYtwQOAvDwGiT.jpg",
 "rt": 7.5,
+"sf": "An aging Spanish woman in Tangier resists her daughter's plan to sell her home. She fights to keep her home, reclaims belongings and rediscovers love and desire.",
 "sy": "An aging Spanish woman in Tangier resists her daughter's plan to sell her home. She fights to keep her home, reclaims belongings and rediscovers love and desire.",
 "tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-11-04",
+"tmid": 1399462,
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2025
+"yr": 2025,
+"yt": "FwtLBQpAnk0"
 },
 "calle málaga": {
 "dr": "Maryam Touzani",
@@ -3289,8 +3357,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -3423,8 +3492,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -3696,11 +3766,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 152601,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2014
+"yr": 2014,
+"yt": "ne6p6MfLBxc"
 },
 "cinema mythologica oedipus rex 1967": {
 "tm5": true,
@@ -3941,11 +4013,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1400940,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "f7jlCqdtwdM"
 },
 "clearcut 1991 this is not your garden 2025": {
 "bd": "/zQe8zFX9g6fqOtJkVPkS84ijSto.jpg",
@@ -3995,11 +4069,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 2292,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1994
+"yr": 1994,
+"yt": "f8yqQkABBjY"
 },
 "closely watched trains 1966": {
 "dr": "Jiří Menzel",
@@ -4058,11 +4134,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1585239,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "guKEdb_iRXw"
 },
 "club kid 2026": {
 "dr": "Jordan Firstman",
@@ -4274,11 +4352,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1375646,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "LW6dpj1uCK8"
 },
 "come drink with me rumble in hong kong": {
 "bd": "/9NFCEKZpwYcznB61KMZO6PtgHaV.jpg",
@@ -4311,8 +4391,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "compensation": {
@@ -4518,11 +4599,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1437981,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "T1SAZTIZnrQ"
 },
 "coward eng subs": {
 "dr": "Lukas Dhont",
@@ -5214,12 +5297,27 @@
 "yr": 2026
 },
 "de kerst van ernest célestine": {
+"bd": "/d9fdoxoPKpHsdEZXDsUqRAHnRjI.jpg",
+"dr": "Aurélie Raphaël",
+"du": 71,
+"gn": [
+"Animation"
+],
+"im": "tt52071006",
+"lg": [
+"fr"
+],
+"ol": "fr",
+"pp": "/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
-"v": 4
+"tmid": 1777575,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 2026
 },
 "de manager": {
 "bd": "/lOwWGAbUAxev8KXw17ApiLceJTN.jpg",
@@ -5240,11 +5338,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1715593,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "Cl8SQz2-DIo"
 },
 "de minder gelukkige terugkeer van joszef katús naar het land van rembrandt": {
 "ca": "Rudolf Lucieer, Barbara Meter, Etha Coster, Nouchka van Brakel",
@@ -5294,8 +5394,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -5318,9 +5419,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 504645,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 1967
 },
@@ -5531,11 +5633,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1248832,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "job8V254NAE"
 },
 "dikke dik 3 dikkie dik krijgt bezoek": {
 "tm5": true,
@@ -5565,11 +5669,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1739314,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "M7bweX0KNDI"
 },
 "disney s hexed nl": {
 "bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
@@ -5593,11 +5699,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1538497,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "9ke5KSOUl-U"
 },
 "disney s hexed ov": {
 "bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
@@ -5621,11 +5729,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1538497,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "9ke5KSOUl-U"
 },
 "ditte s filmclub in soul station": {
 "tm5": true,
@@ -5801,11 +5911,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 141,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "iVdehGAy4zA"
 },
 "donnie darko 25th anniversary": {
 "bd": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
@@ -5829,11 +5941,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 141,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "iVdehGAy4zA"
 },
 "donnie darko re release": {
 "bd": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
@@ -5857,11 +5971,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 141,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "iVdehGAy4zA"
 },
 "double indemnity": {
 "dr": "Billy Wilder",
@@ -6312,11 +6428,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1706045,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "opKDK0U701M"
 },
 "ebenezer": {
 "bd": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
@@ -6339,11 +6457,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1567605,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "D-n-lqKVr78"
 },
 "ebenezer a christmas carol": {
 "tm5": true,
@@ -6601,11 +6721,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1437696,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "52zHLYf25M0"
 },
 "eng subs fjord": {
 "bd": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
@@ -6629,11 +6751,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1401459,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "frg59VOungA"
 },
 "eng subs jim queen": {
 "dr": "Marco N'Guyen, Nicolas Athane",
@@ -7458,11 +7582,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1437696,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "52zHLYf25M0"
 },
 "fatherland eng subs": {
 "bd": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
@@ -7487,11 +7613,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1437696,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "52zHLYf25M0"
 },
 "fausse note": {
 "dr": "Alexandre Arcady",
@@ -7552,8 +7680,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4
 },
 "felice felice": {
@@ -7659,11 +7788,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1000837,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2024
+"yr": 2024,
+"yt": "Eo49pAwMxKQ"
 },
 "fiction science psycho": {
 "tm5": true,
@@ -7878,11 +8009,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 402897,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2017
+"yr": 2017,
+"yt": "LiJ-0cjMD60"
 },
 "filmcollege in de omval diemen": {
 "tm5": true,
@@ -8032,11 +8165,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1401459,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "frg59VOungA"
 },
 "fjord eng subs": {
 "bd": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
@@ -8060,11 +8195,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1401459,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "frg59VOungA"
 },
 "fjord english subs": {
 "bd": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
@@ -8223,9 +8360,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1414395,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -8497,11 +8635,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1649403,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "H_NwyHRY9yk"
 },
 "gertrud 1964": {
 "bd": "/9g3D4uqDYeukbSGckW8khR4G93C.jpg",
@@ -8787,11 +8927,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1381071,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "XbWoyfA44qA"
 },
 "godzilla minus zero english subtitles": {
 "bd": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
@@ -8815,11 +8957,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1381071,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "XbWoyfA44qA"
 },
 "good news": {
 "dr": "Ulrich Seidl",
@@ -9107,11 +9251,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1658555,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "ISPqPzVa9go"
 },
 "halloween": {
 "dr": "David Gordon Green",
@@ -9511,11 +9657,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1538497,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "9ke5KSOUl-U"
 },
 "hexed nl": {
 "bd": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
@@ -9539,11 +9687,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1538497,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "9ke5KSOUl-U"
 },
 "heysel 85": {
 "bd": "/wsO9xUOoikdLOzLXkxeAFjvGe22.jpg",
@@ -9567,11 +9717,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1447885,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "fCkPu_05-cA"
 },
 "histoires de la nuit tapis rouge 2026": {
 "dr": "Léa Mysius",
@@ -9849,8 +10001,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2019
 },
@@ -9941,11 +10094,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1437511,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "MVvWKh336m4"
 },
 "howling humongous interface": {
 "dr": "Aya Kawazoe",
@@ -10191,11 +10346,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1286656,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "jq5oCjhQtIc"
 },
 "i want her dead": {
 "bd": "/73y54oULnen4S7dCLniXQYYG3nm.jpg",
@@ -10242,11 +10399,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 209274,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2013
+"yr": 2013,
+"yt": "i_vrlpWB4Vo"
 },
 "idfa 2026": {
 "tm5": true,
@@ -10467,11 +10626,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 288708,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2014
+"yr": 2014,
+"yt": "Xv413MSYX8g"
 },
 "imaginary line": {
 "ca": "Yuka Nakashima, Leiya, Musashi Tanno, Saori",
@@ -11546,8 +11707,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-04",
+"tried": "2026-12-08",
 "v": 4
 },
 "in person ulrich seidl": {
@@ -11875,11 +12037,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 157336,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2015
+"yr": 2015,
+"yt": "LY19rHKAaAg"
 },
 "interview with the vampire": {
 "dr": "Neil Jordan",
@@ -12333,8 +12497,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "jumanji open world": {
@@ -12574,11 +12739,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27432,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1978
+"yr": 1978,
+"yt": "bORJQ8dF9tQ"
 },
 "killer of sheep 1978": {
 "bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
@@ -12600,11 +12767,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27432,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1978
+"yr": 1978,
+"yt": "bORJQ8dF9tQ"
 },
 "killer of sheep 4k restoration": {
 "bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
@@ -12626,11 +12795,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27432,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1978
+"yr": 1978,
+"yt": "bORJQ8dF9tQ"
 },
 "killer of sheep re release": {
 "bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
@@ -12652,11 +12823,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27432,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1978
+"yr": 1978,
+"yt": "bORJQ8dF9tQ"
 },
 "killer of sheep re release de balie": {
 "bd": "/r763vsubExGcDJypctYuLLJmhB.jpg",
@@ -12678,11 +12851,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27432,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1978
+"yr": 1978,
+"yt": "bORJQ8dF9tQ"
 },
 "killing the devil 1970": {
 "dr": "Ester Krumbachova",
@@ -12751,9 +12926,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1325556,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -13152,11 +13328,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 406,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1995
+"yr": 1995,
+"yt": "FKwcXt3JIaU"
 },
 "la hija cóndor humans of film": {
 "tm5": true,
@@ -13430,8 +13608,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -13580,11 +13759,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 4024,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1961
+"yr": 1961,
+"yt": "p3Tvl1Fuxt8"
 },
 "le boucher": {
 "bd": "/8cyxP51631Pfi2yMfYafkcg7y7u.jpg",
@@ -13681,11 +13862,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 194,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "555A7T_kmIc"
 },
 "le fabuleux destin d amélie poulain re release": {
 "bd": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
@@ -13974,8 +14157,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2024
 },
@@ -14070,11 +14254,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 27337,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2005
+"yr": 2005,
+"yt": "YIIkWjdiF0U"
 },
 "little shop of horrors sing along": {
 "dr": "Frank Oz",
@@ -14436,11 +14622,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 429174,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2017
+"yr": 2017,
+"yt": "6h5GuecUU-Q"
 },
 "loves of a blonde 1965": {
 "dr": "Milos Forman",
@@ -14630,8 +14818,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -14666,8 +14855,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -14945,12 +15135,33 @@
 "yr": 2011
 },
 "meet the parents focker in law": {
+"bd": "/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+"ca": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo",
+"dr": "John Hamburg",
+"du": 105,
+"gn": [
+"Comedy",
+"Romance"
+],
+"im": "tt34966140",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+"rt": 7.0,
+"sf": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+"sy": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia…",
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
-"v": 4
+"tmid": 1400336,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 2026,
+"yt": "9CKu3WoMYCg"
 },
 "memorias del subdesarrollo": {
 "dr": "Tomás Gutiérrez Alea",
@@ -15108,11 +15319,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 848700,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "wdFIMrC4oW8"
 },
 "minotaur 2026": {
 "bd": "/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
@@ -15192,11 +15405,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 848700,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "wdFIMrC4oW8"
 },
 "minotaur tapis rouge 2026": {
 "dr": "Andrey Zvyagintsev",
@@ -15296,11 +15511,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1396,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1975
+"yr": 1975,
+"yt": "S2U9TXmYJ94"
 },
 "misery": {
 "dr": "Rob Reiner",
@@ -15339,12 +15556,35 @@
 "yr": 1985
 },
 "missie muizenjacht": {
+"bd": "/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
+"ca": "Pål Sverre Hagen, Sara Khorami, Flo Fagerli, Vegard Strand Eide",
+"dr": "Henrik Martin Dahlsbakken",
+"du": 80,
+"gn": [
+"Family",
+"Animation",
+"Comedy"
+],
+"im": "tt35727399",
+"lg": [
+"da",
+"no"
+],
+"ol": "no",
+"pp": "/2LgEDVRubQNsWzgJaUfIV4DcW7S.jpg",
+"rt": 6.9,
+"sf": "A small mouse family plans a quiet Christmas outside the city, but their celebration is disrupted when humans unexpectedly appear. As the mice try to hide their preparations, the humans react to the noises behind the walls with determination.",
+"sy": "A small mouse family plans a quiet Christmas outside the city, but their celebration is disrupted when humans unexpectedly appear. As the mice try to hide their preparations, the humans react to the noises…",
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
-"v": 4
+"tmid": 1427833,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 2025,
+"yt": "hWyDcDSDa1A"
 },
 "mit verlust ist zu rechnen": {
 "dr": "Ulrich Seidl",
@@ -15540,11 +15780,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 376867,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2016
+"yr": 2016,
+"yt": "9NJj12tJzqc"
 },
 "moppervis": {
 "dr": "Ricard Cussó",
@@ -15769,11 +16011,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 91735,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1985
+"yr": 1985,
+"yt": "8nhBGDlNbTM"
 },
 "my night at maud s tapis rouge classiques x de uitkijk": {
 "bd": "/zNMMKmyZ2W5viK2iqbsRfaQIa2u.jpg",
@@ -15863,11 +16107,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 11171,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2004
+"yr": 2004,
+"yt": "nsr0ivj0JOg"
 },
 "mãos à terra": {
 "dr": "Sérgio Guidoux",
@@ -15920,9 +16166,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1448971,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -15936,8 +16183,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4
 },
 "naked": {
@@ -16081,11 +16329,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1755291,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "40KW6knYMo4"
 },
 "naza 2026": {
 "bd": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
@@ -16835,11 +17085,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 9300,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1992
+"yr": 1992,
+"yt": "MorOaD61KUI"
 },
 "other mommy": {
 "bd": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
@@ -16861,11 +17113,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1400837,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "-mnTITqqiT0"
 },
 "our history three documentaries": {
 "tm4": true,
@@ -17165,11 +17419,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1381273,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "dUxQ3ltEEwU"
 },
 "paper tiger scream": {
 "tm5": true,
@@ -17199,11 +17455,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 129734,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2012
+"yr": 2012,
+"yt": "ZLkavqzwZF8"
 },
 "paradies hoffnung": {
 "bd": "/sfM5BRwlE6AFa5C2RyoTFLLnunK.jpg",
@@ -17226,11 +17484,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 150897,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2013
+"yr": 2013,
+"yt": "iulUavn68eg"
 },
 "paradies liebe": {
 "bd": "/9jmlny93dxtXn4KnjGlj8sUsL20.jpg",
@@ -17508,11 +17768,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 797,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1966
+"yr": 1966,
+"yt": "IO9cvoPcMBs"
 },
 "persona 1966": {
 "bd": "/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg",
@@ -17940,11 +18202,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1765072,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "IEx8D1Wb__U"
 },
 "preview youri": {
 "tm4": true,
@@ -17974,11 +18238,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1375441,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "C0NZa01qTRU"
 },
 "princess mononoke": {
 "dr": "Hayao Miyazaki",
@@ -18098,11 +18364,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1021848,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "AyYaNvtC2i0"
 },
 "queen at sea film soep": {
 "dr": "Lance Hammer",
@@ -18238,8 +18506,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -18298,8 +18567,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -18559,8 +18829,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "right now wrong then": {
@@ -18620,8 +18891,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "rivers of memory": {
@@ -19312,11 +19584,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1503762,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "OFLyW0lxFU0"
 },
 "sense and sensibility paff": {
 "dr": "Georgia Oakley",
@@ -19472,11 +19746,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 4380,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2004
+"yr": 2004,
+"yt": "UGtS3CL-zpo"
 },
 "shall we dance ballroom dancing workshop": {
 "dr": "Peter Chelsom",
@@ -19520,11 +19796,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 4380,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2004
+"yr": 2004,
+"yt": "UGtS3CL-zpo"
 },
 "shana tapis rouge 2026": {
 "dr": "Lila Pinell",
@@ -19552,13 +19830,35 @@
 "v": 4
 },
 "shaun het schaap het beest van de boerderij": {
+"bd": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+"ca": "Justin Fletcher, John Sparkes, Nina Sosanya, Kate Harbour",
+"dr": "Steve Cox, Matthew Walker",
+"du": 81,
+"gn": [
+"Animation",
+"Science Fiction",
+"Comedy"
+],
+"im": "tt36841161",
+"lg": [
+"xx"
+],
+"ol": "en",
+"pp": "/gayX49siwXf8eNs16rtk1fI91Ey.jpg",
+"rt": 7.3,
+"sf": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+"sy": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in…",
 "tm4": true,
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
-"v": 4
+"tmid": 1477104,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 2026,
+"yt": "daZMq0AyOMc"
 },
 "she was not alone": {
 "dr": "Hussein Alasadi",
@@ -19947,8 +20247,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2013
 },
@@ -20142,8 +20443,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -20215,11 +20517,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1676454,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "tnNjV2qvvN4"
 },
 "star trek first contact": {
 "dr": "Jonathan Frakes",
@@ -20591,11 +20895,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 4960,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2008
+"yr": 2008,
+"yt": "i2q8F0yRmrs"
 },
 "sátántangó": {
 "bd": "/5a4Gmk2HNeefI4Rmwdmbyoy79oy.jpg",
@@ -21299,11 +21605,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1117898,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "tkZpcypT8Z4"
 },
 "the cat in the hat nl": {
 "bd": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
@@ -21327,11 +21635,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1117898,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "tkZpcypT8Z4"
 },
 "the cat in the hat ov": {
 "bd": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
@@ -21355,11 +21665,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1117898,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "tkZpcypT8Z4"
 },
 "the christophers": {
 "bd": "/saEkWul1fGNixEug2w6RtOmTws2.jpg",
@@ -21383,11 +21695,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1400357,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2025
+"yr": 2025,
+"yt": "42GkXhRVLUQ"
 },
 "the clearing": {
 "dr": "Pieter Jan Brugge",
@@ -21593,11 +21907,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1537518,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2025
+"yr": 2025,
+"yt": "biXpA5aJPug"
 },
 "the cycle of love cinebaby": {
 "dr": "Orlando von Einsiedel",
@@ -21660,11 +21976,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1391239,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "lF9n06SMDPU"
 },
 "the debut ontbijt film": {
 "tm5": true,
@@ -21743,11 +22061,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 31767,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1971
+"yr": 1971,
+"yt": "z_LVe_dUWKg"
 },
 "the devils 1971": {
 "bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
@@ -21772,11 +22092,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 31767,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1971
+"yr": 1971,
+"yt": "z_LVe_dUWKg"
 },
 "the devils 4k restoration": {
 "bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
@@ -21801,11 +22123,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 31767,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1971
+"yr": 1971,
+"yt": "z_LVe_dUWKg"
 },
 "the devils re release": {
 "bd": "/8ApwSMdd9QehKjvW3fOmKVrnZXv.jpg",
@@ -21829,11 +22153,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 31767,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1971
+"yr": 1971,
+"yt": "z_LVe_dUWKg"
 },
 "the diary of a chambermaid": {
 "bd": "/bYaiKiCmTOnd2EW0yuzA4vno8g.jpg",
@@ -22014,11 +22340,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 9552,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1973
+"yr": 1973,
+"yt": "BU2eYAO31Cc"
 },
 "the family game": {
 "bd": "/spDVc3kjAOp7gYVqgZnZQzEMtK2.jpg",
@@ -22186,11 +22514,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1457866,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "fJH-wfSXnWg"
 },
 "the garden of earthly delights": {
 "dr": "Morgan Knibbe",
@@ -22231,11 +22561,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 72031,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1994
+"yr": 1994,
+"yt": "Cu1RIxNf0M8"
 },
 "the glorious dead": {
 "dr": "Toby Poser, John Adams",
@@ -22487,11 +22819,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1300968,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "Dr060OLTodE"
 },
 "the hunger games the ballad of songbirds and snakes": {
 "tm5": true,
@@ -22771,11 +23105,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 120,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2001
+"yr": 2001,
+"yt": "_nZdmwHrcnw"
 },
 "the lord of the rings the fellowship of the ring 25th anniversary extended cut": {
 "bd": "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
@@ -22827,11 +23163,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 122,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2003
+"yr": 2003,
+"yt": "zckJCxYxn1g"
 },
 "the lord of the rings the two towers": {
 "bd": "/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
@@ -23192,11 +23530,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1368337,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "AyIZ9tiiN8I"
 },
 "the only living pickpocket in new york": {
 "bd": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
@@ -23220,11 +23560,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1458099,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "iXA7BmrBBxs"
 },
 "the pearl button": {
 "bd": "/yfk8GEw5AflJUeuPagD2478lGhY.jpg",
@@ -23333,11 +23675,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 36758,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1996
+"yr": 1996,
+"yt": "kAkTcfZus8s"
 },
 "the price of the sun": {
 "dr": "Jérôme Le Maire",
@@ -23790,11 +24134,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 404,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1999
+"yr": 1999,
+"yt": "lcMyFckt_Hs"
 },
 "the summer with carmen": {
 "dr": "Zacharias Mavroeidis",
@@ -23890,11 +24236,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 218,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1984
+"yr": 1984,
+"yt": "nGrW-OR2uDk"
 },
 "the territory": {
 "dr": "Alex Pritz",
@@ -24231,11 +24579,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1796553,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "Oc9K8TXo0Nk"
 },
 "thelma louise": {
 "dr": "Ridley Scott",
@@ -24455,11 +24805,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1596278,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "UnQPjDyh4PI"
 },
 "time of the gypsies": {
 "dr": "Emir Kusturica",
@@ -24639,11 +24991,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 94725,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 1990
+"yr": 1990,
+"yt": "_H4pK3iDhgg"
 },
 "todo sobre mi madre": {
 "bd": "/tilClWjFZeUTGJu0pxgF72fvUmN.jpg",
@@ -24794,11 +25148,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1731700,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "t6iQg6ZUkyw"
 },
 "toy story 5 nl": {
 "dr": "McKenna Harris, Andrew Stanton",
@@ -25228,11 +25584,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 38368,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2010
+"yr": 2010,
+"yt": "gqlD_VnsM-k"
 },
 "under the flags the sun": {
 "dr": "Juanjo Pereira",
@@ -25442,9 +25800,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1313552,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2024
 },
@@ -25661,11 +26020,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1249152,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "hH6sExna6sE"
 },
 "violent night 2": {
 "bd": "/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
@@ -25688,11 +26049,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1078446,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "FmM2giDwLAE"
 },
 "violette": {
 "bd": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
@@ -25965,11 +26328,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1748411,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "zgPdcrFdoLw"
 },
 "werwulf": {
 "bd": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
@@ -26230,11 +26595,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1195803,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "kA9NfV4pM_Q"
 },
 "wild horse nine": {
 "bd": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
@@ -26259,11 +26626,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 891621,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "kqxuamKxRTo"
 },
 "wild horse nine cinebaby": {
 "dr": "Martin McDonagh",
@@ -26386,11 +26755,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 791523,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "bJQGtSeLPII"
 },
 "windows beautifully rendered": {
 "tm5": true,
@@ -26479,8 +26850,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -26546,8 +26918,9 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4
 },
 "x the man with the x ray eyes": {
@@ -26724,11 +27097,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1765072,
-"tried": "2026-12-03",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "IEx8D1Wb__U"
 },
 "you can see everything voorpremière": {
 "bd": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
@@ -26795,9 +27170,10 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1593415,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
 "yr": 2026
 },
@@ -26859,11 +27235,13 @@
 "tm5": true,
 "tm6": true,
 "tm7": true,
+"tm8": true,
 "tmdb": true,
 "tmid": 1218069,
-"tried": "2026-12-02",
+"tried": "2026-12-08",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "g7Pu1eEmqAw"
 },
 "yugly freubelclub": {
 "tm4": true,

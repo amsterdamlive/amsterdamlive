@@ -460,7 +460,7 @@
 },
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
 "none": true,
-"chk": "2026-12-01"
+"chk": "2026-12-08"
 },
 "https://parallel.am/programme/theta-session": {
 "h": "07:00",
@@ -1872,6 +1872,11 @@
 "h": "17:30",
 "eh": null,
 "chk": "2026-12-06"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/26": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-08"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/28": {
 "h": "20:00",
