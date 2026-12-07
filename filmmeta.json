@@ -7819,6 +7819,14 @@
 "tried": "2026-11-13",
 "v": 4
 },
+"filmscreening friend ai": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4
+},
 "filmvertoning about our journey": {
 "tm5": true,
 "tmdb": true,
@@ -12566,6 +12574,18 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2026
+},
+"kiva the call of the wisdom keepers": {
+"dr": "Marijke Kodden, Jaap Verhoeven",
+"du": 60,
+"lg": [],
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2022
 },
 "klara and the sun": {
 "dr": "Taika Waititi",
@@ -23985,6 +24005,32 @@
 "v": 4,
 "yr": 2026
 },
+"tirza psychoanalyse film": {
+"bd": "/mlig5IpJPeKY7dIclrPdme7AI33.jpg",
+"ca": "Gijs Scholten van Aschat, Sylvia Hoeks, Johanna ter Steege, Keitumetse Matlabo",
+"dr": "Rudolf van den Berg",
+"du": 100,
+"gn": [
+"Drama"
+],
+"im": "tt1418760",
+"lg": [
+"nl"
+],
+"ol": "nl",
+"pp": "/zr3PDDXZE4lxDBr721TLOvyUhai.jpg",
+"rt": 5.1,
+"sf": "Jörgen's world is crumbling. Forced into early retirement and harassed by his ex-wife, the only part of his life which makes sense - his beloved daughter Tirza - is shattered when she disappears on holiday in Namibia. After weeks of terrifying uncertainty, Jörgen goes searching for her, but the heat, his drinking and bad memories combine to unhinge him. His only ally is a child prostitute called Kaisa. Together they journey into the wilderness on Tirza's trail to discover her fate.",
+"sy": "Jörgen's world is crumbling. Forced into early retirement and harassed by his ex-wife, the only part of his life which makes sense - his beloved daughter Tirza - is shattered when she disappears on holiday in…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tmid": 59505,
+"tried": "2026-12-07",
+"v": 4,
+"yr": 2010
+},
 "to die for": {
 "bd": "/80xhh6ZHyRbpvZLRCeATd0dom6b.jpg",
 "ca": "Nicole Kidman, Matt Dillon, Joaquin Phoenix, Casey Affleck",
@@ -25118,6 +25164,14 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-10-28",
+"v": 4
+},
+"voor het te laat is in gesprek over femicide": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tmdb": true,
+"tried": "2026-12-07",
 "v": 4
 },
 "vpro cinema live the siege of paradise talk": {

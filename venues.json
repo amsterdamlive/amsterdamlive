@@ -1443,6 +1443,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Café Insulinde Amsterdam": {
+"lat": 52.36423,
+"lon": 4.93513,
+"q": "addr",
+"area": "Oost"
+},
 "Café Katoen": {
 "lat": 52.36777,
 "lon": 4.89412,
