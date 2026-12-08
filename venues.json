@@ -2595,6 +2595,9 @@
 "Diverse locaties in Amsterdam": {
 "skip": true
 },
+"Diverse locaties/various locations": {
+"skip": true
+},
 "Doenja": {
 "skip": true,
 "q": "not found"
@@ -3536,6 +3539,10 @@
 "lon": 4.9163,
 "q": "name",
 "area": "Oost"
+},
+"Hotel Die Port van Cleve": {
+"skip": true,
+"q": "not found"
 },
 "Hothead Bookshop": {
 "lat": 52.36734,
@@ -6470,6 +6477,10 @@
 "lon": 4.8985,
 "q": "name",
 "area": "Centrum"
+},
+"Stichting Argan": {
+"skip": true,
+"q": "not found"
 },
 "Stichting Kunst- en Cultuurhuis Cinetol": {
 "lat": 52.35283,
