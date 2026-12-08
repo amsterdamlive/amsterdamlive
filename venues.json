@@ -2229,6 +2229,12 @@
 "q": "name",
 "area": "Nieuw-West"
 },
+"De Filmhallen": {
+"lat": 52.36682,
+"lon": 4.8686,
+"q": "name",
+"area": "West"
+},
 "De Gibraltar": {
 "lat": 52.38469,
 "lon": 4.84837,
