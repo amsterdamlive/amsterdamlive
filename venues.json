@@ -5222,6 +5222,10 @@
 "q": "name",
 "area": "West"
 },
+"Osdorpplein ter hoogte van Intertoys": {
+"skip": true,
+"q": "not found"
+},
 "Oude Kerk Amsterdam": {
 "lat": 52.37436,
 "lon": 4.89807,
@@ -7802,6 +7806,10 @@
 "area": "Centrum"
 },
 "Westerliefde": {
+"skip": true,
+"q": "not found"
+},
+"Westermarket": {
 "skip": true,
 "q": "not found"
 },
