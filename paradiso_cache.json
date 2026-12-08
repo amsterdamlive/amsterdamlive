@@ -77,6 +77,19 @@
 "t": "Mansur Brown",
 "u": "https://www.paradiso.nl/en/program/mansur-brown/2822089"
 },
+"2830365": {
+"chk": "2026-12-08",
+"d": "2026-12-07",
+"en": "2026-12-07T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-12-07T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Kids With Buns",
+"u": "https://www.paradiso.nl/en/program/kids-with-buns/2830365"
+},
 "2837590": {
 "chk": "2026-11-29",
 "d": "2027-01-13",
@@ -181,6 +194,19 @@
 "t": "Bente - middagshow + Adriaan Persons",
 "u": "https://www.paradiso.nl/en/program/bente/2853003"
 },
+"2853007": {
+"chk": "2026-12-08",
+"d": "2026-12-07",
+"en": "2026-12-07T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-12-07T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Bente + Brittneysgat",
+"u": "https://www.paradiso.nl/en/program/bente/2853007"
+},
 "2853012": {
 "chk": "2026-11-29",
 "d": "2026-12-20",
@@ -219,19 +245,6 @@
 "status": "EventScheduled",
 "t": "Trentemøller",
 "u": "https://www.paradiso.nl/en/program/trentemoller/2856950"
-},
-"2860874": {
-"chk": "2026-12-08",
-"d": "2026-11-28",
-"en": "2026-11-28T20:00:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 0,
-"st": "2026-11-28T18:00:00+01:00",
-"status": "EventScheduled",
-"t": "Elmiene + Jahson Paynter",
-"u": "https://www.paradiso.nl/en/program/elmiene/2860874"
 },
 "2865483": {
 "chk": "2026-11-29",
@@ -870,19 +883,6 @@
 "t": "Ibeyi + Parsa Sabet",
 "u": "https://www.paradiso.nl/en/program/ibeyi/2896693"
 },
-"2896697": {
-"chk": "2026-12-08",
-"d": "2026-11-28",
-"en": "2026-11-28T21:30:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-28T19:30:00+01:00",
-"status": "EventPostponed",
-"t": "Pongo",
-"u": "https://www.paradiso.nl/en/program/pongo/2896697"
-},
 "2896797": {
 "chk": "2026-11-29",
 "d": "2027-01-03",
@@ -1090,19 +1090,6 @@
 "status": "EventScheduled",
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
-},
-"2904370": {
-"chk": "2026-12-08",
-"d": "2026-11-27",
-"en": "2026-11-28T00:59:00+01:00",
-"loc": "Paradiso",
-"p": null,
-"room": "Main Hall",
-"so": 0,
-"st": "2026-11-27T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "Lucky Done Gone - All Night",
-"u": "https://www.paradiso.nl/en/program/lucky-done-gone-all-night/2904370"
 },
 "2905310": {
 "chk": "2026-12-08",
@@ -1832,10 +1819,6 @@
 "t": "40 jaar Hallo Venray",
 "u": "https://www.paradiso.nl/en/program/hallo-venray-40-jaar/2925339"
 },
-"2925624": {
-"chk": "2026-12-08",
-"d": "0000"
-},
 "2925690": {
 "chk": "2026-11-29",
 "d": "2027-02-04",
@@ -2486,6 +2469,19 @@
 "t": "Basht.",
 "u": "https://www.paradiso.nl/en/program/basht/2932092"
 },
+"2932710": {
+"chk": "2026-12-08",
+"d": "2026-12-07",
+"en": "2026-12-07T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-12-07T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Lelo - 19:30",
+"u": "https://www.paradiso.nl/en/program/lelo/2932710"
+},
 "2932816": {
 "chk": "2026-11-29",
 "d": "2027-03-30",
@@ -2524,19 +2520,6 @@
 "status": "EventScheduled",
 "t": "Friendly Fires",
 "u": "https://www.paradiso.nl/en/program/friendly-fires/2933529"
-},
-"2933817": {
-"chk": "2026-12-08",
-"d": "2026-11-27",
-"en": "2026-11-28T00:59:00+01:00",
-"loc": "Parallel",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-27T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "HAMDI",
-"u": "https://www.paradiso.nl/en/program/hamdi/2933817"
 },
 "2933865": {
 "chk": "2026-11-29",
@@ -2681,19 +2664,6 @@
 "t": "Fionn Regan",
 "u": "https://www.paradiso.nl/en/program/fionn-regan/2936826"
 },
-"2938326": {
-"chk": "2026-12-08",
-"d": "2026-11-28",
-"en": "2026-11-28T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-11-28T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Steebs Method",
-"u": "https://www.paradiso.nl/en/program/steebs-method/2938326"
-},
 "2938613": {
 "chk": "2026-11-29",
 "d": "2027-05-20",
@@ -2784,6 +2754,19 @@
 "status": "EventScheduled",
 "t": "Tomo Katsurada x Jonny Nash",
 "u": "https://www.paradiso.nl/en/program/tomo-katsurada-x-jonny-nash/2939050"
+},
+"2939071": {
+"chk": "2026-12-08",
+"d": "2026-12-07",
+"en": "2026-12-07T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-12-07T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Lelo - 22:00",
+"u": "https://www.paradiso.nl/en/program/lelo/2939071"
 },
 "2939185": {
 "chk": "2026-11-29",

@@ -4931,6 +4931,23 @@
 },
 "chk": "2026-10-22"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/killer-of-sheep-re-release-de-balie": {
+"dates": {
+"2026-12-09": {
+"h": "10:15",
+"eh": "11:47"
+},
+"2026-12-10": {
+"h": "12:15",
+"eh": "13:47"
+},
+"2026-12-14": {
+"h": "10:15",
+"eh": "11:47"
+}
+},
+"chk": "2026-12-08"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/klein-amsterdam-producties-nijntje-op-de-fiets-2": {
 "dates": {
 "2027-01-10": {
@@ -5524,20 +5541,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/time-and-water": {
 "dates": {
-"2026-11-25": {
-"h": "10:30",
-"eh": "12:07"
+"2026-12-10": {
+"h": "12:15",
+"eh": "13:57"
 },
-"2026-11-26": {
-"h": "10:30",
-"eh": "12:07"
-},
-"2026-11-30": {
-"h": "11:30",
-"eh": "13:07"
+"2026-12-15": {
+"h": "11:00",
+"eh": "12:42"
 }
 },
-"chk": "2026-11-25"
+"chk": "2026-12-08"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/tulip-town": {
 "dates": {

@@ -6591,6 +6591,12 @@
 "skip": true,
 "q": "not found"
 },
+"TAG Amsterdam": {
+"lat": 52.38224,
+"lon": 4.78673,
+"q": "name",
+"area": "Nieuw-West"
+},
 "TBA": {
 "skip": true
 },
