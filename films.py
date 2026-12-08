@@ -15,6 +15,7 @@ carried over from the previous films.json.
 import json, re, subprocess
 
 MOVE = ("cv", "ps", "st", "tr", "cs")          # per-film facts that leave events.json
+PAGE = ("xsf", "xps", "xst", "xtr")              # from filmpages.py (Filmladder or the cinema's own page): only where nothing better exists
 TMDB_IMG = "https://image.tmdb.org/t/p/"
 YT = "https://www.youtube-nocookie.com/embed/"
 SHARE = ("cv", "ps", "st", "tr", "cs", "yr", "du", "dr", "gn", "rt", "sy", "sf", "im", "ol")   # not lg: a dubbed version speaks another language
@@ -48,7 +49,7 @@ def build(events, meta, previous=None, norm=None):
         k = key(e["t"])
         f = out.setdefault(k, {"t": e["t"]})
         if not e.get("dub") and re.search(r"\((?:NL|nederlands)", f["t"], re.I): f["t"] = e["t"]   # name the film by its original version
-        for x in MOVE:
+        for x in MOVE + PAGE:
             if e.get(x) and not f.get(x): f[x] = e[x]
         for x in ("yr", "du", "dr", "gn", "rt", "sy", "qr"):
             if e.get(x) and not f.get(x): f[x] = e[x]
@@ -63,7 +64,7 @@ def build(events, meta, previous=None, norm=None):
             if m.get("yt") and not f.get("yt"): f["yt"] = m["yt"]
     for e in events:
         if e.get("c") == "film":
-            for x in MOVE: e.pop(x, None)
+            for x in MOVE + PAGE: e.pop(x, None)
     groups = {}
     for f in out.values():
         g = ("tm", f["tm"]) if f.get("tm") else ("im", f["im"]) if f.get("im") else None
@@ -83,6 +84,11 @@ def build(events, meta, previous=None, norm=None):
         if not f.get("ps") and f.get("pt"): f["ps"] = f["pt"]
         if not f.get("st") and f.get("bt"): f["st"] = f["bt"]
         if not f.get("tr") and f.get("yt"): f["tr"] = YT + f["yt"]
+        if not f.get("ps") and not f.get("st"):     # page pictures only for a film with no Cineville or TMDB picture
+            if f.get("xps"): f["ps"] = f["xps"]
+            if f.get("xst"): f["st"] = f["xst"]
+        if not f.get("sf") and f.get("xsf"): f["sf"] = f["xsf"]
+        if not f.get("tr") and f.get("xtr"): f["tr"] = YT + f["xtr"]
         if f.get("sf") and f.get("sy") and f["sf"] == f["sy"]: f.pop("sf")
-        f.pop("pt", None); f.pop("bt", None); f.pop("yt", None)
+        for x in ("pt", "bt", "yt") + PAGE: f.pop(x, None)
     return out

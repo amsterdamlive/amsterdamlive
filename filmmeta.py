@@ -103,44 +103,86 @@ def tmdb_trailer(tmid, key, lang=None):
     return _trailer(_get(f"https://api.themoviedb.org/3/movie/{tmid}/videos?include_video_language={VIDEO_LANGS}{q}", hdr), lang)
 
 
-def from_tmdb(title, key, year=None, dutch_only=False):
+def _nn(t):
+    """Title key that ignores a leading article: 'The Lord of the Rings' and 'Lord of the Rings' match."""
+    return re.sub(r"^(the|a|an|de|het)\s+", "", norm(t))
+
+
+def _yr(m):
+    y = (m.get("release_date") or "")[:4]
+    return int(y) if y.isdigit() else None
+
+
+PROGRAMME = re.compile(r"(?i)\b(sneak|surprise|shorts?|short films?|korte film|night|nacht|double bill|programm[ae]|festival|nt live|ballet|opera|concert|"
+                       r"lecture|lezing|party|workshop|flipboek|filmstrook|q&a|nagesprek|in gesprek|best of|cinemanita|movie night|film night|on tour)\b")
+
+
+def from_tmdb(title, key, year=None, dutch_only=False, loose=False, today=None):
     """TMDB facts for an exact title match. With a known year, only a film from that year (give or take one) is taken,
-    so a remake or a namesake never lends its poster or synopsis."""
+    so a remake or a namesake never lends its poster or synopsis.
+    loose (tm9, for titles still unmatched): the year in brackets in the title counts as the year; a subtitle may be
+    missing on one side ('Dune: Part One' is TMDB's 'Dune'), but only for the top result in the right year; TMDB's
+    alternative titles are checked for the best three results; with no year, a release from the last two years wins."""
     hdr = [f"Authorization: Bearer {key}"] if len(key) > 40 else []
     q = "" if hdr else f"&api_key={key}"
     base = "https://api.themoviedb.org/3"
+    this_year = (today or datetime.date.today()).year
+    if loose and PROGRAMME.search(title): return None   # a programme or an evening, not one film
+    if loose and not year:
+        m = re.search(r"\((19\d\d|20\d\d)\)", title)
+        if m: year = int(m.group(1))
+    in_year = lambda m: (_yr(m) is not None and abs(_yr(m) - int(year)) <= 1) or (loose and _yr(m) is None and int(year) >= this_year - 1)
+    vs = variants(title)
     # English titles first, then Dutch ones (a Dutch release is listed under its Dutch title: Juf Braaksel, Bumba, ...)
-    tries = ([] if dutch_only else [(v, "") for v in variants(title)]) + [(v, "&language=nl-NL") for v in variants(title)]
+    tries = ([] if dutch_only else [(v, "") for v in vs]) + [(v, "&language=nl-NL") for v in vs]
+    pool, hit = {}, None
     for v, lang in tries:
         s = _get(f"{base}/search/movie?query={urllib.parse.quote(v)}{lang}{q}", hdr)
-        want = norm(v)
-        hits = [m for m in (s.get("results") or [])[:6] if want in (norm(m.get("title", "")), norm(m.get("original_title", "")))]
-        if year:
-            hits = [m for m in hits if (m.get("release_date") or "")[:4].isdigit() and abs(int(m["release_date"][:4]) - int(year)) <= 1]
+        res = (s.get("results") or [])[:20 if loose else 6]
+        for m in res[:3]: pool.setdefault(m.get("id"), m)
+        want = (_nn if loose else norm)(v)
+        f = _nn if loose else norm
+        hits = [m for m in (res if (year or not loose) else res[:5]) if want in (f(m.get("title", "")), f(m.get("original_title", "")))]
+        if year: hits = [m for m in hits if in_year(m)]
+        elif loose and len(hits) > 1:      # a generic title: the namesake released lately is the one in cinemas
+            hits.sort(key=lambda m: not (_yr(m) and _yr(m) >= this_year - 2))
+        if not hits and loose and year and res and ":" in v:
+            top = res[0]                       # 'Dune: Part One' -> 'Dune' (2021), only the top result, only in the right year
+            base_t = _nn(v.split(":")[0])
+            if len(base_t) >= 3 and base_t in (_nn(top.get("title", "").split(":")[0]), _nn(top.get("original_title", "").split(":")[0])) and in_year(top):
+                hits = [top]
         hit = hits[0] if hits else None
-        if not hit: time.sleep(0.25); continue
-        d = _get(f"{base}/movie/{hit['id']}?append_to_response=credits,keywords,videos&include_video_language={VIDEO_LANGS}{q}", hdr)
-        yr = (d.get("release_date") or "")[:4]
-        dirs = [c["name"] for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"][:2]
-        if d.get("runtime") and yr:
-            cast = [c["name"] for c in (d.get("credits") or {}).get("cast", []) if c.get("name")][:4]
-            return {"yr": int(yr), "du": d["runtime"], "dr": ", ".join(dirs),
-                    "lg": [l["iso_639_1"] for l in (d.get("spoken_languages") or []) if l.get("iso_639_1")][:3],
-                    "gn": [g["name"] for g in (d.get("genres") or [])][:3],
-                    **({"qr": 1} if _queer(d) else {}),
-                    **({"rt": round(d["vote_average"], 1)} if d.get("vote_count", 0) >= 20 and d.get("vote_average") else {}),
-                    **({"sy": _short(d["overview"])} if d.get("overview") else {}),
-                    # film page extras (kept in filmmeta.json and films.json, not copied onto every screening)
-                    **({"pp": d["poster_path"]} if d.get("poster_path") else {}),
-                    **({"bd": d["backdrop_path"]} if d.get("backdrop_path") else {}),
-                    **({"im": d["imdb_id"]} if d.get("imdb_id") else {}),
-                    **({"sf": _short(d["overview"], 900)} if d.get("overview") else {}),
-                    **({"ca": ", ".join(cast)} if cast else {}),
-                    **({"ol": d["original_language"]} if d.get("original_language") else {}),
-                    **({"yt": t} if (t := _trailer(d.get("videos"), d.get("original_language"))) else {}),
-                    "tmid": d.get("id")}
+        if hit: break
         time.sleep(0.25)
-    return None
+    if not hit and loose:                      # alternative titles of the best three results
+        wants = {_nn(v) for v in vs}
+        for m in list(pool.values())[:3]:
+            if year and not in_year(m): continue
+            alt = _get(f"{base}/movie/{m.get('id')}/alternative_titles?x=1{q}", hdr)
+            if any(_nn(a.get("title", "")) in wants for a in alt.get("titles") or []):
+                hit = m; break
+            time.sleep(0.25)
+    if not hit: return None
+    d = _get(f"{base}/movie/{hit['id']}?append_to_response=credits,keywords,videos&include_video_language={VIDEO_LANGS}{q}", hdr)
+    yr = (d.get("release_date") or "")[:4]
+    dirs = [c["name"] for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"][:2]
+    if not d.get("id") or (not loose and not (d.get("runtime") and yr)): return None   # loose: a new release has no runtime yet
+    cast = [c["name"] for c in (d.get("credits") or {}).get("cast", []) if c.get("name")][:4]
+    return {**({"yr": int(yr)} if yr.isdigit() else {}), **({"du": d["runtime"]} if d.get("runtime") else {}), "dr": ", ".join(dirs),
+            "lg": [l["iso_639_1"] for l in (d.get("spoken_languages") or []) if l.get("iso_639_1")][:3],
+            "gn": [g["name"] for g in (d.get("genres") or [])][:3],
+            **({"qr": 1} if _queer(d) else {}),
+            **({"rt": round(d["vote_average"], 1)} if d.get("vote_count", 0) >= 20 and d.get("vote_average") else {}),
+            **({"sy": _short(d["overview"])} if d.get("overview") else {}),
+            # film page extras (kept in filmmeta.json and films.json, not copied onto every screening)
+            **({"pp": d["poster_path"]} if d.get("poster_path") else {}),
+            **({"bd": d["backdrop_path"]} if d.get("backdrop_path") else {}),
+            **({"im": d["imdb_id"]} if d.get("imdb_id") else {}),
+            **({"sf": _short(d["overview"], 900)} if d.get("overview") else {}),
+            **({"ca": ", ".join(cast)} if cast else {}),
+            **({"ol": d["original_language"]} if d.get("original_language") else {}),
+            **({"yt": t} if (t := _trailer(d.get("videos"), d.get("original_language"))) else {}),
+            "tmid": d.get("id")}
 
 
 def _short(t, n=210):
@@ -154,6 +196,7 @@ FIELDS = ("yr", "du", "dr", "lg", "gn", "rt", "sy", "qr")
 EXTRAS = ("pp", "bd", "im", "sf", "ca", "ol", "tmid", "yt")   # film page only: poster, still, IMDb id, full synopsis, cast, original language, YouTube trailer
 EXTRA_MAX = int(os.environ.get("FILMMETA_EXTRA_MAX", "120"))   # older titles get the extras a batch per full refresh (tm7)
 TM8_MAX = int(os.environ.get("FILMMETA_TM8_MAX", "150"))       # older titles: trailer, or a second search under the Dutch title (tm8)
+TM9_MAX = int(os.environ.get("FILMMETA_TM9_MAX", "150"))       # titles TMDB never matched: one more, looser search (tm9)
 
 
 def enrich(events, today):
@@ -162,7 +205,7 @@ def enrich(events, today):
     except Exception: cache = {}
     key = os.environ.get("TMDB_API_KEY", "").strip()
     now = today.isoformat()
-    todo, seen, nregen, nextra, n8 = [], set(), 0, 0, 0
+    todo, seen, nregen, nextra, n8, n9 = [], set(), 0, 0, 0, 0
     run = lambda e: e.get("ed") and e["ed"] != e["d"]   # a festival or long run, not one film: no film info (it matched the wrong film)
     for e in events:
         if e.get("c") != "film" or run(e): continue
@@ -175,7 +218,9 @@ def enrich(events, today):
         nextra += 1 if extra else 0
         tm8 = bool(key and c and c.get("tmdb") and c.get("tm7") and not c.get("tm8") and n8 < TM8_MAX)   # trailer, or the Dutch title
         n8 += 1 if tm8 else 0
-        if c and not regen and not extra and not tm8 and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
+        tm9 = bool(key and c and c.get("tm8") and not c.get("tmid") and not c.get("tm9") and n9 < TM9_MAX)
+        n9 += 1 if tm9 else 0
+        if c and not regen and not extra and not tm8 and not tm9 and c.get("v") == 4 and (c.get("tm5") or not key or c.get("tmdb")):
             if c.get("yr") or (today - datetime.date.fromisoformat(c.get("tried", now))).days < RETRY_AFTER_DAYS: continue
         seen.add(k); todo.append((k, e["t"]))
     done = 0
@@ -203,8 +248,17 @@ def enrich(events, today):
                     for f in EXTRAS:
                         if m.get(f): c[f] = m[f]
             time.sleep(0.25)
+        if key and not c.get("tmid") and not c.get("tm9"):   # strict search found nothing: one looser try
+            m = from_tmdb(title, key, c.get("yr"), loose=True, today=today)
+            if m:
+                for f in FIELDS:
+                    if m.get(f) and not c.get(f): c[f] = m[f]
+                for f in EXTRAS:
+                    if m.get(f): c[f] = m[f]
+            c["tm9"] = True
         c.update({"tried": now, "tmdb": bool(key), "v": 4})
         if key: c["tm5"] = c["tm6"] = c["tm7"] = c["tm8"] = True
+        if key and c.get("tmid"): c["tm9"] = True
         cache[k] = c
         done += 1
     for e in events:

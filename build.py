@@ -682,6 +682,18 @@ def main():
         n_ch = cl.chains(events)
         print(f"  film language: {n_cl} screenings matched to Cineville, {n_ch} Pathe and Vue screenings")
     except Exception as ex: print(f"  !! film language skipped ({ex})")
+    try:                                             # description, picture, trailer from Filmladder or the cinema's own page, where TMDB and Cineville have none
+        import filmpages, filmmeta, translate
+        try: fp_cache = json.load(open(filmmeta.CACHE))
+        except Exception: fp_cache = {}
+        def to_english(items):
+            translate.MAX_CHARS = max(translate.MAX_CHARS, 120000)
+            translate.enrich(items)
+        filmpages.enrich(events, fp_cache, today, fetch=os.environ.get("FILMMETA_MAX", "500") != "0", translate=to_english)
+        json.dump(fp_cache, open(filmmeta.CACHE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
+    except Exception as ex:
+        print(f"  !! film pages skipped ({ex})")
+        for e in events: e.pop("fl", None)
     films_out = {}
     try:                                             # one entry per film (pictures, trailer, cast, IMDb) for the film page and Cinema tab
         import films, filmmeta

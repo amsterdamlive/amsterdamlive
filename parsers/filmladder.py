@@ -12,6 +12,7 @@ HALL = re.compile(r'<div class="hall [^"]*">(.*?)(?=<div class="hall |\Z)', re.S
 TITLE = re.compile(r'<h4>\s*<a [^>]*class="movie-link text-link"[^>]*>(.*?)(?:<span|</a>)', re.S)
 SHOW = re.compile(r'itemprop="startDate" content="(\d{4}-\d\d-\d\dT\d\d:\d\d)[^"]*"(?:[^>]*title="van (\d\d:\d\d) tot (\d\d:\d\d)")?[^>]*>(.*?)</div>', re.S)
 HREF = re.compile(r'href="([^"]+)"')
+FILM = re.compile(r'class="movie-link text-link"[^>]*href="https://www\.filmladder\.nl/film/([a-z0-9-]+)')
 
 
 def parse(text, today):
@@ -26,6 +27,7 @@ def parse(text, today):
             tm = TITLE.search(hall)
             title = _html.unescape(re.sub(r"<[^>]+>", "", tm.group(1))).strip() if tm else ""
             if not title: continue
+            fm = FILM.search(hall)
             for iso, s, e, inner in SHOW.findall(hall):
                 d = datetime.date.fromisoformat(iso[:10])
                 if not (today <= d <= end): continue
@@ -34,6 +36,7 @@ def parse(text, today):
                 ev = {"t": title, "d": d.isoformat(), "h": iso[11:16], "v": venue,
                       "u": href.group(1),
                       "c": "film", "s": "filmladder", "ch": 1}
+                if fm: ev["fl"] = fm.group(1)   # Filmladder's film page: synopsis and poster for films TMDB misses (filmpages.py)
                 if s and e:
                     a = int(s[:2]) * 60 + int(s[3:]); b = int(e[:2]) * 60 + int(e[3:])
                     if b < a: b += 1440
