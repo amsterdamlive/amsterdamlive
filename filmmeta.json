@@ -3416,21 +3416,12 @@
 "yt": "DzEaBvoj7bs"
 },
 "buddy": {
-"dr": "Heddy Honigmann",
-"du": 86,
+"fix": 1,
 "gn": [
 "Horror",
 "Comedy",
 "Fantasy"
 ],
-"im": "tt8819170",
-"lg": [
-"nl"
-],
-"ol": "nl",
-"pp": "/nOp5TfPJ6iiBofMbfbgvNHjNJL1.jpg",
-"rt": 7.8,
-"sf": "Walking in the forest without being able to see, coming down the stairs or going shopping when one is paralysed, falling asleep with post-traumatic stress disorder: for the protagonists of Buddy, all of this is made possible by the presence of an assistance dog at their side. Edith, 86 years old and blind since adolescence, remembers all of the dogs she has had with her, and their portraits—even if she cannot see them—cover the walls of her house.",
 "sy": "A magical, singing orange unicorn holds his cast hostage in a surreal TV-show dimension, as he becomes more and more demented.",
 "tm5": true,
 "tm6": true,
@@ -3438,11 +3429,8 @@
 "tm8": true,
 "tm9": true,
 "tmdb": true,
-"tmid": 562688,
 "tried": "2026-12-08",
-"v": 4,
-"yr": 2018,
-"yt": "gYko3cN_KZk"
+"v": 4
 },
 "bugboy": {
 "dr": "Lucas Paleocrassas",
@@ -10758,24 +10746,13 @@
 "yt": "GUBCl8WWf3M"
 },
 "hope": {
-"bd": "/mx0lxr7oW9csT8jyU2Z4HFskkqm.jpg",
-"ca": "Andrea Bræin Hovig, Stellan Skarsgård, Elli Rhiannon Müller Osborne, Daniel Storm Forthun Sandbye",
-"dr": "Maria Sødahl",
-"du": 126,
+"fix": 1,
 "gn": [
 "Science Fiction",
 "Mystery",
 "Action"
 ],
-"im": "tt9812614",
-"lg": [
-"no",
-"sv"
-],
-"ol": "no",
-"pp": "/xT2mPvY6jzPFBq2AszifBVRn1Q2.jpg",
 "rt": 7.3,
-"sf": "Together for 20 years, a couple that has grown apart over time receives difficult news that will impact the entire family. As they try to make sense of the changes, they end up rediscovering their love for one another.",
 "sy": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and…",
 "tm4": true,
 "tm5": true,
@@ -10784,11 +10761,8 @@
 "tm8": true,
 "tm9": true,
 "tmdb": true,
-"tmid": 616561,
 "tried": "2026-12-08",
-"v": 4,
-"yr": 2019,
-"yt": "e-xrxdRGWyg"
+"v": 4
 },
 "hope is a word": {
 "dr": "Maria Galliani Dyrvik",
@@ -17309,30 +17283,15 @@
 "yt": "mxWiX0-uefs"
 },
 "nature": {
-"bd": "/jAwzMGEaSc3UbAY6FrNNQH2wcDM.jpg",
-"dr": "Artavazd Peleshian",
-"du": 62,
-"gn": [
-"Documentary"
-],
-"im": "tt11302200",
-"lg": [
-"xx"
-],
-"ol": "fr",
-"pp": "/vcMOnIcxVSkvpMKOWBNPUhM54uK.jpg",
-"sf": "While it was long thought that his filmography had concluded with the film Life in 1993, Peleshian has now returned with a new film, simply titled La Nature, through which he once again observes the delicate cohabitation of human communities with their environment. Gathered from the internet, most of the images that compose the film are fragile, amateur-shot traces from within nature and its tremors that regularly rock these communities. Volcanic eruptions, earthquakes, and tsunamis form the film’s visual fabric, and are set against images of grandiose natural landscapes. A visual elegy, the film resolutely acknowledges the superiority of nature, with its unrelenting force, capable of transcending all human ambition. With this, the filmmaker seems to remind us that humankind will not emerge victorious from the ecological havoc that it has created.",
-"sy": "While it was long thought that his filmography had concluded with the film Life in 1993, Peleshian has now returned with a new film, simply titled La Nature, through which he once again observes the delicate…",
+"fix": 1,
 "tm5": true,
 "tm6": true,
 "tm7": true,
 "tm8": true,
 "tm9": true,
 "tmdb": true,
-"tmid": 755509,
 "tried": "2026-12-08",
-"v": 4,
-"yr": 2022
+"v": 4
 },
 "nature short films by berlin based artists": {
 "dr": "Artavazd Peleshian",

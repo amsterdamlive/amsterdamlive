@@ -76,8 +76,9 @@ def build(events, meta, previous=None, norm=None):
             if have:
                 for f in fs:
                     if not f.get(x): f[x] = have
+    fixed = {key(e["t"]) for e in events if norm and ((meta or {}).get(norm(e["t"])) or {}).get("fix")}
     for k, f in out.items():
-        p = previous.get(k) or {}
+        p = {} if k in fixed else previous.get(k) or {}   # a corrected film: the old films.json may hold the namesake's picture
         for x in ("cv", "ps", "st", "tr", "cs", "im", "sf", "tm"):
             if not f.get(x) and p.get(x): f[x] = p[x]
         # one picture of each kind, Cineville first

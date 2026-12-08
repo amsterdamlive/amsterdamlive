@@ -119,9 +119,14 @@ def enrich(events, cache, today, fetch=True, max_fetch=150, translate=None):
         pages[url] = c
         return c
 
-    todo = {}
+    todo, need = {}, {}
     for k, evs in films.items():
-        if any(e.get("sy") for e in evs): continue
+        m = [cache.get(filmmeta.norm(e["t"])) or {} for e in evs]
+        nd = not any(e.get("sy") for e in evs)
+        npic = not any(e.get("ps") or e.get("st") for e in evs) and not any(x.get("pp") or x.get("bd") for x in m)
+        ntr = not any(e.get("tr") for e in evs) and not any(x.get("yt") for x in m)
+        if not (nd or npic or ntr): continue
+        need[k] = (nd, npic, ntr)
         urls = []
         fl = next((e["fl"] for e in evs if e.get("fl")), None)
         if not fl:
@@ -140,7 +145,8 @@ def enrich(events, cache, today, fetch=True, max_fetch=150, translate=None):
     for k, urls in todo.items():
         for u, s in urls:
             c = get(u, read_filmladder if s == "fl" else read_page)
-            if c.get("d") and (c.get("ps") or c.get("st")): break
+            nd, npic, ntr = need[k]
+            if (not nd or c.get("d")) and (not npic or c.get("ps") or c.get("st")) and (not ntr or c.get("y")): break
 
     # the same text or picture on two different pages of one site is the site's blurb: drop it
     host = lambda u: re.sub(r"^https?://([^/]+).*", r"\1", u)
@@ -161,16 +167,18 @@ def enrich(events, cache, today, fetch=True, max_fetch=150, translate=None):
                     got[f] = c[f]
         if got: found[k] = got
 
+    for k, got in found.items():                     # a film that has a description keeps it
+        if not need[k][0]: got.pop("d", None)
     # language rule
-    need = []
+    tl = []
     for k, got in found.items():
         if got.get("d") and dutch(got["d"]) and any(e.get("ef") for e in films[k]):
-            got["d"] = got["d"][:1200]; need.append(got)
-    if need and translate:
-        fake = [{"b": g["d"], "tl": 1} for g in need]
+            got["d"] = got["d"][:1200]; tl.append(got)
+    if tl and translate:
+        fake = [{"b": g["d"], "tl": 1} for g in tl]
         try:
             translate(fake)
-            for g, f in zip(need, fake): g["d"] = f["b"]
+            for g, f in zip(tl, fake): g["d"] = f["b"]
         except Exception as ex: print(f"  !! film text translation skipped ({ex})")
 
     from filmmeta import _short
@@ -185,6 +193,6 @@ def enrich(events, cache, today, fetch=True, max_fetch=150, translate=None):
         if got.get("ps") or got.get("st"): n["pic"] += 1
         if got.get("y"): e0["xtr"] = got["y"]; n["tr"] += 1
     for e in events: e.pop("fl", None)
-    print(f"  film pages: {len(todo)} films without a description, {n['sy']} got one, {n['pic']} a picture, {n['tr']} a trailer "
-          f"({fetched} pages fetched, {len(need)} texts for English)")
+    print(f"  film pages: {len(todo)} films missing a description, picture or trailer; {n['sy']} got a description, {n['pic']} a picture, "
+          f"{n['tr']} a trailer ({fetched} pages fetched, {len(tl)} texts for English)")
     return n

@@ -212,6 +212,7 @@ def enrich(events, today):
         k = norm(e["t"])
         if k in seen: continue
         c = cache.get(k)
+        if c and c.get("fix"): continue   # corrected by hand (a namesake had been matched): no more lookups
         regen = (key and not c.get("gn") and not c.get("tm6") and nregen < REGEN_MAX) if c else False   # cleaner title guesses (tm6): look again for films still without a genre, a few per run
         nregen += 1 if regen else 0
         extra = bool(key and c and c.get("tmdb") and not c.get("tm7") and nextra < EXTRA_MAX)   # poster, IMDb id, full synopsis
@@ -250,6 +251,9 @@ def enrich(events, today):
             time.sleep(0.25)
         if key and not c.get("tmid") and not c.get("tm9"):   # strict search found nothing: one looser try
             m = from_tmdb(title, key, c.get("yr"), loose=True, today=today)
+            if m and c.get("sy") and m.get("sy") and norm(c["sy"])[:40] != norm(m["sy"])[:40]:
+                print(f"  tm9: {title!r} matched a film with another synopsis, not used")   # a namesake (Hope, Buddy)
+                m = None
             if m:
                 for f in FIELDS:
                     if m.get(f) and not c.get(f): c[f] = m[f]
@@ -264,7 +268,7 @@ def enrich(events, today):
     for e in events:
         if e.get("c") != "film" or run(e): continue
         c = cache.get(norm(e["t"]))
-        if not c: continue
+        if not c or k.startswith("_"): continue
         for f in FIELDS:
             if c.get(f) and not e.get(f): e[f] = c[f]
     json.dump(cache, open(CACHE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
