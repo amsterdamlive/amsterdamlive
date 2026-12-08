@@ -6563,6 +6563,10 @@
 "p": null,
 "t": "2026-11-04"
 },
+"https://offbeat.amsterdam/event/letz-zep": {
+"p": null,
+"t": "2026-12-08"
+},
 "https://offbeat.amsterdam/event/leven-met-straffeloosheid": {
 "p": null,
 "t": "2026-11-29"
@@ -9163,6 +9167,10 @@
 "p": null,
 "t": "2026-12-07"
 },
+"https://offbeat.amsterdam/event/siloe-live-in-amsterdam": {
+"p": null,
+"t": "2026-12-08"
+},
 "https://offbeat.amsterdam/event/silva-bumpa-ade": {
 "p": null,
 "t": "2026-10-23"
@@ -10590,6 +10598,10 @@
 "https://offbeat.amsterdam/event/weekly-zine-readings-in-the-anarchist-library-every-thursday-at-1900": {
 "p": null,
 "t": "2026-12-02"
+},
+"https://offbeat.amsterdam/event/weekly-zine-readings-in-the-anarchist-library-every-thursday-at-1900-1": {
+"p": null,
+"t": "2026-12-08"
 },
 "https://offbeat.amsterdam/event/weekly-zine-readings-in-the-anarchist-library-november-every-thursday-at-1900": {
 "p": null,
@@ -13038,6 +13050,10 @@
 "https://radar.squat.net/en/event/amsterdam/occii/2026-12-11/spiritual-law-de-snutlickers-se-angstmaler-gif-de-swerve": {
 "p": null,
 "t": "2026-11-13"
+},
+"https://radar.squat.net/en/event/amsterdam/occii/2026-12-12/brand-collectiv-garden-walk-turmeric-bedworms-mother-johnson": {
+"p": null,
+"t": "2026-12-08"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2026-12-12/sad-and-gazing-x-linger-present-shoegaze-day-festival-honour-pagan": {
 "p": null,
@@ -21975,6 +21991,10 @@
 "p": "from €25",
 "t": "2026-12-04"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/single-release-party-so-jazz": {
+"p": "from €10",
+"t": "2026-12-08"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sinterklaasconcert-4": {
 "p": "from €21",
 "t": "2026-11-07"
@@ -28911,6 +28931,11 @@
 "https://www.splendoramsterdam.com/en/agenda/111727064/marije": {
 "p": null,
 "t": "2026-11-29"
+},
+"https://www.splendoramsterdam.com/en/agenda/111730699/unfiltered-dialogue": {
+"p": "from €5",
+"t": "2026-12-08",
+"tk": "https://splendor.stager.co/shop/default/events/111730699"
 },
 "https://www.sundaymarket.nl/agenda": {
 "p": null,

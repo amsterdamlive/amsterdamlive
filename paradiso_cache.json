@@ -792,6 +792,19 @@
 "t": "Beardyman",
 "u": "https://www.paradiso.nl/en/program/beardyman/2894370"
 },
+"2894999": {
+"chk": "2026-12-08",
+"d": "2026-11-27",
+"en": "2026-11-27T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-27T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "James Smith + Hana Fatur",
+"u": "https://www.paradiso.nl/en/program/james-smith/2894999"
+},
 "2895335": {
 "chk": "2026-11-29",
 "d": "2027-04-14",
@@ -804,6 +817,19 @@
 "status": "EventScheduled",
 "t": "Rodrigo y Gabriela",
 "u": "https://www.paradiso.nl/en/program/rodrigo-y-gabriela/2895335"
+},
+"2895991": {
+"chk": "2026-12-08",
+"d": "2026-11-26",
+"en": "2026-11-26T20:45:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-26T18:45:00+01:00",
+"status": "EventScheduled",
+"t": "Seb Lowe + Kate couriel",
+"u": "https://www.paradiso.nl/en/program/seb-lowe/2895991"
 },
 "2896215": {
 "chk": "2026-11-29",
@@ -908,6 +934,19 @@
 "status": "EventPostponed",
 "t": "Pongo",
 "u": "https://www.paradiso.nl/en/program/pongo/2896697"
+},
+"2896732": {
+"chk": "2026-12-08",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Genesis Owusu + MAHA",
+"u": "https://www.paradiso.nl/en/program/genesis-owusu/2896732"
 },
 "2896797": {
 "chk": "2026-11-29",
@@ -1117,6 +1156,19 @@
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
 },
+"2904370": {
+"chk": "2026-12-08",
+"d": "2026-11-27",
+"en": "2026-11-28T00:59:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-27T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Lucky Done Gone - All Night",
+"u": "https://www.paradiso.nl/en/program/lucky-done-gone-all-night/2904370"
+},
 "2905310": {
 "chk": "2026-12-08",
 "d": "2026-11-28",
@@ -1259,6 +1311,19 @@
 "status": "EventScheduled",
 "t": "Dubioza Kolektiv",
 "u": "https://www.paradiso.nl/en/program/dubioza-kolektiv/2908030"
+},
+"2908034": {
+"chk": "2026-12-08",
+"d": "2026-11-25",
+"en": "2026-11-25T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-25T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Greek",
+"u": "https://www.paradiso.nl/en/program/greek/2908034"
 },
 "2908360": {
 "chk": "2026-12-08",
@@ -1416,6 +1481,19 @@
 "t": "Tonique & Man",
 "u": "https://www.paradiso.nl/en/program/tonique-man/2912968"
 },
+"2913007": {
+"chk": "2026-12-08",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Boy Harsher + Choir Boy, Curses",
+"u": "https://www.paradiso.nl/en/program/boy-harsher/2913007"
+},
 "2913084": {
 "chk": "2026-11-29",
 "d": "2026-12-26",
@@ -1519,6 +1597,19 @@
 "status": "EventScheduled",
 "t": "Chat Pile",
 "u": "https://www.paradiso.nl/en/program/chat-pile/2916053"
+},
+"2916269": {
+"chk": "2026-12-08",
+"d": "2026-11-27",
+"en": "2026-11-27T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-27T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "nothhingspecial",
+"u": "https://www.paradiso.nl/en/program/nothhingspecial/2916269"
 },
 "2916591": {
 "chk": "2026-11-29",
@@ -1844,6 +1935,19 @@
 "status": "EventScheduled",
 "t": "40 jaar Hallo Venray",
 "u": "https://www.paradiso.nl/en/program/hallo-venray-40-jaar/2925339"
+},
+"2925624": {
+"chk": "2026-12-08",
+"d": "2026-11-27",
+"en": "2026-11-27T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-27T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "The Bug Club",
+"u": "https://www.paradiso.nl/en/program/the-bug-club/2925624"
 },
 "2925690": {
 "chk": "2026-11-29",
@@ -2547,6 +2651,19 @@
 "t": "Friendly Fires",
 "u": "https://www.paradiso.nl/en/program/friendly-fires/2933529"
 },
+"2933817": {
+"chk": "2026-12-08",
+"d": "2026-11-27",
+"en": "2026-11-28T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-27T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "HAMDI",
+"u": "https://www.paradiso.nl/en/program/hamdi/2933817"
+},
 "2933865": {
 "chk": "2026-11-29",
 "d": "2027-04-22",
@@ -3157,6 +3274,19 @@
 "status": "EventScheduled",
 "t": "Thijs Boontjes",
 "u": "https://www.paradiso.nl/en/program/thijs-boontjes/2942861"
+},
+"2942875": {
+"chk": "2026-12-08",
+"d": "2026-11-26",
+"en": "2026-11-26T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Luca St",
+"u": "https://www.paradiso.nl/en/program/luca-st/2942875"
 },
 "2942879": {
 "chk": "2026-11-29",
@@ -4405,6 +4535,19 @@
 "status": "EventScheduled",
 "t": "Bombino",
 "u": "https://www.paradiso.nl/en/program/bombino/2950432"
+},
+"2950473": {
+"chk": "2026-12-08",
+"d": "2026-11-26",
+"en": "2026-11-27T00:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Basement",
+"so": 0,
+"st": "2026-11-26T22:00:00+01:00",
+"status": "EventCancelled",
+"t": "DIP: 2ONETWO",
+"u": "https://www.paradiso.nl/en/program/dip-2onetwo/2950473"
 },
 "2950569": {
 "chk": "2026-11-29",

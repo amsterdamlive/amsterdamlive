@@ -544,6 +544,12 @@
 "st": "https://assets-filmladder-nl.b-cdn.net/uploads/depot_image/asset/001/098/758/1098758/large_b14ddb4b739f730c.jpg",
 "tried": "2026-12-08"
 },
+"https://www.filmladder.nl/film/racing-johnny-2027": {
+"d": "Ooit was Hailey een groot talent in de paardensport, maar nadat ze vrij plotseling stopte met racen, werkt ze nu als veearts. Wanneer haar eigenwijze nichtje Mila komt logeren, ontdekt die het verwaarloosde paard Johnny op de manege van een paardenhandelaar in de buurt. En die heeft geen goede bedoelingen. Mila zet alles op alles om het dier te redden en zo wordt Hailey onbedoeld weer in de paardensport getrokken.",
+"ps": "https://assets.filmladder.nl/uploads/depot_image/asset/001/101/595/1101595/medium_7a60de4ff1bb65f9.jpg",
+"st": "https://assets-filmladder-nl.b-cdn.net/uploads/depot_image/asset/001/105/782/1105782/large_369f26b77c7ab249.jpg",
+"tried": "2026-12-08"
+},
 "https://www.filmladder.nl/film/racing-johnny-2027-525442": {
 "d": "Ooit was Hailey een groot talent in de paardensport, maar nadat ze vrij plotseling stopte met racen, werkt ze nu als veearts. Wanneer haar eigenwijze nichtje Mila komt logeren, ontdekt die het verwaarloosde paard Johnny op de manege van een paardenhandelaar in de buurt. En die heeft geen goede bedoelingen. Mila zet alles op alles om het dier te redden en zo wordt Hailey onbedoeld weer in de paardensport getrokken.",
 "ps": "https://assets.filmladder.nl/uploads/depot_image/asset/001/101/595/1101595/medium_7a60de4ff1bb65f9.jpg",
@@ -2167,6 +2173,36 @@
 "yr": 2001,
 "yt": "555A7T_kmIc"
 },
+"an american werewolf in london 4k restoration": {
+"bd": "/4js6VLf6qHWUbW42BpXiQKPBP7t.jpg",
+"ca": "David Naughton, Griffin Dunne, Jenny Agutter, John Woodvine",
+"dr": "John Landis",
+"du": 97,
+"gn": [
+"Comedy",
+"Horror"
+],
+"im": "tt0082010",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+"rt": 7.4,
+"sf": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
+"sy": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 814,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 1981,
+"yt": "EM9quAtFUH4"
+},
 "an incomplete calendar": {
 "dr": "Sanaz Sohrabi",
 "du": 77,
@@ -2514,6 +2550,16 @@
 "v": 4
 },
 "atomic cafe cinema at vondelbunker": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-08",
+"v": 4
+},
+"atomic cafe cinema the living dead at manchester morgue": {
 "tm5": true,
 "tm6": true,
 "tm7": true,
@@ -8365,6 +8411,37 @@
 "tmdb": true,
 "tried": "2026-10-28",
 "v": 4
+},
+"fanny alexander re release": {
+"bd": "/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+"ca": "Pernilla Allwin, Bertil Guve, Jan Malmsjö, Ewa Fröling",
+"dr": "Ingmar Bergman",
+"du": 188,
+"gn": [
+"Fantasy",
+"Drama",
+"Mystery"
+],
+"im": "tt0083922",
+"lg": [
+"sv"
+],
+"ol": "sv",
+"pp": "/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+"rt": 7.7,
+"sf": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
+"sy": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 5961,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 1982,
+"yt": "UCXoXFdNa1o"
 },
 "fanny and alexander": {
 "bd": "/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
@@ -24422,6 +24499,35 @@
 "v": 4,
 "yr": 1998,
 "yt": "b7QtYQZc_cc"
+},
+"the howling": {
+"bd": "/iOKTQKvH6VQBIfm7DKeqp86b2xp.jpg",
+"ca": "Dee Wallace, Patrick Macnee, Dennis Dugan, Christopher Stone",
+"dr": "Joe Dante",
+"du": 91,
+"gn": [
+"Horror"
+],
+"im": "tt0082533",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/nRTonikdpMUYr3y3RXESLBhRUov.jpg",
+"rt": 6.6,
+"sf": "After a bizarre and near fatal encounter with a serial killer, a newswoman is sent to a rehabilitation center whose inhabitants may not be what they seem.",
+"sy": "After a bizarre and near fatal encounter with a serial killer, a newswoman is sent to a rehabilitation center whose inhabitants may not be what they seem.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 11298,
+"tried": "2026-12-08",
+"v": 4,
+"yr": 1981,
+"yt": "yI7qGLXZQJI"
 },
 "the hunger games": {
 "dr": "Gary Ross",
