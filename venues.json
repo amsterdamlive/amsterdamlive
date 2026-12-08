@@ -917,6 +917,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Binnenstad Weesp": {
+"lat": 52.30726,
+"lon": 5.04208,
+"q": "name",
+"area": "Weesp"
+},
 "Bistro Berlage": {
 "lat": 52.37457,
 "lon": 4.8956,
@@ -1682,6 +1688,12 @@
 "area": "West"
 },
 "Chicago Social Club": {
+"lat": 52.36466,
+"lon": 4.88256,
+"q": "name",
+"area": "Centrum"
+},
+"Chicago Social Club B.V..": {
 "lat": 52.36466,
 "lon": 4.88256,
 "q": "name",
@@ -2692,6 +2704,10 @@
 "lon": 4.88486,
 "q": "name",
 "area": "Centrum"
+},
+"Egelantiersgracht 484, Amsterdam": {
+"skip": true,
+"q": "not found"
 },
 "Eighty-Four Amsterdam": {
 "lat": 52.35632,
@@ -4525,6 +4541,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Mezrab, Amsterdam": {
+"lat": 52.376,
+"lon": 4.92759,
+"q": "name",
+"area": "Oost"
+},
 "MidWest": {
 "lat": 52.36974,
 "lon": 4.85504,
@@ -4603,6 +4625,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Museum Het Schip": {
+"lat": 52.39049,
+"lon": 4.87373,
+"q": "name",
+"area": "West"
+},
 "Museum Het Schip - De Amsterdamse School": {
 "skip": true,
 "q": "not found"
@@ -4630,6 +4658,10 @@
 "lon": 4.93831,
 "q": "name",
 "area": "Oost"
+},
+"Museum Van Loon - Historisch Huis in Amsterdam": {
+"skip": true,
+"q": "not found"
 },
 "Museum of Illusions Amsterdam": {
 "lat": 52.36341,
