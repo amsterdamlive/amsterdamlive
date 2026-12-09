@@ -78,7 +78,7 @@
 },
 "https://ccamstel.nl/programma/doorkijkspiegel/": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://ccamstel.nl/programma/dress-up-speak-up/": {
 "p": "€20,50",
@@ -330,7 +330,7 @@
 },
 "https://debalie.nl/programma/den-uyl-lezing-2027-door-femke-halsema-18-01-2027/": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://debalie.nl/programma/een-heerlijk-avondje-zonder-ai-poezie-met-deckwitz-en-van-dis-04-12-2026/": {
 "p": "from €11",
@@ -1465,7 +1465,7 @@
 },
 "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-03-19/": {
 "p": "Donation",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-03-26/": {
 "p": "Donation",
@@ -1474,6 +1474,10 @@
 "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-04-02/": {
 "p": "Donation",
 "t": "2026-12-03"
+},
+"https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-04-09/": {
+"p": "Donation",
+"t": "2026-12-10"
 },
 "https://mezrab.nl/events/mythos-ancient-tales-from-all-around-the-world-2026-07-07-2026-08-04-2026-09-01-2026-10-06-2026-11-03-2026-12-01-2027-01-05-2027-02-02/": {
 "p": "Donation",
@@ -2955,6 +2959,10 @@
 "p": null,
 "t": "2026-12-03"
 },
+"https://offbeat.amsterdam/event/betty-friday-vrij-mi-bo-cabaret-mc020-39": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/between-landscapes-and-violence-the-role-of-our-ecosystems-in-conflict": {
 "p": null,
 "t": "2026-11-15"
@@ -3730,6 +3738,10 @@
 "https://offbeat.amsterdam/event/de-interventie-1": {
 "p": null,
 "t": "2026-11-06"
+},
+"https://offbeat.amsterdam/event/de-interventie-2": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/de-kleine-revolutie": {
 "p": null,
@@ -4915,6 +4927,10 @@
 "p": null,
 "t": "2026-10-30"
 },
+"https://offbeat.amsterdam/event/friday-night-live-ft-isaac-turner": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/friday-night-live-ft-joost-patocka": {
 "p": null,
 "t": "2026-11-12"
@@ -4971,6 +4987,10 @@
 "p": null,
 "t": "2026-12-09"
 },
+"https://offbeat.amsterdam/event/froukje-2": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/frxctose-w-taliable-and-more": {
 "p": null,
 "t": "2026-10-16"
@@ -4990,6 +5010,10 @@
 "https://offbeat.amsterdam/event/future-days-ii": {
 "p": null,
 "t": "2026-12-04"
+},
+"https://offbeat.amsterdam/event/gafieira-social-club-by-cabaret-brasil-12": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/gafieira-social-club-by-cabaret-brasil-13": {
 "p": null,
@@ -6827,6 +6851,10 @@
 "p": null,
 "t": "2026-11-20"
 },
+"https://offbeat.amsterdam/event/living-in-revolutionary-times": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/lobster-invites-free-event": {
 "p": null,
 "t": "2026-10-18"
@@ -7238,6 +7266,10 @@
 "https://offbeat.amsterdam/event/mezrab-friday-night-storytelling-93": {
 "p": null,
 "t": "2026-12-04"
+},
+"https://offbeat.amsterdam/event/mezrab-friday-night-storytelling-94": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/mgna-crrrta": {
 "p": null,
@@ -8163,6 +8195,10 @@
 "p": null,
 "t": "2026-11-19"
 },
+"https://offbeat.amsterdam/event/opera-meets-pop-and-jazz": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/operatie-interview-hans-spekman": {
 "p": null,
 "t": "2026-11-07"
@@ -8482,6 +8518,10 @@
 "https://offbeat.amsterdam/event/plein-publiek-milou-brand": {
 "p": null,
 "t": "2026-10-29"
+},
+"https://offbeat.amsterdam/event/plein-publiek-saskia-noort": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/plein-publiek-thomas-heerma-van-voss-and-maartje-wortel": {
 "p": null,
@@ -8934,6 +8974,10 @@
 "https://offbeat.amsterdam/event/reuniao-aberta-midia-ninja-amsterdam": {
 "p": null,
 "t": "2026-11-29"
+},
+"https://offbeat.amsterdam/event/reven-bob-billy": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/rightaboutnow-festival": {
 "p": null,
@@ -9487,6 +9531,10 @@
 "p": null,
 "t": "2026-11-08"
 },
+"https://offbeat.amsterdam/event/sons-of-the-culture-clash": {
+"p": null,
+"t": "2026-12-10"
+},
 "https://offbeat.amsterdam/event/souldrippin-weekender-4": {
 "p": null,
 "t": "2026-11-07"
@@ -9518,6 +9566,10 @@
 "https://offbeat.amsterdam/event/spike-fuck": {
 "p": null,
 "t": "2026-11-28"
+},
+"https://offbeat.amsterdam/event/spiritual-law-de-snutlickers-se-angstmaler-gif-de-swerve": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/splendor-and-museum-rembrandthuis": {
 "p": null,
@@ -9582,6 +9634,10 @@
 "https://offbeat.amsterdam/event/strampalati-trio-a-musical-adventure": {
 "p": null,
 "t": "2026-10-24"
+},
+"https://offbeat.amsterdam/event/strata-records-a-sonic-journey-by-amir": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/striptopia-3": {
 "p": null,
@@ -9718,6 +9774,10 @@
 "https://offbeat.amsterdam/event/tckylie-x-joya-or-somewhere-between-tour": {
 "p": null,
 "t": "2026-12-06"
+},
+"https://offbeat.amsterdam/event/tea-rave-or-990x-live-session-and-dj-brainfilter": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://offbeat.amsterdam/event/teca-los-soniditos-dj-peper": {
 "p": null,
@@ -11605,7 +11665,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2027-01-25/bpw-woonspreekuur": {
 "p": "Free",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/bpw-amsterdam/2027-02-01/bpw-woonspreekuur": {
 "p": "Free",
@@ -11661,7 +11721,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-17/chaos-amsterdam": {
 "p": "Free",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-31/chaos-amsterdam": {
 "p": "Free",
@@ -11761,7 +11821,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/fc-kraak/2026-12-17/fc-kraak-barnight": {
 "p": "Donation",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/fc-kraak/2026-12-24/fc-kraak-barnight": {
 "p": "Donation",
@@ -11966,6 +12026,10 @@
 "https://radar.squat.net/en/event/amsterdam/joes-garage/2027-02-24/joes-salon": {
 "p": "Free",
 "t": "2026-12-07"
+},
+"https://radar.squat.net/en/event/amsterdam/joes-garage/2027-03-03/joes-salon": {
+"p": "Free",
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/knoccii-sportivo-anti-authoritarian-martial-arts/2026-10-18/knoccii-sportivo-anti": {
 "p": null,
@@ -12765,7 +12829,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-18/good-morning-yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-18/kabra-shiatsu-massage": {
 "p": null,
@@ -12957,15 +13021,15 @@
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-25/yoga-all-levels-all-welcome": {
 "p": "€5",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-25/yoga-level-2-3-iyengar-yoga-practitioners": {
 "p": "€5",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-26/yoga-special-class-chronic-issues-injuries-etc": {
 "p": "€5",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-27/yoga-all-levels-all-welcome": {
 "p": "€5",
@@ -13641,7 +13705,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-24/vlaggen-voor-palestina-oost": {
 "p": "Free",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-01-27/vlaggen-voor-palestina-west": {
 "p": null,
@@ -13682,6 +13746,10 @@
 "https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-02-28/vlaggen-voor-palestina-oost": {
 "p": "Free",
 "t": "2026-12-06"
+},
+"https://radar.squat.net/en/event/amsterdam/vlaggen-voor-palestina/2027-03-03/vlaggen-voor-palestina-west": {
+"p": null,
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/vondelbunker/2026-10-16/genre-bending-evening": {
 "p": "Free",
@@ -13993,7 +14061,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2027-01-25/we-are-backgood-yoga": {
 "p": "Donation",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/event/amsterdam/yogacollective/2027-02-01/we-are-backgood-yoga": {
 "p": "Donation",
@@ -14161,7 +14229,7 @@
 },
 "https://radar.squat.net/en/node/585689": {
 "p": "Donation",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/node/585690": {
 "p": "Donation",
@@ -14393,7 +14461,7 @@
 },
 "https://radar.squat.net/en/node/598512": {
 "p": "Donation",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://radar.squat.net/en/node/598513": {
 "p": "Donation",
@@ -14551,8 +14619,8 @@
 "tk": "https://radionamsterdam.stager.co/shop/default"
 },
 "https://radion.amsterdam/program/baile-trama/": {
-"p": null,
-"t": "2026-12-03",
+"p": "from €14",
+"t": "2026-12-10",
 "tk": "https://radionamsterdam.stager.co/shop/default"
 },
 "https://radion.amsterdam/program/beyond-the-dance-floor-ade-edition-2/": {
@@ -14738,8 +14806,12 @@
 },
 "https://skatecafe.weticket.io/10-jaar-skate": {
 "p": "€11",
-"t": "2026-11-19",
-"tk": "https://skatecafe.weticket.io/10-jaar-skate/shop"
+"t": "2026-12-10",
+"tk": "https://skatecafe.weticket.io/10-jaar-skate/shop",
+"tm": {
+"eh": "03:00",
+"h": "22:00"
+}
 },
 "https://skatecafe.weticket.io/ade-chamos": {
 "p": "from €21",
@@ -17102,7 +17174,7 @@
 },
 "https://www.cinetol.nl/events/de-club-is-stuk-clubavond": {
 "p": "€15",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.cinetol.nl/events/de-halsband": {
 "p": "€16,75",
@@ -17175,7 +17247,7 @@
 },
 "https://www.cinetol.nl/events/hubris": {
 "p": "€15",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.cinetol.nl/events/isha": {
 "p": "€16",
@@ -17195,7 +17267,7 @@
 },
 "https://www.cinetol.nl/events/jgrrey": {
 "p": "€23,70",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.cinetol.nl/events/kb-presents": {
 "p": "€6,75",
@@ -17353,7 +17425,7 @@
 },
 "https://www.cinetol.nl/events/shaemless": {
 "p": "€15,75",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.cinetol.nl/events/shaking-hand": {
 "p": null,
@@ -17918,7 +17990,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/a-celtic-and-colourful-christmas": {
 "p": "from €15",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/a-ceremony-of-carols-van-benjamin-britten-met-muziek-van-john-tavener-en-arvo-part": {
 "p": "from €29",
@@ -17934,7 +18006,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/abba-hits-by-mystery-ensemble": {
 "p": "from €25",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/abel-ghekiere": {
 "p": "from €16,25",
@@ -18310,7 +18382,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-het-concertgebouworkest": {
 "p": "from €29",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-nederlands-kamerorkest": {
 "p": "from €21",
@@ -18426,7 +18498,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/beethovens-appassionata-nikola-meeuwsen": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/beethovens-kreutzersonate-door-lgt-young-soloists": {
 "p": "from €25",
@@ -18826,7 +18898,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/classical-highlights-fluitklassiekers-door-jasmine-choi": {
 "p": "from €19",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/classical-highlights-pianoklassiekers-door-julius-asal": {
 "p": "from €19",
@@ -18839,6 +18911,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/cleopatrick": {
 "p": "from €27,60",
 "t": "2026-11-30"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/cloe-hubbard": {
+"p": "from €20,15",
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/close-up-concertgebouworkest-allungherese": {
 "p": "from €38",
@@ -18894,7 +18970,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concert-op-kerstavond": {
 "p": "from €10",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concertgebouworkest-and-klaus-makela-beethovens-missa-solemnis": {
 "p": "from €29",
@@ -18968,6 +19044,10 @@
 "p": "from €32,20",
 "t": "2026-12-09"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/currents-saudade-do-brasil": {
+"p": "from €33",
+"t": "2026-12-10"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/customs": {
 "p": "from €17",
 "t": "2026-11-28"
@@ -19018,7 +19098,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/de-grote-zeppos-kerstshow": {
 "p": "from €23,20",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/de-hitbingo-band-interactieve-muziekquiz": {
 "p": "from €7,50",
@@ -19118,7 +19198,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dip-dark-music-for-happy-people": {
 "p": "from €10,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dip-ephemeral-interval": {
 "p": "from €10,50",
@@ -19238,7 +19318,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/edwin-evers-band": {
 "p": "from €42,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/een-absurdistische-intergalactische-nacht-maartje-wortel-diane-mahin-lukraak-and-freejazz-bingo": {
 "p": null,
@@ -19326,7 +19406,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/emeli-sande": {
 "p": "from €51,75",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/emf": {
 "p": "from €26,20",
@@ -19434,7 +19514,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-sofie-en-het-wonder-van-fez-6": {
 "p": "from €19",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-tim-kliphuis-trio": {
 "p": "from €10",
@@ -19638,7 +19718,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/gerson-main": {
 "p": "from €27,20",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/gevarieerd-concert-door-spaans-fluit-en-vioolduo": {
 "p": null,
@@ -20193,8 +20273,8 @@
 "t": "2026-11-28"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jazz-at-the-pianola-new-market-4": {
-"p": "from €22,50",
-"t": "2026-11-19"
+"p": null,
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jazz-at-the-pianola-the-vintage-project-met-corinna-kramer": {
 "p": null,
@@ -20482,7 +20562,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstconcert-another-sleighride-in-the-snow": {
 "p": "from €10",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstconcert-van-het-dutch-string-collective": {
 "p": "from €10",
@@ -20493,8 +20573,8 @@
 "t": "2026-12-04"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstmatinee-met-timora-rosler-cello-en-maria-nemtsova-piano": {
-"p": "from €25",
-"t": "2026-11-19"
+"p": null,
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstmatinee-sing-along-met-loes-luca": {
 "p": "from €29",
@@ -20946,7 +21026,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maar-wat-er-ook-gebeurt-er-klinkt-muziek-olga-zuiderhoek-en-gerard-bouwhuis": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maarten-koningsberger-and-ed-boekee-op-adem": {
 "p": "from €3,50",
@@ -21226,7 +21306,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/millennium-jazz-orchestra-ft-claron-mcfadden-and-manu-van-kersberge-de-drinkbare-rivier": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/milolaathetlukken": {
 "p": null,
@@ -21487,6 +21567,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/nieuwjaarsconcert-2027-nederlands-blazers-ensemble": {
 "p": "from €51,50",
 "t": "2026-12-09"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/nieve-ella": {
+"p": "from €25,30",
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/night-dreamer-by-the-new-conrad-miller-trio-teatro-munganga": {
 "p": "from €17,50",
@@ -22117,8 +22201,8 @@
 "t": "2026-12-02"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sasha-keable": {
-"p": "from €28,75",
-"t": "2026-11-19"
+"p": null,
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/savine-little-black-dress-extended-tour": {
 "p": "from €21",
@@ -22226,7 +22310,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/shing02": {
 "p": "from €31,05",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sibelius-and-sohy-muziek-rond-wo1": {
 "p": "from €29",
@@ -22683,6 +22767,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-temperance-movement": {
 "p": "from €31,35",
 "t": "2026-11-07"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-toy-dolls": {
+"p": "from €40,25",
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-tubs": {
 "p": "from €17",
@@ -23282,7 +23370,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/amsterdam-wine-festival": {
 "p": "from €18,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/amsterdamsch-galabal": {
 "p": "from €25",
@@ -23354,7 +23442,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/de-hortus-winteravonden": {
 "p": "from €8,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/de-oesterwandeling-x-amsterdam-light-festival": {
 "p": "from €38,50",
@@ -24538,7 +24626,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/hart-verloren": {
 "p": "from €10",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/hears-x-fosbury-ade-warming-up": {
 "p": null,
@@ -24554,7 +24642,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/het-amsterdams-ballongezelschap": {
 "p": "from €64",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/high-tea-presents-kanine": {
 "p": "from €30",
@@ -24750,7 +24838,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/lagos-in-nl": {
 "p": "from €17,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/laster-presents-klockworks-20-years-at-tillatec": {
 "p": null,
@@ -25110,7 +25198,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/perceval": {
 "p": "from €20,15",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/perspectives-x-melodic-room-x-vvissionn-ade-showcase": {
 "p": null,
@@ -25338,7 +25426,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/stomp-queer-line-dance": {
 "p": "from €25,30",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/stout": {
 "p": "from €35",
@@ -25370,7 +25458,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/t-and-sugah": {
 "p": "from €8,65",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/talkback-heads-and-friends-after-party-showcase": {
 "p": null,
@@ -25578,7 +25666,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/vikkstar": {
 "p": "from €25,30",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/vim-ade-special-w-summer-sounds": {
 "p": "from €25",
@@ -27110,7 +27198,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/haagsch-college-minder-telefoon-meer-leven": {
 "p": "from €19,50",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/haagsch-college-smartphonevrij-opgroeien-live": {
 "p": "from €19,50",
@@ -27182,7 +27270,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-kleine-theater-roodkapje-3": {
 "p": "from €8",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-kleine-theater-sneeuwwitje-3": {
 "p": "from €6",
@@ -27466,7 +27554,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/k-pop-holiday-camp-8-12-jaar-13": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/kakek-opa-and-ik-studio-figur-and-dawn-collective": {
 "p": "from €3,50",
@@ -27598,7 +27686,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/laugh-maroc": {
 "p": "from €28,20",
-"t": "2026-11-19"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/laura-van-dolron-liefhebben-ii": {
 "p": null,
@@ -28114,7 +28202,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/patrick-nederkoorn-nieuw-programma-try-out": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/pepijn-schoneveld-welkom-dat-je-luistert": {
 "p": "from €19,50",
@@ -28521,8 +28609,8 @@
 "t": "2026-10-27"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/slodde-and-vos-in-winter-wonderland-3": {
-"p": "from €10",
-"t": "2026-11-19"
+"p": null,
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/snip-it-van-a-view-from-nowhere-annelinde-bruijs": {
 "p": null,
@@ -28642,7 +28730,7 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/teckel-nina-van-tongeren": {
 "p": null,
-"t": "2026-12-03"
+"t": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/terug-naar-de-toekomst": {
 "p": "from €11",
@@ -29157,6 +29245,11 @@
 "t": "2026-12-08",
 "tk": "https://splendor.stager.co/shop/default/events/111681866"
 },
+"https://www.splendoramsterdam.com/en/agenda/111681867/ledenconcert-luke-deane": {
+"p": "from €9,50",
+"t": "2026-12-10",
+"tk": "https://splendor.stager.co/shop/default/events/111681867"
+},
 "https://www.splendoramsterdam.com/en/agenda/111692901/splendor-kinderconcert-4": {
 "p": "from €12,50",
 "t": "2026-11-29",
@@ -29336,11 +29429,11 @@
 },
 "https://www.volkshotel.nl/en/agenda/canvas/canvas-nights-w-maxi-ventura/": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-10"
 },
 "https://www.volkshotel.nl/en/agenda/canvas/canvas-nights-w-unauna/": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-10"
 },
 "https://www.volkshotel.nl/en/agenda/canvas/canvas-nights-w-vernon-the-real-2/": {
 "p": null,
