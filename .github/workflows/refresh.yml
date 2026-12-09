@@ -16,7 +16,7 @@ on:
       mode:
         description: "full = every source; quick = only the sources that change during the day"
         type: choice
-        options: [full, quick]
+        options: [full, quick, full-now]
         default: full
   push:
     branches: [main]
@@ -31,7 +31,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # BEFORE LAUNCH (Gil, 10 Dec 2026): while nobody uses the site yet, refresh once a day to visit the sources less.
+  # Quick refreshes and the afternoon full refresh are skipped; pushes and "full-now" always run.
+  # At launch set PRELAUNCH to "false" (see the handover).
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - id: g
+        env:
+          PRELAUNCH: "true"
+        run: |
+          run=true
+          quick=false
+          if [ "${{ github.event.schedule }}" = "17 9,12,18,21 * * *" ] || [ "${{ inputs.mode }}" = "quick" ]; then quick=true; fi
+          if [ "$PRELAUNCH" = "true" ] && [ "${{ github.event_name }}" != "push" ] && [ "${{ inputs.mode }}" != "full-now" ]; then
+            if [ "$quick" = "true" ] || [ "$(date -u +%H)" -ge 12 ]; then run=false; fi
+          fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"; echo "Pre-launch: $PRELAUNCH; quick: $quick; run: $run"
+
   build:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
