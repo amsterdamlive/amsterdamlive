@@ -4398,15 +4398,15 @@
 "area": "Centrum"
 },
 "MKZ": {
-"lat": 52.35393,
-"lon": 4.85428,
-"q": "name",
+"lat": 52.35434,
+"lon": 4.85534,
+"q": "addr (Binnenpret, Amstelveenseweg 134, by hand)",
 "area": "Zuid"
 },
 "MKZ (Binnenpret)": {
-"lat": 52.3537,
-"lon": 4.8573,
-"q": "addr",
+"lat": 52.35434,
+"lon": 4.85534,
+"q": "addr (Binnenpret, Amstelveenseweg 134, by hand)",
 "area": "Zuid"
 },
 "MS De Jordaan": {
@@ -6274,8 +6274,10 @@
 "q": "not found"
 },
 "Southend Comedy Club": {
-"skip": true,
-"q": "not found"
+"lat": 52.34047,
+"lon": 4.8507,
+"q": "addr (IJsbaanpad 45, by hand)",
+"area": "Zuid"
 },
 "Spaklerweg 51-55, Amsterdam": {
 "skip": true,

@@ -15,6 +15,7 @@ except ImportError:
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
 BASE = "https://www.museum.nl/nl/"
 MUSEUMS = [   # (venue name pattern, museum.nl page)
+    (r"^stadsarchief", "stadsarchief-amsterdam"),
     (r"ons'? lieve heer op solder|\bop solder\b", "museum-ons-lieve-heer-op-solder"),
     (r"wereldmuseum", "wereldmuseum-amsterdam"),
     (r"^amsterdam museum", "amsterdam-museum"),
@@ -75,6 +76,7 @@ def apply(events, prices):
     n = 0
     for e in events:
         if e.get("c") != "exhibition" or e.get("p"): continue
+        if re.match(r"(rondleiding|tour|guided)\b", e.get("t") or "", re.I): continue   # tours cost extra
         v = (e.get("v") or "").split(" · ")[0]
         for rx, p in rules:
             if rx.search(v): e["p"] = p; n += 1; break

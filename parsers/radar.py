@@ -14,6 +14,7 @@ def parse_api(results, today):
         cats=[c['name'] for c in v.get('category',[])]
         if cats and set(cats)<=SKIP: continue
         cat=next((m for c,m in CAT if c in cats),'other')
+        if re.search(r'\b(comedy|stand-?up|cabaret)\b',v.get('title',''),re.I): cat='comedy'   # organisers tag shows 'party'
         ven=venue(v['offline'][0]['title']) if v.get('offline') else 'Amsterdam (various)'
         addr=None
         if v.get('offline'):

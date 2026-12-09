@@ -18,6 +18,7 @@ QUERY = ("query GET_EVENT_LISTINGS($filters: FilterInputDtoInput, $filterOptions
          "filterOptions: $filterOptions, pageSize: $pageSize, page: $page, sort: $sort) { data { id listingDate "
          "event { id title date startTime endTime contentUrl isTicketed cost tickets(queryType: AVAILABLE) { title priceRetail validType } venue { id name area { name } } "
          "artists { name } genres { name } } } totalResults } }")
+QUERY_ADDR = QUERY.replace("venue { id name area { name } }", "venue { id name address area { name } }")   # address: for map pins
 LIVE = re.compile(r"\b(live|concert|orchestra|choir|recital)\b", re.I)
 
 
@@ -33,14 +34,20 @@ def _post(payload, out):
         os.remove(body)
 
 
+def _refused(path):
+    try: d = json.load(open(path))
+    except Exception: return False
+    return bool(d.get("errors")) and not ((d.get("data") or {}).get("eventListings") or {}).get("data")
+
+
 def fetch(out_dir, today, days=60, page_size=100, max_pages=30):
     """Download the next `days` days of Amsterdam listings, one page per second. Returns the number of listings."""
     os.makedirs(out_dir, exist_ok=True)
     for f in os.listdir(out_dir): os.remove(os.path.join(out_dir, f))
     to = today + datetime.timedelta(days=days)
-    n = 0
+    n, query = 0, QUERY_ADDR
     for p in range(1, max_pages + 1):
-        payload = {"operationName": "GET_EVENT_LISTINGS", "query": QUERY, "variables": {
+        payload = {"operationName": "GET_EVENT_LISTINGS", "query": query, "variables": {
             "filters": {"areas": {"eq": AREA_AMSTERDAM},
                         "listingDate": {"gte": today.isoformat() + "T00:00:00.000Z", "lte": to.isoformat() + "T00:00:00.000Z"}},
             "filterOptions": {"genre": True}, "pageSize": page_size, "page": p,
@@ -48,6 +55,8 @@ def fetch(out_dir, today, days=60, page_size=100, max_pages=30):
                      "titleKeyword": {"order": "ASCENDING"}}}}
         out = os.path.join(out_dir, f"p{p:03d}.json")
         code = _post(payload, out)
+        if query is QUERY_ADDR and _refused(out):   # RA no longer knows the address field: carry on without it
+            query = payload["query"] = QUERY; code = _post(payload, out)
         if code != "200": raise RuntimeError(f"RA returned {code} on page {p}")
         try: items = json.load(open(out))["data"]["eventListings"]["data"]
         except Exception: raise RuntimeError(f"RA page {p} was not valid data")
@@ -96,5 +105,7 @@ def parse_pages(pages, today):
             if price: ev["p"] = price
             artists = [a["name"] for a in v.get("artists") or [] if a.get("name")]
             if artists: ev["b"] = ", ".join(artists[:4])[:120]
+            addr = re.sub(r"\s+", " ", (v.get("venue") or {}).get("address") or "").strip(" ,;")
+            if addr and not re.search(r"(?i)\b(tba|tbc|secret|announced)\b", addr): ev["addr"] = addr
             out.append(ev)
     return out

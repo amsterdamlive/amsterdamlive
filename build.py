@@ -196,12 +196,18 @@ def _load_json(path):
     try: return json.load(open(path))
     except Exception: return None
 
+EMPTY = set()   # sources whose own page says it lists nothing right now: show nothing, keep no old events
+
 def collect(today):
     per = {}
     for key in MD_KEYS:
         f = os.path.join(DATA, f"{key}.md")
         if not os.path.exists(f): per[key] = []; continue
-        per[key] = run(key, importlib.import_module(key).parse, open(f, errors="ignore").read(), today)
+        _m, _txt = importlib.import_module(key), open(f, errors="ignore").read()
+        per[key] = run(key, _m.parse, _txt, today)
+        if not per[key] and getattr(_m, "EMPTY", None) and re.search(_m.EMPTY, _txt): EMPTY.add(key)
+        _h = os.path.join(DATA, f"{key}.html")
+        if per[key] and hasattr(_m, "relink") and os.path.exists(_h): _m.relink(per[key], open(_h, errors="ignore").read())   # own event pages
     th = os.path.join(DATA, "tolhuistuin.html")          # Tolhuistuin's own event JSON: times, end times, prices, halls
     if os.path.exists(th):
         _evs = run("tolhuistuin", importlib.import_module("tolhuistuin").parse_json, open(th, errors="ignore").read(), today)
@@ -638,7 +644,7 @@ def main():
     # A source that broke or was blocked this run keeps its last good events (future ones only)
     kept = []
     for k, evs in per.items():
-        if not evs and old.get(k):
+        if not evs and old.get(k) and k not in EMPTY:
             per[k] = [e for e in previous if e["s"] == k and (e.get("ed") or e["d"]) >= today.isoformat()]
             for e in per[k]:
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
@@ -703,6 +709,11 @@ def main():
         print(f"  films.json: {len(films_out)} films, {sum(1 for f in films_out.values() if f.get('st'))} with a still, "
               f"{sum(1 for f in films_out.values() if f.get('ps'))} with a poster, {sum(1 for f in films_out.values() if f.get('im'))} with an IMDb id")
     except Exception as ex: print(f"  !! films.json skipped ({ex})")
+    if films_out:                                    # I amsterdam's run of one film that is already in Cinema: Agenda keeps only series and festivals
+        import filmmeta
+        bare = lambda t: filmmeta.norm(re.sub(r"\s*\((re-?release|restored|restauratie|4k)\)\s*$", "", t, flags=re.I))
+        gone = {id(e) for e in events if e.get("s") == "iamsterdam" and e.get("c") == "film" and e.get("ed") and bare(e["t"]) in films_out}
+        if gone: events = [e for e in events if id(e) not in gone]; print(f"  film runs already in Cinema: {len(gone)} dropped from the Agenda")
     try:                                             # museum admission for exhibitions that have no price of their own
         mp = importlib.import_module("museumprices")
         n_mp = mp.apply(events, mp.load(os.path.join(DATA, "museumprices.json")))
@@ -749,6 +760,7 @@ def main():
     for k in sorted(per):
         n, o = len(per[k]), old.get(k)
         flag = "  <-- kept previous data" if k in kept else ""
+        if k in EMPTY: print(f"{k:22} {n:6} {final.get(k,0):8} {o if o is not None else '-':>9}  (venue lists nothing now)"); continue
         if not flag and n == 0: flag = "  <-- nothing parsed"
         elif not flag and o and n < o * 0.4: flag = "  <-- big drop"
         if flag: warn.append(k)

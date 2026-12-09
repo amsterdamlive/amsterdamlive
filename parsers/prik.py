@@ -7,6 +7,7 @@ import re
 from datetime import date, timedelta
 
 HORIZON = 56
+EMPTY = r"No events at the moment"   # the venue's own empty-list message
 ITEM = re.compile(
     r"(?:\*\s*(Every week)\s*\n+\s*)?\[([^\]\n]+)\]\((https://www\.prikamsterdam\.nl/event-details/[^)]*?-(20\d\d)-(\d\d)-(\d\d)-(\d\d)-(\d\d))\)(.*?)(?=\n\*\s|\nOur pics|\Z)",
     re.S)

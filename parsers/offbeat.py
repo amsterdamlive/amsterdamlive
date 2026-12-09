@@ -42,14 +42,19 @@ CATEGORY_RULES = [
 ]
 
 
+def _has(text: str, keywords) -> bool:
+    """Whole words only: 'travels' is not 'rave', 'technology' is not 'techno'."""
+    return any(re.search(r"(?<![a-z])" + re.escape(k) + r"(?![a-z])", text) for k in keywords)
+
+
 def _classify(title: str, tags: list[str]) -> str:
     low_title = title.lower()
     low_tags = [t.lower() for t in tags]
     for keywords, cat in CATEGORY_RULES:
-        if any(k in low_title for k in keywords):
+        if _has(low_title, keywords):
             return cat
     for keywords, cat in CATEGORY_RULES:
-        if any(any(k in t for k in keywords) for t in low_tags):
+        if any(_has(t, keywords) for t in low_tags):
             return cat
     return "other"
 

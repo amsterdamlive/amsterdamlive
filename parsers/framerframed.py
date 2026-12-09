@@ -59,6 +59,7 @@ def parse(html, today):
             if not (start and end) or end < today: continue
             e.update({"d": start.isoformat(), "ed": end.isoformat(), "c": "exhibition"})
             e["t"] = re.sub(r"^(Exhibition|Presentation)( Framer Framed Noord)?:\s*", "", title)
+            if "/exposities/" in e["u"]: e["p"] = "Free"   # every exhibition page: "Free entry, pay what you can"
         else:
             continue
         if sub: e["b"] = sub[:220]

@@ -13,9 +13,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "times.json")
 UA = "amsterdamlive-agenda (non-commercial hobby site; github.com/amsterdamlive/amsterdamlive)"
 SOURCES = ("tolhuistuin", "cinetol", "iamsterdam", "odessa", "marineterrein", "amsterdammuseum", "parallel", "radion", "dehallen",
-           "vrankrijk", "likeminds", "westergas", "orgelpark")
+           "vrankrijk", "likeminds", "westergas", "orgelpark", "amsterdamalternative")
 # sources whose event pages also give an end time: events that already have a start time are read for the end time too
-END_SOURCES = ("radion", "parallel", "cinetol", "tolhuistuin", "dehallen")
+END_SOURCES = ("radion", "parallel", "cinetol", "tolhuistuin", "dehallen", "amsterdamalternative")
 MAX_FETCH = int(os.environ.get("PAGE_TIMES_MAX", "300"))
 RETRY_AFTER_DAYS = 7
 HM = re.compile(r"\b([01]?\d|2[0-3]):([0-5]\d)\b")
@@ -230,10 +230,16 @@ def read_orgelpark(page, today):
     return None
 
 
+def read_amsterdamalternative(page, today):
+    """'Open: 20:00 - 23:30' on the event page."""
+    return _after_label(_lines(page), r"open:?")
+
+
 READERS = {"tolhuistuin": read_tolhuistuin, "cinetol": read_cinetol, "iamsterdam": read_iamsterdam, "odessa": read_odessa,
            "marineterrein": read_marineterrein, "amsterdammuseum": read_amsterdammuseum, "parallel": read_parallel,
            "radion": read_radion, "dehallen": read_dehallen, "vrankrijk": read_vrankrijk, "likeminds": read_likeminds,
-           "westergas": read_westergas, "orgelpark": read_orgelpark}
+           "westergas": read_westergas, "orgelpark": read_orgelpark,
+           "amsterdamalternative": read_amsterdamalternative}
 
 
 def _fetch(url):

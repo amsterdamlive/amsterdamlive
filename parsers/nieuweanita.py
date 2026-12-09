@@ -6,7 +6,7 @@ events and their ticket-page URLs) followed by a full "# Agenda" listing of
 the Agenda listing (it's the complete list) and use the featured section only
 to recover per-event URLs where available, falling back to the page URL.
 """
-import re
+import re, unicodedata
 from datetime import date, timedelta
 
 MONTHS = {
@@ -18,7 +18,8 @@ DATE_RE = re.compile(r'^(\d{1,2})\s+([A-Za-z]+)$|^([A-Za-z]+)\s+(\d{1,2})$')
 TIME_RE = re.compile(r'^(\d{1,2}:\d{2})$')
 
 CATEGORY_KEYWORDS = [
-    (('cinemanita', 'fiber factory'), 'film'),
+    (('cinemanita',), 'film'),
+    (('fiber factory',), 'workshop'),   # a weekly textile art club in the café, not a film
     (('popquiz', 'quiz'), 'other'),
     (('comedy', 'nutty anita', 'freak show', 'cabaret'), 'comedy'),
     (('party', 'disco', 'shake-out', 'beatclub'), 'club'),
@@ -158,3 +159,35 @@ def parse(text: str, today: date) -> list:
 
     window_end = today + timedelta(days=120)
     return [e for e in events if today <= date.fromisoformat(e['d']) <= window_end]
+
+
+def _slug(t):
+    t = unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+    t = re.sub(r"['’`]", "", t)
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def _want(t):
+    t = re.sub(r"\s*(…|\.\.\.)\s*$", "", t)
+    return _slug(re.sub(r"(?i)^\s*(vol|uitverkocht|sold out)\s*[:–-]\s*", "", t))
+
+
+def relink(events, html):
+    """Give every event its own page instead of the home page. The agenda's titles are cut short ('It's getting hot in here –
+    a P…') and its links are empty overlays, one per event, in agenda order. When the counts match and nearly every slug starts
+    like its title, links go by position (recurring nights like Cinemanita have a numbered slug per date); else by title."""
+    i = html.find(">Agenda<")
+    slugs = list(dict.fromkeys(re.findall(r'href="(https://denieuweanita\.nl/agenda/[a-z0-9-]+/?)"', html[i:] if i > 0 else html)))
+    name = lambda u: u.rstrip("/").rsplit("/", 1)[1]
+    if slugs and len(slugs) == len(events):
+        agree = sum(1 for e, u in zip(events, slugs) if len(_want(e["t"])) >= 4 and name(u).startswith(_want(e["t"])[:6]))
+        if agree >= 0.8 * len(events):
+            for e, u in zip(events, slugs): e["u"] = u
+            return len(events)
+    n = 0
+    for e in events:
+        want = _want(e["t"])
+        if "/agenda/" in e.get("u", "") or len(want) < 6: continue
+        hits = [u for u in slugs if name(u).startswith(want)]
+        if len(hits) == 1: e["u"] = hits[0]; n += 1
+    return n

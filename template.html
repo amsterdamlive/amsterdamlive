@@ -806,7 +806,6 @@ nav.tabs button[hidden]{display:none}
 /* key = the same chips as the type filter: filled when shown, outline when hidden */
 .mapkey .chip{height:auto;font:800 11px var(--body);letter-spacing:.05em;text-transform:uppercase;padding:5px 8px;border:1px solid var(--c);color:var(--c);background:transparent}
 .mapkey .chip.on{background:color-mix(in srgb,var(--c) 78%,#DFDBD5);border-color:transparent;color:#fff}
-.mwheel{position:absolute;right:52px;top:10px;z-index:450;pointer-events:none;background:rgba(21,18,19,.82);color:#fff;font:600 11.5px var(--body);padding:5px 9px}
 .pin2{box-shadow:0 0 0 2px var(--card),1px 2px 0 2.5px rgba(21,18,19,.6);border:0}
 .clu{box-shadow:0 0 0 2px var(--card),0 0 0 3.5px var(--ink)}
 .leaflet-marker-icon.hot .pin2,.leaflet-marker-icon.hot .clu{transform:scale(1.35);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink)}
@@ -815,7 +814,6 @@ nav.tabs button[hidden]{display:none}
   .mapwrap{grid-template-columns:1fr;grid-template-rows:min(62vh,520px) auto;height:auto}
   .mapside{border-left:0;border-top:1.5px solid var(--ink)}
   .mapside .maplist{max-height:440px}
-  .mwheel{display:none}
   .mapwrap.mfull{grid-template-rows:1fr 0}.mapwrap.mfull .mapside{display:none}
 }
 
@@ -917,14 +915,6 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 .amap .lb.on circle{fill:#fff}.amap .lb.on text.n{fill:var(--hred)}
 .amap .lb.dim .nm,.amap .lb.z .nm{fill:#4a4642;stroke:#F7F4EF}
 .amap .lb.dim circle,.amap .lb.z circle{fill:#6b6760}
-.achips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-.achips button{all:unset;box-sizing:border-box;cursor:pointer;height:34px;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:0 10px;border:1px solid var(--ctlb,#BDB6AC);background:var(--card);font:700 12.5px var(--body);color:var(--ink)}
-.achips button em{font:400 13px var(--display);font-style:normal;color:var(--hred)}
-.achips button:hover{border-color:var(--ink)}
-.achips button.on{background:var(--ink);border-color:var(--ink);color:#fff}.achips button.on em{color:#fff}
-.achips button.z{color:#9a948c}.achips button.z em{color:#B9B2A8}
-.achips button:focus-visible{outline:2px solid var(--hred);outline-offset:2px}
-@media(max-width:520px){.achips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* justified text where it reads as a paragraph */
 #wel .wl,#guide p,.syn,.pinfo p,.cnote{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 
@@ -948,11 +938,6 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 .amap text.n{font:400 13px var(--display);fill:var(--ink)}
 .amap .lb.on .nm{fill:#fff;stroke:var(--hred)}.amap .lb.on text.n{fill:#fff}
 .amap .lb.dim .nm,.amap .lb.z .nm{fill:#a39c93;stroke:var(--card)}.amap .lb.dim text.n,.amap .lb.z text.n{fill:#a39c93}
-.achips{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 14px;border-top:1px solid var(--line);padding-top:6px}
-.achips button{height:30px;border:0;border-bottom:1px solid var(--line);padding:0 2px;background:none;font:600 12.5px var(--body)}
-.achips button em{font:600 11.5px var(--body);color:var(--soft)}
-.achips button:hover{border-color:var(--ink);background:none}
-.achips button.on{background:none;color:var(--hred);border-bottom:2px solid var(--hred)}.achips button.on em{color:var(--hred)}
 /* venue: smaller and calmer */
 .ddp.on:has(.vlist){width:min(100%,380px)}
 .vlist{max-height:248px;overflow:auto;margin:0 -12px;padding:0 12px}
@@ -978,18 +963,13 @@ nav.tabs button.ade[aria-selected="true"]{background:#151213;color:var(--yel)}
 .flag .xs{gap:3px;padding-left:16px;border-left:1px solid #3a3536}
 .flag .xs svg{width:15px;height:15px}
 .flag .xs path{stroke:var(--hred)}
-@media(max-width:700px){.flag .abt{font-size:17px}.ddp.on,.ddp.vn.on,.ddp.pr.on{margin-left:0}.achips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.flag .abt{font-size:17px}.ddp.on,.ddp.vn.on,.ddp.pr.on{margin-left:0}}
 
 .ddp .prbig{display:none}
 .amap .nm{font-size:8.5px}.amap text.n{font-size:14px}
 
 /* area: map and list side by side */
 .ddp.on:has(.amap){width:min(100%,560px)}
-.aside{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:center}
-.aside .amap{height:200px}
-.aside .achips{grid-template-columns:1fr;border-top:0;padding-top:0;gap:0}
-.aside .achips button{height:27px}
-@media(max-width:560px){.aside{grid-template-columns:1fr}.aside .achips{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}}
 
 .amap .lb.on text.n{fill:#fff;paint-order:stroke;stroke:var(--hred);stroke-width:4px}
 /* round 4: every filter control speaks the same language as the type chips: 30px high, 1.5px frame, bold capitals */
@@ -1167,34 +1147,7 @@ body.mapopen #totop{display:none}
 }
 
 
-/* ===== preview: two other layouts to compare (Sharper list, Zine wall) ===== */
-/* Sharper list: poster, title, one line of facts, two lines of story, every cinema on one line with its times */
-.films.lay-sharp{gap:0;border:1.5px solid var(--ink);background:var(--card)}
-.sf{display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 16px;padding:14px 16px;border-top:1px solid var(--line);position:relative}
-.sf:first-child{border-top:0}
-.sf::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gc,#8A857F)}
-.sf .sp{grid-row:1/span 4;display:block;position:relative;aspect-ratio:2/3;border:1.5px solid var(--ink);background:#E9E3D9;overflow:hidden;text-decoration:none}
-.sf .sp img{width:100%;height:100%;object-fit:cover;display:block}
-.sf .sp .ph,.zt .ph{position:absolute;inset:0;display:grid;place-items:center;padding:6px;text-align:center;font:400 13px/1 var(--display);text-transform:uppercase;color:#6b6760;background:repeating-linear-gradient(45deg,#E9E3D9 0 6px,#E1DACF 6px 12px)}
-.sf h3{margin:0;font:800 17px/1.25 var(--body);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.sf h3 a{text-decoration:none;color:inherit}.sf h3 a:hover{text-decoration:underline}
-.sf .nx{margin-left:auto;font:400 20px/1 var(--display);color:var(--hred);white-space:nowrap}
-.sf .nx small{font:800 9px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-right:5px;vertical-align:3px}
-.sf .sm{margin:0;font:600 12.5px/1.4 var(--body);color:var(--mute)}
-.sf .sm i{font-style:normal;font:800 10.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--gc)}
-.sf .ss{margin:2px 0 0;font:500 13px/1.5 var(--body);color:#5b5650;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
-.sf .ss.open{display:block;-webkit-line-clamp:unset}
-.sf .sr{display:grid;gap:3px;margin-top:6px}
-.sf .sv{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 10px;font:600 13px/1.6 var(--body)}
-.sf .sv .vn{font:800 10.5px var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--ink);text-decoration:none;min-width:150px;border-bottom:1px solid #CFC8BD}
-.sf .sv .vn small{font:600 10.5px var(--body);letter-spacing:0;text-transform:none;color:var(--soft);margin-left:4px}
-.sf .sv .t{font:700 14px var(--body);text-decoration:none;color:var(--ink);font-variant-numeric:tabular-nums;border-bottom:1.5px solid transparent}
-.sf .sv .t:hover{border-color:var(--hred);color:var(--hred)}
-.sf .sv .t sup{font:800 8.5px var(--body);letter-spacing:.04em;color:var(--soft);margin-left:2px;vertical-align:4px}
-.sf .sv .t sup.d{color:var(--hred)}
-.sf .smore{all:unset;grid-column:2;cursor:pointer;font:800 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);justify-self:start;margin-top:2px}
-.sf .smore:hover{color:var(--ink)}
-@media(max-width:600px){.sf{grid-template-columns:60px minmax(0,1fr);padding:12px}.sf .sp{grid-row:1/span 2}.sf .ss,.sf .sr,.sf .smore{grid-column:1/-1}.sf .sv .vn{min-width:0;width:100%}}
+.zt .ph{position:absolute;inset:0;display:grid;place-items:center;padding:6px;text-align:center;font:400 13px/1 var(--display);text-transform:uppercase;color:#6b6760;background:repeating-linear-gradient(45deg,#E9E3D9 0 6px,#E1DACF 6px 12px)}
 /* Zine wall v3 */
 .films.lay-zine{display:block;padding:0 2px}
 .zbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--paper,#DFDBD5);padding:8px 0;margin:0 0 6px;border-bottom:1.5px solid var(--ink)}
@@ -1247,8 +1200,6 @@ body.mapopen #totop{display:none}
 .zd .syn{display:block;margin:0;font:500 14px/1.55 var(--body);color:#4f4a45}
 .zd .zds{min-width:0}
 .zd .zds .shows2{margin:0}
-.zd .fl{grid-column:1/-1;justify-self:start;font:800 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:2px solid var(--hred);text-decoration:none;padding-bottom:1px}
-.zd .fl:hover{color:var(--hred)}
 .zd .zst{grid-column:1/-1;display:block;position:relative;aspect-ratio:21/8;background:#000 center/cover no-repeat;border:1.5px solid var(--ink);text-decoration:none;filter:grayscale(.15) contrast(1.05)}
 .zd .zst.np{background:var(--gc) radial-gradient(rgba(21,18,19,.28) .9px,transparent 1.2px) 0 0/4px 4px;filter:none}
 .zd .zst span{position:absolute;left:14px;bottom:12px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:7px 12px 7px 10px;font:400 19px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
@@ -1301,19 +1252,11 @@ body.mapopen #totop{display:none}
 
 /* area panel: bigger map with the list beside it on laptops */
 .ddp.on:has(.amap){width:min(100%,800px);max-height:none;overflow:visible}
-.aside{display:grid;gap:10px}
 .amap{width:100%;height:auto;max-height:none;aspect-ratio:494/354;margin:0}
 .amap .ar{cursor:pointer}
 .amap .nm{font-size:10px}
 .amap text.n{font-size:17px}
 .apick{font:600 12.5px var(--body);color:var(--soft);margin:0}
-@media(min-width:700px){
-  .aside{grid-template-columns:minmax(0,1fr) 200px;gap:22px;align-items:center}
-  .achips{grid-template-columns:1fr;gap:0;border-top:1.5px solid var(--ink);padding-top:0}
-  .achips button{height:36px;font:700 14px var(--body);padding:0 4px}
-  .achips button em{font:400 17px var(--display);color:var(--ink)}
-  .achips button.z em{color:#B9B2A8}
-}
 
 /* map: smoother zoom. The grey goes on each tile (kept by the browser) instead of the whole moving layer; the dot screen has no blend mode, so nothing is repainted per frame */
 #map .leaflet-tile-pane,#exmap .leaflet-tile-pane{filter:none}
@@ -1321,7 +1264,6 @@ body.mapopen #totop{display:none}
 #map::after,#exmap::after{mix-blend-mode:normal;background-image:radial-gradient(rgba(21,18,19,.09) .75px,transparent 1px)}
 .mapbox.ready .pin2,.mapbox.ready .clu{animation:none}
 .mapbox.ready .pin2.live{animation:pulse 1.8s ease-out infinite}
-.aside .amap{height:auto;max-height:440px;aspect-ratio:494/354;width:100%}
 .amap .nm{font-size:12.5px}
 .amap text.n{font-size:21px}
 .amap .ar path{stroke-width:1.4}
@@ -1335,7 +1277,6 @@ body.mapopen #totop{display:none}
 #cvinfo,.pinfo.pass{grid-template-columns:auto 1fr auto}
 #cvinfo{display:grid;gap:4px 12px;align-items:baseline}#cvinfo>span:nth-child(3n+1){font-weight:800;color:var(--ink)}
 .pnb:has(.amap),.ddp.on:has(.amap){max-height:none;overflow:visible}
-.aside .amap{max-height:none;max-width:560px;height:auto}
 .amap .nm{transform:translateY(-6px)}
 .amap text.n{transform:translateY(7px)}
 
@@ -1980,8 +1921,7 @@ const MAPV = { hide:new Set(), now:false, full:false, view:null, me:null, near:f
    Phones: the list sits under the map and a venue card slides up over the map. */
 const TILESETS = {
   light:{url:"https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",att:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',sub:"abcd"},
-  gray:{url:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",ref:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",mz:16,att:'Tiles &copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'},
-  osm:{url:"https://tile.openstreetmap.org/{z}/{x}/{y}.png",att:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',sub:"abc"}
+  gray:{url:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",ref:"https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",mz:16,att:'Tiles &copy; Esri, HERE, Garmin, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}
 };
 const MAP_TILES = "gray";   // grey tiles from Esri: no CSS filter needed, so zooming stays smooth   // CARTO's light tiles now need an account, so the map stays on OpenStreetMap, shown in grey
 const mapHtml = id => `<div class="mapwrap" id="${id}-wrap"><div id="${id}" class="mapbox"></div><aside class="mapside"><div id="${id}-list" class="maplist"></div></aside></div>`;
@@ -2278,32 +2218,15 @@ function showsH(f){
   return `<div class="shows2">${vis.map(row).join("")}</div>${!exp&&rows.length>CIN_SHOWN?`<button class="morec" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-CIN_SHOWN} more cinemas</button>`:""}`;
 }
 let lastFilms=new Map();
-/* ---------- preview only: two other layouts to compare ---------- */
-let LAYOUT="zine";   // Gil likes the Zine wall (6 Dec): it opens first
 const shortV = v => (v||"").replace(/^Path[eé]\s+/i,"Pathé ").replace(/ Filmmuseum$/,"");
-const posterOf = f => { const i=FI[f.k]||{}; return i.ps||i.st||""; };
 const nextOf = f => f.s.find(e=>e.h)||null;
-const supH = e => e.dub?'<sup class="d">DUB</sup>':(e.sb&&e.sb.length?`<sup>${esc(e.sb.map(x=>x.toUpperCase()).join("+"))}</sup>`:"");
 function factsOf(f){
   const lg=(f.lg||[]).filter(x=>x!=="xx");
   const gq=f.g&&f.g.has("Queer"), gs=[...(f.g||[])].filter(x=>x!=="Queer").slice(0,2).concat(gq?["Queer"]:[]);
   return {gs, line:[f.yr,f.du?f.du+" min":"",lg.length?langNames(lg):""].filter(Boolean).join(" · ")};
 }
-function filmSharp(f){
-  const {gs,line}=factsOf(f), pu=posterOf(f), nx=nextOf(f), open=cinState.open.has(f.k);
-  const by=new Map(); f.s.forEach(e=>{ const v=e.v||"Unknown"; if(!by.has(v)) by.set(v,[]); by.get(v).push(e); });
-  const rows=[...by.entries()], exp=cinState.exp.has(f.k), vis=exp?rows:rows.slice(0,4);
-  const pr=l=>{ const [pt]=priceBits(l[0]); return pt?`<small>${esc(pt.replace(/^from /,""))}</small>`:""; };
-  return `<article class="sf" data-k="${esc(f.k)}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="sp" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,200))}" alt="">`:`<span class="ph">${esc(f.t)}</span>`}</a>
-    <h3><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}${nx?`<span class="nx"><small>next</small>${nx.h}</span>`:""}</h3>
-    <p class="sm">${gs.map(x=>`<i style="--gc:${GCOL[x]||"#8A857F"}">${esc(x)}</i>`).join(" ")}${line?` · ${esc(line)}`:""}</p>
-    ${f.sy?`<p class="ss${open?" open":""}" data-a="cin.open" data-v="${esc(f.k)}" title="Show the whole description">${esc(sent(f.sy))}</p>`:""}
-    <div class="sr">${vis.map(([v,l])=>`<div class="sv"><a class="vn" href="venue.html#${encodeURIComponent(v)}">${esc(shortV(v))}${pr(l)}</a>${l.map(e=>`<a class="t" href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"?"}${supH(e)}</a>`).join("")}</div>`).join("")}</div>
-    ${!exp&&rows.length>4?`<button class="smore" data-a="cin.more" data-v="${esc(f.k)}">+ ${rows.length-4} more cinemas</button>`:""}</article>`;
-}
 /* ===== Zine wall v3: start-time bands, a drawer under the poster's row, our own poster when there is none ===== */
 let ZSORT="time";   // time | az | most
-const BANDS=[["day","Daytime","before 17:00"],["eve","Evening","17:00 to 21:00"],["late","Late","21:00 and later"]];
 const minsOf=h=>h?+h.slice(0,2)*60+ +h.slice(3,5):9999;
 const zFs=t=>{ const n=t.length; return n<=8?24:n<=14?19:n<=24?15:n<=40?12:10; };   // title size on our own poster, % of its width
 function npH(f,info,gs){   // a photocopied poster we print ourselves: genre band, big title, director and year, the still if there is one
@@ -2339,7 +2262,7 @@ function zineH(arr){
 function zMark(){ document.querySelectorAll("#cinlist .zt").forEach(a=>{ const on=cinState.open.has(a.dataset.k); a.classList.toggle("on",on); const b=a.querySelector(".zp"); if(b) b.setAttribute("aria-expanded",on); }); }
 function zPlace(){   // the open film's drawer goes right under the row its poster is in, so the wall does not reshuffle
   document.querySelectorAll("#cinlist .zd").forEach(x=>x.remove());
-  const k=[...cinState.open][0]; if(LAYOUT!=="zine"||!k) return null;
+  const k=[...cinState.open][0]; if(!k) return null;
   const tile=[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k), f=lastFilms.get(k); if(!tile||!f) return null;
   const grid=tile.parentElement, tiles=[...grid.querySelectorAll(":scope>.zt")], cols=Math.max(1,getComputedStyle(grid).gridTemplateColumns.split(" ").length);
   const i=tiles.indexOf(tile), end=tiles[Math.min(tiles.length-1,Math.floor(i/cols)*cols+cols-1)];
@@ -2349,7 +2272,7 @@ function zPlace(){   // the open film's drawer goes right under the row its post
   return d;
 }
 addEventListener("resize",()=>{ clearTimeout(zPlace.t); zPlace.t=setTimeout(()=>{ if(cinState.open.size) zPlace(); },150); });
-document.addEventListener("keydown",ev=>{ if(ev.key==="Escape"&&LAYOUT==="zine"&&cinState.open.size&&document.querySelector("#cinlist .zd")) ACT["cin.zclose"](); });
+document.addEventListener("keydown",ev=>{ if(ev.key==="Escape"&&cinState.open.size&&document.querySelector("#cinlist .zd")) ACT["cin.zclose"](); });
 const pickPic=f=>{ const i=FI[f.k]||{}; return i.st||i.ps||""; };
 function picksH(picks){   // top picks as a bill: picture, a red label, big title, the first times as ticket links
   if(!picks.length) return "";
@@ -2358,24 +2281,11 @@ function picksH(picks){   // top picks as a bill: picture, a red label, big titl
       <div class="tpb"><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p class="tpm">${esc([gs.slice(0,2).join(" / "),f.yr,f.du?f.du+" min":""].filter(Boolean).join(" · "))}</p>
       <div class="tpt">${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener"><b>${e.h||"TBC"}</b>${esc(shortV(e.v).split(" · ")[0])}</a>`).join("")}${f.s.length>3?`<a class="mo" href="${filmUrl(f.k)}">+${f.s.length-3}</a>`:""}</div></div></article>`; }).join("")}</div></div>`;
 }
-const cardOf = f => LAYOUT==="sharp"?filmSharp(f):LAYOUT==="zine"?filmZine(f):filmCard(f);
+const cardOf = f => filmZine(f);
 
 function swapCard(k){   // redraw one card in place so the page does not jump
   const f=lastFilms.get(k); if(!f) return;
   for(const a of document.querySelectorAll("#cinlist [data-k]")) if(a.dataset.k===k){ a.outerHTML=cardOf(f); break; }
-}
-function filmCard(f){
-  const info=FI[f.k]||{};
-  const lg=(f.lg||info.lg||[]).filter(x=>x!=="xx"), mute=(f.lg||info.lg||[]).includes("xx")&&!lg.length;
-  const m=[f.yr,f.du?f.du+" min":"",f.dr,lg.length?langNames(lg):mute?"No dialogue":""].filter(Boolean);
-  const gq=f.g&&f.g.has("Queer"), gs=[...(f.g||[])].filter(x=>x!=="Queer").slice(0,2).concat(gq?["Queer"]:[]), g=gs[0];
-  const pu=PIC==="still"?(info.st||info.ps||""):PIC==="poster"?(info.ps||info.st||""):"";   // no poster yet: the still, cropped to the same shape
-  const pic=pu?`<a class="fpic" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="${esc(imgUrl(pu,PIC==="still"?420:240))}" alt=""></a>`:"";
-  return `<article class="film${pic?" has-pic":""}" data-k="${esc(f.k)}" style="--gc:${GCOL[g]||"#8A857F"}">${pic}<div class="fbody">
-    <h3 class="ftl"><a href="${filmUrl(f.k)}">${esc(f.t)}</a>${f.rt?`<span class="rt">${f.rt}</span>`:""}</h3>
-    ${m.length?`<p class="fm">${esc(m.join(" · "))}</p>`:""}<div class="gts">${gs.map(x=>`<span class="gtag" style="--gc:${GCOL[x]||"#8A857F"}"><i></i>${esc(x)}</span>`).join("")}</div>
-    ${f.sy?`<p class="syn">${esc(sent(f.sy))}</p>`:""}</div>
-    ${showsH(f)}</article>`;
 }
 function renderCin(){
   const dayList=CIN.filter(e=>cinOk(e,true));
@@ -2411,7 +2321,7 @@ function renderCin(){
   $("#cinpicks").innerHTML=picksH(picks); if(0) $("#cinpicks").innerHTML=picks.length?`<div class="pickbox"><h3>Top picks</h3><div class="picks">${picks.map(({label,f})=>`<div class="pick"><span class="why">${esc(label)}</span><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p>${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener">${e.h||"TBC"} ${esc((e.v||"").split(" · ")[0])}</a>`).join(" · ")}</p></div>`).join("")}</div></div>`:"";
   const wk=CHAIN_LAST && cinState.day>CHAIN_LAST ? `<div class="cnote"><b>Why so few?</b> Most cinemas publish their programme one week at a time, usually on Monday or Tuesday. After ${fmt(CHAIN_LAST)} you only see screenings planned early, like specials and festivals. This day fills up as cinemas publish.</div>` : "";
   $("#cinlist").className=(PIC?"pic-"+PIC:"")+" look-"+LOOK;
-  $("#cinlist").innerHTML=wk+`<div class="films lay-${LAYOUT}">${(LAYOUT==="zine"?zineH(arr):arr.map(cardOf).join(""))||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
+  $("#cinlist").innerHTML=wk+`<div class="films lay-zine">${zineH(arr)||`<div class="empty">Nothing matches on this day. Try another day or clear the filters.${clrS("cin")}</div>`}</div>`;
   scrollDay("#cindays"); positionThumbs(); route(false); zPlace();
 }
 let cinTimer; $("#cinq").addEventListener("input",e=>{ clearTimeout(cinTimer); cinTimer=setTimeout(()=>{ cinState.q=e.target.value.trim(); renderCin(); },200); });
@@ -2592,7 +2502,6 @@ const ACT = {
   "cin.zopen":v=>{ const was=cinState.open.has(v); cinState.open.clear(); if(!was) cinState.open.add(v); zMark(); const d=zPlace(); if(d){ const r=d.getBoundingClientRect(); if(r.bottom>innerHeight) d.scrollIntoView({block:r.height>innerHeight*.8?"start":"end",behavior:"smooth"}); } },
   "cin.zclose":()=>{ const k=[...cinState.open][0]; cinState.open.clear(); zMark(); zPlace(); const t=k&&[...document.querySelectorAll("#cinlist .zt")].find(a=>a.dataset.k===k); if(t){ t.querySelector(".zp").focus({preventScroll:true}); const r=t.getBoundingClientRect(); if(r.top<0) t.scrollIntoView({block:"center",behavior:"smooth"}); } },
   "cin.zsort":v=>{ ZSORT=v; cinState.open.clear(); renderCin(); },
-  "cin.zjump":v=>{ const b=document.getElementById("zb-"+v); if(b) b.scrollIntoView({behavior:"smooth",block:"start"}); },
 
   "ex.mode":v=>{ exState.view=v==="mine"?"mine":"all"; exState.map=v==="map"; renderExh(); route(false); },
   "ex.status":v=>{ exState.status=v; renderExh(); },

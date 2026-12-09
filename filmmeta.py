@@ -46,6 +46,16 @@ def variants(t):
     v.append(re.sub(r"(?i)\s+incl\..*$", "", re.sub(r"(?i)^.*?\bpresents\s+", "", t4)))
     if ": " in t4 and re.match(r"(?i)(imagine film festival|cine of the times|aade|ade|cinemini|cinebaby|ff)\b", t4):
         v.append(t4.split(": ", 1)[1])
+    # community film nights (Radar and squats): 'Movie night: The Thing (John Carpenter, 1982)', 'IS movie night - "Everything
+    # Must Fall"', 'CRIMSON GOLD (2003) Directed by Jafar Panahi', '🎬 Three by Atom Egoyan: Speaking Parts'. Tried first when it applies.
+    t6 = re.sub(r"^[^\w\"“]+", "", t)
+    q = re.search(r"[\"“]([^\"”]{2,80})[\"”]", t6)
+    if q: t6 = q.group(1)
+    t6 = re.sub(r"(?i)^(?:[\w' /]*?\b(?:movie|film)\s*night|documentary screening|three by [^:]+)\s*[:｜|–-]\s*", "", t6)
+    t6 = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", t6)
+    t6 = re.sub(r"(?i)\s+directed by\s+.*$", "", t6).strip()
+    if t6 and t6 != t2 and (q or re.search(r"(?i)(movie|film)\s*night|documentary screening|directed by|^[^\w\"“]|three by ", t)):
+        v.insert(1, t6)
     return list(dict.fromkeys(x.strip() for x in v if x and x.strip()))
 
 
@@ -116,6 +126,8 @@ def _yr(m):
 PROGRAMME = re.compile(r"(?i)\b(sneak|surprise|shorts?|short films?|korte film|night|nacht|double bill|programm[ae]|festival|nt live|ballet|opera|concert|"
                        r"lecture|lezing|party|workshop|flipboek|filmstrook|q&a|nagesprek|in gesprek|best of|cinemanita|movie night|film night|on tour)\b")
 
+NIGHT = re.compile(r"(?i)(movie|film)\s*night|documentary screening|directed by")   # a squat's film night: the title carries the film
+
 
 def from_tmdb(title, key, year=None, dutch_only=False, loose=False, today=None):
     """TMDB facts for an exact title match. With a known year, only a film from that year (give or take one) is taken,
@@ -128,8 +140,8 @@ def from_tmdb(title, key, year=None, dutch_only=False, loose=False, today=None):
     base = "https://api.themoviedb.org/3"
     this_year = (today or datetime.date.today()).year
     if loose and PROGRAMME.search(title): return None   # a programme or an evening, not one film
-    if loose and not year:
-        m = re.search(r"\((19\d\d|20\d\d)\)", title)
+    if not year and (loose or NIGHT.search(title)):   # '(1982)' or '(John Carpenter, 1982)' in the title
+        m = re.search(r"\((?:[^()]*,\s*)?(19\d\d|20\d\d)\)", title)
         if m: year = int(m.group(1))
     in_year = lambda m: (_yr(m) is not None and abs(_yr(m) - int(year)) <= 1) or (loose and _yr(m) is None and int(year) >= this_year - 1)
     vs = variants(title)

@@ -82,7 +82,8 @@ def enrich(events):
         if e.get("addr"): addr_hint.setdefault(base_name(e["v"]), e["addr"])
     names = sorted({base_name(e["v"]) for e in events if e.get("v")}, key=lambda n: -sum(1 for e in events if base_name(e.get("v", "")) == n))
     for n in names:
-        if n in venues: continue
+        old = venues.get(n)
+        if old and not (old.get("q") == "not found" and addr_hint.get(n)): continue   # not found by name: try once more by address
         if SKIP.search(n): venues[n] = {"skip": True}; continue
         if looked >= MAX_LOOKUPS: break
         looked += 1
@@ -90,7 +91,7 @@ def enrich(events):
         if hit:
             hit["area"] = area_of(hit["lat"], hit["lon"]); venues[n] = hit
         else:
-            venues[n] = {"skip": True, "q": "not found"}
+            venues[n] = {"skip": True, "q": "not found (address)" if addr_hint.get(n) else "not found"}
     save(venues)
     for e in events:
         info = venues.get(base_name(e.get("v", "")), {})
