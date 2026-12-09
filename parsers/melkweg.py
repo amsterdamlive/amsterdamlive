@@ -20,6 +20,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 AMS = ZoneInfo("Europe/Amsterdam")
 DAYS = 60
 SKIP = {"Film", "Expositie"}
+REAL = "data-next-head"   # only on Melkweg's real pages, not on the bot check page
 
 
 def _curl(url, out):
@@ -42,10 +43,27 @@ class _Browser:
         try:
             r = self.page.goto(url, timeout=45000, wait_until="domcontentloaded")
             if not r or r.status >= 400: return str(r.status if r else 0)
-            open(out, "w").write(self.page.content())
+            html = self._real(r.status)
+            if html is None: return "202 bot check not passed"
+            open(out, "w").write(html)
             return "200"
         except Exception:
             return "0"
+
+    def _real(self, status):
+        """The page once Melkweg's bot check is done. From GitHub's servers the site first answers 202 with a check
+        page whose script sets a cookie and reloads; the real page is a Next.js page (data-next-head)."""
+        for i in range(40):
+            try:
+                html = self.page.content()
+                if REAL in html: return html
+            except Exception:
+                pass   # the page is reloading
+            if i == 20:
+                try: self.page.reload(timeout=45000, wait_until="domcontentloaded")
+                except Exception: pass
+            self.page.wait_for_timeout(1000)
+        return None
 
     def close(self):
         try: self.browser.close(); self.pw.stop()

@@ -8,7 +8,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Everything on in Amsterdam today, from squats to concert halls, in one agenda. Updated twice a day.">
+<meta name="description" content="Everything on in Amsterdam today, from squats to concert halls, in one agenda. Updated every 3 hours.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -1451,7 +1451,7 @@ body.mapopen #totop{display:none}
   <section id="view-src" hidden>
     <div class="dayhead"><h2>Sources</h2><span class="hr"><span class="n" id="srccount"></span></span></div>
     <ul class="sl" id="srcgrid"></ul>
-    <p class="src-note">Listings are collected automatically twice a day from the sources above. Some venues only publish their next few days (Odessa, Volkshotel, offbeat), so they look thin further out. Always check the venue's own page before you go.</p>
+    <p class="src-note">Listings are collected automatically every 3 hours from the sources above. Some venues only publish their next few days (Odessa, Volkshotel, offbeat), so they look thin further out. Always check the venue's own page before you go.</p>
     <p class="src-note">"Add to calendar" opens an .ics file made by ics.agical.io. The event's name, venue, description and link are sent to that service to build the file. Nothing else about you is sent.</p>
     <p class="src-note" id="contact"></p>
     <p class="src-note">Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
@@ -2644,7 +2644,7 @@ $("#srcgrid").innerHTML=Object.entries(SOURCES).sort((a,b)=>a[1].name.localeComp
 $("#srccount").textContent=`${Object.keys(SOURCES).length} places`;
 const hh=pad(UPDATED.getHours())+":"+pad(UPDATED.getMinutes());
 const age=Math.round((parse(todayIso)-parse(SNAP))/864e5);
-$("#stamp").textContent=`Updated twice a day, last ${age<=0?"today":age===1?"yesterday":fmt(SNAP)} at ${hh}.`;
+$("#stamp").textContent=`Updated every 3 hours, last ${age<=0?"today":age===1?"yesterday":fmt(SNAP)} at ${hh}.`;
 if(age>=3) $("#stamp").classList.add("old");
 if(CONTACT_EMAIL && !CONTACT_EMAIL.startsWith("__")){
   $("#contact").innerHTML=`Venue or organiser and want something changed or removed? Email <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.`;
@@ -2954,7 +2954,7 @@ function srcView(D){
   const rows=Object.entries(S).map(([k,v])=>({k,name:v.name,url:v.url,agg:!!v.agg,note:v.note||'',n:cnt[k]||0,c:cats[k]||{}}));
   const tot=rows.reduce((a,r)=>a+r.n,0), live=rows.filter(r=>r.n).length, direct=rows.filter(r=>!r.agg).length;
   const wrap=document.createElement('div'); wrap.id='srcnew';
-  wrap.innerHTML='<p class="sx-intro">Almost every listing here comes from a public page we read automatically, twice a day. The few exceptions are standing weekly nights, which are entered by hand from the venue websites (see Weekly nights). If a venue shows 0, we are working on it or its page has no dated events right now.</p>'+
+  wrap.innerHTML='<p class="sx-intro">Almost every listing here comes from a public page we read automatically, every 3 hours. The few exceptions are standing weekly nights, which are entered by hand from the venue websites (see Weekly nights). If a venue shows 0, we are working on it or its page has no dated events right now.</p>'+
    '<div class="sx-top"><div><b>'+rows.length+'</b><span>places we read</span></div><div><b>'+tot.toLocaleString('en')+'</b><span>listings right now</span></div><div><b>'+direct+'</b><span>venues read directly</span></div><div><b>'+(rows.length-live)+'</b><span>with nothing found yet</span></div></div>'+
    '<div class="sx-bar"><input id="sxq" type="search" placeholder="Find a venue or site"><button class="on" data-f="all">All</button><button data-f="direct">Venues</button><button data-f="agg">Listing sites</button><button data-f="zero">Nothing yet</button></div><div id="sxout"></div>'+
    '<p class="sx-note">Some venues only publish their next few days (Odessa, Volkshotel, offbeat), so they look thin further out. Always check the venue\'s own page before you go.</p>';
