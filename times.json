@@ -4079,6 +4079,23 @@
 },
 "chk": "2026-11-09"
 },
+"https://www.iamsterdam.com/uit/agenda/festivals/events/vintage-voetbalshirt-pop-up-aan-de-prinsengracht": {
+"dates": {
+"2026-12-26": {
+"h": "12:00",
+"eh": "18:00"
+},
+"2026-12-27": {
+"h": "12:00",
+"eh": "19:00"
+},
+"2026-12-28": {
+"h": "12:00",
+"eh": "19:00"
+}
+},
+"chk": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/winteravonden-aan-de-amstel-proeverij-thee-en-chocolade-kerstspecial": {
 "dates": {
 "2026-12-19": {

@@ -2986,6 +2986,9 @@
 "q": "name",
 "area": "West"
 },
+"Football Shirts Pop-up Store Prinsengracht": {
+"skip": true
+},
 "Fort van Sjakoo": {
 "skip": true,
 "q": "not found"
@@ -4360,6 +4363,10 @@
 "skip": true,
 "q": "not found"
 },
+"L’École de français": {
+"skip": true,
+"q": "not found"
+},
 "MAAP LaB AmS": {
 "lat": 52.3118,
 "lon": 5.04966,
@@ -4469,6 +4476,10 @@
 "lon": 4.91777,
 "q": "name",
 "area": "Centrum"
+},
+"Markant, centrum voor mantelzorg": {
+"skip": true,
+"q": "not found"
 },
 "Markt Buikslotermeerplein": {
 "lat": 52.39914,
@@ -7988,6 +7999,10 @@
 "lon": 4.89036,
 "q": "name",
 "area": "Centrum"
+},
+"Zesde Vogelstraat 40": {
+"skip": true,
+"q": "not found"
 },
 "Ziggo Dome": {
 "lat": 52.31341,
