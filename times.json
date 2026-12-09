@@ -469,7 +469,7 @@
 },
 "https://parallel.am/programme/twofaced": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://parallel.am/programme/ziongate-x-moonshine": {
 "none": true,
@@ -802,7 +802,7 @@
 },
 "https://tolhuistuin.nl/en/events/care-pop-up-expo": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/chanel-beads": {
 "h": "19:30",
@@ -944,39 +944,39 @@
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-02"
+"chk": "2026-12-09"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -2947,6 +2947,10 @@
 "h": "12:00",
 "eh": "16:00",
 "chk": "2026-10-18"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/make-your-own-jeans-3-day-course-2": {
+"none": true,
+"chk": "2026-12-09"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/palestine-design-market": {
 "h": "12:00",
@@ -4991,6 +4995,19 @@
 },
 "chk": "2026-10-22"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/last-year-at-marienbad": {
+"dates": {
+"2026-12-16": {
+"h": "12:15",
+"eh": "13:49"
+},
+"2026-12-21": {
+"h": "10:35",
+"eh": "12:09"
+}
+},
+"chk": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/lennox-rightaboutnow-inc-en-de-nationale-opera": {
 "dates": {
 "2026-12-07": {
@@ -5271,7 +5288,7 @@
 "h": "20:00"
 }
 },
-"chk": "2026-11-27"
+"chk": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/plan-d-en-2turvenhoog-festival-vilt-2": {
 "dates": {

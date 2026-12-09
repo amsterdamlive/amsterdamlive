@@ -2966,6 +2966,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Flow Community Studio": {
+"skip": true,
+"q": "not found"
+},
 "Foam Fotografiemuseum Amsterdam": {
 "lat": 52.36399,
 "lon": 4.89326,
@@ -5237,6 +5241,10 @@
 "lon": 4.88919,
 "q": "name",
 "area": "Centrum"
+},
+"Oudeschans 16": {
+"skip": true,
+"q": "not found"
 },
 "Oudezijds Achterburgwal 191": {
 "skip": true,
