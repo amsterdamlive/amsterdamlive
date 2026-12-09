@@ -6321,6 +6321,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Sporthal Zeeburg": {
+"skip": true,
+"q": "not found"
+},
 "Spring High, tijdelijke Coop Hub": {
 "skip": true,
 "q": "not found"
@@ -8129,6 +8133,9 @@
 "lon": 4.87483,
 "q": "name",
 "area": "Zuid"
+},
+"diverse locaties": {
+"skip": true
 },
 "dubble": {
 "skip": true,
