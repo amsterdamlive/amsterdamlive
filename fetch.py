@@ -366,6 +366,12 @@ def extra_jobs(status, today, want):
             status["melkweg"] = f"error {str(ex)[:80]}"
             shutil.rmtree(os.path.join(DATA, "melkweg"), ignore_errors=True)
     add("melkweg", melkweg_job)
+    def iamvenues_job():                 # venues whose own site blocks us, from their I amsterdam page (see parsers/iamvenues.py)
+        import iamvenues
+        try: status.update(iamvenues.fetch(os.path.join(DATA, "iamvenues"), today, want & set(iamvenues.VENUES) if want - {"iamvenues"} else None))
+        except Exception as ex: status["iamvenues"] = f"error {str(ex)[:60]}"
+    import iamvenues
+    add("iamvenues", iamvenues_job, set(iamvenues.VENUES) | {"iamvenues"})
     def tribe_job():
         try: status["tribe"] = f"ok ({tribe.fetch(os.path.join(DATA, 'tribe'), [k for k in tribe.SITES if not want or k in want])} events)"
         except Exception as ex: status["tribe"] = f"error {str(ex)[:60]}"

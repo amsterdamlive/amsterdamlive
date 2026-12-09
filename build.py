@@ -125,6 +125,11 @@ SOURCES = {
     "marineterrein": ("Marineterrein", "https://www.marineterrein.nl/agenda"),
     "tanker": ("De Roze Tanker", "https://www.detanker.nl/agenda"),
     "prik": ("Prik", "https://www.prikamsterdam.nl"),
+    "ia_muziekgebouw": ("Muziekgebouw aan 't IJ (via I amsterdam)", "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/muziekgebouw-aan-t-ij"),
+    "ia_bijlmerparktheater": ("Bijlmer Parktheater (via I amsterdam)", "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/bijlmer-parktheater"),
+    "ia_bellevue": ("Theater Bellevue (via I amsterdam)", "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/theater-bellevue"),
+    "ia_kleinekomedie": ("De Kleine Komedie (via I amsterdam)", "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-kleine-komedie"),
+    "ia_melkweg": ("Melkweg (via I amsterdam)", "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/melkweg"),
     "iamsterdamballet": ("I amsterdam (Dutch National Opera & Ballet nights)", "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/dutch-national-opera-and-ballet"),
     "weekly": ("Weekly nights (entered by hand)", "https://github.com/amsterdamlive/amsterdamlive/blob/main/parsers/weekly.py"),
     "watkanikdoen": ("Wat kan ik doen?", "https://watkanikdoen.nl/acties"),
@@ -314,6 +319,10 @@ def collect(today):
     per["iamsterdam"] = run("iamsterdam", importlib.import_module("iamsterdam").parse_pages, pages, today)
     bl = {os.path.basename(p)[:-5]: open(p, errors="ignore").read() for p in glob.glob(os.path.join(DATA, "iamsterdam_ballet", "*.html"))}
     per["iamsterdamballet"] = run("iamsterdamballet", importlib.import_module("iamsterdamballet").parse_pages, {"/uit/agenda/voorstellingen/theater-en-podiumkunsten/" + k: v for k, v in bl.items()}, today) if bl else []
+    _iv = importlib.import_module("iamvenues")
+    for _k in _iv.VENUES:                     # venues whose own site blocks us, from their I amsterdam page
+        _pg = _iv.load(os.path.join(DATA, "iamvenues"), _k)
+        per[_k] = run(_k, _iv.parse_venue, _k, _pg, today) if _pg else []
     if not os.environ.get("NO_PAGE_TIMES"):
         try:
             import pagetimes
@@ -411,7 +420,7 @@ def merge_protests(out):
 # One event listed by two sources: RA and the club's own site, or I amsterdam and the theatre ('Pornceptual' 23:59
 # and 'Pornceptual w/ I-RO, Nene H & Tekna' 23:00 at Parallel). Same day, same venue, overlapping times and clearly
 # the same title = one event. The venue's own listing is kept; RA, then the alternative agendas, then I amsterdam fill gaps.
-RANK = {"ra": 1, "iamsterdam": 3}
+RANK = {"ra": 1, "iamsterdam": 3, "ia_muziekgebouw": 2.5, "ia_bijlmerparktheater": 2.5, "ia_bellevue": 2.5, "ia_kleinekomedie": 2.5, "ia_melkweg": 2.5}
 NIGHT_NOISE = TITLE_NOISE | set("club night nights nacht party feest invites invite all long allnight b2b dj djs and en or of for by on to "
                                  "edition editie friday saturday sunday vrijdag zaterdag zondag vol part guests guest records sessions session tour album release "
                                  "hosted host bar40 concert show voorstelling sold out uitverkocht new".split())
@@ -555,7 +564,7 @@ def lang_of(e):
 
 
 def merge(per):
-    order = {"iamsterdam": 3, "radar": 2, "amsterdamalternative": 1, "offbeat": 1}
+    order = {"iamsterdam": 3, "radar": 2, "amsterdamalternative": 1, "offbeat": 1, **{k: 2.5 for k in RANK if k.startswith("ia_")}}
     allev = [e for k in per for e in per[k]]
     for e in allev:
         v = e.get("v", "")
@@ -650,7 +659,7 @@ def main():
                 for f in ("la", "lo", "ar", "a"): e.pop(f, None)
             kept.append(k)
     # Venues read from their own site: drop the I amsterdam / RA copies for the dates that site covers
-    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo"), ("bellevue", "Theater Bellevue"), ("kleinekomedie", "De Kleine Komedie"), ("splendor", "Splendor"), ("orgelpark", "Orgelpark"),
+    for src, vname in (("melkweg", "Melkweg"), ("paradiso", "Paradiso"), ("bimhuis", "Bimhuis"), ("comedycafe", "Comedy Café"), ("muziekgebouw", "Muziekgebouw"), ("maloemelo", "Maloe Melo"), ("bellevue", "Theater Bellevue"), ("kleinekomedie", "De Kleine Komedie"), ("bijlmerparktheater", "Bijlmer Parktheater"), ("splendor", "Splendor"), ("orgelpark", "Orgelpark"),
                        ("ziggodome", "Ziggo Dome"), ("afaslive", "AFAS Live"), ("arena", "Johan Cruijff ArenA"), ("carre", "Koninklijk Theater Carré")):
         own = per.get(src) or []
         if not own: continue
@@ -662,10 +671,14 @@ def main():
         by_day = {}
         if stale:
             for x in own: by_day.setdefault(x["d"], []).append(x["t"])
-        for agg in ("iamsterdam", "ra"):
+        if not by_day:
+            for x in own: by_day.setdefault(x["d"], []).append(x["t"])
+        for agg in ("iamsterdam", "ra", "ia_" + src):
             if per.get(agg):
+                # the ia_ readers stand in for a blocked venue site: only drop their copies of the same show, never the rest
+                match = stale or agg.startswith("ia_")
                 drop = lambda e: (e.get("v", "").lower().startswith(vname.lower()) and e["d"] <= last and e.get("c") != "film" and not e.get("ed")
-                                  and (not stale or any(same_event(t, e["t"]) for t in by_day.get(e["d"], []))))
+                                  and (not match or any(same_event(t, e["t"]) for t in by_day.get(e["d"], []))))
                 for e in per[agg]:          # keep a price the venue's own site does not give (Ziggo Dome sells via Ticketmaster)
                     if e.get("p") and drop(e):
                         hit = next((x for x in own if x["d"] == e["d"] and not x.get("p") and same_event(x["t"], e["t"])), None)

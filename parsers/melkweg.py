@@ -31,45 +31,6 @@ def _curl(url, out):
     return r.stdout.strip()
 
 
-class _Browser:
-    """Fallback when plain requests are refused (seen from GitHub's servers since 29 Nov): the same pages in Chromium."""
-    def __init__(self):
-        from playwright.sync_api import sync_playwright
-        self.pw = sync_playwright().start()
-        self.browser = self.pw.chromium.launch()
-        self.page = self.browser.new_context(user_agent=UA, locale="en-GB", timezone_id="Europe/Amsterdam").new_page()
-
-    def get(self, url, out):
-        try:
-            r = self.page.goto(url, timeout=45000, wait_until="domcontentloaded")
-            if not r or r.status >= 400: return str(r.status if r else 0)
-            html = self._real(r.status)
-            if html is None: return "202 bot check not passed"
-            open(out, "w").write(html)
-            return "200"
-        except Exception:
-            return "0"
-
-    def _real(self, status):
-        """The page once Melkweg's bot check is done. From GitHub's servers the site first answers 202 with a check
-        page whose script sets a cookie and reloads; the real page is a Next.js page (data-next-head)."""
-        for i in range(40):
-            try:
-                html = self.page.content()
-                if REAL in html: return html
-            except Exception:
-                pass   # the page is reloading
-            if i == 20:
-                try: self.page.reload(timeout=45000, wait_until="domcontentloaded")
-                except Exception: pass
-            self.page.wait_for_timeout(1000)
-        return None
-
-    def close(self):
-        try: self.browser.close(); self.pw.stop()
-        except Exception: pass
-
-
 def _events(html):
     i = html.find('"initialEvents":')
     if i < 0: return []
@@ -96,7 +57,6 @@ def fetch(dirpath, today=None):
     today = today or datetime.date.today()
     os.makedirs(os.path.join(dirpath, "detail"), exist_ok=True)
     path = os.path.join(dirpath, "list.html")
-    get, browser = _curl, None
     has = lambda: os.path.exists(path) and bool(_events(open(path, errors="ignore").read()))
     ok = lambda c: c == "200" and has()   # a 200 can also be a bot-check page
     code = _curl(LIST, path)
@@ -104,29 +64,20 @@ def fetch(dirpath, today=None):
         time.sleep(20)
         code = _curl(LIST, path)
     if not ok(code):
-        if code == "200": code = "200 without events"
-        try:
-            browser = _Browser(); get = browser.get
-            bcode = get(LIST, path)
-        except Exception as ex:
-            bcode = f"browser failed: {str(ex)[:40]}"
-        if bcode != "200" or not has():
-            if browser: browser.close()
-            raise RuntimeError(f"melkweg agenda not reachable (HTTP {code}, browser {bcode})")
-    try:
-        evs = _events(open(path, errors="ignore").read())
-        if not evs: raise RuntimeError("melkweg: no events in page (layout change?)")
-        n = 0
-        for a in evs:
-            st = _local(a.get("startTime") or a.get("startDate") or "")
-            if not st or a.get("profile") in SKIP or not a.get("url"): continue
-            if not (today <= st.date() <= today + datetime.timedelta(days=DAYS)): continue
-            get(BASE + a["url"], os.path.join(dirpath, "detail", _slug(a["url"]) + ".html"))
-            n += 1
-            time.sleep(1)
-        return n
-    finally:
-        if browser: browser.close()
+        # Blocked (seen from GitHub's servers since 29 Nov). No way around the bot check: build.py keeps the previous
+        # events and iamvenues.py (ia_melkweg) brings in the rest from Melkweg's I amsterdam page.
+        raise RuntimeError(f"melkweg agenda not reachable (HTTP {code}{' without events' if code == '200' else ''})")
+    evs = _events(open(path, errors="ignore").read())
+    if not evs: raise RuntimeError("melkweg: no events in page (layout change?)")
+    n = 0
+    for a in evs:
+        st = _local(a.get("startTime") or a.get("startDate") or "")
+        if not st or a.get("profile") in SKIP or not a.get("url"): continue
+        if not (today <= st.date() <= today + datetime.timedelta(days=DAYS)): continue
+        _curl(BASE + a["url"], os.path.join(dirpath, "detail", _slug(a["url"]) + ".html"))
+        n += 1
+        time.sleep(1)
+    return n
 
 
 def _price(html):
