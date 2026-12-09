@@ -103,6 +103,19 @@
 "t": "Zuco 103",
 "u": "https://www.paradiso.nl/en/program/zuco-103/2837590"
 },
+"2838081": {
+"chk": "2026-12-09",
+"d": "2026-11-29",
+"en": "2026-11-29T21:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-29T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "The Veils + Anthonie Tonnon",
+"u": "https://www.paradiso.nl/en/program/the-veils/2838081"
+},
 "2841259": {
 "chk": "2026-11-29",
 "d": "2026-12-30",
@@ -115,6 +128,19 @@
 "status": "EventScheduled",
 "t": "Honey I'm Home + thrilled, turmeric",
 "u": "https://www.paradiso.nl/en/program/honey-im-home/2841259"
+},
+"2843536": {
+"chk": "2026-12-09",
+"d": "2026-11-29",
+"en": "2026-11-29T13:00:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-29T11:00:00+01:00",
+"status": "EventScheduled",
+"t": "DRUK 2026",
+"u": "https://www.paradiso.nl/en/program/druk-2026/2843536"
 },
 "2847418": {
 "chk": "2026-11-29",
@@ -597,6 +623,19 @@
 "t": "Customs",
 "u": "https://www.paradiso.nl/en/program/customs/2889452"
 },
+"2890460": {
+"chk": "2026-12-09",
+"d": "2026-11-29",
+"en": "2026-11-29T21:00:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-11-29T19:00:00+01:00",
+"status": "EventScheduled",
+"t": "MT Jones + Kat Eaton",
+"u": "https://www.paradiso.nl/en/program/mt-jones/2890460"
+},
 "2890476": {
 "chk": "2026-11-29",
 "d": "2027-02-18",
@@ -844,6 +883,19 @@
 "t": "Ibeyi + Parsa Sabet",
 "u": "https://www.paradiso.nl/en/program/ibeyi/2896693"
 },
+"2896697": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T19:30:00+01:00",
+"status": "EventPostponed",
+"t": "Pongo",
+"u": "https://www.paradiso.nl/en/program/pongo/2896697"
+},
 "2896797": {
 "chk": "2026-11-29",
 "d": "2027-01-03",
@@ -1013,6 +1065,19 @@
 "t": "MICH",
 "u": "https://www.paradiso.nl/en/program/mich/2902993"
 },
+"2903037": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Mietze Conte",
+"u": "https://www.paradiso.nl/en/program/mietze-conte/2903037"
+},
 "2903043": {
 "chk": "2026-11-29",
 "d": "2027-02-25",
@@ -1038,6 +1103,19 @@
 "status": "EventScheduled",
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
+},
+"2905310": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-28T21:00:00+01:00",
+"status": "EventCancelled",
+"t": "Ronis Goliath",
+"u": "https://www.paradiso.nl/en/program/ronis-goliath/2905310"
 },
 "2905314": {
 "chk": "2026-11-29",
@@ -1129,6 +1207,19 @@
 "status": "EventScheduled",
 "t": "The Delines",
 "u": "https://www.paradiso.nl/en/program/the-delines/2906242"
+},
+"2906246": {
+"chk": "2026-12-09",
+"d": "2026-11-29",
+"en": "2026-11-29T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-29T19:30:00+01:00",
+"status": "EventCancelled",
+"t": "MNEK - THE!! BULLDOZER!! TOUR!!",
+"u": "https://www.paradiso.nl/en/program/mnek/2906246"
 },
 "2907771": {
 "chk": "2026-11-29",
@@ -2287,6 +2378,19 @@
 "t": "jigitz",
 "u": "https://www.paradiso.nl/en/program/jigitz/2931868"
 },
+"2931976": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-29T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "ROOTED x STRIPTOPIA",
+"u": "https://www.paradiso.nl/en/program/rooted-x-striptopia/2931976"
+},
 "2931984": {
 "chk": "2026-11-29",
 "d": "2027-02-17",
@@ -2572,6 +2676,19 @@
 "status": "EventScheduled",
 "t": "Fionn Regan",
 "u": "https://www.paradiso.nl/en/program/fionn-regan/2936826"
+},
+"2938326": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-28T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Steebs Method",
+"u": "https://www.paradiso.nl/en/program/steebs-method/2938326"
 },
 "2938613": {
 "chk": "2026-11-29",
@@ -3781,6 +3898,19 @@
 "status": "EventScheduled",
 "t": "House of LIV",
 "u": "https://www.paradiso.nl/en/program/liv/2947221"
+},
+"2947236": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-29T00:59:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 0,
+"st": "2026-11-28T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Afro Fest",
+"u": "https://www.paradiso.nl/en/program/afro-fest/2947236"
 },
 "2947245": {
 "chk": "2026-11-29",
@@ -5498,6 +5628,19 @@
 "t": "Bex",
 "u": "https://www.paradiso.nl/en/program/bex/2957249"
 },
+"2957326": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-29T00:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T22:30:00+01:00",
+"status": "EventScheduled",
+"t": "WB&B presents: Bobby Shmurda (21+)",
+"u": "https://www.paradiso.nl/en/program/wb-b-presents-bobby-shmurda-21/2957326"
+},
 "2957642": {
 "chk": "2026-12-07",
 "d": "2027-01-31",
@@ -5745,6 +5888,19 @@
 "t": "Opening 50 Jaar Punk in Paradiso",
 "u": "https://www.paradiso.nl/en/program/i-was-a-teenage-sex-pistol/2959307"
 },
+"2959328": {
+"chk": "2026-12-09",
+"d": "2027-04-19",
+"en": "2027-04-19T19:30:00+02:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-04-19T17:30:00+02:00",
+"status": "EventScheduled",
+"t": "Shallow Alcove",
+"u": "https://www.paradiso.nl/en/program/shallow-alcove/2959328"
+},
 "2959340": {
 "chk": "2026-11-29",
 "d": "2027-05-30",
@@ -5901,6 +6057,32 @@
 "t": "The Wailers — Exodus 2027 World Tour",
 "u": "https://www.paradiso.nl/en/program/the-wailers---exodus-2027-world-tour/2960604"
 },
+"2960799": {
+"chk": "2026-12-09",
+"d": "2027-03-19",
+"en": "2027-03-19T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "€17 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-03-19T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Solemn Brigham",
+"u": "https://www.paradiso.nl/en/program/solemn-brigham/2960799"
+},
+"2960943": {
+"chk": "2026-12-09",
+"d": "2027-06-02",
+"en": "2027-06-02T20:30:00+02:00",
+"loc": "Paradiso",
+"p": "€27,20 + membership",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-06-02T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "billy woods + Kenny Segal",
+"u": "https://www.paradiso.nl/en/program/billy-woods/2960943"
+},
 "2961000": {
 "chk": "2026-12-04",
 "d": "2027-03-22",
@@ -5913,6 +6095,32 @@
 "status": "EventScheduled",
 "t": "She Keeps Bees",
 "u": "https://www.paradiso.nl/en/program/she-keeps-bees/2961000"
+},
+"2961005": {
+"chk": "2026-12-09",
+"d": "2027-03-14",
+"en": "2027-03-14T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": "€17,50 + membership",
+"room": null,
+"so": 0,
+"st": "2027-03-14T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "ROSEYE",
+"u": "https://www.paradiso.nl/en/program/roseye/2961005"
+},
+"2961024": {
+"chk": "2026-12-09",
+"d": "2027-03-06",
+"en": "2027-03-06T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": "€17,50",
+"room": null,
+"so": 0,
+"st": "2027-03-06T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Sex Mask",
+"u": "https://www.paradiso.nl/en/program/sex-mask/2961024"
 },
 "2961094": {
 "chk": "2026-12-07",
@@ -5952,5 +6160,31 @@
 "status": "EventScheduled",
 "t": "GINGE",
 "u": "https://www.paradiso.nl/en/program/ginge/2961615"
+},
+"2961619": {
+"chk": "2026-12-09",
+"d": "2027-05-21",
+"en": "2027-05-21T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€27,70",
+"room": null,
+"so": 0,
+"st": "2027-05-21T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Bell X1",
+"u": "https://www.paradiso.nl/en/program/bell-x1/2961619"
+},
+"2961657": {
+"chk": "2026-12-09",
+"d": "2027-04-21",
+"en": "2027-04-21T20:30:00+02:00",
+"loc": "Bitterzoet",
+"p": "€25,70",
+"room": null,
+"so": 0,
+"st": "2027-04-21T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "Kazdoura",
+"u": "https://www.paradiso.nl/en/program/kazdoura/2961657"
 }
 }

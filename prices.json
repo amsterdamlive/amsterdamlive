@@ -295,6 +295,14 @@
 "t": "2026-12-02",
 "tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840118"
 },
+"https://debalie.nl/programma/best-slecht-voor-een-nederlandse-film-27-01-2027/": {
+"p": "from €11,50",
+"pd": {
+"stadspas": "€9,75"
+},
+"t": "2026-12-09",
+"tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840186"
+},
 "https://debalie.nl/programma/cinedialoog-diario-de-observaciones-diary-of-observations-14-12-2026/": {
 "p": "€13,50",
 "pd": {
@@ -339,6 +347,14 @@
 },
 "t": "2026-12-07",
 "tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840184"
+},
+"https://debalie.nl/programma/grand-theft-baudrillard-schiet-de-satire-van-gta-vi-nog-raak-20-01-2027/": {
+"p": "from €13,50",
+"pd": {
+"cjp": "€8,50"
+},
+"t": "2026-12-09",
+"tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840190"
 },
 "https://debalie.nl/programma/israels-landgrab-in-lebanon-10-12-2026/": {
 "p": "from €11",
@@ -13129,7 +13145,7 @@
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2027-02-13/adulis-w-semere-welday-ada-rave-oscar-jan-hoogland-bjork-semey": {
 "p": null,
-"t": "2026-12-02"
+"t": "2026-12-09"
 },
 "https://radar.squat.net/en/event/amsterdam/occii/2027-02-19/subsidiejunk-eightycuts-fr-arnold-de-boer-zea-ex": {
 "p": null,
@@ -14217,7 +14233,7 @@
 },
 "https://radar.squat.net/en/node/598511": {
 "p": "Donation",
-"t": "2026-11-18"
+"t": "2026-12-09"
 },
 "https://radar.squat.net/en/node/598512": {
 "p": "Donation",
@@ -14347,6 +14363,10 @@
 "p": "Free",
 "t": "2026-12-08"
 },
+"https://radar.squat.net/en/node/607141": {
+"p": "Free",
+"t": "2026-12-09"
+},
 "https://radar.squat.net/en/proxycafe-rise-against-big-tech": {
 "p": null,
 "t": "2026-10-16"
@@ -14439,6 +14459,11 @@
 "https://radion.amsterdam/program/further-tribute-for-juan-atkins/": {
 "p": "from €22,50",
 "t": "2026-11-10",
+"tk": "https://radionamsterdam.stager.co/shop/default"
+},
+"https://radion.amsterdam/program/gegen-3/": {
+"p": null,
+"t": "2026-12-09",
 "tk": "https://radionamsterdam.stager.co/shop/default"
 },
 "https://radion.amsterdam/program/god-said-give-em-drum-machines-documentary-screening/": {
@@ -16883,6 +16908,10 @@
 "p": "€14",
 "t": "2026-11-27"
 },
+"https://www.cinetol.nl/events/born-at-midnite-2": {
+"p": "€18",
+"t": "2026-12-09"
+},
 "https://www.cinetol.nl/events/bug-teeth": {
 "p": "€18",
 "t": "2026-11-20"
@@ -16995,6 +17024,10 @@
 "https://www.cinetol.nl/events/jam-with-humans-fest-2": {
 "p": "€18,35",
 "t": "2026-11-28"
+},
+"https://www.cinetol.nl/events/jazda-broos": {
+"p": "€14,25",
+"t": "2026-12-09"
 },
 "https://www.cinetol.nl/events/jazz-lambaux-groupie": {
 "p": "€14,75",
@@ -22863,9 +22896,17 @@
 "p": "from €28",
 "t": "2026-11-23"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wereld-wereld-liederen-uit-de-balkan-en-landen-rond-de-zwarte-zee": {
+"p": "from €15",
+"t": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/west-side-trio-and-lilian-hak-a-tribute-to-triphop": {
 "p": "from €18",
 "t": "2026-10-16"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/whamania-last-christmas-special": {
+"p": "from €32,50",
+"t": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wibi-soerjadi-kerstgala": {
 "p": "from €39,50",
@@ -23195,6 +23236,10 @@
 "p": null,
 "t": "2026-10-23"
 },
+"https://www.iamsterdam.com/uit/agenda/festivals/events/eindejaarsbubbel-2026-chosen-family": {
+"p": "from €9,50",
+"t": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/expat-family-drinks-bij-wopl": {
 "p": "from €10",
 "t": "2026-11-18"
@@ -23474,6 +23519,10 @@
 "https://www.iamsterdam.com/uit/agenda/festivals/events/ud-festival-oum": {
 "p": "from €29",
 "t": "2026-11-07"
+},
+"https://www.iamsterdam.com/uit/agenda/festivals/events/ververstival": {
+"p": "from €10",
+"t": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/vincent-op-vrijdag-1": {
 "p": "from €5",
@@ -27223,6 +27272,10 @@
 "p": null,
 "t": "2026-12-04"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/jouw-emoties-zijn-politiek": {
+"p": "from €16,90",
+"t": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/judith-engelen-i-met-you-once-i-loved-you-twice": {
 "p": null,
 "t": "2026-11-30"
@@ -28159,6 +28212,10 @@
 "p": "from €20",
 "t": "2026-10-20"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/sam-and-julias-winterweekend": {
+"p": null,
+"t": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/saman-amini-saman-aminis-integratieplan-2-alles-is-perspectief": {
 "p": null,
 "t": "2026-10-16"
@@ -28246,6 +28303,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/senior-advies-live-wie-ruimt-het-straks-op": {
 "p": "from €17,50",
 "t": "2026-12-02"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/sexodus": {
+"p": null,
+"t": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/shay-live": {
 "p": null,
@@ -28346,6 +28407,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/stoppen": {
 "p": "from €13,50",
 "t": "2026-10-28"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/straat-talk-door-de-ogen-van-danny-rumbl": {
+"p": null,
+"t": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/straat-talk-door-de-ogen-van-edson-sabajo-patta": {
 "p": "from €21,50",
@@ -28583,6 +28648,10 @@
 "p": "from €22,50",
 "t": "2026-10-22"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/toneelgroep-dagwerk-brothers-in-crime-and-het-verhaal-van-jozef": {
+"p": "from €12,50",
+"t": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/toneelgroep-maastricht-and-stichting-nox-bijna-een-leven": {
 "p": "from €18",
 "t": "2026-10-16"
@@ -28758,6 +28827,10 @@
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winteravonden-aan-de-amstel-familieconcert-peter-en-de-wolf-4-12-jaar": {
 "p": "from €11",
 "t": "2026-12-04"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winterfestival-jeugdtheaterschool-zuidoost": {
+"p": "from €8",
+"t": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winters-tale-een-klassiek-sprookje-voor-4": {
 "p": "from €15",

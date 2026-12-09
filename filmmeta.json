@@ -309,6 +309,10 @@
 "d": "Tosunian explores the limits and possibilities of cinema as an intermedial medium. Born from a reflection on radio language, an art form that, by its very nature, thrives in the paradox of the immaterial, his film project stands as a manifesto on the creative act itself: not as the execution of a finished idea, but as an evolving experience, where the relationship between sound, image, and form becomes an open-ended process. Each screening is conceived as a unique artwork in its own right, brought to life through live sound compositions, real-time editing, and the integration of new materials.",
 "tried": "2026-12-08"
 },
+"https://ot301.nl/agenda/23757": {
+"d": "The Noodle Show is a Sunday get-together for anyone who likes making, listening to or experimenting with electronic music. This edition, artist, instrument maker and Error Instruments founder Paul Tas shows us how he builds unconventional electronic instruments and demonstrates what they can do.",
+"tried": "2026-12-09"
+},
 "https://studio-k.nu/film/dag-van-de-korte-film-2026-eng-subs-qa-with-silver-tjepkema/": {
 "d": "Op de kortste dag van het jaar, 21 december, wordt de Dag van de Korte Film gevierd. Met een speciaal filmprogramma en een Q&A met Silver Tjepkema, de regisseur van de korte film Heaven Will Wait trakteren Eye Filmmuseum, Nederlands Film Festival en Go Short bioscoopbezoekers op de beste korte films van eigen bodem.",
 "st": "https://studio-k.nu/wp-content/uploads/ztickets/media/6329_pos.jpg",
@@ -368,6 +372,11 @@
 "d": "Four short films by legendary director Charles Burnett. What these films have in common is their freedom of experimentation, working on location with small crews, and Burnett’s unstinting commitment to the lives of Black people.",
 "st": "https://assets.eyefilm.nl/images/production/_1200x630_crop_center-center_none/still_The-Horse-Charles-Burnett-US-1973-1.png",
 "tried": "2026-12-08"
+},
+"https://www.eyefilm.nl/en/whats-on/cinemini-dat-is-lekker/1743344": {
+"d": "Specially for its very youngest visitors, this month in the Cinemini cinema Eye is showing a programme made up of five short films with a leading role for food. From crazy bananas to very special pink soup to ceramic cornflakes.",
+"st": "https://assets.eyefilm.nl/images/production/_1200x630_crop_center-center_none/still_De-gebakken-kamer-Carlijn-Fransen-NL-2026-3.jpg",
+"tried": "2026-12-09"
 },
 "https://www.eyefilm.nl/en/whats-on/dag-van-de-korte-film-voor-kinderen/1733191": {
 "d": "Around the shortest day of the year, 21 December, we celebrate Short Film Day. With a special film programme, Eye, the Netherlands Film Festival and Go Short treat you to the best new Dutch short films for children aged 7+.",
@@ -4607,6 +4616,16 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-09",
+"v": 4
+},
+"cinemini dat is lekker": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-09",
 "v": 4
 },
 "cinemini de gruffalo": {
@@ -25379,6 +25398,16 @@
 "tried": "2026-11-10",
 "v": 4,
 "yr": 1980
+},
+"the noodle show with paul tas error instruments": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-09",
+"v": 4
 },
 "the odyssey": {
 "bd": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",

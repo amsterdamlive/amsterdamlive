@@ -564,6 +564,11 @@
 "eh": "22:00",
 "chk": "2026-11-10"
 },
+"https://radion.amsterdam/program/gegen-3/": {
+"h": "23:00",
+"eh": "08:00",
+"chk": "2026-12-09"
+},
 "https://radion.amsterdam/program/god-said-give-em-drum-machines-documentary-screening/": {
 "h": "19:00",
 "eh": "21:30",
@@ -2492,6 +2497,10 @@
 "h": "21:00",
 "chk": "2026-11-27"
 },
+"https://www.cinetol.nl/events/born-at-midnite-2": {
+"h": "20:30",
+"chk": "2026-12-09"
+},
 "https://www.cinetol.nl/events/bug-teeth": {
 "h": "21:00",
 "chk": "2026-11-20"
@@ -2615,6 +2624,10 @@
 "https://www.cinetol.nl/events/jam-with-humans-fest-2": {
 "h": "17:00",
 "chk": "2026-10-11"
+},
+"https://www.cinetol.nl/events/jazda-broos": {
+"h": "20:00",
+"chk": "2026-12-09"
 },
 "https://www.cinetol.nl/events/jazz-lambaux-groupie": {
 "h": "20:30",
@@ -3904,6 +3917,19 @@
 },
 "chk": "2026-10-11"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wereld-wereld-liederen-uit-de-balkan-en-landen-rond-de-zwarte-zee": {
+"dates": {
+"2026-12-13": {
+"h": "15:15",
+"eh": "17:00"
+},
+"2026-12-19": {
+"h": "20:15",
+"eh": "22:00"
+}
+},
+"chk": "2026-12-09"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wu-lyf": {
 "dates": {
 "2026-10-11": {
@@ -3958,6 +3984,15 @@
 }
 },
 "chk": "2026-10-19"
+},
+"https://www.iamsterdam.com/uit/agenda/festivals/events/eindejaarsbubbel-2026-chosen-family": {
+"dates": {
+"2026-12-27": {
+"h": "19:15",
+"eh": "19:45"
+}
+},
+"chk": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/hamertje-tik": {
 "dates": {
@@ -5723,6 +5758,15 @@
 }
 },
 "chk": "2026-11-29"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winterfestival-jeugdtheaterschool-zuidoost": {
+"dates": {
+"2026-12-13": {
+"h": "10:00",
+"eh": "11:00"
+}
+},
+"chk": "2026-12-09"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winters-tale-een-klassiek-sprookje-voor-4-1": {
 "dates": {

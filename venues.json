@@ -2333,6 +2333,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"De Mansvelt": {
+"skip": true,
+"q": "not found"
+},
 "De Meervaart, Amsterdam": {
 "skip": true,
 "q": "not found"
@@ -4641,6 +4645,10 @@
 "lon": 4.9032,
 "q": "name",
 "area": "Centrum"
+},
+"Moët Bow Atelier": {
+"skip": true,
+"q": "not found"
 },
 "Mr Watson": {
 "lat": 52.35203,
