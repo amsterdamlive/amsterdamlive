@@ -3476,6 +3476,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Het Schip": {
+"lat": 52.39049,
+"lon": 4.87373,
+"q": "name",
+"area": "West"
+},
 "Het Sieraad": {
 "lat": 52.36453,
 "lon": 4.8593,
