@@ -246,6 +246,19 @@
 "t": "Trentemøller",
 "u": "https://www.paradiso.nl/en/program/trentemoller/2856950"
 },
+"2860874": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T20:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-28T18:00:00+01:00",
+"status": "EventScheduled",
+"t": "Elmiene + Jahson Paynter",
+"u": "https://www.paradiso.nl/en/program/elmiene/2860874"
+},
 "2865483": {
 "chk": "2026-11-29",
 "d": "2027-03-20",
@@ -779,6 +792,19 @@
 "t": "Beardyman",
 "u": "https://www.paradiso.nl/en/program/beardyman/2894370"
 },
+"2894999": {
+"chk": "2026-12-09",
+"d": "2026-11-27",
+"en": "2026-11-27T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-27T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "James Smith + Hana Fatur",
+"u": "https://www.paradiso.nl/en/program/james-smith/2894999"
+},
 "2895335": {
 "chk": "2026-11-29",
 "d": "2027-04-14",
@@ -882,6 +908,19 @@
 "status": "EventScheduled",
 "t": "Ibeyi + Parsa Sabet",
 "u": "https://www.paradiso.nl/en/program/ibeyi/2896693"
+},
+"2896697": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T19:30:00+01:00",
+"status": "EventPostponed",
+"t": "Pongo",
+"u": "https://www.paradiso.nl/en/program/pongo/2896697"
 },
 "2896797": {
 "chk": "2026-11-29",
@@ -1052,6 +1091,19 @@
 "t": "MICH",
 "u": "https://www.paradiso.nl/en/program/mich/2902993"
 },
+"2903037": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Mietze Conte",
+"u": "https://www.paradiso.nl/en/program/mietze-conte/2903037"
+},
 "2903043": {
 "chk": "2026-11-29",
 "d": "2027-02-25",
@@ -1077,6 +1129,32 @@
 "status": "EventScheduled",
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
+},
+"2904370": {
+"chk": "2026-12-09",
+"d": "2026-11-27",
+"en": "2026-11-28T00:59:00+01:00",
+"loc": "Paradiso",
+"p": null,
+"room": "Main Hall",
+"so": 0,
+"st": "2026-11-27T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Lucky Done Gone - All Night",
+"u": "https://www.paradiso.nl/en/program/lucky-done-gone-all-night/2904370"
+},
+"2905310": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-28T21:00:00+01:00",
+"status": "EventCancelled",
+"t": "Ronis Goliath",
+"u": "https://www.paradiso.nl/en/program/ronis-goliath/2905310"
 },
 "2905314": {
 "chk": "2026-11-29",
@@ -1468,6 +1546,19 @@
 "t": "Chat Pile",
 "u": "https://www.paradiso.nl/en/program/chat-pile/2916053"
 },
+"2916269": {
+"chk": "2026-12-09",
+"d": "2026-11-27",
+"en": "2026-11-27T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-27T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "nothhingspecial",
+"u": "https://www.paradiso.nl/en/program/nothhingspecial/2916269"
+},
 "2916591": {
 "chk": "2026-11-29",
 "d": "2027-04-06",
@@ -1805,6 +1896,19 @@
 "status": "EventScheduled",
 "t": "40 jaar Hallo Venray",
 "u": "https://www.paradiso.nl/en/program/hallo-venray-40-jaar/2925339"
+},
+"2925624": {
+"chk": "2026-12-09",
+"d": "2026-11-27",
+"en": "2026-11-27T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-27T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "The Bug Club",
+"u": "https://www.paradiso.nl/en/program/the-bug-club/2925624"
 },
 "2925690": {
 "chk": "2026-11-29",
@@ -2352,6 +2456,19 @@
 "t": "jigitz",
 "u": "https://www.paradiso.nl/en/program/jigitz/2931868"
 },
+"2931976": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-29T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "ROOTED x STRIPTOPIA",
+"u": "https://www.paradiso.nl/en/program/rooted-x-striptopia/2931976"
+},
 "2931984": {
 "chk": "2026-11-29",
 "d": "2027-02-17",
@@ -2495,6 +2612,19 @@
 "t": "Friendly Fires",
 "u": "https://www.paradiso.nl/en/program/friendly-fires/2933529"
 },
+"2933817": {
+"chk": "2026-12-09",
+"d": "2026-11-27",
+"en": "2026-11-28T00:59:00+01:00",
+"loc": "Parallel",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-27T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "HAMDI",
+"u": "https://www.paradiso.nl/en/program/hamdi/2933817"
+},
 "2933865": {
 "chk": "2026-11-29",
 "d": "2027-04-22",
@@ -2637,6 +2767,19 @@
 "status": "EventScheduled",
 "t": "Fionn Regan",
 "u": "https://www.paradiso.nl/en/program/fionn-regan/2936826"
+},
+"2938326": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-28T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-11-28T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Steebs Method",
+"u": "https://www.paradiso.nl/en/program/steebs-method/2938326"
 },
 "2938613": {
 "chk": "2026-11-29",
@@ -4341,6 +4484,19 @@
 "t": "Bombino",
 "u": "https://www.paradiso.nl/en/program/bombino/2950432"
 },
+"2950473": {
+"chk": "2026-12-09",
+"d": "2026-11-26",
+"en": "2026-11-27T00:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Basement",
+"so": 0,
+"st": "2026-11-26T22:00:00+01:00",
+"status": "EventCancelled",
+"t": "DIP: 2ONETWO",
+"u": "https://www.paradiso.nl/en/program/dip-2onetwo/2950473"
+},
 "2950569": {
 "chk": "2026-11-29",
 "d": "2027-03-12",
@@ -5575,6 +5731,19 @@
 "status": "EventScheduled",
 "t": "Bex",
 "u": "https://www.paradiso.nl/en/program/bex/2957249"
+},
+"2957326": {
+"chk": "2026-12-09",
+"d": "2026-11-28",
+"en": "2026-11-29T00:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-11-28T22:30:00+01:00",
+"status": "EventScheduled",
+"t": "WB&B presents: Bobby Shmurda (21+)",
+"u": "https://www.paradiso.nl/en/program/wb-b-presents-bobby-shmurda-21/2957326"
 },
 "2957642": {
 "chk": "2026-12-07",
