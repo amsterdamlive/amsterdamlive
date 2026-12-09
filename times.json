@@ -653,6 +653,11 @@
 "h": "23:00",
 "chk": "2026-11-05"
 },
+"https://radion.amsterdam/program/vault-sessions-bassiani-wkndr/": {
+"h": "23:00",
+"eh": "06:00",
+"chk": "2026-12-09"
+},
 "https://radion.amsterdam/program/vault-sessions-radion-rodhad-anl/": {
 "h": "23:00",
 "eh": "07:00",

@@ -883,19 +883,6 @@
 "t": "Ibeyi + Parsa Sabet",
 "u": "https://www.paradiso.nl/en/program/ibeyi/2896693"
 },
-"2896697": {
-"chk": "2026-12-09",
-"d": "2026-11-28",
-"en": "2026-11-28T21:30:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-28T19:30:00+01:00",
-"status": "EventPostponed",
-"t": "Pongo",
-"u": "https://www.paradiso.nl/en/program/pongo/2896697"
-},
 "2896797": {
 "chk": "2026-11-29",
 "d": "2027-01-03",
@@ -1065,19 +1052,6 @@
 "t": "MICH",
 "u": "https://www.paradiso.nl/en/program/mich/2902993"
 },
-"2903037": {
-"chk": "2026-12-09",
-"d": "2026-11-28",
-"en": "2026-11-28T21:30:00+01:00",
-"loc": "Bitterzoet",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-28T19:30:00+01:00",
-"status": "EventScheduled",
-"t": "Mietze Conte",
-"u": "https://www.paradiso.nl/en/program/mietze-conte/2903037"
-},
 "2903043": {
 "chk": "2026-11-29",
 "d": "2027-02-25",
@@ -1103,19 +1077,6 @@
 "status": "EventScheduled",
 "t": "Nickless",
 "u": "https://www.paradiso.nl/en/program/nickless/2903047"
-},
-"2905310": {
-"chk": "2026-12-09",
-"d": "2026-11-28",
-"en": "2026-11-28T23:00:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-11-28T21:00:00+01:00",
-"status": "EventCancelled",
-"t": "Ronis Goliath",
-"u": "https://www.paradiso.nl/en/program/ronis-goliath/2905310"
 },
 "2905314": {
 "chk": "2026-11-29",
@@ -2390,19 +2351,6 @@
 "status": "EventScheduled",
 "t": "jigitz",
 "u": "https://www.paradiso.nl/en/program/jigitz/2931868"
-},
-"2931976": {
-"chk": "2026-12-09",
-"d": "2026-11-28",
-"en": "2026-11-29T00:59:00+01:00",
-"loc": "Parallel",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-28T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "ROOTED x STRIPTOPIA",
-"u": "https://www.paradiso.nl/en/program/rooted-x-striptopia/2931976"
 },
 "2931984": {
 "chk": "2026-11-29",
@@ -5627,19 +5575,6 @@
 "status": "EventScheduled",
 "t": "Bex",
 "u": "https://www.paradiso.nl/en/program/bex/2957249"
-},
-"2957326": {
-"chk": "2026-12-09",
-"d": "2026-11-28",
-"en": "2026-11-29T00:30:00+01:00",
-"loc": "Bitterzoet",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-28T22:30:00+01:00",
-"status": "EventScheduled",
-"t": "WB&B presents: Bobby Shmurda (21+)",
-"u": "https://www.paradiso.nl/en/program/wb-b-presents-bobby-shmurda-21/2957326"
 },
 "2957642": {
 "chk": "2026-12-07",
