@@ -3784,6 +3784,14 @@
 },
 "chk": "2026-11-19"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bente": {
+"dates": {
+"2026-12-20": {
+"h": "15:00"
+}
+},
+"chk": "2026-12-10"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/blood-red-shoes": {
 "dates": {
 "2026-10-17": {
@@ -5609,6 +5617,15 @@
 }
 },
 "chk": "2026-10-24"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/krakeling-met-de-kleintjes-2": {
+"dates": {
+"2027-01-13": {
+"h": "10:00",
+"eh": "10:45"
+}
+},
+"chk": "2026-12-10"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/laatbloeiers-de-voorstelling": {
 "dates": {
