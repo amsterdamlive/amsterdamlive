@@ -1023,6 +1023,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Boothuis/ Watersportcentrum": {
+"lat": 52.36022,
+"lon": 4.81565,
+"q": "name",
+"area": "Nieuw-West"
+},
 "Bordello Aperitivo": {
 "lat": 52.37586,
 "lon": 4.90084,
@@ -1228,6 +1234,12 @@
 "lon": 4.85077,
 "q": "name",
 "area": "Zuid"
+},
+"Buurtkamer de Kastanje": {
+"lat": 52.36168,
+"lon": 4.85121,
+"q": "name",
+"area": "West"
 },
 "Buurtkracht en Imd": {
 "skip": true,
@@ -2674,6 +2686,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"Dutch Courage Cocktail Bar": {
+"skip": true,
+"q": "not found"
+},
 "Dwaze zaken": {
 "lat": 52.37657,
 "lon": 4.89933,
@@ -2887,6 +2903,12 @@
 "lon": 4.87214,
 "q": "name",
 "area": "West"
+},
+"Factor IJ": {
+"lat": 52.35165,
+"lon": 5.00546,
+"q": "name",
+"area": "Oost"
 },
 "Faralda Crane Hotel": {
 "lat": 52.39941,
@@ -3396,6 +3418,10 @@
 "lon": 4.81964,
 "q": "addr",
 "area": null
+},
+"Hemlab": {
+"skip": true,
+"q": "not found"
 },
 "Hendrix Amsterdam": {
 "lat": 52.37074,
@@ -4164,6 +4190,10 @@
 "q": "name",
 "area": "Oost"
 },
+"Kunsttraject Etalages": {
+"skip": true,
+"q": "not found"
+},
 "Kunstuitleen Galerie Beeldend Gesproken": {
 "skip": true,
 "q": "not found"
@@ -4394,6 +4424,10 @@
 "lon": 5.04966,
 "q": "name",
 "area": "Weesp"
+},
+"MAQAM": {
+"skip": true,
+"q": "not found"
 },
 "MARIONETTEN THEATRE Nieuwe": {
 "lat": 52.37341,
@@ -4823,6 +4857,12 @@
 },
 "NEOSEUM Amsterdam (Stopera)": {
 "lat": 52.37064,
+"lon": 4.90036,
+"q": "name",
+"area": "Centrum"
+},
+"NH Collection Barbizon Palace": {
+"lat": 52.37643,
 "lon": 4.90036,
 "q": "name",
 "area": "Centrum"
@@ -6018,6 +6058,12 @@
 "lon": 4.86731,
 "q": "name",
 "area": "West"
+},
+"SP kantoor, Amsterdam": {
+"lat": 52.35002,
+"lon": 4.89438,
+"q": "name",
+"area": "Zuid"
 },
 "SPRMRKT": {
 "skip": true,
@@ -7823,6 +7869,12 @@
 "lon": 4.92244,
 "q": "name",
 "area": "Oost"
+},
+"Werkcentrum Noord": {
+"lat": 52.39851,
+"lon": 4.93724,
+"q": "name",
+"area": "Noord"
 },
 "Werkplaats": {
 "lat": 52.33721,

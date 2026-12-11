@@ -687,35 +687,15 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/54-ultra": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/adult-dvd": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/adult-dvd?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/alex-vargas-2": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/alex-vargas-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/ares": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/ares?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -736,16 +716,6 @@
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/blood-red-shoes-2": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/bombino": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/bombino?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -814,20 +784,10 @@
 "none": true,
 "chk": "2026-12-09"
 },
-"https://tolhuistuin.nl/en/events/chanel-beads": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/chanel-beads?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/cochemea": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/congerentie-stop-geweld-tegen-vrouwen": {
 "none": true,
@@ -836,11 +796,6 @@
 "https://tolhuistuin.nl/en/events/congerentie-stop-geweld-tegen-vrouwen?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/corto-alto": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/counter-gaze-metroscope-opening": {
 "none": true,
@@ -868,16 +823,6 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/dave-east": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/dave-lofts": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/dave-lofts?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
@@ -897,7 +842,7 @@
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25": {
 "none": true,
-"chk": "2026-12-04"
+"chk": "2026-12-11"
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -911,10 +856,6 @@
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2": {
 "none": true,
 "chk": "2026-10-18"
-},
-"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2": {
-"none": true,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2": {
 "none": true,
@@ -1020,20 +961,10 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/de-schimmige-wereld-van-de-wereldwijde-voedselhandel": {
-"h": "12:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/de-schimmige-wereld-van-de-wereldwijde-voedselhandel?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "12:00",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/descendants-ade-3": {
-"h": "23:59",
-"eh": "05:00",
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/dit-is-er-te-beleven-op-warming-up-festival": {
 "h": "00:00",
@@ -1054,25 +985,10 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/ecologische-rouw-het-verlies-van-de-toekomst": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/emf": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/emf?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/feeble-little-horse": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/feeble-little-horse?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1089,11 +1005,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/fuck-je-eigen-verantwoordelijkheid-werktitel": {
-"h": "14:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/fuck-je-eigen-verantwoordelijkheid-werktitel?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "14:30",
 "eh": null,
@@ -1109,30 +1020,15 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/gareth-halfway-home-tour-2026": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/gareth-halfway-home-tour-2026?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/genesis-owusu": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/genesis-owusu?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/genevieve-stokes-hiding-places-tour": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/genevieve-stokes-hiding-places-tour?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1148,11 +1044,6 @@
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/girls-in-hawaii": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/girls-in-hawaii?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1173,11 +1064,6 @@
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-28"
-},
-"https://tolhuistuin.nl/en/events/gong": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/gong?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1202,30 +1088,15 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/hey-nothing-hound-world-tour": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/hey-nothing-hound-world-tour?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/hiigo": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/hiigo?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/hoe-smaakt-de-toekomst-op-naar-een-nieuw-voedselsysteem": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/hoe-smaakt-de-toekomst-op-naar-een-nieuw-voedselsysteem?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1252,50 +1123,25 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/isabel-usher": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/isabel-usher?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/its-getting-hot-in-here-comedy-opening-night-warming-up-festival": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/its-getting-hot-in-here-comedy-opening-night-warming-up-festival?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/its-the-end-of-ai-as-we-know-it": {
-"h": "13:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/its-the-end-of-ai-as-we-know-it?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "13:00",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/james-smith-3": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/james-smith-3?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/je-familiegeschiedenis-als-podcast/2": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/je-familiegeschiedenis-als-podcast?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw/2": {
 "h": "19:30",
@@ -1312,35 +1158,15 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/julia-wolf": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/julia-wolf?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/katherine-priddy": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/kelsey-lu": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/kelsey-lu?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/keti-koti-komedyshow-2026": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/keti-koti-komedyshow-2026?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:00",
@@ -1352,20 +1178,10 @@
 "eh": null,
 "chk": "2026-11-13"
 },
-"https://tolhuistuin.nl/en/events/klimaat-tribunaal-de-toekomst-van-sudan": {
-"h": "17:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/klimaat-tribunaal-de-toekomst-van-sudan?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "17:00",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/koosje-joao": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/koosje-joao?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1402,11 +1218,6 @@
 "eh": null,
 "chk": "2026-11-03"
 },
-"https://tolhuistuin.nl/en/events/lily-seabird": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/lily-seabird?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
@@ -1421,11 +1232,6 @@
 "h": "20:00",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/lucky-fonz-iii": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/lucky-fonz-iii?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
@@ -1467,20 +1273,10 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/mighty-oaks": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/mighty-oaks?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/mnek-the-bulldozer-tour": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/mnek-the-bulldozer-tour?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1497,11 +1293,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/mx-coelacunt-will-live-forever": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/mx-coelacunt-will-live-forever?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:00",
 "eh": null,
@@ -1511,11 +1302,6 @@
 "h": "19:00",
 "eh": null,
 "chk": "2026-10-27"
-},
-"https://tolhuistuin.nl/en/events/naft": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/naft?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1534,30 +1320,15 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/nick-hakim": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/nick-hakim?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/noha-sare": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/noha-sare?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/noor": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/noor?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
@@ -1587,7 +1358,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12": {
 "none": true,
-"chk": "2026-12-04"
+"chk": "2026-12-11"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -1595,11 +1366,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-13": {
 "none": true,
-"chk": "2026-12-04"
-},
-"https://tolhuistuin.nl/en/events/one-fine-mess-8": {
-"none": true,
-"chk": "2026-10-11"
+"chk": "2026-12-11"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-9": {
 "none": true,
@@ -1617,16 +1384,6 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/podcastakademie-oral-history-interviewen-3/0": {
-"h": "11:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/podcastakademie-oral-history-interviewen-3/1": {
-"h": "11:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/podcastakademie-oral-history-interviewen-3?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw/0": {
 "h": "11:00",
 "eh": null,
@@ -1637,20 +1394,10 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/pongo-2": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/pongo-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/pornceptual-7": {
-"h": "22:00",
-"eh": "07:00",
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/pornceptual-7?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "22:00",
@@ -1664,11 +1411,6 @@
 "https://tolhuistuin.nl/en/events/queer-nature-photography-awards-world-pride-edition-the-exhibition?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/rijck": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/rijck?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1705,11 +1447,6 @@
 "eh": null,
 "chk": "2026-11-10"
 },
-"https://tolhuistuin.nl/en/events/sarah-julia-2": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/sarah-julia-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
@@ -1735,35 +1472,15 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/stu-larsen": {
-"h": "20:15",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/stu-larsen?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:15",
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/teenage-fanclub": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/teenage-fanclub?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/the-bausa": {
-"h": "20:30",
-"eh": "22:00",
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-clockworks-2": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/the-clockworks-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
@@ -1788,20 +1505,10 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/the-meltdown-2": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-meltdown-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/the-meltdown-3": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/the-meltdown-3?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -1893,140 +1600,15 @@
 "eh": null,
 "chk": "2026-12-08"
 },
-"https://tolhuistuin.nl/en/events/the-space-choir/28": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/29": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/33": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/34": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/35": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/36": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/37": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/38": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/39": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-space-choir/4": {
 "h": "17:30",
 "eh": null,
 "chk": "2026-12-02"
 },
-"https://tolhuistuin.nl/en/events/the-space-choir/40": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/41": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/42": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/43": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/44": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/45": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/46": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/47": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/48": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/49": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-space-choir/5": {
 "h": "17:30",
 "eh": null,
 "chk": "2026-12-02"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/50": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/51": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/52": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/53": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/54": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/55": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/56": {
 "h": "20:00",
@@ -2053,27 +1635,12 @@
 "eh": null,
 "chk": "2026-12-02"
 },
-"https://tolhuistuin.nl/en/events/the-space-choir/60": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-space-choir/61": {
 "h": "17:30",
 "eh": null,
 "chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/62": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/63": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/64": {
 "h": "20:00",
 "eh": null,
 "chk": "2026-10-11"
@@ -2272,11 +1839,6 @@
 "none": true,
 "chk": "2026-11-24"
 },
-"https://tolhuistuin.nl/en/events/westside-cowboy": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/westside-cowboy?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
@@ -2317,16 +1879,6 @@
 "https://tolhuistuin.nl/en/events/workshop-kunst-x-activisme-breitner-studenten?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/wu-lyf": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/yaro-mila": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/yaro-mila?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
@@ -2933,6 +2485,81 @@
 "eh": "18:00",
 "chk": "2026-12-09"
 },
+"https://www.amsterdamalternative.nl/agenda/23758/when-africa-and-brazil-come-together": {
+"h": "11:00",
+"eh": "12:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23759/bambas-roda-de-samba": {
+"h": "16:00",
+"eh": "20:30",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23760/flora-de-geus-quintet-albumrelease-tour": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23761/a-arte-do-samba-jazz-gomide-nicolaiewsky-martins": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23762/passion-grace-fire-flamencoconcert-el-periquin-y-group": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23763/balkan-music-by-duo-dragoste": {
+"h": "11:00",
+"eh": "12:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23764/favourite-brazilian-records-from-palo-santo": {
+"h": "16:00",
+"eh": "18:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23765/musical-encounters-serie-yoran-vroom-invites-remy-van-kesteren": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23766/look-to-the-light-mariandoro-featuring-susana-raya": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23767/from-classical-to-pop-music-solo-harpconcert-door-dafne-paris": {
+"h": "11:00",
+"eh": "12:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23768/brazilian-contemporary-music-by-santos-latif-gonzalez-trio": {
+"h": "16:00",
+"eh": "18:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23769/gafieira-social-club-by-cabaret-brasil": {
+"h": "19:00",
+"eh": "22:30",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23770/namas-crossroads-of-post-jazz-hip-hop-and-electronic-music-france": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23771/once-upon-a-time-the-beatles": {
+"h": "11:00",
+"eh": "12:00",
+"chk": "2026-12-11"
+},
+"https://www.amsterdamalternative.nl/agenda/23772/zwaartekracht-de-kracht-van-de-poezie": {
+"h": "14:00",
+"eh": "18:00",
+"chk": "2026-12-11"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
@@ -3049,17 +2676,9 @@
 "h": "19:00",
 "chk": "2026-11-12"
 },
-"https://www.cinetol.nl/events/abel-ghekiere": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/alexander-stewart": {
 "h": "20:30",
 "chk": "2026-12-07"
-},
-"https://www.cinetol.nl/events/alexandra-alden-hana-fatur": {
-"h": "20:00",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/another-country": {
 "h": "20:30",
@@ -3085,10 +2704,6 @@
 "h": "21:00",
 "chk": "2026-11-20"
 },
-"https://www.cinetol.nl/events/camille-jansen": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/charli-lucas": {
 "h": "20:30",
 "chk": "2026-11-10"
@@ -3096,22 +2711,6 @@
 "https://www.cinetol.nl/events/chest": {
 "h": "20:00",
 "chk": "2026-11-23"
-},
-"https://www.cinetol.nl/events/corecore": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/curbside-lambsear-from-2": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/d3lta": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/dagmar-zuniga": {
-"h": "20:00",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/de-club-is-stuk-clubavond": {
 "h": "20:00",
@@ -3121,18 +2720,6 @@
 "h": "18:30",
 "chk": "2026-11-21"
 },
-"https://www.cinetol.nl/events/discovery-zone": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/docile-bodies": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/dublon": {
-"h": "21:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/el-principe-idiota": {
 "h": "19:30",
 "chk": "2026-12-02"
@@ -3141,25 +2728,9 @@
 "h": "20:30",
 "chk": "2026-10-11"
 },
-"https://www.cinetol.nl/events/faux-real": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/fax-friends": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/formal-freak": {
 "h": "17:30",
 "chk": "2026-12-04"
-},
-"https://www.cinetol.nl/events/free-finga": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/free-finga-extra-show": {
-"h": "20:30",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/furya-3": {
 "h": "20:30",
@@ -3189,21 +2760,9 @@
 "h": "20:30",
 "chk": "2026-11-09"
 },
-"https://www.cinetol.nl/events/horse-jumper-of-love": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/hubris": {
 "h": "20:00",
 "chk": "2026-11-19"
-},
-"https://www.cinetol.nl/events/isha": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/jam-with-humans-fest-2": {
-"h": "17:00",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/jazda-broos": {
 "h": "20:00",
@@ -3221,33 +2780,13 @@
 "h": "19:00",
 "chk": "2026-10-13"
 },
-"https://www.cinetol.nl/events/king-no-one": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/knives": {
 "h": "20:00",
 "chk": "2026-11-25"
 },
-"https://www.cinetol.nl/events/kyoyoko": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/la-elite": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/lemur": {
 "h": "20:30",
 "chk": "2026-10-20"
-},
-"https://www.cinetol.nl/events/liedfett": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/liturgy": {
-"h": "20:30",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/logic1000": {
 "h": "20:30",
@@ -3257,37 +2796,9 @@
 "h": "21:00",
 "chk": "2026-12-07"
 },
-"https://www.cinetol.nl/events/loveth-besamoh-i-love-you-honey-bunny": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/lynnic-itsarius": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/lynnic-itsarius-2": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/maria-bc": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/mark-wonder": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/melisin-bandosu-2": {
 "h": "20:30",
 "chk": "2026-11-10"
-},
-"https://www.cinetol.nl/events/mengelmoes-5": {
-"h": "19:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/mgna-crrrta": {
-"h": "20:00",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/mixtape-rock-night": {
 "h": "20:00",
@@ -3305,29 +2816,13 @@
 "h": "19:30",
 "chk": "2026-10-11"
 },
-"https://www.cinetol.nl/events/niels-orens": {
-"h": "21:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/nuki": {
 "h": "20:00",
 "chk": "2026-10-29"
 },
-"https://www.cinetol.nl/events/nykolaes-daniel-paul": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/operelly": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/otto-club": {
 "h": "20:00",
 "chk": "2026-10-14"
-},
-"https://www.cinetol.nl/events/pulso-ade": {
-"h": "15:00",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/rightaboutnow-festival": {
 "none": true,
@@ -3345,33 +2840,13 @@
 "h": "14:30",
 "chk": "2026-11-17"
 },
-"https://www.cinetol.nl/events/ringlets": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/robine": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/roomer": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/rosalie-cunningham": {
 "h": "20:00",
 "chk": "2026-10-31"
 },
-"https://www.cinetol.nl/events/sergeant": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/shaemless": {
 "h": "20:30",
 "chk": "2026-11-19"
-},
-"https://www.cinetol.nl/events/shaking-hand": {
-"h": "20:30",
-"chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/sieps-cabaret-night": {
 "h": "21:00",
@@ -3381,36 +2856,12 @@
 "h": "12:00",
 "chk": "2026-12-04"
 },
-"https://www.cinetol.nl/events/sign-this-3": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/sign-this-4": {
 "h": "20:30",
 "chk": "2026-10-28"
 },
-"https://www.cinetol.nl/events/sitp-festival": {
-"h": "17:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/sladek": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/soft-loft": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/stippenlift": {
 "h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/superfan": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/tc-kylie-x-joya": {
-"h": "20:00",
 "chk": "2026-10-11"
 },
 "https://www.cinetol.nl/events/textures-3": {
@@ -3421,40 +2872,12 @@
 "h": "20:30",
 "chk": "2026-12-03"
 },
-"https://www.cinetol.nl/events/velocity-made-good": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/ververstival": {
 "h": "20:30",
 "chk": "2026-11-03"
 },
-"https://www.cinetol.nl/events/walk-the-line": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/warhaus": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
 "https://www.cinetol.nl/events/will-samson": {
 "h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/windkracht-8": {
-"h": "20:30",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/wrest": {
-"h": "20:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/yulya-divakova-slowblink": {
-"h": "21:00",
-"chk": "2026-10-11"
-},
-"https://www.cinetol.nl/events/zaya-sabrina": {
-"h": "20:00",
 "chk": "2026-10-11"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/black-arts-culture-day": {
@@ -3540,6 +2963,10 @@
 "h": "12:00",
 "eh": "16:00",
 "chk": "2026-10-18"
+},
+"https://www.dehallen-amsterdam.nl/en/agenda/make-your-own-jeans-2-days-lab-treatments-one-week-course": {
+"none": true,
+"chk": "2026-12-11"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/make-your-own-jeans-3-day-course-2": {
 "none": true,
@@ -3635,12 +3062,12 @@
 },
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/proefles-programmeren-robots-en-lego-voor-kinderen": {
 "dates": {
-"2026-12-05": {
+"2026-12-12": {
 "h": "09:00",
 "eh": "11:00"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/the-cocoon-circle-adem-bodywork-en-live-muziek": {
 "dates": {
@@ -3659,27 +3086,6 @@
 }
 },
 "chk": "2026-10-14"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/11e-kerstconcert-van-leander-van-der-steen": {
-"dates": {
-"2026-11-20": {
-"h": "20:00",
-"eh": "22:00"
-},
-"2026-11-27": {
-"h": "20:00",
-"eh": "22:20"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/adje": {
-"dates": {
-"2026-10-11": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/adult-dvd": {
 "dates": {
@@ -3730,7 +3136,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-het-concertgebouworkest": {
 "dates": {
@@ -3792,22 +3198,6 @@
 },
 "chk": "2026-12-10"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/blood-red-shoes": {
-"dates": {
-"2026-10-17": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bongeziwe-mabandla": {
-"dates": {
-"2026-11-20": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/boo-seeka": {
 "dates": {
 "2026-11-09": {
@@ -3815,23 +3205,6 @@
 }
 },
 "chk": "2026-11-08"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/brian-fallon-and-the-painkillers": {
-"dates": {
-"2026-11-08": {
-"h": "18:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/claudio-constantini": {
-"dates": {
-"2026-11-26": {
-"h": "19:30",
-"eh": "20:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/coffin": {
 "dates": {
@@ -3856,35 +3229,13 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concertgebouworkest-kinderconcert-kleine-sheku-en-het-dierenorkest-4": {
 "dates": {
 "2026-12-19": {
 "h": "11:00",
 "eh": "12:00"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concertgebouworkest-kinderconcert-tarantula-en-de-dans-der-dieren-6": {
-"dates": {
-"2026-10-18": {
-"h": "13:00",
-"eh": "14:00"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/de-vijfde-van-beethoven-door-het-concertgebouworkest": {
-"dates": {
-"2026-10-22": {
-"h": "20:15",
-"eh": "22:15"
-},
-"2026-10-25": {
-"h": "14:15",
-"eh": "16:15"
 }
 },
 "chk": "2026-10-11"
@@ -3897,32 +3248,6 @@
 }
 },
 "chk": "2026-10-22"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dome-concerts-presents-einaudi-in-a-time-lapse": {
-"dates": {
-"2026-11-06": {
-"h": "18:45",
-"eh": "19:45"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dominique-fils-aime": {
-"dates": {
-"2026-10-12": {
-"h": "19:00"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-cello-cello-speelt-oud-6": {
-"dates": {
-"2026-10-16": {
-"h": "13:30",
-"eh": "14:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-de-wonderhoorn-5": {
 "dates": {
@@ -4007,30 +3332,14 @@
 },
 "chk": "2026-10-20"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ghostly-kisses": {
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/hadra-immersive-amsterdams-andalusisch-orkest": {
 "dates": {
-"2026-11-06": {
-"h": "19:30"
+"2027-02-20": {
+"h": "19:00",
+"eh": "20:00"
 }
 },
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/harmony": {
-"dates": {
-"2026-11-17": {
-"h": "20:00",
-"eh": "23:00"
-},
-"2026-11-18": {
-"h": "20:00",
-"eh": "23:00"
-},
-"2026-11-19": {
-"h": "20:00",
-"eh": "23:00"
-}
-},
-"chk": "2026-10-11"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/hartmut-haenchen-en-nederlands-philharmonisch-met-bruckner-6": {
 "dates": {
@@ -4100,6 +3409,15 @@
 },
 "chk": "2026-12-03"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jingle-bells": {
+"dates": {
+"2026-12-19": {
+"h": "16:30",
+"eh": "18:30"
+}
+},
+"chk": "2026-12-11"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/john-craigie": {
 "dates": {
 "2026-10-20": {
@@ -4107,14 +3425,6 @@
 }
 },
 "chk": "2026-10-15"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kalben-land-of-lost-poets-tour": {
-"dates": {
-"2026-11-03": {
-"h": "20:00"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstspel-nieuw-vocaal-amsterdam-holland-baroque": {
 "dates": {
@@ -4142,23 +3452,6 @@
 },
 "chk": "2026-10-22"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/klaus-makela-dirigeert-mahler-7-bij-het-concertgebouworkest": {
-"dates": {
-"2026-10-28": {
-"h": "20:15",
-"eh": "21:40"
-},
-"2026-10-30": {
-"h": "20:15",
-"eh": "21:40"
-},
-"2026-11-01": {
-"h": "14:15",
-"eh": "15:40"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lauras-swinging-christmas": {
 "dates": {
 "2026-11-21": {
@@ -4172,14 +3465,14 @@
 "dates": {
 "2027-02-05": {
 "h": "20:15",
-"eh": "22:35"
+"eh": "22:30"
 },
 "2027-02-07": {
 "h": "14:15",
 "eh": "16:35"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lovng-room-livemuziekavond-in-cafe-de-muurbloem": {
 "dates": {
@@ -4193,14 +3486,6 @@
 }
 },
 "chk": "2026-12-02"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/lucky-fonz-iii": {
-"dates": {
-"2026-11-14": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/maar-wat-er-ook-gebeurt-er-klinkt-muziek-olga-zuiderhoek-en-gerard-bouwhuis": {
 "dates": {
@@ -4238,7 +3523,7 @@
 "eh": "17:00"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mietze-conte": {
 "dates": {
@@ -4309,19 +3594,6 @@
 },
 "chk": "2026-10-28"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/olafur-arnalds-falling-apart-together": {
-"dates": {
-"2026-10-14": {
-"h": "20:15",
-"eh": "22:05"
-},
-"2026-10-15": {
-"h": "17:30",
-"eh": "19:20"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/only-the-poets": {
 "dates": {
 "2026-10-31": {
@@ -4329,15 +3601,6 @@
 }
 },
 "chk": "2026-10-22"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/openingsconcert-shifting-borders-raphaela-gromes-abel-selaocoe-and-amsterdam-sinfonietta": {
-"dates": {
-"2026-10-29": {
-"h": "18:30",
-"eh": "19:45"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/peuterconcert-zes-mooie-ballen-en-andere-winterliedjes-2": {
 "dates": {
@@ -4368,14 +3631,14 @@
 "dates": {
 "2026-12-17": {
 "h": "20:15",
-"eh": "22:35"
+"eh": "22:00"
 },
 "2026-12-20": {
 "h": "14:15",
 "eh": "16:35"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/silent-discos-op-ongelooflijke-plekken": {
 "dates": {
@@ -4385,15 +3648,6 @@
 }
 },
 "chk": "2026-12-02"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sinterklaasconcert-4": {
-"dates": {
-"2026-11-18": {
-"h": "13:00",
-"eh": "14:00"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sjostakovitsj-symfonie-nr-13-babi-jar-en-schonbergs-a-survivor-from-warsaw": {
 "dates": {
@@ -4406,15 +3660,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-11-29"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/slift": {
-"dates": {
-"2026-11-23": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/soundshape": {
 "dates": {
@@ -4455,22 +3701,6 @@
 },
 "chk": "2026-11-27"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tay-oskee": {
-"dates": {
-"2026-10-17": {
-"h": "19:45"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/teenage-fanclub": {
-"dates": {
-"2026-11-01": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-chameleons": {
 "dates": {
 "2026-12-01": {
@@ -4478,14 +3708,6 @@
 }
 },
 "chk": "2026-10-14"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-clockworks": {
-"dates": {
-"2026-11-05": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/thomas-oliemans-cor-bakker-en-bert-van-den-brink-van-brel-tot-bennett": {
 "dates": {
@@ -4495,15 +3717,6 @@
 }
 },
 "chk": "2026-11-10"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/tuimelaar-6-18-maanden-frisse-oren": {
-"dates": {
-"2026-10-21": {
-"h": "09:30",
-"eh": "10:15"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wereld-wereld-liederen-uit-de-balkan-en-landen-rond-de-zwarte-zee": {
 "dates": {
@@ -4517,22 +3730,6 @@
 }
 },
 "chk": "2026-12-09"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wu-lyf": {
-"dates": {
-"2026-10-11": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/young-the-giant": {
-"dates": {
-"2026-10-15": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/yurt-sessions-verrassingsconcert": {
 "dates": {
@@ -4582,23 +3779,6 @@
 },
 "chk": "2026-12-09"
 },
-"https://www.iamsterdam.com/uit/agenda/festivals/events/hamertje-tik": {
-"dates": {
-"2026-10-13": {
-"h": "14:00",
-"eh": "17:00"
-},
-"2026-10-14": {
-"h": "10:00",
-"eh": "13:00"
-},
-"2026-10-15": {
-"h": "10:00",
-"eh": "13:00"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/hear-and-now-festival-2027-op-diverse-locaties": {
 "dates": {
 "2027-02-10": {
@@ -4616,19 +3796,6 @@
 },
 "chk": "2026-12-08"
 },
-"https://www.iamsterdam.com/uit/agenda/festivals/events/herfstvakantie-bij-wg-kunst-met-charlotte-dematons": {
-"dates": {
-"2026-10-13": {
-"h": "10:30",
-"eh": "12:00"
-},
-"2026-10-15": {
-"h": "10:30",
-"eh": "12:00"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/huishoudbeurs": {
 "dates": {
 "2027-02-20": {
@@ -4644,7 +3811,7 @@
 "eh": "18:00"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/idfa-in-carre-2026": {
 "dates": {
@@ -4702,15 +3869,6 @@
 },
 "chk": "2026-11-23"
 },
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/50-hertz-x-pan-pot-presents-human-club-train-saturday-daytime-trip": {
-"dates": {
-"2026-10-24": {
-"h": "12:00",
-"eh": "16:00"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/ade-at-artotel-house-legends-x-future-icons-presented-by-dj-talent-room": {
 "dates": {
 "2026-10-24": {
@@ -4762,53 +3920,6 @@
 },
 "chk": "2026-10-14"
 },
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/goldfish": {
-"dates": {
-"2026-10-24": {
-"h": "18:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/premiere-white-space": {
-"dates": {
-"2026-10-23": {
-"h": "18:00",
-"eh": "23:00"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/primal-instinct-w-chlar-and-friends": {
-"dates": {
-"2026-10-23": {
-"h": "14:00",
-"eh": "22:00"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/srene-ade": {
-"dates": {
-"2026-10-21": {
-"h": "20:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/the-worlds-longest-back-to-back-dj-set-hosted-by-fosbury-music-studio": {
-"dates": {
-"2026-10-21": {
-"h": "00:00",
-"eh": "23:59"
-},
-"2026-10-23": {
-"h": "00:00",
-"eh": "23:59"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/tentoonstellingen/alle-tentoonstellingen/spatie-bis": {
 "dates": {
 "2026-11-20": {
@@ -4825,23 +3936,6 @@
 }
 },
 "chk": "2026-11-12"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/a-fine-mess": {
-"dates": {
-"2026-10-23": {
-"h": "20:30",
-"eh": "21:45"
-},
-"2026-10-24": {
-"h": "20:30",
-"eh": "21:45"
-},
-"2026-10-25": {
-"h": "14:30",
-"eh": "15:45"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/about-time": {
 "dates": {
@@ -5003,32 +4097,6 @@
 },
 "chk": "2026-10-11"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/black-cat-theatre-de-regenboog-1-4-jaar": {
-"dates": {
-"2026-11-14": {
-"h": "09:30",
-"eh": "10:30"
-},
-"2026-11-15": {
-"h": "09:30",
-"eh": "10:30"
-}
-},
-"chk": "2026-10-11"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/black-cat-theatre-meh-1-5-jaar": {
-"dates": {
-"2026-11-21": {
-"h": "09:30",
-"eh": "10:30"
-},
-"2026-11-22": {
-"h": "09:30",
-"eh": "10:30"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/boyhood": {
 "dates": {
 "2026-12-02": {
@@ -5050,19 +4118,6 @@
 }
 },
 "chk": "2026-11-12"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/cap-farewell": {
-"dates": {
-"2026-10-13": {
-"h": "12:45",
-"eh": "14:43"
-},
-"2026-10-14": {
-"h": "10:30",
-"eh": "12:28"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/cat-smits-company-achter-gesloten-deuren": {
 "dates": {
@@ -5217,19 +4272,6 @@
 },
 "chk": "2026-11-12"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-proefkeuken-en-de-wc-van-tijd-in-delamar": {
-"dates": {
-"2026-10-31": {
-"h": "15:30",
-"eh": "16:50"
-},
-"2026-11-01": {
-"h": "12:00",
-"eh": "13:20"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-sint-nikolaasavond": {
 "dates": {
 "2026-12-01": {
@@ -5279,7 +4321,7 @@
 "h": "15:00"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/efteling-vertelt-baron-1898": {
 "dates": {
@@ -5315,23 +4357,6 @@
 }
 },
 "chk": "2026-11-04"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/esther-van-der-voort-mama-is-boos": {
-"dates": {
-"2026-11-20": {
-"h": "20:30",
-"eh": "22:00"
-},
-"2026-11-21": {
-"h": "20:30",
-"eh": "22:00"
-},
-"2026-11-22": {
-"h": "14:30",
-"eh": "16:00"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/eternal-sunshine-of-the-spotless-mind": {
 "dates": {
@@ -5372,15 +4397,6 @@
 },
 "chk": "2026-11-12"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/fraukje-and-marijn-twee-benen": {
-"dates": {
-"2026-10-22": {
-"h": "19:15",
-"eh": "19:35"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/frisse-oren-tuimelaar-6-18-maanden": {
 "dates": {
 "2026-11-25": {
@@ -5418,15 +4434,6 @@
 }
 },
 "chk": "2026-12-07"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/herfstvakantie-umi-0-5-t-m-1-5-jaar-wonderland-collectief": {
-"dates": {
-"2026-10-12": {
-"h": "10:00",
-"eh": "10:45"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-houten-huis-nordland-visual-theatre-tryater-club-guy-and-roni-grondtonen-9": {
 "dates": {
@@ -5666,15 +4673,6 @@
 },
 "chk": "2026-12-04"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/lenny-tosserams-puzzels": {
-"dates": {
-"2026-10-15": {
-"h": "19:00",
-"eh": "19:20"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/liefdesverklaring-4-jouw-eyes-only": {
 "dates": {
 "2027-01-30": {
@@ -5772,23 +4770,6 @@
 },
 "chk": "2026-10-13"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/najib-en-roue-alles-is-comedy": {
-"dates": {
-"2026-10-23": {
-"h": "20:15",
-"eh": "22:00"
-},
-"2026-10-24": {
-"h": "20:15",
-"eh": "22:00"
-},
-"2026-10-25": {
-"h": "16:00",
-"eh": "22:00"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/naza": {
 "dates": {
 "2026-11-09": {
@@ -5827,15 +4808,6 @@
 }
 },
 "chk": "2026-10-20"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/nienke-strik-kid": {
-"dates": {
-"2026-10-21": {
-"h": "19:30",
-"eh": "19:50"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/north-by-northwest-4k-restoration": {
 "dates": {
@@ -6012,6 +4984,23 @@
 },
 "chk": "2026-10-20"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/richard-iii": {
+"dates": {
+"2027-04-10": {
+"h": "19:30",
+"eh": "23:23"
+},
+"2027-04-11": {
+"h": "15:00",
+"eh": "23:23"
+},
+"2027-04-12": {
+"h": "19:30",
+"eh": "23:23"
+}
+},
+"chk": "2026-12-11"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/rob-kemps": {
 "dates": {
 "2027-01-23": {
@@ -6037,17 +5026,6 @@
 }
 },
 "chk": "2026-10-15"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/selma-visscher-trekvogel": {
-"dates": {
-"2026-10-31": {
-"h": "20:00"
-},
-"2026-11-01": {
-"h": "15:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/sense-and-sensibility": {
 "dates": {
@@ -6235,23 +5213,6 @@
 },
 "chk": "2026-12-08"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/tulip-town": {
-"dates": {
-"2026-11-04": {
-"h": "20:30",
-"eh": "22:10"
-},
-"2026-11-05": {
-"h": "20:30",
-"eh": "22:10"
-},
-"2026-11-06": {
-"h": "20:30",
-"eh": "22:10"
-}
-},
-"chk": "2026-10-11"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/twelve-monkeys": {
 "dates": {
 "2026-11-13": {
@@ -6324,7 +5285,7 @@
 "eh": "23:05"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/we-zijn-toch-familie": {
 "dates": {
@@ -6358,20 +5319,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/willemijn-verkaik-edwin-jonker-ea-next-to-normal": {
 "dates": {
-"2026-12-09": {
-"h": "20:30",
-"eh": "22:55"
-},
-"2026-12-10": {
-"h": "20:30",
-"eh": "22:55"
-},
 "2026-12-11": {
 "h": "20:30",
 "eh": "22:55"
+},
+"2026-12-12": {
+"h": "14:30",
+"eh": "16:55"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/winterfestival-jeugdtheaterschool-zuidoost": {
 "dates": {
@@ -6413,6 +5370,15 @@
 },
 "chk": "2026-11-19"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/yrla-van-de-ven-verkeerd-gelopen": {
+"dates": {
+"2026-12-12": {
+"h": "19:00",
+"eh": "19:20"
+}
+},
+"chk": "2026-12-11"
+},
 "https://www.iamsterdam.com/uit/agenda/winkelen/markten/speelgoedverkoop": {
 "dates": {
 "2026-11-05": {
@@ -6441,7 +5407,7 @@
 "eh": "17:00"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-11"
 },
 "https://www.iamsterdam.com/uit/agenda/winkelen/markten/winter-sale-retort-ateliers": {
 "dates": {
