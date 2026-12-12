@@ -1251,6 +1251,12 @@
 "q": "name",
 "area": "West"
 },
+"Buurtteam Rivierenbuurt": {
+"lat": 52.34495,
+"lon": 4.90635,
+"q": "name",
+"area": "Zuid"
+},
 "Buurtwerkplaats Noorderhof": {
 "skip": true,
 "q": "not found"
@@ -2016,6 +2022,12 @@
 "lon": 4.89484,
 "q": "name",
 "area": "Noord"
+},
+"Creacafé": {
+"lat": 52.36327,
+"lon": 4.91284,
+"q": "addr",
+"area": "Centrum"
 },
 "Crowne Plaza Amsterdam South": {
 "lat": 52.33587,
@@ -3357,6 +3369,12 @@
 "skip": true,
 "q": "not found"
 },
+"Hans Brinker Hotel": {
+"lat": 52.36362,
+"lon": 4.88817,
+"q": "addr",
+"area": "Centrum"
+},
 "Hard Rock Cafe Amsterdam": {
 "lat": 52.36219,
 "lon": 4.88331,
@@ -4045,6 +4063,12 @@
 "lon": 4.863,
 "q": "name",
 "area": "West"
+},
+"Kazerne Amsterdam Dirk": {
+"lat": 52.35795,
+"lon": 4.88594,
+"q": "name",
+"area": "Zuid"
 },
 "Kazerne Reigersbos": {
 "lat": 52.29565,
@@ -5824,6 +5848,12 @@
 "RRC Music - Record Store": {
 "skip": true,
 "q": "not found"
+},
+"RUSH": {
+"lat": 52.36908,
+"lon": 4.90193,
+"q": "name",
+"area": "Centrum"
 },
 "Raadhuis Hilversum": {
 "skip": true,
@@ -7704,6 +7734,12 @@
 "q": "name",
 "area": "Zuid"
 },
+"Voormalig Stadstimmertuin": {
+"lat": 52.36116,
+"lon": 4.9044,
+"q": "name",
+"area": "Centrum"
+},
 "Vrachtwagenbioscoop + plaza Tuinstadhuis": {
 "skip": true,
 "q": "not found"
@@ -7819,6 +7855,12 @@
 "lon": 4.90034,
 "q": "name",
 "area": "Centrum"
+},
+"Wakuli Coffee | Dijkmeerlaan": {
+"lat": 52.33859,
+"lon": 4.92385,
+"q": "name",
+"area": "Oost"
 },
 "Wanakam": {
 "skip": true,

@@ -261,6 +261,14 @@
 "eh": "15:00",
 "chk": "2026-12-07"
 },
+"https://hipsy.nl/event/255429-conscious-kerstmis-samaya": {
+"none": true,
+"chk": "2026-12-12"
+},
+"https://hipsy.nl/event/255430-conscious-kerstmis-yona": {
+"none": true,
+"chk": "2026-12-12"
+},
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
 "h": "18:00",
 "eh": "23:00",
@@ -3198,6 +3206,14 @@
 },
 "chk": "2026-12-10"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bloom-and-huda-pulsor-phase-one-a-deep-listening-session": {
+"dates": {
+"2027-01-31": {
+"h": "11:00"
+}
+},
+"chk": "2026-12-12"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/boo-seeka": {
 "dates": {
 "2026-11-09": {
@@ -3248,6 +3264,14 @@
 }
 },
 "chk": "2026-10-22"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/dummy": {
+"dates": {
+"2027-02-03": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familieconcert-de-wonderhoorn-5": {
 "dates": {
@@ -3332,6 +3356,14 @@
 },
 "chk": "2026-10-20"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/gilla-band": {
+"dates": {
+"2027-01-23": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/hadra-immersive-amsterdams-andalusisch-orkest": {
 "dates": {
 "2027-02-20": {
@@ -3369,6 +3401,14 @@
 }
 },
 "chk": "2026-11-04"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/ibeyi": {
+"dates": {
+"2026-12-15": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/intouchables-in-concert": {
 "dates": {
@@ -3525,6 +3565,22 @@
 },
 "chk": "2026-12-11"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/michael-prins": {
+"dates": {
+"2026-12-20": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/michelle-david-and-the-true-tones-festival": {
+"dates": {
+"2026-12-19": {
+"h": "18:00"
+}
+},
+"chk": "2026-12-12"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mietze-conte": {
 "dates": {
 "2026-11-28": {
@@ -3550,6 +3606,17 @@
 },
 "chk": "2026-10-15"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mr-cutts": {
+"dates": {
+"2027-02-11": {
+"h": "22:00"
+},
+"2027-02-12": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mt-jones": {
 "dates": {
 "2026-11-29": {
@@ -3557,6 +3624,14 @@
 }
 },
 "chk": "2026-10-15"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/multibeat": {
+"dates": {
+"2026-12-13": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/music-of-michael-jackson-stellae-suite": {
 "dates": {
@@ -3626,6 +3701,22 @@
 }
 },
 "chk": "2026-10-22"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/rikas": {
+"dates": {
+"2026-12-14": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/roosbeef": {
+"dates": {
+"2027-03-18": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/saint-saens-door-sheku-kanneh-mason-en-het-concertgebouworkest": {
 "dates": {
@@ -3709,6 +3800,17 @@
 },
 "chk": "2026-10-14"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-mary-wallopers": {
+"dates": {
+"2027-01-29": {
+"h": "19:30"
+},
+"2027-01-30": {
+"h": "19:00"
+}
+},
+"chk": "2026-12-12"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/thomas-oliemans-cor-bakker-en-bert-van-den-brink-van-brel-tot-bennett": {
 "dates": {
 "2026-12-20": {
@@ -3717,6 +3819,25 @@
 }
 },
 "chk": "2026-11-10"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/trentemoller": {
+"dates": {
+"2027-03-09": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wende": {
+"dates": {
+"2027-02-17": {
+"h": "19:30"
+},
+"2027-02-18": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/wereld-wereld-liederen-uit-de-balkan-en-landen-rond-de-zwarte-zee": {
 "dates": {
@@ -4873,6 +4994,19 @@
 }
 },
 "chk": "2026-11-02"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/orlando-4k-restoration": {
+"dates": {
+"2026-12-22": {
+"h": "12:05",
+"eh": "13:39"
+},
+"2026-12-28": {
+"h": "10:00",
+"eh": "11:34"
+}
+},
+"chk": "2026-12-12"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/out-of-the-stillness": {
 "dates": {
