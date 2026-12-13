@@ -1503,6 +1503,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Café Maha Amsterdam": {
+"lat": 52.38422,
+"lon": 4.86821,
+"q": "name",
+"area": "West"
+},
 "Café Montmartre": {
 "lat": 52.36587,
 "lon": 4.89524,
@@ -4383,6 +4389,12 @@
 "q": "name",
 "area": "Nieuw-West"
 },
+"Lola Lijn": {
+"lat": 52.35928,
+"lon": 4.86045,
+"q": "name",
+"area": "West"
+},
 "Lombardo's": {
 "lat": 52.36355,
 "lon": 4.8887,
@@ -6095,6 +6107,10 @@
 "q": "name",
 "area": "Zuid"
 },
+"SP kantoor, Amsterdam (Bataviastraat 24)": {
+"skip": true,
+"q": "not found"
+},
 "SPRMRKT": {
 "skip": true,
 "q": "not found"
@@ -6884,6 +6900,9 @@
 "skip": true
 },
 "TBA - Kwartier - Centrale Markthallen 186, 1051 LJ Amsterdam": {
+"skip": true
+},
+"TBA - Lab03": {
 "skip": true
 },
 "TBA - NDSM Areal": {

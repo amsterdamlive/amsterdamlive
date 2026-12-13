@@ -9,7 +9,7 @@
 },
 "https://gashouder.nl/programma/ziggy-alberts": {
 "none": true,
-"chk": "2026-12-06"
+"chk": "2026-12-13"
 },
 "https://hipsy.nl/event/225976-ecstatic-dance-ci-teaser-yarun-dee-alon-ritter": {
 "h": "17:00",
@@ -268,6 +268,14 @@
 "https://hipsy.nl/event/255430-conscious-kerstmis-yona": {
 "none": true,
 "chk": "2026-12-12"
+},
+"https://hipsy.nl/event/255431-conscious-kerstmis-leela": {
+"none": true,
+"chk": "2026-12-13"
+},
+"https://hipsy.nl/event/255432-morning-ecstatic-dance-potluck-tba": {
+"none": true,
+"chk": "2026-12-13"
 },
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
 "h": "18:00",
@@ -714,11 +722,6 @@
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-28"
-},
-"https://tolhuistuin.nl/en/events/bertolf": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/bertolf?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
@@ -1435,11 +1438,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/romy-liz-rose-x-levi-boon": {
-"h": "19:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/romy-liz-rose-x-levi-boon?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
 "eh": null,
@@ -1607,6 +1605,11 @@
 "h": "17:30",
 "eh": null,
 "chk": "2026-12-08"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/27": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-13"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/4": {
 "h": "17:30",
@@ -1895,15 +1898,15 @@
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-10/": {
 "none": true,
-"chk": "2026-12-06"
+"chk": "2026-12-13"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-11/": {
 "none": true,
-"chk": "2026-12-06"
+"chk": "2026-12-13"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-12/": {
 "none": true,
-"chk": "2026-12-06"
+"chk": "2026-12-13"
 },
 "https://vrankrijk.org/events/amsterdam-street-medics-9/": {
 "none": true,
@@ -2784,10 +2787,6 @@
 "h": "20:30",
 "chk": "2026-10-29"
 },
-"https://www.cinetol.nl/events/kb-presents": {
-"h": "19:00",
-"chk": "2026-10-13"
-},
 "https://www.cinetol.nl/events/knives": {
 "h": "20:00",
 "chk": "2026-11-25"
@@ -3157,7 +3156,7 @@
 "eh": "14:20"
 }
 },
-"chk": "2026-12-01"
+"chk": "2026-12-13"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/bachs-matthaus-passion-met-nederlands-kamerorkest": {
 "dates": {
@@ -3312,15 +3311,6 @@
 }
 },
 "chk": "2026-11-20"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/familievoorstelling-rustig": {
-"dates": {
-"2026-10-31": {
-"h": "11:30",
-"eh": "12:20"
-}
-},
-"chk": "2026-10-13"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/feeble-little-horse": {
 "dates": {
@@ -3852,19 +3842,6 @@
 },
 "chk": "2026-12-09"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/yurt-sessions-verrassingsconcert": {
-"dates": {
-"2026-10-30": {
-"h": "12:30",
-"eh": "13:15"
-},
-"2026-10-31": {
-"h": "10:30",
-"eh": "11:15"
-}
-},
-"chk": "2026-10-13"
-},
 "https://www.iamsterdam.com/uit/agenda/festivals/events/beat-it": {
 "dates": {
 "2026-12-19": {
@@ -4070,15 +4047,6 @@
 }
 },
 "chk": "2026-12-04"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/ade-x-whynot-x-stadsherstel-disambiguation-by-elisa-zuppini": {
-"dates": {
-"2026-10-21": {
-"h": "19:00",
-"eh": "19:50"
-}
-},
-"chk": "2026-10-13"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/african-diaspora-performing-arts-festival-2026-untold": {
 "dates": {
@@ -4422,16 +4390,16 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/documentaire-naza": {
 "dates": {
-"2026-12-01": {
-"h": "10:45",
-"eh": "12:15"
+"2026-12-14": {
+"h": "12:00",
+"eh": "13:30"
 },
-"2026-12-02": {
-"h": "12:30",
-"eh": "14:00"
+"2026-12-16": {
+"h": "10:15",
+"eh": "11:45"
 }
 },
-"chk": "2026-12-01"
+"chk": "2026-12-13"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/dolf-jansen-schaamteloos-oudejaars-2026": {
 "dates": {
@@ -4882,15 +4850,6 @@
 },
 "chk": "2026-11-29"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/muziek-voor-babys-en-peuters": {
-"dates": {
-"2026-10-18": {
-"h": "10:15",
-"eh": "11:15"
-}
-},
-"chk": "2026-10-13"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/naza": {
 "dates": {
 "2026-11-09": {
@@ -5007,23 +4966,6 @@
 }
 },
 "chk": "2026-12-12"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/out-of-the-stillness": {
-"dates": {
-"2026-10-15": {
-"h": "20:00",
-"eh": "21:30"
-},
-"2026-10-16": {
-"h": "20:00",
-"eh": "21:30"
-},
-"2026-10-17": {
-"h": "20:00",
-"eh": "21:30"
-}
-},
-"chk": "2026-10-13"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/passing-on-werkplaats-van-de-woestijne": {
 "dates": {
@@ -5316,23 +5258,6 @@
 }
 },
 "chk": "2026-12-07"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/then-now-next": {
-"dates": {
-"2026-10-23": {
-"h": "20:00",
-"eh": "22:30"
-},
-"2026-10-24": {
-"h": "20:00",
-"eh": "22:30"
-},
-"2026-10-25": {
-"h": "14:00",
-"eh": "16:30"
-}
-},
-"chk": "2026-10-13"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/time-and-water": {
 "dates": {
