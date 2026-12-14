@@ -3453,6 +3453,12 @@
 "q": "name",
 "area": "West"
 },
+"Herengracht 420": {
+"lat": 52.36684,
+"lon": 4.88759,
+"q": "name",
+"area": "Centrum"
+},
 "Het Afvalpaleis": {
 "skip": true,
 "q": "not found"
@@ -5457,6 +5463,12 @@
 "q": "name",
 "area": "Oost"
 },
+"Pakhuis Wilhelmina-Studios": {
+"lat": 52.37579,
+"lon": 4.92788,
+"q": "name",
+"area": "Oost"
+},
 "Pakhuis de Zwijger": {
 "lat": 52.37677,
 "lon": 4.92206,
@@ -7338,6 +7350,12 @@
 "Theater Perdu": {
 "skip": true,
 "q": "not found"
+},
+"Theater de Griffioen": {
+"lat": 52.3349,
+"lon": 4.86444,
+"q": "addr",
+"area": "Zuid"
 },
 "Theater de Omval": {
 "lat": 52.34501,

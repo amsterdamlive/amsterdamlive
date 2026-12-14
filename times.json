@@ -5,76 +5,26 @@
 },
 "https://gashouder.nl/programma/liquicity": {
 "none": true,
-"chk": "2026-12-07"
+"chk": "2026-12-14"
 },
 "https://gashouder.nl/programma/ziggy-alberts": {
 "none": true,
 "chk": "2026-12-13"
-},
-"https://hipsy.nl/event/225976-ecstatic-dance-ci-teaser-yarun-dee-alon-ritter": {
-"h": "17:00",
-"eh": "22:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225977-cacao-ecstatic-dance-samaya": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-14"
 },
 "https://hipsy.nl/event/225977-cacao-ecstatic-dance-samaya-": {
 "h": "18:00",
 "eh": "23:00",
 "chk": "2026-10-16"
 },
-"https://hipsy.nl/event/225978-ecstatic-dance-journey-inphiknight": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225979-morning-ecstatic-dance-potluck-indi-raeva": {
-"h": "10:00",
-"eh": "15:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225982-ecstatic-dance-ci-tango-teaser-jethro-alon-ritter": {
-"h": "18:00",
-"eh": "22:00",
-"chk": "2026-10-14"
-},
 "https://hipsy.nl/event/225982-ecstatic-dance-ci-tango-teaser-samaya-alon-ritter": {
 "h": "18:00",
 "eh": "22:00",
 "chk": "2026-10-15"
 },
-"https://hipsy.nl/event/225983-cacao-ecstatic-dance-yarun-dee": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225985-ecstatic-dance-journey-leela": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225986-morning-ecstatic-dance-potluck-tba": {
-"h": "10:00",
-"eh": "15:00",
-"chk": "2026-10-14"
-},
 "https://hipsy.nl/event/225986-morning-ecstatic-dance-potluck-tobi": {
 "h": "10:00",
 "eh": "15:00",
 "chk": "2026-10-18"
-},
-"https://hipsy.nl/event/225989-ecstatic-dance-yona": {
-"h": "18:00",
-"eh": "22:00",
-"chk": "2026-10-14"
-},
-"https://hipsy.nl/event/225990-cacao-ecstatic-dance-rachi-b2b-jethro": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-14"
 },
 "https://hipsy.nl/event/225992-ecstatic-journey-lux-lucida": {
 "h": "18:00",
@@ -276,6 +226,10 @@
 "https://hipsy.nl/event/255432-morning-ecstatic-dance-potluck-tba": {
 "none": true,
 "chk": "2026-12-13"
+},
+"https://hipsy.nl/event/255444-new-year-party-samaya-inphiknight": {
+"none": true,
+"chk": "2026-12-14"
 },
 "https://hipsy.nl/event/257835-moving-dialogues-contact-improvisation-workshop-steven-campos": {
 "h": "18:00",
@@ -1294,11 +1248,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/multibeat": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/multibeat?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
@@ -2076,6 +2025,11 @@
 "eh": "23:30",
 "chk": "2026-12-09"
 },
+"https://www.amsterdamalternative.nl/agenda/23367/brazilian-music-night": {
+"h": "19:00",
+"eh": "23:00",
+"chk": "2026-12-14"
+},
 "https://www.amsterdamalternative.nl/agenda/23367/open-mic-night-live-poetry-voku": {
 "h": "19:00",
 "eh": "23:00",
@@ -2571,6 +2525,61 @@
 "eh": "18:00",
 "chk": "2026-12-11"
 },
+"https://www.amsterdamalternative.nl/agenda/23776/brazilian-music-night": {
+"h": "19:00",
+"eh": "23:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23777/queer-latin-night-amsterdam": {
+"h": "19:00",
+"eh": "23:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23778/repair-cafe-werepair": {
+"h": "13:00",
+"eh": "16:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23780/zine-nite-amsterdam": {
+"h": "19:00",
+"eh": "21:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23781/zine-nite-amsterdam": {
+"h": "19:00",
+"eh": "21:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23782/zine-nite-amsterdam": {
+"h": "19:00",
+"eh": "21:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23783/fca-book-club-the-right-to-sex-feminism-in-the-21st-century-2021-by-amia-srinivasan": {
+"h": "16:30",
+"eh": "18:30",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23784/sunday-feminist-discussion-topic-to-be-announced": {
+"h": "16:00",
+"eh": "18:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23785/sunday-feminist-discussion-topic-to-be-announced": {
+"h": "16:00",
+"eh": "18:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23786/dyke-march-book-club": {
+"h": "16:00",
+"eh": "18:00",
+"chk": "2026-12-14"
+},
+"https://www.amsterdamalternative.nl/agenda/23787/graveyard": {
+"h": "23:00",
+"eh": "03:00",
+"chk": "2026-12-14"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
@@ -2827,10 +2836,6 @@
 "h": "20:00",
 "chk": "2026-10-29"
 },
-"https://www.cinetol.nl/events/otto-club": {
-"h": "20:00",
-"chk": "2026-10-14"
-},
 "https://www.cinetol.nl/events/rightaboutnow-festival": {
 "none": true,
 "chk": "2026-11-30"
@@ -3085,23 +3090,6 @@
 },
 "chk": "2026-12-02"
 },
-"https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/workshop-parfum-maken": {
-"dates": {
-"2026-10-17": {
-"h": "12:00",
-"eh": "13:30"
-}
-},
-"chk": "2026-10-14"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/adult-dvd": {
-"dates": {
-"2026-11-12": {
-"h": "19:30"
-}
-},
-"chk": "2026-10-14"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/als-het-stil-is-hoor-je-alles": {
 "dates": {
 "2026-12-12": {
@@ -3169,7 +3157,7 @@
 "eh": "21:50"
 }
 },
-"chk": "2026-12-02"
+"chk": "2026-12-14"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/barok-dagen-weesp": {
 "dates": {
@@ -3782,14 +3770,6 @@
 },
 "chk": "2026-11-27"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-chameleons": {
-"dates": {
-"2026-12-01": {
-"h": "18:30"
-}
-},
-"chk": "2026-10-14"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-mary-wallopers": {
 "dates": {
 "2027-01-29": {
@@ -4005,19 +3985,6 @@
 },
 "chk": "2026-10-17"
 },
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/for-love-and-health-of-house": {
-"dates": {
-"2026-10-22": {
-"h": "10:00",
-"eh": "19:00"
-},
-"2026-10-23": {
-"h": "09:00",
-"eh": "12:00"
-}
-},
-"chk": "2026-10-14"
-},
 "https://www.iamsterdam.com/uit/agenda/tentoonstellingen/alle-tentoonstellingen/spatie-bis": {
 "dates": {
 "2026-11-20": {
@@ -4172,19 +4139,6 @@
 }
 },
 "chk": "2026-10-29"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/black-cat-theatre-ahoi-2-6-jaar": {
-"dates": {
-"2026-12-12": {
-"h": "09:30",
-"eh": "10:30"
-},
-"2026-12-13": {
-"h": "09:30",
-"eh": "10:30"
-}
-},
-"chk": "2026-10-11"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/boyhood": {
 "dates": {
@@ -4591,7 +4545,7 @@
 "eh": "16:00"
 }
 },
-"chk": "2026-12-02"
+"chk": "2026-12-14"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/ida": {
 "dates": {
@@ -4905,19 +4859,6 @@
 }
 },
 "chk": "2026-11-07"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/nun-the-wiser": {
-"dates": {
-"2026-11-13": {
-"h": "20:00",
-"eh": "22:00"
-},
-"2026-11-14": {
-"h": "14:00",
-"eh": "16:00"
-}
-},
-"chk": "2026-10-14"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/o-kom-er-eens-kijken": {
 "dates": {
