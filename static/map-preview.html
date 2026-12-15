@@ -679,8 +679,6 @@ nav.tabs button[hidden]{display:none}
 
 /* ===== map (MapLibre): map with the list beside it on laptops, in a sheet over it on phones ===== */
 .mapwrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 360px;height:min(78vh,760px);min-height:460px;border:1.5px solid var(--ink);background:var(--card);overflow:hidden}
-/* laptops: the whole page widens while a map is open, so the map gets room and every edge still lines up */
-@media(min-width:901px){.wrap:has(section:not([hidden]) .mapwrap){max-width:min(1360px,calc(100vw - 32px))}}
 .mapbox{position:relative;min-width:0;background:#EFECE6;overflow:hidden}
 .mapbox>.mapgl{position:absolute;inset:0}   /* beats MapLibre's own position:relative */
 .mapgl canvas{outline:none}
@@ -1869,7 +1867,8 @@ function loadGL(){
   if(!gl) return GL_P=Promise.reject("nowebgl");
   const css=document.createElement("link"); css.rel="stylesheet"; css.href=ML_URL("css"); document.head.appendChild(css);
   const style=getStyle(MAP_STYLES[0]).then(quietStyle).catch(()=>getStyle(MAP_STYLES[1]));
-  return GL_P=Promise.all([loadJs(ML_URL("js")),style]).then(([,s])=>s);
+  const anton=document.fonts?document.fonts.load('400 16px Anton').catch(()=>0):0;
+  return GL_P=Promise.all([loadJs(ML_URL("js")),style,anton]).then(([,s])=>s);
 }
 /* A quieter basemap that suits the site: paper-coloured land, no road numbers, no big city name, soft labels.
    Works by layer name; if OpenFreeMap renames a layer, that layer simply keeps its own look. */
@@ -1894,7 +1893,7 @@ const tripH=(la,lo,full)=>{ if(!MAPV.me) return ""; const k=kmTo(MAPV.me,[la,lo]
   return full?`<span class="trip">${b} min by bike · ${w<60?w+" min walk":(k.toFixed(1)+" km")}</span>`:` · <span class="trip">${b} min bike</span>`; };
 const phoneMap = () => innerWidth<=900;
 const mapHtml = id => `<div class="mapslot" data-id="${id}"></div>`;   // the map itself is kept and moved in here
-function mapOff(){ document.body.classList.remove("mapopen"); if(MV){ MV.wasOn=document.contains(MV.wrap); MV.wrap.classList.remove("mfull"); } }   // called before every list render; drawMap turns full screen back on
+function mapOff(){ document.body.classList.remove("mapopen"); if(MV){ pulseOff(); MV.wasOn=document.contains(MV.wrap); MV.wrap.classList.remove("mfull"); } }   // called before every list render; drawMap turns full screen back on
 /* "On now": started and not over (no end time: assume 2 hours), or starting within the next 2 hours */
 function nowCheck(){
   const now=new Date(), todayISO=iso(now), nowHM=pad(now.getHours())+":"+pad(now.getMinutes()), nowM=now.getHours()*60+now.getMinutes();
@@ -1955,14 +1954,49 @@ function marksFrom(){
     const col=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0];
     const ring=ex?evs.some(e=>e.d<=todayIso&&e.ed&&e.ed<=soonIso):evs.some(isNow);
     const mine=ex&&evs.some(e=>ws.has(keyOf(e)));
-    return {i,la,lo,evs,venue:evs[0].v.split(" · ")[0],full:evs[0].v,col,ar:evs[0].ar,ring,mine};
+    return {i,la,lo,evs,venue:evs[0].v.split(" · ")[0],full:evs[0].v,col,ar:evs[0].ar,ring,mine,now:!ex&&ring};
   });
   MV.noLoc=MV.src.length-MV.src.filter(e=>e.la).length;
 }
 const pinR = n => n>9?18:n>1?15:12;
 const geo = list => ({type:"FeatureCollection",features:list.map(x=>({type:"Feature",id:x.i,geometry:{type:"Point",coordinates:[x.lo,x.la]},
-  properties:{i:x.i,n:x.evs.length,r:pinR(x.evs.length),col:x.col,ring:x.ring?1:0,mine:x.mine?1:0,name:x.venue}}))});
-function pushData(){ if(!MV.ready) return; MV.map.getSource("ev").setData(geo(MV.marks)); setHot(MV.focus); }
+  properties:{i:x.i,n:x.evs.length,r:pinR(x.evs.length),col:x.col,ring:x.ring?1:0,now:x.now?1:0,mine:x.mine?1:0,name:x.venue}}))});
+function pushData(){ if(!MV.ready) return; MV.map.getSource("ev").setData(geo(MV.marks)); setHot(MV.focus); pulse(); }
+/* Clusters: a ring that shows the mix of types inside (like a tiny pie chart), black centre, count in Anton.
+   Drawn once per look as a picture and handed to the map engine, so they cost nothing while you drag. */
+const mapPal = () => [...new Set([...CATS.map(c=>c[2]),...EX_SUBJ.map(x=>x[1]),...Object.values(ADE_KIND_COL),KIDS[1],"#8A857F","#55524F"])];
+function cluImg(id){   // id: cl|<count>|<count per palette colour>
+  const [,n,ks]=id.split("|"), N=+n, k=ks.split(",").map(Number), pal=MV.pal;
+  const sz=N>50?50:N>15?44:38, r=sz/2, W=sz+8, pr=2, cx=W/2;
+  const c=document.createElement("canvas"); c.width=c.height=W*pr; const g=c.getContext("2d"); g.scale(pr,pr);
+  const disc=(rad,col)=>{ g.beginPath(); g.arc(cx,cx,rad,0,Math.PI*2); g.fillStyle=col; g.fill(); };
+  disc(r+3.5,"#151213"); disc(r+2,"#FDFCFA");
+  const parts=k.map((v,i)=>[v,pal[i]]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]), rest=N-parts.reduce((a,x)=>a+x[0],0);
+  if(rest>0||!parts.length) parts.push([Math.max(rest,1),"#8A857F"]);
+  const tot=parts.reduce((a,x)=>a+x[0],0); let a=-Math.PI/2;
+  for(const [v,col] of parts){ const b=a+v/tot*Math.PI*2; g.beginPath(); g.moveTo(cx,cx); g.arc(cx,cx,r,a,b); g.closePath(); g.fillStyle=col; g.fill(); a=b; }
+  disc(r-5,"#151213");
+  g.fillStyle="#fff"; g.font="400 16px Anton,Impact,sans-serif"; g.textAlign="center"; g.textBaseline="middle"; g.fillText(n,cx,cx+1);
+  return g.getImageData(0,0,W*pr,W*pr);
+}
+/* On now (Agenda): a red ring pulses out from the pin, like the old map. Only redraws while it moves (about 30 times a second,
+   1.3 s of every 1.8 s); stops when the map closes, the day has nothing on now, or the phone asks for less motion. */
+function pulse(){
+  if(!MV||!MV.ready) return;
+  const want=MV.id==="map"&&MV.marks.some(x=>x.now)&&document.contains(MV.wrap)&&!matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(!want){ pulseOff(); return; }
+  if(MV.pulse) return;
+  let last=0, rest=false;
+  const step=t=>{
+    if(!MV.ready||!document.contains(MV.wrap)){ pulseOff(); return; }
+    MV.pulse=requestAnimationFrame(step); if(t-last<33) return; last=t;
+    const q=Math.min(((t%1800)/1800)/.7,1); if(q>=1&&rest) return; rest=q>=1;
+    MV.map.setPaintProperty("pin-pulse","circle-stroke-width",12*(1-(1-q)*(1-q)));
+    MV.map.setPaintProperty("pin-pulse","circle-stroke-opacity",.7*(1-q));
+  };
+  MV.pulse=requestAnimationFrame(step);
+}
+function pulseOff(){ if(!MV||!MV.pulse) return; cancelAnimationFrame(MV.pulse); MV.pulse=0; if(MV.ready) MV.map.setPaintProperty("pin-pulse","circle-stroke-opacity",0); }
 function makeMap(style){
   const font=(style.layers.find(l=>/bold/i.test(String((l.layout||{})["text-font"])))||style.layers.find(l=>(l.layout||{})["text-font"])||{layout:{}}).layout["text-font"]||["Noto Sans Bold"];
   const v=MAPV.view[MV.id];
@@ -1971,16 +2005,20 @@ function makeMap(style){
     attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,renderWorldCopies:false,fadeDuration:150});
   map.touchZoomRotate.disableRotation(); map.keyboard.disableRotation(); map.scrollZoom.disable();
   map.addControl(new maplibregl.AttributionControl({compact:true}),"bottom-right");
+  map.on("styleimagemissing",e=>{ if(e.id.startsWith("cl|")&&!map.hasImage(e.id)) map.addImage(e.id,cluImg(e.id),{pixelRatio:2}); });
   map.on("load",()=>{
     const R=["get","r"];
-    map.addSource("ev",{type:"geojson",data:geo([]),cluster:true,clusterMaxZoom:13,clusterRadius:26,clusterProperties:{n:["+",["get","n"]]}});
+    MV.pal=mapPal();
+    map.addSource("ev",{type:"geojson",data:geo([]),cluster:true,clusterMaxZoom:13,clusterRadius:40,
+      clusterProperties:{n:["+",["get","n"]],...Object.fromEntries(MV.pal.map((c,i)=>["k"+i,["+",["case",["==",["get","col"],c],["get","n"],0]]]))}});
     map.addSource("hot",{type:"geojson",data:geo([])});
     map.addSource("me",{type:"geojson",data:{type:"FeatureCollection",features:[]}});
     map.addImage("mine",bookmarkImg(),{pixelRatio:2});
     const pins=["!",["has","point_count"]];
-    map.addLayer({id:"clu",type:"circle",source:"ev",filter:["has","point_count"],paint:{"circle-color":"#151213","circle-radius":["step",["get","n"],15,10,18,30,21],"circle-stroke-width":2,"circle-stroke-color":"#FDFCFA"}});
-    map.addLayer({id:"clu-n",type:"symbol",source:"ev",filter:["has","point_count"],layout:{"text-field":["to-string",["get","n"]],"text-font":font,"text-size":13,"text-allow-overlap":true,"text-ignore-placement":true},paint:{"text-color":"#fff"}});
+    const cluId=["concat","cl|",["to-string",["get","n"]],"|",...MV.pal.flatMap((c,i)=>i?[",",["to-string",["get","k"+i]]]:[["to-string",["get","k0"]]])];
+    map.addLayer({id:"clu",type:"symbol",source:"ev",filter:["has","point_count"],layout:{"icon-image":cluId,"icon-allow-overlap":true,"icon-ignore-placement":true,"symbol-sort-key":["get","n"]}});
     map.addLayer({id:"pin-sh",type:"circle",source:"ev",filter:pins,paint:{"circle-radius":["+",R,2],"circle-color":"rgba(21,18,19,.45)","circle-translate":[1,2]}});
+    map.addLayer({id:"pin-pulse",type:"circle",source:"ev",filter:["all",pins,["==",["get","now"],1]],paint:{"circle-radius":["+",R,4],"circle-color":"rgba(0,0,0,0)","circle-stroke-color":"#C23A35","circle-stroke-width":0,"circle-stroke-opacity":0}});
     map.addLayer({id:"pin-ring",type:"circle",source:"ev",filter:["all",pins,["==",["get","ring"],1]],paint:{"circle-radius":["+",R,4],"circle-color":"#FDFCFA","circle-stroke-width":2.5,"circle-stroke-color":"#C23A35"}});
     map.addLayer({id:"pin",type:"circle",source:"ev",filter:pins,layout:{"circle-sort-key":["get","n"]},paint:{"circle-radius":R,"circle-color":["get","col"],"circle-stroke-width":2,"circle-stroke-color":"#FDFCFA"}});
     map.addLayer({id:"pin-n",type:"symbol",source:"ev",filter:["all",pins,[">",["get","n"],1]],layout:{"text-field":["to-string",["get","n"]],"text-font":font,"text-size":12,"text-allow-overlap":true,"text-ignore-placement":true},paint:{"text-color":"#fff"}});
