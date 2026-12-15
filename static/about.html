@@ -242,11 +242,11 @@ function openC(){document.getElementById('contact').open=true}
 document.querySelectorAll('details.a').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('details.a').forEach(o=>{if(o!==d)o.open=false})}));
 if(location.hash==='#contact')openC();
 const T={s:['What should I add?',0],w:['What is wrong, and what should it say?',0],r:['Anything I should know?',1],i:['Your idea or feedback',0]};
-document.querySelectorAll('input[name=k]').forEach(r=>r.onchange=()=>{const t=T[r.value];document.getElementById('lm').textContent=t[0];document.getElementById('fc').style.display=t[1]?'':'none';document.getElementById('hh').style.display=t[1]?'':'none';document.getElementById('el').textContent=t[1]?'please add one so I can check it is you':'optional, only if you want a reply'});
+document.querySelectorAll('input[name=k]').forEach(r=>r.onchange=()=>{const t=T[r.value];document.getElementById('lm').textContent=t[0];document.getElementById('fc').style.display=t[1]?'':'none';document.getElementById('hh').style.display=t[1]?'':'none';document.getElementById('el').textContent='optional, only if you want a reply'});
 document.getElementById('ff').onsubmit=async e=>{e.preventDefault();const f=e.target,err=document.getElementById('err');err.style.display='none';
  const kind=document.querySelector('input[name=k]:checked').value, names={s:'Something is missing',w:'Something is wrong',r:'Take something down',i:'Idea or feedback'};
  if(!f.message.value.trim()){err.textContent='Please write a message first.';err.style.display='block';return}
- if(kind==='r'&&!f.email.value.trim()){err.textContent='Please add your email so I can check it is you.';err.style.display='block';return}
+ 
  const b=document.getElementById('sendb');b.disabled=true;b.textContent='Sending...';
  const body={access_key:f.access_key.value,subject:names[kind]+" (Amsterdam Live)",from_name:f.from_name.value,botcheck:f.botcheck.checked,kind:names[kind],message:f.message.value,link:f.link.value,connection:kind==='r'?f.connection.value:'',email:f.email.value};
  try{const fd=new FormData(); Object.entries(body).forEach(([k,v])=>{ if(k==='botcheck'&&!v) return; fd.append(k,v===true?'on':v); }); const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:fd});const j=await r.json();

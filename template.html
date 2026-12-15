@@ -1213,7 +1213,7 @@ body.mapopen #totop{display:none}
 /* Top picks as a bill */
 .tpk{margin:0 0 4px}
 .tph{margin:0 0 10px;font:400 30px/1 var(--display);text-transform:uppercase;border-bottom:3px solid var(--ink);padding-bottom:4px}
-.tpl{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px;align-items:start}
+.tpl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
 .tp{position:relative;background:var(--card);border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:grid;grid-template-rows:auto 1fr;min-width:0}
 .tpi{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;border-bottom:1.5px solid var(--ink);background:var(--gc)}
 .tpi img{display:block;width:100%;height:100%;object-fit:cover}
@@ -1225,7 +1225,6 @@ body.mapopen #totop{display:none}
 .tp .why{position:absolute;left:-6px;top:12px;z-index:2;background:var(--hred);color:#fff;font:800 11px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;transform:rotate(-2deg);box-shadow:2px 2px 0 var(--ink)}
 .tpb{padding:10px 12px 12px;display:grid;gap:4px;align-content:start}
 .tp h4{margin:0;font:400 22px/1 var(--display);text-transform:uppercase}
-.tp.big h4{font-size:30px}
 .tp h4 a{color:inherit;text-decoration:none}.tp h4 a:hover{color:var(--hred)}
 .tpm{margin:0;font:600 12px/1.35 var(--body);color:var(--soft)}
 .tpt{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
@@ -1233,7 +1232,7 @@ body.mapopen #totop{display:none}
 .tpt a b{font:400 16px/1 var(--display);color:var(--ink)}
 .tpt a:hover{border-color:var(--hred);color:var(--hred)}.tpt a:hover b{color:var(--hred)}
 .tpt a.mo{font-weight:800;color:var(--ink)}
-@media(max-width:760px){.tpl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 4px 8px 6px;margin:0 -4px}.tp{flex:0 0 78%;scroll-snap-align:start}.tp.big h4{font-size:24px}}
+@media(max-width:760px){.tpl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 4px 8px 6px;margin:0 -4px}.tp{flex:0 0 78%;scroll-snap-align:start}}
 
 /* own poster v2: dark like a photocopied poster, picture full bleed, billing line, big title at the bottom */
 .np{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;background:#1b1819;color:#EFEAE2;text-align:left;overflow:hidden;container-type:inline-size}
@@ -2277,7 +2276,7 @@ const pickPic=f=>{ const i=FI[f.k]||{}; return i.st||i.ps||""; };
 function picksH(picks){   // top picks as a bill: picture, a red label, big title, the first times as ticket links
   if(!picks.length) return "";
   return `<div class="tpk"><h3 class="tph">Top picks</h3><div class="tpl">${picks.map(({label,f},i)=>{ const {gs}=factsOf(f), pu=pickPic(f), info=FI[f.k]||{};
-    return `<article class="tp${i===0?" big":""}" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="tpi pc" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,i===0?900:600))}" alt=""${!info.st?' class="tall"':""}>`:`<span class="tpn">${esc(gs[0]||"Film")}</span>`}</a><span class="why">${esc(label)}</span>
+    return `<article class="tp" style="--gc:${GCOL[gs[0]]||"#8A857F"}"><a class="tpi pc" href="${filmUrl(f.k)}" tabindex="-1" aria-hidden="true">${pu?`<img loading="lazy" decoding="async" src="${esc(imgUrl(pu,600))}" alt=""${!info.st?' class="tall"':""}>`:`<span class="tpn">${esc(gs[0]||"Film")}</span>`}</a><span class="why">${esc(label)}</span>
       <div class="tpb"><h4><a href="${filmUrl(f.k)}">${esc(f.t)}</a></h4><p class="tpm">${esc([gs.slice(0,2).join(" / "),f.yr,f.du?f.du+" min":""].filter(Boolean).join(" · "))}</p>
       <div class="tpt">${f.s.slice(0,3).map(e=>`<a href="${esc(e.u||"#")}" target="_blank" rel="noopener"><b>${e.h||"TBC"}</b>${esc(shortV(e.v).split(" · ")[0])}</a>`).join("")}${f.s.length>3?`<a class="mo" href="${filmUrl(f.k)}">+${f.s.length-3}</a>`:""}</div></div></article>`; }).join("")}</div></div>`;
 }
