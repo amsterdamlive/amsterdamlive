@@ -142,8 +142,8 @@ async def render_theaternl(status):
     else:
         status["theaternl"] = "error: no listing"
 
-def curl(url, out):
-    r = subprocess.run(["curl", "-sS", "-g", "-m", "60", "-A", UA, "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
+def curl(url, out, timeout=60):
+    r = subprocess.run(["curl", "-sS", "-g", "-m", str(timeout), "-A", UA, "-o", out, "-w", "%{http_code}", url], capture_output=True, text=True)
     return r.stdout.strip()
 
 def fetch_ruigoord(status):
@@ -158,11 +158,11 @@ def fetch_ruigoord(status):
     if not ok and os.path.exists(out): os.remove(out)   # build.py then keeps the previous Ruigoord events
 
 def fetch_radar(status):
-    url = ("https://radar.squat.net/api/1.2/search/events.json?facets[city][]=Amsterdam"
-           "&fields=title,date_time,offline,url,category&limit=500")
+    base = ("https://radar.squat.net/api/1.2/search/events.json?facets[city][]=Amsterdam"
+            "&fields=title,date_time,offline,url,category&limit={n}")
     out = os.path.join(DATA, "radar.json")
-    for attempt in range(3):                      # the radar API sometimes times out; try a few times
-        code = curl(url, out)
+    for n, wait in ((500, 150), (500, 150), (250, 90)):   # the API is slow from GitHub's machines (60 s was too short): longer wait, then a smaller list
+        code = curl(base.format(n=n), out, wait)
         try:
             json.load(open(out)); status["radar"] = "ok"; return
         except Exception:

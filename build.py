@@ -420,6 +420,8 @@ def merge_protests(out):
 # One event listed by two sources: RA and the club's own site, or I amsterdam and the theatre ('Pornceptual' 23:59
 # and 'Pornceptual w/ I-RO, Nene H & Tekna' 23:00 at Parallel). Same day, same venue, overlapping times and clearly
 # the same title = one event. The venue's own listing is kept; RA, then the alternative agendas, then I amsterdam fill gaps.
+# long runs with no time that are still things you go to (not list items): they stay on the Agenda
+NOT_A_LIST = re.compile(r"(?i)high tea|pop-?up|winteravond|kerst bij|rouwen|dansmiddag|(?<!light )festival")
 RANK = {"ra": 1, "iamsterdam": 3, "ia_muziekgebouw": 2.5, "ia_bijlmerparktheater": 2.5, "ia_bellevue": 2.5, "ia_kleinekomedie": 2.5, "ia_melkweg": 2.5}
 NIGHT_NOISE = TITLE_NOISE | set("club night nights nacht party feest invites invite all long allnight b2b dj djs and en or of for by on to "
                                  "edition editie friday saturday sunday vrijdag zaterdag zondag vol part guests guest records sessions session tour album release "
@@ -610,7 +612,7 @@ def merge(per):
         if not e.get("p") and (e.get("c") == "protest" or e.get("s") == "amsterdamcal"): e["p"] = "Free"   # public meetings and demonstrations cost nothing
         # Things that run for weeks with no set time (markets, light festivals, long programmes) are list items, not
         # calendar items: they go to the Exhibitions tab under "Ongoing".
-        if e.get("ed") and not e.get("h") and e.get("c") not in ("film", "exhibition", "protest"):
+        if e.get("ed") and not e.get("h") and e.get("c") not in ("film", "exhibition", "protest", "club", "workshop", "theatre", "comedy", "talk") and not NOT_A_LIST.search(e["t"]):
             try:
                 if (datetime.date.fromisoformat(e["ed"]) - datetime.date.fromisoformat(e["d"])).days > 10:
                     e["oc"], e["c"], e["og"] = e["c"], "exhibition", 1

@@ -137,6 +137,27 @@ def _nl_date(s):
     return f"{m.group(3)}-{NL_MONTH[m.group(2)]:02d}-{int(m.group(1)):02d}"
 
 
+def _afas_tier_min(raw):
+    """{iso date: cheapest ticket tier} from the per-date blocks on an AFAS Live show page.
+    Each date block lists its tiers as <li>Name<span>€ 49,50</span></li>. Wheelchair and companion tiers are skipped
+    (they can be cheaper than anyone else pays)."""
+    out = {}
+    for blk in re.findall(r"<details.*?</details>", raw or "", re.S):
+        dm = re.search(r"<date>([^<]+)</date>", blk)
+        dd = _nl_date(dm.group(1)) if dm else None
+        if not dd: continue
+        prices = []
+        for name, eur in re.findall(r"<li>([^<]*)<span>€\s*(\d+(?:[.,]\d\d)?)</span>", blk):
+            if re.search(r"rolstoel|minderval|wheelchair|begeleid|companion|invalide", name, re.I): continue
+            prices.append(float(eur.replace(",", ".")))
+        if prices: out[dd] = min(prices)
+    return out
+
+
+def _eur(x):
+    return str(int(x)) if x == int(x) else ("%.2f" % x).replace(".", ",")
+
+
 def parse_afaslive(d, today):
     lp = os.path.join(d, "list.html")
     if not os.path.exists(lp): return []
@@ -153,7 +174,9 @@ def parse_afaslive(d, today):
         sold = re.search(r'statusLabel[^"]*sold|Uitverkocht', art, re.I)
         dates = [x for x in (_nl_date(s) for s in re.findall(r'class="d">([^<]+)', art)) if x]
         det_p = os.path.join(d, "detail", slug + ".html")
-        det = _txt(re.sub(r"<script.*?</script>|<style.*?</style>", " ", open(det_p, errors="ignore").read(), flags=re.S)) if os.path.exists(det_p) else ""
+        raw = open(det_p, errors="ignore").read() if os.path.exists(det_p) else ""
+        det = _txt(re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S)) if raw else ""
+        tiers = _afas_tier_min(raw)
         sub = re.search(r"Support act\s+(.{2,60}?)\s+Bestel tickets", det)
         about = det.split(" Delen ", 1)[-1][:3000]
         cat = ("kids" if re.search(r"kinderen voor kinderen|freek vonk|\b(?:kids|kinderen|familievoorstelling|family show)\b", title, re.I)
@@ -169,6 +192,7 @@ def parse_afaslive(d, today):
             elif tm: ev["h"] = tm.group(1).zfill(5)
             pr = re.search(dpat + r"(?: - \d{1,2}:\d{2})? (?:Uitverkocht )?Entree vanaf € ?(\d+(?:,\d\d)?)", det)
             if pr: ev["p"] = "from €" + pr.group(1)
+            elif dd in tiers: ev["p"] = "from €" + _eur(tiers[dd])   # no "Entree vanaf" line: cheapest tier of that date
             if re.search(dpat + r"(?: - \d{1,2}:\d{2})? Uitverkocht", det): ev["so"] = 1
             if sold and not ev.get("so") and len(dates) == 1: ev["so"] = 1
             if sub: ev["b"] = "Support: " + sub.group(1)

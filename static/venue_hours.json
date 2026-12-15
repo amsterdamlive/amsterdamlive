@@ -346,5 +346,70 @@
   "sat": "12:00-17:30",
   "sun": "12:00-17:30",
   "src": "https://www.beautifuldistress.org/"
+ },
+ "De Hortus: historische groene rustplek in Amsterdam": {
+  "mon": "10:00-17:00",
+  "tue": "10:00-17:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "10:00-17:00",
+  "sat": "10:00-17:00",
+  "sun": "10:00-17:00",
+  "src": "https://www.dehortus.nl/en/bezoek/",
+  "note": "Closed 25 Dec and 1 Jan"
+ },
+ "Beeld & Geluid": {
+  "mon": "closed",
+  "tue": "10:00-17:00",
+  "wed": "10:00-17:00",
+  "thu": "10:00-17:00",
+  "fri": "10:00-17:00",
+  "sat": "10:00-17:00",
+  "sun": "10:00-17:00",
+  "src": "https://www.beeldengeluid.nl/en/visit/practical-information",
+  "note": "In Hilversum, not Amsterdam"
+ },
+ "Framer Framed": {
+  "mon": "closed",
+  "tue": "12:00-18:00",
+  "wed": "12:00-18:00",
+  "thu": "12:00-18:00",
+  "fri": "12:00-18:00",
+  "sat": "12:00-18:00",
+  "sun": "12:00-18:00",
+  "src": "https://framerframed.nl/en/contact/",
+  "note": "Free entry. Closed on some days, see site"
+ },
+ "NDSM Fuse": {
+  "mon": "closed",
+  "tue": "closed",
+  "wed": "closed",
+  "thu": "12:00-18:00",
+  "fri": "12:00-18:00",
+  "sat": "12:00-18:00",
+  "sun": "12:00-18:00",
+  "src": "https://www.iamsterdam.com/en/whats-on/calendar/museums-and-galleries/galleries/ndsm-fuse"
+ },
+ "De Hallen · De Passage": {
+  "mon": "07:00-01:00",
+  "tue": "07:00-01:00",
+  "wed": "07:00-01:00",
+  "thu": "07:00-01:00",
+  "fri": "07:00-01:00",
+  "sat": "07:00-01:00",
+  "sun": "07:00-01:00",
+  "src": "https://dehallen-amsterdam.nl/en/visit/",
+  "note": "The passage itself. Shops and events keep their own hours"
+ },
+ "De Hallen Amsterdam": {
+  "mon": "07:00-01:00",
+  "tue": "07:00-01:00",
+  "wed": "07:00-01:00",
+  "thu": "07:00-01:00",
+  "fri": "07:00-01:00",
+  "sat": "07:00-01:00",
+  "sun": "07:00-01:00",
+  "src": "https://dehallen-amsterdam.nl/en/visit/",
+  "note": "The passage itself. Shops and events keep their own hours"
  }
 }

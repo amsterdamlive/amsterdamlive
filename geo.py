@@ -20,7 +20,7 @@ TAG_AREAS = {"centrum": "Centrum", "citycentre": "Centrum", "noord": "Noord", "z
              "amsterdam-centrum": "Centrum", "amsterdam-noord": "Noord", "amsterdam-zuid": "Zuid",
              "amsterdam-west": "West", "amsterdam-oost": "Oost", "amsterdam-nieuw-west": "Nieuw-West",
              "amsterdam-zuidoost": "Zuidoost", "jordaan": "Centrum", "de pijp": "Zuid", "depijp": "Zuid"}
-SKIP = re.compile(r"(?i)(diverse locaties|various locations|online|livestream|^amsterdam( \(various\))?$|op locatie|tba|n\.?n\.?b)")
+SKIP = re.compile(r"(?i)(^stations? |^protest|^stilte|^landelijke|^explore the|, zaandam|diverse locaties|various locations|online|livestream|^amsterdam( \(various\))?$|op locatie|tba|n\.?n\.?b)")
 
 def _inside(lon, lat, ring):
     c = False; j = len(ring) - 1
@@ -45,17 +45,36 @@ def _norm(s):
 
 def _photon(q):
     url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 3, "bbox": ",".join(map(str, BBOX))})
-    r = subprocess.run(["curl", "-sS", "-m", "20", "-A", "amsterdam-agenda (hobby site)", url], capture_output=True, text=True)
-    try: return json.loads(r.stdout).get("features", [])
-    except Exception: return []
+    for attempt in range(3):                          # Photon sometimes resets the connection: try again after a pause
+        r = subprocess.run(["curl", "-sS", "-m", "20", "-A", "amsterdam-agenda (hobby site)", url], capture_output=True, text=True)
+        try: return json.loads(r.stdout).get("features", [])
+        except Exception: time.sleep(3 * (attempt + 1))
+    return []
 
-def lookup(name, addr=None):
+ADDR = re.compile(r"^[A-Za-zÀ-ÿ][\w.'’ \-]*? \d+[\w\-]*(?: ?[A-Za-z]{1,2})?$")
+
+def _segments(name):
+    """Free-text places ('Lineausstraat 112, vlakbij Jumbo', 'Spui, bij het Lieverdje'): the parts worth trying, street + number first."""
+    parts = [re.sub(r"\s*\(.*$", "", p).strip(" -*") for p in re.split(r",|\s/\s", name)]
+    parts = [p for p in parts if 3 <= len(p) <= 60 and not re.match(r"(?i)^(amsterdam|nl|bij|vlakbij|nabij)\b", p)]
+    return sorted(dict.fromkeys(parts), key=lambda p: 0 if ADDR.match(p) else 1)[:2]
+
+def _try(q, want, need_name):
+    for f in _photon(q):
+        lon, lat = f["geometry"]["coordinates"]; time.sleep(0)
+        if not (BBOX[0] <= lon <= BBOX[2] and BBOX[1] <= lat <= BBOX[3]): continue
+        p = f["properties"]
+        if need_name and not (want & _norm(p.get("name", "") + " " + p.get("street", ""))): continue
+        return {"lat": round(lat, 5), "lon": round(lon, 5)}
+    return None
+
+def lookup(name, addr=None, text_only=False):
     """Return {"lat","lon","q"} or None. Prefer an address when the source gave one."""
     tries = []
-    if addr: tries.append(("addr", f"{addr}, Amsterdam"))
-    tries.append(("name", f"{name} Amsterdam"))
+    if addr: tries.append(("addr", f"{addr}, Amsterdam", None))
+    tries.append(("name", f"{name} Amsterdam", None))
     want = _norm(name)
-    for how, q in tries:
+    for how, q, _ in ([] if text_only else tries):
         feats = _photon(q); time.sleep(1.1)
         for f in feats:
             lon, lat = f["geometry"]["coordinates"]
@@ -65,6 +84,9 @@ def lookup(name, addr=None):
                 # only accept a place whose own name shares a real word with the venue name
                 if not want or not (want & _norm(p.get("name", ""))): continue
             return {"lat": round(lat, 5), "lon": round(lon, 5), "q": how}
+    for seg in _segments(name):                       # last try: the street and number, or the place name, from free text
+        hit = _try(f"{seg} Amsterdam", _norm(seg), True); time.sleep(1.1)
+        if hit: hit["q"] = "text"; return hit
     return None
 
 def load():
@@ -83,15 +105,16 @@ def enrich(events):
     names = sorted({base_name(e["v"]) for e in events if e.get("v")}, key=lambda n: -sum(1 for e in events if base_name(e.get("v", "")) == n))
     for n in names:
         old = venues.get(n)
-        if old and not (old.get("q") == "not found" and addr_hint.get(n)): continue   # not found by name: try once more by address
+        retry_text = bool(old) and old.get("q") == "not found" and bool(_segments(n)) and not SKIP.search(n)   # cached as not found before free-text places were tried: once more
+        if old and not (old.get("q") == "not found" and addr_hint.get(n)) and not retry_text: continue   # not found by name: try once more by address
         if SKIP.search(n): venues[n] = {"skip": True}; continue
         if looked >= MAX_LOOKUPS: break
         looked += 1
-        hit = lookup(n, addr_hint.get(n))
+        hit = lookup(n, addr_hint.get(n), text_only=retry_text and not addr_hint.get(n))
         if hit:
             hit["area"] = area_of(hit["lat"], hit["lon"]); venues[n] = hit
         else:
-            venues[n] = {"skip": True, "q": "not found (address)" if addr_hint.get(n) else "not found"}
+            venues[n] = {"skip": True, "q": "not found (address)" if addr_hint.get(n) else ("not found (text)" if retry_text else "not found")}
     save(venues)
     for e in events:
         info = venues.get(base_name(e.get("v", "")), {})
