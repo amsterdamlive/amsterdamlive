@@ -647,6 +647,11 @@
 "st": "https://assets.eyefilm.nl/images/production/_1200x630_crop_center-center_none/still_Merlusse-Marcel-Pagnol-FR-1935-1.jpg",
 "tried": "2026-12-08"
 },
+"https://www.eyefilm.nl/en/whats-on/moonlight/1720530": {
+"d": "Screening of the Oscar-winning debut feature by Black American filmmaker Barry Jenkins, in homage to pioneer of independent Black American cinema, Charles Burnett. Without Burnett, he’d never have been able to make Moonlight, Jenkins has said.",
+"st": "https://assets.eyefilm.nl/images/production/_1200x630_crop_center-center_none/moonlight-barry_jenkins-eyefilmmuseum_3.jpg",
+"tried": "2026-12-15"
+},
 "https://www.eyefilm.nl/en/whats-on/nt-live-fleabag/1733950": {
 "d": "Fleabag goes her own way in life. She’s chaotic, has no filter and is a touch oversexed, according to some of her friends. A live recording made in the National Theatre, London, of the stage play that was the precursor to the hugely popular BBC series. By and with Phoebe Waller-Bridge.",
 "st": "https://assets.eyefilm.nl/images/production/_1200x630_crop_center-center_none/still_NT-Live-Fleabag-Vicky-Jones-GB-2026-1.jpg",
@@ -708,6 +713,12 @@
 "ps": "https://assets.filmladder.nl/uploads/depot_image/asset/001/097/626/1097626/medium_f461aa4da350f4c5.jpg",
 "st": "https://assets-filmladder-nl.b-cdn.net/uploads/depot_image/asset/001/097/628/1097628/large_d08c60a9424d62bf.jpg",
 "tried": "2026-12-08"
+},
+"https://www.filmladder.nl/film/angry-birds-3-nl-2026": {
+"d": "Eén angry bird staat voor zijn grootste uitdaging tot nu toe: het vaderschap overleven.",
+"ps": "https://assets.filmladder.nl/uploads/depot_image/asset/001/105/316/1105316/medium_8d5988f1f128eb92.jpg",
+"st": "https://assets-filmladder-nl.b-cdn.net/uploads/depot_image/asset/001/104/615/1104615/large_1d11f72d33b7d4cb.jpg",
+"tried": "2026-12-15"
 },
 "https://www.filmladder.nl/film/angry-birds-3-nl-2026-539104": {
 "d": "Eén angry bird staat voor zijn grootste uitdaging tot nu toe: het vaderschap overleven.",
@@ -845,10 +856,20 @@
 "st": "https://api.uitkijk.nl/assets/d86b1b49-effb-43b7-881d-c61461ff26c9?key=og-image",
 "tried": "2026-12-08"
 },
+"https://www.uitkijk.nl/film/in-bloom-2013": {
+"d": "Met In Bloom schetsen Nana Ekvtimishvili en Simon Groß een intiem portret van opgroeien en vrouwelijke vriendschap. De cinematografie van Oleg Mutu (4 Months, 3 Weeks and 2 Days) kenmerkt zich door lange shots en een ingetogen kleurenpalet, waarmee hij de sfeer van het Georgië van de jaren negentig neerzet.",
+"st": "https://api.uitkijk.nl/assets/12cb2b05-8028-4a91-8191-f71a3b092579?key=og-image",
+"tried": "2026-12-15"
+},
 "https://www.uitkijk.nl/film/mysteries-of-the-organism-1971": {
 "d": "Voor het laatste nummer van jaargang 34, Extase, nodigt Simulacrum Magazine je uit voor een vertoning bij de Uitkijk. Het thema raakt aan drugs, middeleeuwen en religie. In het verlengde daarvan werpt Dušan Makavejevs WR: Mysteries of the Organism zowel antwoorden als vragen op over misschien wel de meest menselijke vorm van extase: seksuele expressie. Wat heeft de energie die met het orgasme tot uitdrukking komt te maken met de staat van communistisch Joegoslavië rond de jaren 70? Kom het ontdekken op woensdag 23 december om 18:15 in de Uitkijk. En als het thema je prikkelt, kun je er een exemplaar van ons nieuwe nummer 34.4, Extase, meenemen of een praatje maken met een van onze redactieleden.",
 "st": "https://api.uitkijk.nl/assets/b88644a8-6dc2-47e0-a42e-69ef09f1c1dc?key=og-image",
 "tried": "2026-12-08"
+},
+"https://www.uitkijk.nl/film/the-day-i-became-a-woman-2000": {
+"d": "In drie poëtische verhalen over vrouwen in verschillende levensfasen in Iran laat Marzieh Meshkini zien hoe sociale regels het leven van vrouwen bepalen. Met surrealistische middelen verbeeldt ze hun zoektocht naar vrijheid en identiteit.",
+"st": "https://api.uitkijk.nl/assets/98d84ec6-588b-464b-b8a6-107a428e5c5b?key=og-image",
+"tried": "2026-12-15"
 },
 "https://www.uitkijk.nl/film/the-disintegration-loops-2001": {
 "d": "In augustus 2001 bevond muzikant William Basinski zich op een persoonlijk dieptepunt: hij had geen inspiratie en zat zonder werk. Terwijl hij op zoek naar inspiratie door zijn oude werk struinde, herontdekte hij enkele loops van vertraagde muziek die hij in de jaren tachtig op tape had opgenomen. Hij begon de opnamen te digitaliseren, met de bedoeling ze voor een nieuw stuk te gebruiken. Tijdens het overzetten begon de ijzeroxidelaag van de tapes los te laten, waardoor de geluidskwaliteit bij elke herhaling verder achteruit ging. Zo leggen The Disintegration Loops vast hoe Basinski in real time informatie registreerde die in het niets verdween.",
@@ -859,6 +880,11 @@
 "d": "Deze screening staat niet alleen in het teken van de film, maar ook van solidariteit met Sudan. Terwijl het land van zijn vader wordt getroffen door oorlog en een aanhoudende humanitaire crisis, wil Sammy deze avond gebruiken om aandacht te vragen voor de mensen die hierdoor geraakt worden. Tijdens de vertoning wordt geld ingezameld voor humanitaire hulp in Sudan. Een avond om samen te komen, verhalen te delen en iets te betekenen voor een land dat voor velen dichtbij voelt, maar vaak ver weg lijkt.",
 "st": "https://api.uitkijk.nl/assets/64870bfd-7cfe-4530-a494-502f70cf7ef6?key=og-image",
 "tried": "2026-12-08"
+},
+"https://www.uitkijk.nl/film/variety-1983": {
+"d": "Deze film is onderdeel van onze reeks Women-Made, waarin we films samenbrengen die door vrouwen geregisseerd zijn en vrouwelijke personages centraal stellen.",
+"st": "https://api.uitkijk.nl/assets/776e2145-349a-4b6b-8011-a605d45cc14a?key=og-image",
+"tried": "2026-12-15"
 }
 },
 "a christmas carol": {
@@ -8587,20 +8613,32 @@
 "v": 4
 },
 "everest the other side": {
+"bd": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+"ca": "Hilaree Nelson, Jim Morrison, Jimmy Chin, Elizabeth Chai Vasarhelyi",
 "dr": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
 "du": 115,
 "gn": [
 "Documentary"
 ],
+"im": "tt38691481",
 "lg": [
 "en"
 ],
+"ol": "en",
+"pp": "/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+"sf": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
 "sy": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
 "tmdb": true,
-"tried": "2026-10-28",
+"tmid": 1603262,
+"tried": "2026-12-15",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "q6XUlPdTuto"
 },
 "every death diminishes me": {
 "dr": "Sergii Bazhenov",
@@ -9271,6 +9309,16 @@
 "tm5": true,
 "tmdb": true,
 "tried": "2026-11-12",
+"v": 4
+},
+"fc sneak": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-15",
 "v": 4
 },
 "fear and loathing in las vegas": {
@@ -13524,6 +13572,37 @@
 "tried": "2026-11-29",
 "v": 4,
 "yr": 2026
+},
+"in bloom 2013": {
+"bd": "/n2goSFjKJ8fBbd1KdzVYALj7vz3.jpg",
+"ca": "Kyle Wigent, Tanner Rittenhouse, Adam Fane, Jake Andrews",
+"dr": "Nana Ekvtimishvili, Simon Groß",
+"du": 102,
+"gn": [
+"Drama",
+"Romance",
+"Thriller"
+],
+"im": "tt2250564",
+"lg": [
+"ka"
+],
+"ol": "en",
+"pp": "/q6KMSzsHBtLYiBwXZDX9YMxsFQI.jpg",
+"qr": 1,
+"rt": 6.5,
+"sf": "A portrayal of love and loss, In Bloom shows a personal and realistic tale of losing first love. During a tumultuous summer in Chicago, a serial killer terrorizes boystown while two young men experience the pain of separation and broken hearts.",
+"sy": "A portrayal of love and loss, In Bloom shows a personal and realistic tale of losing first love. During a tumultuous summer in Chicago, a serial killer terrorizes boystown while two young men experience the…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 179246,
+"tried": "2026-12-15",
+"v": 4,
+"yr": 2013
 },
 "in gesprek over femicide": {
 "tm5": true,
@@ -18246,6 +18325,16 @@
 "v": 4,
 "yr": 2016,
 "yt": "9NJj12tJzqc"
+},
+"moonlight 10th anniversary edition": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-15",
+"v": 4
 },
 "moppervis": {
 "bd": "/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
@@ -23682,6 +23771,36 @@
 "yr": 1953,
 "yt": "W_yx-_D7b-c"
 },
+"summer with monika re release": {
+"bd": "/kF5UhtIbadVqR0sfhzBBmwq8ToG.jpg",
+"ca": "Harriet Andersson, Lars Ekborg, Dagmar Ebbesen, Åke Fridell",
+"dr": "Ingmar Bergman",
+"du": 96,
+"gn": [
+"Drama",
+"Romance"
+],
+"im": "tt0046345",
+"lg": [
+"sv"
+],
+"ol": "sv",
+"pp": "/82hLsn67V9TjgrLOZCFL7247pJd.jpg",
+"rt": 7.3,
+"sf": "One summer day, two teens begin a reckless affair and abandon their families to be with one another.",
+"sy": "One summer day, two teens begin a reckless affair and abandon their families to be with one another.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 47735,
+"tried": "2026-12-15",
+"v": 4,
+"yr": 1953,
+"yt": "W_yx-_D7b-c"
+},
 "sunny dancer": {
 "dr": "George Jaques",
 "du": 106,
@@ -25024,6 +25143,30 @@
 "tmdb": true,
 "tried": "2026-10-14",
 "v": 4
+},
+"the day i became a woman 2000": {
+"dr": "Moupia Mukherjee",
+"du": 35,
+"gn": [
+"Documentary"
+],
+"lg": [
+"bn"
+],
+"ol": "en",
+"pp": "/c21P0IJsS7LtSGLF4COj6RSUJXj.jpg",
+"sf": "The film is a journey of the director to find an answer behind the trauma that shook her one fine morning at the age of twelve, when she had her first periods. Away from home and her mother on that particular day, she feared for her life, as she didn’t have the slightest clue about what was going on in her body. Her journey within the film extends to the experiences of several women around menstruation, through interactions with her daughter and a few friends. Finally, after thirty years, she confronts her mother.",
+"sy": "The film is a journey of the director to find an answer behind the trauma that shook her one fine morning at the age of twelve, when she had her first periods. Away from home and her mother on that particular…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 701631,
+"tried": "2026-12-15",
+"v": 4,
+"yr": 2019
 },
 "the debut": {
 "bd": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
@@ -29423,6 +29566,22 @@
 "v": 4,
 "yr": 2026
 },
+"variety 1983": {
+"dr": "Bette Gordon",
+"du": 100,
+"lg": [
+"en"
+],
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-15",
+"v": 4,
+"yr": 1983
+},
 "velvet goldmine": {
 "dr": "Todd Haynes",
 "du": 124,
@@ -30439,6 +30598,39 @@
 "v": 4,
 "yr": 2026,
 "yt": "bJQGtSeLPII"
+},
+"willy wonka and the chocolate factory sing along": {
+"bd": "/ko7hMSCtXoJFfpYAIbrowwgH0eq.jpg",
+"ca": "Peter Ostrum, Gene Wilder, Jack Albertson, Diana Sowle",
+"dr": "Mel Stuart",
+"du": 100,
+"gn": [
+"Family",
+"Fantasy",
+"Comedy"
+],
+"im": "tt0067992",
+"lg": [
+"fr",
+"en",
+"it"
+],
+"ol": "en",
+"pp": "/vmpsZkrs4Uvkp9r1atL8B3frA63.jpg",
+"rt": 7.5,
+"sf": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+"sy": "When eccentric candy man Willy Wonka promises a lifetime supply of sweets and a tour of his chocolate factory to five lucky kids, penniless Charlie Bucket seeks the golden ticket that will make him a winner.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 252,
+"tried": "2026-12-15",
+"v": 4,
+"yr": 1971,
+"yt": "2WKPKnggJqk"
 },
 "windows beautifully rendered": {
 "tm5": true,
