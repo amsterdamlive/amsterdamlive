@@ -15,6 +15,10 @@
 "q": "name",
 "area": "Noord"
 },
+"1/OFF Holiday Pop-Up Shop & Expo": {
+"skip": true,
+"q": "not found"
+},
 "4EVER": {
 "lat": 52.35695,
 "lon": 4.91779,
@@ -478,6 +482,12 @@
 "Art Amsterdam Spui": {
 "lat": 52.3689,
 "lon": 4.89015,
+"q": "name",
+"area": "Centrum"
+},
+"Art Studio Zuidoost": {
+"lat": 52.38417,
+"lon": 4.88474,
 "q": "name",
 "area": "Centrum"
 },
@@ -1175,6 +1185,12 @@
 "skip": true,
 "q": "not found"
 },
+"Buurthuis België": {
+"lat": 52.39658,
+"lon": 4.91657,
+"q": "name",
+"area": "Noord"
+},
 "Buurthuis Bonte Kraai": {
 "lat": 52.3172,
 "lon": 4.97989,
@@ -1740,6 +1756,16 @@
 "lon": 4.88642,
 "q": "name",
 "area": "Centrum"
+},
+"Chupitos Amsterdam": {
+"lat": 52.36317,
+"lon": 4.88495,
+"q": "name",
+"area": "Centrum"
+},
+"Cineac": {
+"skip": true,
+"q": "not found"
 },
 "Cinecenter": {
 "lat": 52.365,
@@ -3137,6 +3163,10 @@
 "q": "name",
 "area": "Centrum"
 },
+"G.J. Scheurleerweg 212 Amsterdam": {
+"skip": true,
+"q": "not found"
+},
 "GASHOUDER": {
 "lat": 52.38681,
 "lon": 4.86895,
@@ -4295,8 +4325,10 @@
 "area": "Centrum"
 },
 "Lagerwal": {
-"skip": true,
-"q": "not found"
+"lat": 52.40591,
+"lon": 4.885,
+"q": "addr",
+"area": "Noord"
 },
 "Landelijke demonstratie tegen rascisme en fascisme, Palestine block (13.30u verz": {
 "skip": true,
@@ -4584,8 +4616,10 @@
 "q": "not found"
 },
 "MeWe Amsterdam": {
-"skip": true,
-"q": "not found"
+"lat": 52.36492,
+"lon": 4.88221,
+"q": "addr",
+"area": "Centrum"
 },
 "Mediahaven": {
 "skip": true,
@@ -6423,6 +6457,10 @@
 "skip": true,
 "q": "not found"
 },
+"Speeltuin Confucius": {
+"skip": true,
+"q": "not found"
+},
 "Speeltuin de Piramide": {
 "lat": 52.38093,
 "lon": 4.89215,
@@ -6446,6 +6484,16 @@
 "lon": 4.90303,
 "q": "name",
 "area": "Centrum"
+},
+"Sporthal AmstelCampus": {
+"lat": 52.35911,
+"lon": 4.90801,
+"q": "name",
+"area": "Oost"
+},
+"Sporthal Bibian Mentel": {
+"skip": true,
+"q": "not found"
 },
 "Sporthal Zeeburg": {
 "skip": true,
@@ -7033,6 +7081,12 @@
 "skip": true,
 "q": "not found"
 },
+"Tha Dogg House, a Snoop Dogg Store": {
+"lat": 52.3727,
+"lon": 4.87612,
+"q": "addr",
+"area": "Centrum"
+},
 "The 5th Amsterdam Oost": {
 "lat": 52.36546,
 "lon": 4.93552,
@@ -7214,6 +7268,12 @@
 "lon": 4.88461,
 "q": "name",
 "area": "Centrum"
+},
+"The New Wave Hub": {
+"lat": 52.38607,
+"lon": 4.90327,
+"q": "name",
+"area": "Noord"
 },
 "The Node North": {
 "skip": true,
@@ -7855,6 +7915,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"WE ARE EDN": {
+"lat": 52.3766,
+"lon": 4.9051,
+"q": "name",
+"area": "Centrum"
+},
 "WG": {
 "skip": true,
 "q": "not found"
@@ -8337,6 +8403,12 @@
 "lon": 4.93324,
 "q": "name",
 "area": "Oost"
+},
+"in- Station Amsterdam Centraal": {
+"lat": 52.3789,
+"lon": 4.90058,
+"q": "name",
+"area": "Centrum"
 },
 "ingang": {
 "lat": 52.37708,

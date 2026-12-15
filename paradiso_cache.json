@@ -52,7 +52,7 @@
 "u": "https://www.paradiso.nl/en/program/paradiso-korendagen-2027---zondag/2807461"
 },
 "2817397": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-03",
 "en": "2026-12-03T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -78,7 +78,7 @@
 "u": "https://www.paradiso.nl/en/program/mansur-brown/2822089"
 },
 "2830365": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-07",
 "en": "2026-12-07T21:30:00+01:00",
 "loc": "Bitterzoet",
@@ -129,21 +129,8 @@
 "t": "Michael Prins + DEHAZE",
 "u": "https://www.paradiso.nl/en/program/michael-prins/2847418"
 },
-"2852178": {
-"chk": "2026-12-14",
-"d": "2026-12-02",
-"en": "2026-12-02T20:30:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 1,
-"st": "2026-12-02T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Noor + Else Lena",
-"u": "https://www.paradiso.nl/en/program/noor/2852178"
-},
 "2852999": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-06",
 "en": "2026-12-06T20:30:00+01:00",
 "loc": "Paradiso",
@@ -156,7 +143,7 @@
 "u": "https://www.paradiso.nl/en/program/bente/2852999"
 },
 "2853003": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-06",
 "en": "2026-12-06T16:00:00+01:00",
 "loc": "Paradiso",
@@ -169,7 +156,7 @@
 "u": "https://www.paradiso.nl/en/program/bente/2853003"
 },
 "2853007": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-07",
 "en": "2026-12-07T20:30:00+01:00",
 "loc": "Paradiso",
@@ -234,7 +221,7 @@
 "u": "https://www.paradiso.nl/en/program/sophie-straats-protestfest-5/2865483"
 },
 "2866301": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-12T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -285,21 +272,8 @@
 "t": "10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!",
 "u": "https://www.paradiso.nl/en/program/10-jaar-smartlappen-karaoke/2867814"
 },
-"2874974": {
-"chk": "2026-12-14",
-"d": "2026-12-01",
-"en": "2026-12-01T20:30:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 1,
-"st": "2026-12-01T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Julia Wolf + Scro",
-"u": "https://www.paradiso.nl/en/program/julia-wolf/2874974"
-},
 "2876921": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-05T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -312,7 +286,7 @@
 "u": "https://www.paradiso.nl/en/program/sarah-julia/2876921"
 },
 "2876931": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-09",
 "en": "2026-12-09T22:30:00+01:00",
 "loc": "Paradiso",
@@ -325,7 +299,7 @@
 "u": "https://www.paradiso.nl/en/program/opus-kink/2876931"
 },
 "2877121": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-04T20:30:00+01:00",
 "loc": "Paradiso",
@@ -351,7 +325,7 @@
 "u": "https://www.paradiso.nl/en/program/joan-as-police-woman/2877137"
 },
 "2880461": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-12T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -428,19 +402,6 @@
 "t": "Doodseskader + Nemode",
 "u": "https://www.paradiso.nl/en/program/doodseskader/2885344"
 },
-"2886729": {
-"chk": "2026-12-14",
-"d": "2026-12-02",
-"en": "2026-12-02T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 1,
-"st": "2026-12-02T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Joshua Burnside",
-"u": "https://www.paradiso.nl/en/program/joshua-burnside/2886729"
-},
 "2886901": {
 "chk": "2026-11-29",
 "d": "2027-04-09",
@@ -455,7 +416,7 @@
 "u": "https://www.paradiso.nl/en/program/the-lilacs/2886901"
 },
 "2886934": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-06",
 "en": "2026-12-06T21:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -466,19 +427,6 @@
 "status": "EventScheduled",
 "t": "The Tubs + The Hobknobs",
 "u": "https://www.paradiso.nl/en/program/the-tubs/2886934"
-},
-"2886942": {
-"chk": "2026-12-14",
-"d": "2026-12-01",
-"en": "2026-12-01T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-12-01T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "DIP: Hermann",
-"u": "https://www.paradiso.nl/en/program/dip-hermann/2886942"
 },
 "2886959": {
 "chk": "2026-12-10",
@@ -507,7 +455,7 @@
 "u": "https://www.paradiso.nl/en/program/michelle-david-the-true-tones-festival/2887286"
 },
 "2888304": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-09",
 "en": "2026-12-09T20:30:00+01:00",
 "loc": "Paradiso",
@@ -520,7 +468,7 @@
 "u": "https://www.paradiso.nl/en/program/gurriers/2888304"
 },
 "2888719": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-13",
 "en": "2026-12-13T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -546,7 +494,7 @@
 "u": "https://www.paradiso.nl/en/program/my-baby/2888830"
 },
 "2888834": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-23",
 "en": "2026-12-23T20:30:00+01:00",
 "loc": "Paradiso",
@@ -571,21 +519,8 @@
 "t": "Punch Brothers",
 "u": "https://www.paradiso.nl/en/program/punch-brothers/2889009"
 },
-"2889290": {
-"chk": "2026-12-14",
-"d": "2026-12-01",
-"en": "2026-12-01T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 1,
-"st": "2026-12-01T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Paris Paloma + Pixie McCann",
-"u": "https://www.paradiso.nl/en/program/paris-paloma/2889290"
-},
 "2889452": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-11T20:30:00+01:00",
 "loc": "Paradiso",
@@ -637,7 +572,7 @@
 "u": "https://www.paradiso.nl/en/program/alice-mae/2892161"
 },
 "2892709": {
-"chk": "2026-11-29",
+"chk": "2026-12-15",
 "d": "2026-12-25",
 "en": "2026-12-25T21:00:00+01:00",
 "loc": "Paradiso",
@@ -650,7 +585,7 @@
 "u": "https://www.paradiso.nl/en/program/laugh-maroc/2892709"
 },
 "2892760": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-08",
 "en": "2026-12-08T20:30:00+01:00",
 "loc": "Paradiso",
@@ -728,7 +663,7 @@
 "u": "https://www.paradiso.nl/en/program/leo-middea/2894261"
 },
 "2894370": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-12T21:30:00+01:00",
 "loc": "Bitterzoet",
@@ -780,7 +715,7 @@
 "u": "https://www.paradiso.nl/en/program/gilla-band/2896446"
 },
 "2896656": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-10",
 "en": "2026-12-10T20:30:00+01:00",
 "loc": "Paradiso",
@@ -793,7 +728,7 @@
 "u": "https://www.paradiso.nl/en/program/froukje/2896656"
 },
 "2896660": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-12T20:00:00+01:00",
 "loc": "Paradiso",
@@ -806,7 +741,7 @@
 "u": "https://www.paradiso.nl/en/program/froukje/2896660"
 },
 "2896664": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-11T20:30:00+01:00",
 "loc": "Paradiso",
@@ -819,7 +754,7 @@
 "u": "https://www.paradiso.nl/en/program/froukje/2896664"
 },
 "2896689": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-24",
 "en": "2026-12-24T21:30:00+01:00",
 "loc": "Paradiso",
@@ -858,7 +793,7 @@
 "u": "https://www.paradiso.nl/en/program/raymond-van-het-groenewoud/2896797"
 },
 "2896806": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-13",
 "en": "2026-12-13T21:30:00+01:00",
 "loc": "Paradiso",
@@ -871,11 +806,11 @@
 "u": "https://www.paradiso.nl/en/program/hermanos-gutierrez/2896806"
 },
 "2896810": {
-"chk": "2026-12-10",
+"chk": "2026-12-15",
 "d": "2026-12-14",
 "en": "2026-12-14T21:30:00+01:00",
 "loc": "Paradiso",
-"p": "€55,40 + membership",
+"p": "Free",
 "room": "Main Hall",
 "so": 1,
 "st": "2026-12-14T19:30:00+01:00",
@@ -922,19 +857,6 @@
 "t": "La La Brooks of The Crystals",
 "u": "https://www.paradiso.nl/en/program/la-la-brooks/2897371"
 },
-"2898537": {
-"chk": "2026-12-14",
-"d": "2026-11-30",
-"en": "2026-11-30T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-11-30T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Haunt Me",
-"u": "https://www.paradiso.nl/en/program/haunt-me/2898537"
-},
 "2900348": {
 "chk": "2026-11-29",
 "d": "2027-03-03",
@@ -949,11 +871,11 @@
 "u": "https://www.paradiso.nl/en/program/camille/2900348"
 },
 "2900357": {
-"chk": "2026-12-10",
+"chk": "2026-12-15",
 "d": "2026-12-14",
 "en": "2026-12-14T20:30:00+01:00",
 "loc": "Tolhuistuin",
-"p": "€22,70",
+"p": null,
 "room": null,
 "so": 1,
 "st": "2026-12-14T18:30:00+01:00",
@@ -986,19 +908,6 @@
 "status": "EventScheduled",
 "t": "30 Jaar Excelsior Recordings",
 "u": "https://www.paradiso.nl/en/program/30-jaar-excelsior-recordings/2902321"
-},
-"2902439": {
-"chk": "2026-12-14",
-"d": "2026-11-30",
-"en": "2026-11-30T20:30:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-30T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "EMF + KN/GHTS",
-"u": "https://www.paradiso.nl/en/program/emf/2902439"
 },
 "2902993": {
 "chk": "2026-12-11",
@@ -1066,7 +975,7 @@
 "u": "https://www.paradiso.nl/en/program/jungle-by-night/2905454"
 },
 "2905460": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-09",
 "en": "2026-12-09T21:30:00+01:00",
 "loc": "Zonnehuis",
@@ -1092,7 +1001,7 @@
 "u": "https://www.paradiso.nl/en/program/thomas-azier/2905516"
 },
 "2905539": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-03",
 "en": "2026-12-03T21:30:00+01:00",
 "loc": "Bitterzoet",
@@ -1157,7 +1066,7 @@
 "u": "https://www.paradiso.nl/en/program/dubioza-kolektiv/2908030"
 },
 "2908360": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-04T23:00:00+01:00",
 "loc": "Paradiso",
@@ -1170,7 +1079,7 @@
 "u": "https://www.paradiso.nl/en/program/downtown-boys/2908360"
 },
 "2908381": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-03",
 "en": "2026-12-03T20:30:00+01:00",
 "loc": "Paradiso",
@@ -1260,19 +1169,6 @@
 "t": "Radie Peat",
 "u": "https://www.paradiso.nl/en/program/radie-peat/2910945"
 },
-"2911492": {
-"chk": "2026-12-14",
-"d": "2026-11-30",
-"en": "2026-11-30T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 0,
-"st": "2026-11-30T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Tank and the Bangas + Louis Michot SEAUXLEAUX",
-"u": "https://www.paradiso.nl/en/program/tank-and-the-bangas/2911492"
-},
 "2911639": {
 "chk": "2026-11-29",
 "d": "2027-01-26",
@@ -1300,7 +1196,7 @@
 "u": "https://www.paradiso.nl/en/program/protomartyr/2911672"
 },
 "2912968": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-11T23:00:00+01:00",
 "loc": "Paradiso",
@@ -1339,7 +1235,7 @@
 "u": "https://www.paradiso.nl/en/program/the-klittens-klitfest/2914450"
 },
 "2914943": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-11T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -1350,19 +1246,6 @@
 "status": "EventScheduled",
 "t": "Isabel van Gelder + Orange Oak",
 "u": "https://www.paradiso.nl/en/program/isabel-van-gelder/2914943"
-},
-"2915085": {
-"chk": "2026-12-14",
-"d": "2026-11-29",
-"en": "2026-11-29T22:00:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-11-29T20:00:00+01:00",
-"status": "EventScheduled",
-"t": "Spike Fuck",
-"u": "https://www.paradiso.nl/en/program/spike-fuck/2915085"
 },
 "2915396": {
 "chk": "2026-11-29",
@@ -1430,7 +1313,7 @@
 "u": "https://www.paradiso.nl/en/program/darren-kiely/2916591"
 },
 "2917946": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-03",
 "en": "2026-12-03T20:30:00+01:00",
 "loc": "Zonnehuis",
@@ -1482,7 +1365,7 @@
 "u": "https://www.paradiso.nl/en/program/fpqxl-valentine-special/2918737"
 },
 "2919700": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-13",
 "en": "2026-12-13T21:30:00+01:00",
 "loc": "Bitterzoet",
@@ -1545,19 +1428,6 @@
 "status": "EventScheduled",
 "t": "Laura Veirs",
 "u": "https://www.paradiso.nl/en/program/laura-veirs/2921825"
-},
-"2923337": {
-"chk": "2026-12-14",
-"d": "2026-12-03",
-"en": "2026-12-03T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 1,
-"st": "2026-12-03T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Mulaa Joans + Dirty Blond",
-"u": "https://www.paradiso.nl/en/program/mulaa-joans/2923337"
 },
 "2923567": {
 "chk": "2026-11-29",
@@ -1623,19 +1493,6 @@
 "status": "EventScheduled",
 "t": "Sheherazaad",
 "u": "https://www.paradiso.nl/en/program/sheherazaad/2924096"
-},
-"2924100": {
-"chk": "2026-12-14",
-"d": "2026-12-02",
-"en": "2026-12-02T21:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 1,
-"st": "2026-12-02T19:30:00+01:00",
-"status": "EventScheduled",
-"t": "Radio Z",
-"u": "https://www.paradiso.nl/en/program/radio-z/2924100"
 },
 "2924230": {
 "chk": "2026-11-29",
@@ -1768,7 +1625,7 @@
 "u": "https://www.paradiso.nl/en/program/unpeople/2925690"
 },
 "2925704": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-10",
 "en": "2026-12-10T20:30:00+01:00",
 "loc": "Paradiso",
@@ -1950,7 +1807,7 @@
 "u": "https://www.paradiso.nl/en/program/moss/2927385"
 },
 "2927434": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-05T21:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -2054,7 +1911,7 @@
 "u": "https://www.paradiso.nl/en/program/bluai/2929166"
 },
 "2929580": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-05T21:00:00+01:00",
 "loc": "Paradiso",
@@ -2171,7 +2028,7 @@
 "u": "https://www.paradiso.nl/en/program/in-color/2930841"
 },
 "2931095": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-04T20:30:00+01:00",
 "loc": "Paradiso",
@@ -2247,19 +2104,6 @@
 "status": "EventScheduled",
 "t": "This Is the Kit",
 "u": "https://www.paradiso.nl/en/program/this-is-the-kit/2931706"
-},
-"2931757": {
-"chk": "2026-12-14",
-"d": "2026-11-30",
-"en": "2026-11-30T21:30:00+01:00",
-"loc": "Bitterzoet",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-11-30T19:30:00+01:00",
-"status": "EventScheduled",
-"t": "Bree Runway",
-"u": "https://www.paradiso.nl/en/program/bree-runway/2931757"
 },
 "2931771": {
 "chk": "2026-11-29",
@@ -2392,7 +2236,7 @@
 "u": "https://www.paradiso.nl/en/program/basht/2932092"
 },
 "2932710": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-07",
 "en": "2026-12-07T20:30:00+01:00",
 "loc": "Paradiso",
@@ -2483,7 +2327,7 @@
 "u": "https://www.paradiso.nl/en/program/ouwe-stijl-is-botergeil/2933939"
 },
 "2933947": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-12T00:00:00+01:00",
 "loc": "Parallel",
@@ -2496,7 +2340,7 @@
 "u": "https://www.paradiso.nl/en/program/pornceptual/2933947"
 },
 "2934667": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-12T20:30:00+01:00",
 "loc": "Paradiso",
@@ -2535,7 +2379,7 @@
 "u": "https://www.paradiso.nl/en/program/54-ultra/2935118"
 },
 "2935881": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-05T00:59:00+01:00",
 "loc": "Parallel",
@@ -2665,7 +2509,7 @@
 "u": "https://www.paradiso.nl/en/program/scientist-parallel/2938907"
 },
 "2939050": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-13",
 "en": "2026-12-13T12:00:00+01:00",
 "loc": "Paradiso",
@@ -2678,7 +2522,7 @@
 "u": "https://www.paradiso.nl/en/program/tomo-katsurada-x-jonny-nash/2939050"
 },
 "2939071": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-07",
 "en": "2026-12-07T23:00:00+01:00",
 "loc": "Paradiso",
@@ -2808,7 +2652,7 @@
 "u": "https://www.paradiso.nl/en/program/dressed-like-boys/2939887"
 },
 "2940689": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-05T00:59:00+01:00",
 "loc": "Paradiso",
@@ -2912,7 +2756,7 @@
 "u": "https://www.paradiso.nl/en/program/cardinal-black/2941112"
 },
 "2941187": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-06",
 "en": "2026-12-06T22:00:00+01:00",
 "loc": "Paradiso",
@@ -2938,7 +2782,7 @@
 "u": "https://www.paradiso.nl/en/program/bella-poarch-picnic-at-the-cemetery-tour/2941197"
 },
 "2941480": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-05T21:00:00+01:00",
 "loc": "Paradiso",
@@ -3081,7 +2925,7 @@
 "u": "https://www.paradiso.nl/en/program/het-amsterdams-ballongezelschap/2943090"
 },
 "2943141": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-24",
 "en": "2026-12-24T18:00:00+01:00",
 "loc": "Paradiso",
@@ -3094,7 +2938,7 @@
 "u": "https://www.paradiso.nl/en/program/de-grote-zeppos-kerstshow/2943141"
 },
 "2943255": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-10",
 "en": "2026-12-10T15:00:00+01:00",
 "loc": "Theater de Omval",
@@ -3497,7 +3341,7 @@
 "u": "https://www.paradiso.nl/en/program/rachel-chinouriri/2944842"
 },
 "2944874": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-08",
 "en": "2026-12-08T20:30:00+01:00",
 "loc": "Paradiso",
@@ -3744,7 +3588,7 @@
 "u": "https://www.paradiso.nl/en/program/imarhan/2946809"
 },
 "2946870": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-04T20:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -3900,7 +3744,7 @@
 "u": "https://www.paradiso.nl/en/program/follow-the-money-presenteert-de-avond-van-het-grote-geld-2027/2947749"
 },
 "2947758": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-05T12:00:00+01:00",
 "loc": "Paradiso",
@@ -4056,7 +3900,7 @@
 "u": "https://www.paradiso.nl/en/program/jgrrey/2949229"
 },
 "2949235": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-08",
 "en": "2026-12-08T21:30:00+01:00",
 "loc": "Tolhuistuin",
@@ -4095,7 +3939,7 @@
 "u": "https://www.paradiso.nl/en/program/uwase/2949421"
 },
 "2949479": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-10",
 "en": "2026-12-10T23:00:00+01:00",
 "loc": "Paradiso",
@@ -4264,7 +4108,7 @@
 "u": "https://www.paradiso.nl/en/program/mula/2950383"
 },
 "2950393": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-12",
 "en": "2026-12-13T00:59:00+01:00",
 "loc": "Paradiso",
@@ -4433,7 +4277,7 @@
 "u": "https://www.paradiso.nl/en/program/birdpen/2951344"
 },
 "2951375": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-04",
 "en": "2026-12-04T21:00:00+01:00",
 "loc": "Tolhuistuin",
@@ -4537,7 +4381,7 @@
 "u": "https://www.paradiso.nl/en/program/london-calling/2951722"
 },
 "2951735": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-06T00:59:00+01:00",
 "loc": "Paradiso",
@@ -4615,7 +4459,7 @@
 "u": "https://www.paradiso.nl/en/program/dip-kids-club-presents-vitreum/2952721"
 },
 "2952725": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-03",
 "en": "2026-12-04T00:59:00+01:00",
 "loc": "Paradiso",
@@ -4836,7 +4680,7 @@
 "u": "https://www.paradiso.nl/en/program/bash-croft/2953892"
 },
 "2953931": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-10",
 "en": "2026-12-10T23:00:00+01:00",
 "loc": "Paradiso",
@@ -4862,7 +4706,7 @@
 "u": "https://www.paradiso.nl/en/program/kojaque/2953935"
 },
 "2953939": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-05",
 "en": "2026-12-06T00:59:00+01:00",
 "loc": "Parallel",
@@ -5148,7 +4992,7 @@
 "u": "https://www.paradiso.nl/en/program/kaya-maartje/2955146"
 },
 "2955165": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-12T00:00:00+01:00",
 "loc": "Paradiso",
@@ -5174,7 +5018,7 @@
 "u": "https://www.paradiso.nl/en/program/awkward-i/2955171"
 },
 "2955177": {
-"chk": "2026-12-14",
+"chk": "2026-12-15",
 "d": "2026-12-11",
 "en": "2026-12-12T00:00:00+01:00",
 "loc": "Paradiso",
@@ -5641,6 +5485,19 @@
 "t": "stay away from dante!",
 "u": "https://www.paradiso.nl/en/program/stay-away-from-dante/2958726"
 },
+"2958906": {
+"chk": "2026-12-15",
+"d": "2027-03-05",
+"en": "2027-03-05T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": "€21,70",
+"room": null,
+"so": 0,
+"st": "2027-03-05T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Grote Komeet",
+"u": "https://www.paradiso.nl/en/program/grote-komeet/2958906"
+},
 "2958938": {
 "chk": "2026-12-02",
 "d": "2027-02-03",
@@ -5901,6 +5758,19 @@
 "t": "Rogê",
 "u": "https://www.paradiso.nl/en/program/roge/2959817"
 },
+"2959865": {
+"chk": "2026-12-15",
+"d": "2027-03-19",
+"en": "2027-03-20T00:59:00+01:00",
+"loc": "Paradiso",
+"p": "€22,20",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-03-19T22:59:00+01:00",
+"status": "EventScheduled",
+"t": "Tonno Disko & Friends",
+"u": "https://www.paradiso.nl/en/program/tonno-disko-friends/2959865"
+},
 "2959871": {
 "chk": "2026-12-07",
 "d": "2027-03-10",
@@ -6004,6 +5874,19 @@
 "status": "EventScheduled",
 "t": "billy woods + Kenny Segal",
 "u": "https://www.paradiso.nl/en/program/billy-woods/2960943"
+},
+"2960983": {
+"chk": "2026-12-15",
+"d": "2027-01-26",
+"en": "2027-01-26T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "€20",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-01-26T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Food for Funk . The Reunion",
+"u": "https://www.paradiso.nl/en/program/food-for-funk/2960983"
 },
 "2961000": {
 "chk": "2026-12-04",
@@ -6121,6 +6004,19 @@
 "status": "EventScheduled",
 "t": "DIP - CLUB KIDS Presents: LUXTURA",
 "u": "https://www.paradiso.nl/en/program/dip-club-kids-presentsluxtura/2962834"
+},
+"2962851": {
+"chk": "2026-12-15",
+"d": "2027-02-15",
+"en": "2027-02-15T21:30:00+01:00",
+"loc": "Cinetol",
+"p": "€19,70",
+"room": null,
+"so": 0,
+"st": "2027-02-15T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Zukovstheworld",
+"u": "https://www.paradiso.nl/en/program/zukovstheworld/2962851"
 },
 "2963023": {
 "chk": "2026-12-12",

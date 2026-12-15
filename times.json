@@ -16,20 +16,10 @@
 "eh": "23:00",
 "chk": "2026-10-16"
 },
-"https://hipsy.nl/event/225982-ecstatic-dance-ci-tango-teaser-samaya-alon-ritter": {
-"h": "18:00",
-"eh": "22:00",
-"chk": "2026-10-15"
-},
 "https://hipsy.nl/event/225986-morning-ecstatic-dance-potluck-tobi": {
 "h": "10:00",
 "eh": "15:00",
 "chk": "2026-10-18"
-},
-"https://hipsy.nl/event/225992-ecstatic-journey-lux-lucida": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-15"
 },
 "https://hipsy.nl/event/255344-queerstatic-lady-joker-": {
 "h": "18:00",
@@ -430,7 +420,7 @@
 },
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
 "none": true,
-"chk": "2026-12-08"
+"chk": "2026-12-15"
 },
 "https://parallel.am/programme/theta-session": {
 "h": "07:00",
@@ -1377,11 +1367,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/rikas": {
-"h": "20:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/rikas?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:30",
 "eh": null,
@@ -1510,36 +1495,6 @@
 "eh": null,
 "chk": "2026-12-02"
 },
-"https://tolhuistuin.nl/en/events/the-space-choir/18": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/19": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/20": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/21": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/22": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/23": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-space-choir/24": {
 "h": "17:30",
 "eh": null,
@@ -1570,40 +1525,10 @@
 "eh": null,
 "chk": "2026-12-02"
 },
-"https://tolhuistuin.nl/en/events/the-space-choir/56": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/57": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/58": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/59": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
 "https://tolhuistuin.nl/en/events/the-space-choir/6": {
 "h": "17:30",
 "eh": null,
 "chk": "2026-12-02"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/61": {
-"h": "17:30",
-"eh": null,
-"chk": "2026-10-11"
-},
-"https://tolhuistuin.nl/en/events/the-space-choir/62": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-11"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/7": {
 "h": "17:30",
@@ -2580,6 +2505,16 @@
 "eh": "03:00",
 "chk": "2026-12-14"
 },
+"https://www.amsterdamalternative.nl/agenda/23789/membrain-x-atlantis": {
+"h": "22:00",
+"eh": "03:00",
+"chk": "2026-12-15"
+},
+"https://www.amsterdamalternative.nl/agenda/23790/alteration-vol-8-fundraiser-for-gaza": {
+"h": "22:00",
+"eh": "03:00",
+"chk": "2026-12-15"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
@@ -2824,6 +2759,10 @@
 "h": "20:30",
 "chk": "2026-12-03"
 },
+"https://www.cinetol.nl/events/neko": {
+"h": "20:30",
+"chk": "2026-12-15"
+},
 "https://www.cinetol.nl/events/newbies3": {
 "h": "20:00",
 "chk": "2026-11-27"
@@ -2835,6 +2774,10 @@
 "https://www.cinetol.nl/events/nuki": {
 "h": "20:00",
 "chk": "2026-10-29"
+},
+"https://www.cinetol.nl/events/prima-queen": {
+"h": "20:30",
+"chk": "2026-12-15"
 },
 "https://www.cinetol.nl/events/rightaboutnow-festival": {
 "none": true,
@@ -3089,6 +3032,14 @@
 }
 },
 "chk": "2026-12-02"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/air-traffic": {
+"dates": {
+"2027-04-14": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-15"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/als-het-stil-is-hoor-je-alles": {
 "dates": {
@@ -3425,7 +3376,7 @@
 "eh": "16:35"
 }
 },
-"chk": "2026-12-03"
+"chk": "2026-12-15"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/jingle-bells": {
 "dates": {
@@ -3435,14 +3386,6 @@
 }
 },
 "chk": "2026-12-11"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/john-craigie": {
-"dates": {
-"2026-10-20": {
-"h": "18:45"
-}
-},
-"chk": "2026-10-15"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstspel-nieuw-vocaal-amsterdam-holland-baroque": {
 "dates": {
@@ -3567,23 +3510,6 @@
 },
 "chk": "2026-11-25"
 },
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/minimal-collective-x-oude-kerk-post-space": {
-"dates": {
-"2026-10-22": {
-"h": "10:00",
-"eh": "18:00"
-},
-"2026-10-23": {
-"h": "20:30",
-"eh": "23:30"
-},
-"2026-10-24": {
-"h": "20:30",
-"eh": "23:30"
-}
-},
-"chk": "2026-10-15"
-},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mr-cutts": {
 "dates": {
 "2027-02-11": {
@@ -3594,14 +3520,6 @@
 }
 },
 "chk": "2026-12-12"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mt-jones": {
-"dates": {
-"2026-11-29": {
-"h": "20:00"
-}
-},
-"chk": "2026-10-15"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/multibeat": {
 "dates": {
@@ -3947,36 +3865,6 @@
 },
 "chk": "2026-11-23"
 },
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/ade-at-artotel-house-legends-x-future-icons-presented-by-dj-talent-room": {
-"dates": {
-"2026-10-24": {
-"h": "12:00",
-"eh": "00:00"
-},
-"2026-10-25": {
-"h": "00:00",
-"eh": "01:00"
-}
-},
-"chk": "2026-10-15"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/ade-at-artotel-martin-garrix-and-stmpd-rcrds": {
-"dates": {
-"2026-10-22": {
-"h": "11:00",
-"eh": "19:00"
-},
-"2026-10-23": {
-"h": "11:00",
-"eh": "19:00"
-},
-"2026-10-24": {
-"h": "11:00",
-"eh": "17:00"
-}
-},
-"chk": "2026-10-15"
-},
 "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/anjunadeep-ade": {
 "dates": {
 "2026-10-22": {
@@ -4070,19 +3958,6 @@
 }
 },
 "chk": "2026-10-24"
-},
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/amber-docters-van-leeuwen-moving-narrative": {
-"dates": {
-"2026-10-15": {
-"h": "19:30",
-"eh": "20:30"
-},
-"2026-10-16": {
-"h": "19:30",
-"eh": "20:30"
-}
-},
-"chk": "2026-10-15"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/andrea-voets-resonate-productions-nothing-bigger-than-humanity": {
 "dates": {
@@ -4295,16 +4170,20 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-manager": {
 "dates": {
-"2026-11-30": {
-"h": "12:15",
-"eh": "13:31"
+"2026-12-16": {
+"h": "12:00",
+"eh": "13:16"
 },
-"2026-12-02": {
-"h": "11:00",
-"eh": "12:16"
+"2026-12-21": {
+"h": "11:15",
+"eh": "12:31"
+},
+"2026-12-22": {
+"h": "12:30",
+"eh": "13:46"
 }
 },
-"chk": "2026-11-29"
+"chk": "2026-12-15"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/de-musical-zonder-billen": {
 "dates": {
@@ -5031,19 +4910,6 @@
 },
 "chk": "2026-11-12"
 },
-"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/seizoenen-internationaal-dansensemble-paloina": {
-"dates": {
-"2026-11-21": {
-"h": "20:00",
-"eh": "21:30"
-},
-"2026-11-22": {
-"h": "14:30",
-"eh": "16:00"
-}
-},
-"chk": "2026-10-15"
-},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/sense-and-sensibility": {
 "dates": {
 "2026-10-22": {
@@ -5111,16 +4977,20 @@
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/spinoza": {
 "dates": {
-"2026-11-20": {
+"2026-12-18": {
 "h": "12:00",
 "eh": "13:28"
 },
-"2026-11-25": {
-"h": "12:15",
-"eh": "13:43"
+"2026-12-21": {
+"h": "12:45",
+"eh": "14:13"
+},
+"2026-12-23": {
+"h": "10:15",
+"eh": "11:43"
 }
 },
-"chk": "2026-11-18"
+"chk": "2026-12-15"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/stand-up": {
 "dates": {
@@ -5160,6 +5030,17 @@
 }
 },
 "chk": "2026-11-27"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/the-girl-who-wrote-the-world-engelstalig-cezanne-tegelberg-and-company": {
+"dates": {
+"2026-12-29": {
+"h": "22:00"
+},
+"2026-12-30": {
+"h": "14:00"
+}
+},
+"chk": "2026-12-15"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/the-monster-trilogy": {
 "dates": {
