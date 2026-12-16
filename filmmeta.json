@@ -856,6 +856,12 @@
 "https://www.melkweg.nl/nl/agenda/charlotte-cardin-midnight-mon-amour-the-film-2026-24-01-2027": {
 "tried": "2026-12-08"
 },
+"https://www.melkweg.nl/nl/agenda/perfectly-loose-soul-dance-in-japan-2027-24-02-2027": {
+"d": "Samen met het Amsterdamse muziekplatform Steppin' Into Tomorrow reizen we terug naar het Japan van de jaren zestig. Wat gebeurt er met dans wanneer die grenzen en talen overstijgt en zich opnieuw vormt binnen de waarden en overtuigingen van een andere cultuur? In Perfectly Loose - Soul Dance in Japan volgt filmmaker Leo de reis van Afro-Amerikaanse partydansen die, sinds hun introductie in Japan in de jaren zestig, geleidelijk zijn uitgegroeid tot een eigen bewegingsvorm: de Japanse soul dance. Aan de hand van intieme portretten van drie generaties dansers onderzoekt de film hoe groove een plek wordt voor culturele herinterpretatie, waar diepgewortelde esthetische tradities en veranderende waarden tussen generaties met elkaar botsen. Door persoonlijke verhalen te combineren met een etnografische benadering onthult de documentaire de vele verhalen en historische wortels achter deze unieke scene. Tegelijkertijd stelt de film de vraag wat het betekent om de ‘Japanese Cool’ binnen de soul dance te belichamen. In de Melkweg vinden vaak gelijktijdig verschillende soorten programma's plaats, zoals concerten, clubnachten en films. Houd er rekening mee dat er af en toe geluidsoverlast kan zijn van andere programma's tijdens de vertoning.",
+"st": "https://assets.melkweg.nl/eventpages/fcddea30-ae91-4462-bc4f-e7b7c09ecff9/fafc6a75-4ca8-4f67-a5cf-dbccf0f27f89.jpeg",
+"tried": "2026-12-16",
+"y": "iFWU_475o0c"
+},
 "https://www.uitkijk.nl/film/98-12-25-otokotachi-no-wakare-2005": {
 "d": "Zanger Shinji Sato en drummer Kin-ichi Motegi waren van plan na het vertrek van Kawashibara de band voort te zetten maar op 15 maart 1999, twee maanden na het concert, overleed Sato onverwachts. Zo wordt Otokotachi no Wakare (Japans voor ‘‘een afscheid van mannen’’) plotseling een heel ander soort afscheid dan van tevoren gepland. De registratie van het concert staat als een testament voor een van de meest legendarische Japanse bands aller tijden.",
 "st": "https://api.uitkijk.nl/assets/d86b1b49-effb-43b7-881d-c61461ff26c9?key=og-image",
@@ -3566,6 +3572,35 @@
 "v": 4,
 "yr": 2026
 },
+"billy preston that s the way god planned it 2025": {
+"bd": "/bP9vfwl2YoBcfexbChXdYh44QQ2.jpg",
+"ca": "Billy Preston, Ringo Starr, Olivia Harrison, Eric Clapton",
+"dr": "Paris Barclay",
+"du": 105,
+"gn": [
+"Documentary",
+"Music"
+],
+"im": "tt15845614",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/yFqXOi6WIMiXZMvSFvpmQmCZ32t.jpg",
+"sf": "With his signature gospel sound on the Hammond B3, Billy Preston doublehandedly elevated the greatest artists of his time – from the Beatles to the Rolling Stones, from Aretha Franklin to Eric Clapton, from Ray Charles to Barbra Streisand to Sly and the Family Stone. In our film, we explore Billy's career and influence on generations of musicians, as he scored several number one hits of his own and became one of the most sought-after musicians in the world. He did all of this as a soul divided -- by his deep roots in the church, in constant conflict with his identity as a gay Black man, searching for a family of his own that would accept him for who he was.",
+"sy": "With his signature gospel sound on the Hammond B3, Billy Preston doublehandedly elevated the greatest artists of his time – from the Beatles to the Rolling Stones, from Aretha Franklin to Eric Clapton, from…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 1242018,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2026,
+"yt": "iFWU_475o0c"
+},
 "birds of war": {
 "dr": "Janay Boulos, Abd Alkader Habak",
 "du": 85,
@@ -4078,6 +4113,37 @@
 "v": 4,
 "yr": 1996,
 "yt": "ArVkStgILOU"
+},
+"bubble bath": {
+"bd": "/kIlY3mExTGhaOcbhILpappaUqOj.jpg",
+"ca": "Albert Antalffy, Katalin Bontovics, Katalin Dobos, Anna Papp",
+"dr": "György Kovásznai",
+"du": 80,
+"gn": [
+"Animation",
+"Music",
+"Comedy"
+],
+"im": "tt0079258",
+"lg": [
+"hu"
+],
+"ol": "hu",
+"pp": "/lg4hmHIRbhYlhj1fYS8652ZBVP8.jpg",
+"rt": 6.9,
+"sf": "Zsolt Mohai, an eccentric shop window decorator in his 40s, drops by Anna Parádi on his wedding day, asking her to phone his bride Klára Horváth and call off the event. Drama, discussions and musical numbers ensue over topics like romance, loyalty, ambition, and settling for a family life in a modern day city.",
+"sy": "Zsolt Mohai, an eccentric shop window decorator in his 40s, drops by Anna Parádi on his wedding day, asking her to phone his bride Klára Horváth and call off the event. Drama, discussions and musical numbers…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 250906,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 1980,
+"yt": "J60e4JX-D2s"
 },
 "buddha s lost children re release": {
 "ca": "Phra Khru Bah Neua Chai Kositto, Khun Ead, Pan Sean, Boontam",
@@ -6128,6 +6194,36 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2016
+},
+"crimson gold": {
+"bd": "/l3BaM4dtnhPljmiauzvyTAcshWL.jpg",
+"ca": "Hossain Emadeddin, Kamyar Sheisi, Azita Rayeji, Shahram Vaziri",
+"dr": "Jafar Panahi",
+"du": 97,
+"gn": [
+"Drama",
+"Crime"
+],
+"im": "tt0371280",
+"lg": [
+"fa"
+],
+"ol": "fa",
+"pp": "/o8MFZIqtcCyo2J1cCnpVfGa6i66.jpg",
+"rt": 7.0,
+"sf": "Pizza man Hussein is a daily witnesses to the unjust distribution of wealth in his native Iran. One day, he finds a purse filled with shockingly expensive receipts from an upscale jewelry store. He attempts to bring the purse back to the store, but because of his working-class attire, he's not allowed inside. Then, during a delivery, a rich man invites Hussein into his extravagant mansion – an event that spurs Hussein to make a desperate bid for wealth.",
+"sy": "Pizza man Hussein is a daily witnesses to the unjust distribution of wealth in his native Iran. One day, he finds a purse filled with shockingly expensive receipts from an upscale jewelry store. He attempts to…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 40427,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2003,
+"yt": "SDADriMrEls"
 },
 "crimson gold 2003 directed by jafar panahi": {
 "tm5": true,
@@ -10410,6 +10506,38 @@
 "tried": "2026-10-21",
 "v": 4,
 "yr": 2025
+},
+"genius party 2007": {
+"bd": "/5HBrONjnQ4dDuOnNOfZkmj0B9se.jpg",
+"ca": "Miki Yamamoto, Lu Ningjuan, Kenyu Horiuchi, Kenji Utsumi",
+"dr": "Atsuko Fukushima, Yoji Fukuyama",
+"du": 102,
+"gn": [
+"Animation",
+"Science Fiction",
+"Fantasy"
+],
+"im": "tt0962762",
+"lg": [
+"ja",
+"zh"
+],
+"ol": "ja",
+"pp": "/e0jqLkjEOtfRhugXs84tfZtT9i8.jpg",
+"rt": 6.5,
+"sf": "The seven short films making up GENIUS PARTY couldn’t be more diverse, linked only by a high standard of quality and inspiration. Atsuko Fukushima’s intro piece is a fantastic abstraction to soak up with the eyes. Masaaki Yuasa, of MIND GAME and CAT SOUP fame, brings his distinctive and deceptively simple graphic style and dream-state logic to the table with “Happy Machine,” his spin on a child’s earliest year. Shinji Kimura’s spookier “Deathtic 4,” meanwhile, seems to tap into the creepier corners of a child’s imagination and open up a toybox full of dark delights. Hideki Futamura’s “Limit Cycle” conjures up a vision of virtual reality, while Yuji Fukuyama’s \"Doorbell\" and \"Baby Blue\" by Shinichiro Watanabe use understated realism for very surreal purposes. And Shoji Kawamori, with “Shanghai Dragon,” takes the tropes and conventions of traditional anime out for very fun joyride.",
+"sy": "The seven short films making up GENIUS PARTY couldn’t be more diverse, linked only by a high standard of quality and inspiration. Atsuko Fukushima’s intro piece is a fantastic abstraction to soak up with the…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 40123,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2007,
+"yt": "4AlCRIoVzLQ"
 },
 "george michael the faith tour": {
 "bd": "/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
@@ -16656,6 +16784,37 @@
 "v": 4,
 "yr": 1986
 },
+"liz and the blue bird 2016": {
+"bd": "/mG3CYBXgCPi0yYHSygKNtqGpEkd.jpg",
+"ca": "Atsumi Tanezaki, Nao Toyama, Ayaka Asai, Tomoyo Kurosawa",
+"dr": "Naoko Yamada",
+"du": 91,
+"gn": [
+"Animation",
+"Drama",
+"Music"
+],
+"im": "tt7089878",
+"lg": [
+"ja"
+],
+"ol": "ja",
+"pp": "/7xRIkqWJy4cNpUxPo5aZ24O0Tyx.jpg",
+"rt": 7.6,
+"sf": "In their last year of high school, two girls in the brass band club perform a song inspired by a fairy tale that parallels their friendship.",
+"sy": "In their last year of high school, two girls in the brass band club perform a song inspired by a fairy tale that parallels their friendship.",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 482150,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2018,
+"yt": "QR33NrbOUgE"
+},
 "lo que en nosotros calla": {
 "dr": "Carmen Castillo",
 "du": 100,
@@ -20482,6 +20641,16 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 2023
+},
+"perfectly loose soul dance in japan 2027": {
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tried": "2026-12-16",
+"v": 4
 },
 "persona": {
 "bd": "/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg",
@@ -31075,6 +31244,37 @@
 "tried": "2026-11-09",
 "v": 4,
 "yr": 2026
+},
+"your name 2016": {
+"bd": "/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+"ca": "Ryunosuke Kamiki, Mone Kamishiraishi, Ryo Narita, Aoi Yuki",
+"dr": "Makoto Shinkai",
+"du": 106,
+"gn": [
+"Animation",
+"Romance",
+"Drama"
+],
+"im": "tt5311514",
+"lg": [
+"ja"
+],
+"ol": "ja",
+"pp": "/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+"rt": 8.5,
+"sf": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other.",
+"sy": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 372058,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2016,
+"yt": "TYku4P7MHdo"
 },
 "youri": {
 "bd": "/jrlbaLXB5nzT2TTN8rzrGixnhUi.jpg",

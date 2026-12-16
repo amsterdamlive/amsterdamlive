@@ -285,19 +285,6 @@
 "t": "Opus Kink",
 "u": "https://www.paradiso.nl/en/program/opus-kink/2876931"
 },
-"2877121": {
-"chk": "2026-12-16",
-"d": "2026-12-04",
-"en": "2026-12-04T20:30:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 1,
-"st": "2026-12-04T18:30:00+01:00",
-"status": "EventScheduled",
-"t": "Joël Domingos + Massi",
-"u": "https://www.paradiso.nl/en/program/joel-domingos/2877121"
-},
 "2877137": {
 "chk": "2026-11-29",
 "d": "2027-02-14",
@@ -584,6 +571,19 @@
 "t": "Benny Sings + Helena Casella",
 "u": "https://www.paradiso.nl/en/program/benny-sings/2892760"
 },
+"2892764": {
+"chk": "2026-12-16",
+"d": "2026-12-15",
+"en": "2026-12-15T21:30:00+01:00",
+"loc": "De Duif",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-12-15T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Luka Bloom",
+"u": "https://www.paradiso.nl/en/program/luka-bloom/2892764"
+},
 "2892768": {
 "chk": "2026-11-29",
 "d": "2027-01-09",
@@ -739,6 +739,19 @@
 "status": "EventPostponed",
 "t": "Gerson Main",
 "u": "https://www.paradiso.nl/en/program/gerson-main/2896689"
+},
+"2896693": {
+"chk": "2026-12-16",
+"d": "2026-12-15",
+"en": "2026-12-15T20:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-12-15T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Ibeyi + Parsa Sabet",
+"u": "https://www.paradiso.nl/en/program/ibeyi/2896693"
 },
 "2896797": {
 "chk": "2026-11-29",
@@ -1012,19 +1025,6 @@
 "status": "EventScheduled",
 "t": "Dubioza Kolektiv",
 "u": "https://www.paradiso.nl/en/program/dubioza-kolektiv/2908030"
-},
-"2908360": {
-"chk": "2026-12-16",
-"d": "2026-12-04",
-"en": "2026-12-04T23:00:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-12-04T21:00:00+01:00",
-"status": "EventScheduled",
-"t": "Downtown Boys",
-"u": "https://www.paradiso.nl/en/program/downtown-boys/2908360"
 },
 "2908455": {
 "chk": "2026-11-29",
@@ -2287,19 +2287,6 @@
 "t": "54 Ultra + feel trip",
 "u": "https://www.paradiso.nl/en/program/54-ultra/2935118"
 },
-"2935881": {
-"chk": "2026-12-16",
-"d": "2026-12-04",
-"en": "2026-12-05T00:59:00+01:00",
-"loc": "Parallel",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-12-04T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "Riria",
-"u": "https://www.paradiso.nl/en/program/riria-parallel/2935881"
-},
 "2935972": {
 "chk": "2026-11-29",
 "d": "2027-02-23",
@@ -2559,19 +2546,6 @@
 "status": "EventScheduled",
 "t": "Dressed Like Boys",
 "u": "https://www.paradiso.nl/en/program/dressed-like-boys/2939887"
-},
-"2940689": {
-"chk": "2026-12-16",
-"d": "2026-12-04",
-"en": "2026-12-05T00:59:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 0,
-"st": "2026-12-04T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "Mama Africa",
-"u": "https://www.paradiso.nl/en/program/mama-africa/2940689"
 },
 "2940733": {
 "chk": "2026-11-29",
@@ -3431,6 +3405,19 @@
 "t": "Irwans RnB Singalong",
 "u": "https://www.paradiso.nl/en/program/irwans-rnb-singalong/2945690"
 },
+"2946315": {
+"chk": "2026-12-16",
+"d": "2026-12-15",
+"en": "2026-12-15T21:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-12-15T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "La Época - Asalto Navideño",
+"u": "https://www.paradiso.nl/en/program/la-epoca-all-stars-asalto-navideno/2946315"
+},
 "2946589": {
 "chk": "2026-11-29",
 "d": "2027-09-08",
@@ -4158,19 +4145,6 @@
 "status": "EventScheduled",
 "t": "BirdPen",
 "u": "https://www.paradiso.nl/en/program/birdpen/2951344"
-},
-"2951375": {
-"chk": "2026-12-16",
-"d": "2026-12-04",
-"en": "2026-12-04T21:00:00+01:00",
-"loc": "Tolhuistuin",
-"p": null,
-"room": null,
-"so": 1,
-"st": "2026-12-04T19:00:00+01:00",
-"status": "EventScheduled",
-"t": "James Vincent McMorrow + Remme",
-"u": "https://www.paradiso.nl/en/program/james-vincent-mcmorrow/2951375"
 },
 "2951380": {
 "chk": "2026-11-29",
@@ -5888,6 +5862,32 @@
 "t": "DAY 16",
 "u": "https://www.paradiso.nl/en/program/day16-parallel/2962528"
 },
+"2962532": {
+"chk": "2026-12-16",
+"d": "2026-12-15",
+"en": "2026-12-15T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": null,
+"so": 0,
+"st": "2026-12-15T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Soundworks Eindpresentatie",
+"u": "https://www.paradiso.nl/en/program/soundworks-eindpresentatie/2962532"
+},
+"2962564": {
+"chk": "2026-12-16",
+"d": "2027-07-10",
+"en": "2027-07-10T13:00:00+02:00",
+"loc": "Ruigoord",
+"p": "€35",
+"room": null,
+"so": 0,
+"st": "2027-07-10T11:00:00+02:00",
+"status": "EventScheduled",
+"t": "A Field Trip to the Cosmos",
+"u": "https://www.paradiso.nl/en/program/fieldtrip-to-the-cosmos/2962564"
+},
 "2962834": {
 "chk": "2026-12-12",
 "d": "2027-01-14",
@@ -5927,6 +5927,19 @@
 "t": "Judith Hill",
 "u": "https://www.paradiso.nl/en/program/judith-hill/2962962"
 },
+"2962968": {
+"chk": "2026-12-16",
+"d": "2027-04-07",
+"en": "2027-04-07T20:30:00+02:00",
+"loc": "Tolhuistuin",
+"p": "€26,70",
+"room": null,
+"so": 0,
+"st": "2027-04-07T18:30:00+02:00",
+"status": "EventScheduled",
+"t": "daoud",
+"u": "https://www.paradiso.nl/en/program/daoud/2962968"
+},
 "2962998": {
 "chk": "2026-12-15",
 "d": "2027-01-23",
@@ -5939,6 +5952,19 @@
 "status": "EventScheduled",
 "t": "Super-Sonic Series",
 "u": "https://www.paradiso.nl/en/program/super-sonic-series/2962998"
+},
+"2963002": {
+"chk": "2026-12-16",
+"d": "2027-02-25",
+"en": "2027-02-25T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "€20,20 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-02-25T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Master Wen",
+"u": "https://www.paradiso.nl/en/program/master-wen/2963002"
 },
 "2963023": {
 "chk": "2026-12-12",
@@ -5953,6 +5979,19 @@
 "t": "Stem op een Vrouw presenteert: Feministische Politiek",
 "u": "https://www.paradiso.nl/en/program/stem-op-een-vrouw-presenteert-feministische-politiek/2963023"
 },
+"2963720": {
+"chk": "2026-12-16",
+"d": "2027-03-04",
+"en": "2027-03-04T21:00:00+01:00",
+"loc": "Paradiso",
+"p": "€37,30",
+"room": "Main Hall",
+"so": 0,
+"st": "2027-03-04T19:00:00+01:00",
+"status": "EventScheduled",
+"t": "Klangphonics",
+"u": "https://www.paradiso.nl/en/program/klangphonics/2963720"
+},
 "2964153": {
 "chk": "2026-12-15",
 "d": "2027-08-17",
@@ -5965,6 +6004,19 @@
 "status": "EventScheduled",
 "t": "Mike Love",
 "u": "https://www.paradiso.nl/en/program/mike-love/2964153"
+},
+"2964368": {
+"chk": "2026-12-16",
+"d": "2027-02-20",
+"en": "2027-02-20T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "€14 + membership",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2027-02-20T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "STEVE",
+"u": "https://www.paradiso.nl/en/program/steve/2964368"
 },
 "2964458": {
 "chk": "2026-12-15",
