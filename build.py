@@ -495,7 +495,7 @@ def merge_same_night(events):
         if not best:
             by_day.setdefault(e["d"], []).append(e); continue
         gone.add(i); n += 1
-        for f in ("h", "eh", "p", "pd", "b", "ed"):
+        for f in ("h", "eh", "p", "pd", "b", "x", "ed"):
             if e.get(f) and not best.get(f) and not (f == "eh" and best.get("h") and e.get("h") != best.get("h")): best[f] = e[f]
         for f in ("nl", "ef", "fest"):
             if e.get(f) and not best.get(f): best[f] = e[f]
@@ -742,6 +742,11 @@ def main():
     import geo
     looked = geo.enrich(events)
     events = merge_same_night(events)
+    try:                                             # a short description from each event's own page, read once (blurbs.json)
+        import blurbs
+        st = blurbs.fill(events, today)
+        print(f"  descriptions: {st['applied']} of {st['wanted']} events without one, {st['read']} pages read")
+    except Exception as ex: print(f"  !! descriptions skipped ({ex})")
     src = {k: {"name": n, "url": u, "agg": k in AGG, **({"note": NOTES[k]} if k in NOTES else {})} for k, (n, u) in SOURCES.items()}
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     json.dump({"updated": stamp, "events": events, "sources": src}, open(os.path.join(out, "events.json"), "w"),

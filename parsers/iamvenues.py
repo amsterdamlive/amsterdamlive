@@ -124,7 +124,7 @@ def _title(html, venue):
 
 def parse_venue(key, pages, today):
     """One event per date in the next HORIZON days."""
-    import iamsterdam
+    import blurbs, iamsterdam
     _path, venue, addr, agenda = VENUES[key]
     end = today + datetime.timedelta(days=HORIZON)
     out = []
@@ -150,6 +150,8 @@ def parse_venue(key, pages, today):
             if a.strftime("%H:%M") != "00:00": e["h"] = a.strftime("%H:%M")
             if b > a and b.date() == a.date() and b.strftime("%H:%M") not in ("23:59", e.get("h")): e["eh"] = b.strftime("%H:%M")
             if price: e["p"] = price
+            x = blurbs.tidy(blurbs.meta(html))        # the venue's own page often refuses us; this one has the text
+            if x: e["x"] = x
             if d["sold"]: e["so"] = True
             if "dutchlanguage" in d["tags"]: e["nl"] = 1
             out.append(e)

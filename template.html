@@ -1263,6 +1263,12 @@ body.mapopen #totop{display:none}
 .apn .amap .nm{font-size:11px}
 .apn .amap text.n{font-size:22px}
 .zd.many .zdh .syn{padding-right:34px}
+.dsc{display:flex;align-items:baseline;gap:8px;min-width:0}
+.dsc p.bl{min-width:0}
+.dsc .dsc-m{flex:none;background:none;border:0;padding:4px 0;margin:-4px 0;font:800 12px var(--body);color:var(--ink);text-decoration:underline;cursor:pointer}
+.dsc.all .dsc-m{display:none}
+.dsc.open{flex-wrap:wrap;row-gap:4px}
+.dsc.open p.bl{flex-basis:100%;max-width:100%;white-space:normal;overflow:visible}
 </style>
 <script data-goatcounter="https://amsterdamlive.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -1562,7 +1568,7 @@ function passes(e){
   if(state.price!==null){ const lo=lowPrice(myPrice(e)[0]); if(lo!==null && lo>state.price) return false; }   // events with no price stay in the list
   if(state.venues.size && !state.venues.has(e.v)) return false;
   if(state.areas.size && !state.areas.has(e.ar||"")) return false;
-  if(state.q){ const q=state.q.toLowerCase(); if(!(e.t+" "+e.v+" "+(e.b||"")+" "+e.c+" "+(e.lb||"")).toLowerCase().includes(q)) return false; }
+  if(state.q){ const q=state.q.toLowerCase(); if(!(e.t+" "+e.v+" "+(e.b||"")+" "+(e.x||"")+" "+e.c+" "+(e.lb||"")).toLowerCase().includes(q)) return false; }
   return true;
 }
 const tagFor = e => {
@@ -1658,7 +1664,7 @@ function amsToUtc(dateIso, hm){
 const z = d => d.toISOString().slice(0,19)+"Z";
 function calUrl(e){
   const src=SOURCES[e.s];
-  const desc=[e.b, e.p?`Price: ${e.p}`:"", `More info: ${e.u||src?.url||""}`].filter(Boolean).join("\n");
+  const desc=[e.b||e.x, e.p?`Price: ${e.p}`:"", `More info: ${e.u||src?.url||""}`].filter(Boolean).join("\n");
   const p=new URLSearchParams({subject:e.t, location:e.v?`${e.v}, Amsterdam`:"Amsterdam", description:desc, reminder:"60"});
   if(e.h && !span(e)){
     const s=amsToUtc(e.d,e.h);
@@ -1709,9 +1715,18 @@ function lineup(e){   // RA's line-up, one name each
   if(e.s!=="ra" || !e.b) return [];
   return e.b.split(/\s*(?:,|&|\+|\bb2b\b|·)\s*/i).map(x=>x.trim()).filter(x=>x && x.length<40 && !/^(tba|tbc|more|and more|\+?\d+ more|hosted by.*)$/i.test(x));
 }
+function descH(e){   // one line of description; "more" opens the rest
+  const d=e.b||e.x; if(!d) return "";
+  return `<div class="dsc"><p class="bl">${esc(d)}</p><button type="button" class="dsc-m" aria-expanded="false">more</button></div>`;
+}
+// no "more" where the whole line already shows; measured whenever a line appears or changes size
+const descSize=new ResizeObserver(list=>list.forEach(({target:p})=>{ const d=p.parentElement; if(p.clientWidth&&!d.classList.contains('open')) d.classList.toggle('all', p.scrollWidth<=p.clientWidth); }));
+new MutationObserver(()=>document.querySelectorAll('.dsc p.bl:not([data-fit])').forEach(p=>{ p.dataset.fit=1; descSize.observe(p); })).observe(document.body,{childList:true,subtree:true});
+document.addEventListener("click",ev=>{ const b=ev.target.closest&&ev.target.closest('.dsc .dsc-m'); if(!b) return;
+  const open=b.parentElement.classList.toggle('open'); b.textContent=open?"less":"more"; b.setAttribute('aria-expanded',open); });
 function luH(e){
   const names=lineup(e);
-  if(!names.length) return e.b?`<p class="bl">${esc(e.b)}</p>`:"";
+  if(!names.length) return descH(e);
   return `<p class="lu">${names.map(n=>`<span class="ln">${esc(n)}</span>`).join("")}</p>`;
 }
 function rowEv(e){
@@ -1730,7 +1745,7 @@ function leftText(e){
 }
 function rowX(e,ws,opens){
   const i=VISIBLE.push(e)-1; const src=SOURCES[e.s]; const on=ws.has(keyOf(e)); const [tl,tc]=tagFor(e); const [pt,,pc]=priceBits(e);
-  return `<div class="ev xr st" style="--tc:${tc}"><div class="xd"><small>${opens?"from":"until"}</small>${fmt(opens?e.d:e.ed)}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a><p><span class="ty" style="color:${tc}">${esc(tl)}</span><span class="sep">·</span>${venueLink(e.v)}${e.ar?'<span class="sep">·</span>'+esc(e.ar):""}<span class="sep">·</span>${esc(leftText(e))}</p></div><div class="pr${pc}">${pt?esc(pt):""}</div><button class="act want${on?" saved":""}" data-i="${i}">${wantLabel(on)}</button></div>`;
+  return `<div class="ev xr st" style="--tc:${tc}"><div class="xd"><small>${opens?"from":"until"}</small>${fmt(opens?e.d:e.ed)}</div><div class="mid"><a class="tt" href="${esc(e.u||src?.url||"#")}" target="_blank" rel="noopener">${esc(e.t)}</a><p><span class="ty" style="color:${tc}">${esc(tl)}</span><span class="sep">·</span>${venueLink(e.v)}${e.ar?'<span class="sep">·</span>'+esc(e.ar):""}<span class="sep">·</span>${esc(leftText(e))}</p>${descH(e)}</div><div class="pr${pc}">${pt?esc(pt):""}</div><button class="act want${on?" saved":""}" data-i="${i}">${wantLabel(on)}</button></div>`;
 }
 
 /* ---------- Agenda ---------- */

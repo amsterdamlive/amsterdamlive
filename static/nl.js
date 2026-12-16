@@ -20,6 +20,7 @@
 
   /* Exact text: English on the left, Dutch on the right. */
   var T = {
+    'more': 'meer', 'less': 'minder',
  "About": "Over",
  "Agenda": "Agenda",
  "Cinema": "Bioscoop",

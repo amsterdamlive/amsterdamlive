@@ -116,6 +116,7 @@ jobs:
           DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
           FILMMETA_MAX: ${{ (steps.mode.outputs.fast == 'true' || steps.mode.outputs.quick == 'true') && '0' || '500' }}
           PAGE_PRICES_MAX: ${{ (steps.mode.outputs.fast == 'true' || steps.mode.outputs.quick == 'true') && '0' || '500' }}
+          BLURBS_MAX: ${{ (steps.mode.outputs.fast == 'true' || steps.mode.outputs.quick == 'true') && '0' || '400' }}
           QUICK_REFRESH: ${{ steps.mode.outputs.quick == 'true' && '1' || '' }}
         run: |
           OWNER="${GITHUB_REPOSITORY_OWNER,,}"
@@ -131,6 +132,7 @@ jobs:
           [ -f paradiso_cache.json ] && git add paradiso_cache.json || true
           [ -f filmmeta.json ] && git add filmmeta.json || true
           [ -f translations.json ] && git add translations.json || true
+          [ -f blurbs.json ] && git add blurbs.json || true
           if ! git diff --cached --quiet; then
             git config user.name "agenda-bot"
             git config user.email "agenda-bot@users.noreply.github.com"
