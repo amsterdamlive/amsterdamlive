@@ -11,11 +11,6 @@
 "none": true,
 "chk": "2026-12-13"
 },
-"https://hipsy.nl/event/225977-cacao-ecstatic-dance-samaya-": {
-"h": "18:00",
-"eh": "23:00",
-"chk": "2026-10-16"
-},
 "https://hipsy.nl/event/225986-morning-ecstatic-dance-potluck-tobi": {
 "h": "10:00",
 "eh": "15:00",
@@ -25,11 +20,6 @@
 "h": "18:00",
 "eh": "22:00",
 "chk": "2026-10-18"
-},
-"https://hipsy.nl/event/255375-morning-ecstatic-dance-potluck-b-art": {
-"h": "10:00",
-"eh": "15:00",
-"chk": "2026-10-16"
 },
 "https://hipsy.nl/event/255377-ecstatic-dance-jethro": {
 "h": "18:00",
@@ -429,7 +419,7 @@
 },
 "https://parallel.am/programme/twofaced": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://parallel.am/programme/ziongate-x-moonshine": {
 "none": true,
@@ -737,7 +727,7 @@
 },
 "https://tolhuistuin.nl/en/events/care-pop-up-expo": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/chanel-beads?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:30",
@@ -854,35 +844,35 @@
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2": {
 "none": true,
-"chk": "2026-12-09"
+"chk": "2026-12-16"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -3436,14 +3426,6 @@
 }
 },
 "chk": "2026-10-30"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/haute-and-freddy": {
-"dates": {
-"2026-11-08": {
-"h": "20:00"
-}
-},
-"chk": "2026-10-16"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/heylucas": {
 "dates": {

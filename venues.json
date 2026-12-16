@@ -3694,7 +3694,7 @@
 },
 "Hotel Jakarta Amsterdam by westcord": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "Hothead Bookshop": {
 "lat": 52.36734,
@@ -6831,6 +6831,12 @@
 "Stretch and Fold": {
 "skip": true,
 "q": "not found"
+},
+"Studio 3": {
+"lat": 52.36072,
+"lon": 4.89326,
+"q": "name",
+"area": "Centrum"
 },
 "Studio 508": {
 "lat": 52.33138,
