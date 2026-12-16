@@ -2706,7 +2706,7 @@ document.querySelector("nav.tabs").addEventListener("click",ev=>{
   if(scrollY>40){ ev.stopPropagation(); goTop(); }
 },true);
 
-/* anonymous counts (GoatCounter): which features get used. No cookies, nothing about the person */
+/* anonymous visit counts (GoatCounter): which features get used. No cookies, nothing about the person */
 function gc(n){ try{ window.goatcounter?.count?.({path:n,title:n,event:true}); }catch(_){} }
 document.addEventListener("click",ev=>{
   const t=ev.target.closest('button[role="tab"],button[data-a="ag.view"],button[data-a="ex.mode"],button.want,a[target="_blank"]'); if(!t) return;
