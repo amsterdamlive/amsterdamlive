@@ -2695,11 +2695,12 @@ const goTop=()=>scrollTo({top:0,behavior:calm.matches?"auto":"smooth"});
 
 /* back to top: shows once you have scrolled down */
 const up=document.createElement("button"); up.id="totop"; up.type="button"; up.setAttribute("aria-label","Back to top"); up.innerHTML=UP; up.onclick=goTop; document.body.appendChild(up);
-/* tap the open tab again to go back to the top; on the Agenda map it goes back to the list first */
+/* tap the open tab again to go back to the top; on the Agenda or Exhibitions map it goes back to the list first */
 document.querySelector("nav.tabs").addEventListener("click",ev=>{
   const b=ev.target.closest('button[role="tab"]');
   if(!b||b.getAttribute("aria-selected")!=="true") return;
   if(b.id==="tab-agenda"&&state.view==="map"){ ev.stopPropagation(); ACT["ag.view"]("list"); if(scrollY>40) goTop(); return; }
+  if(b.id==="tab-exh"&&exState.map&&exState.view!=="mine"){ ev.stopPropagation(); ACT["ex.mode"]("list"); if(scrollY>40) goTop(); return; }
   if(scrollY>40){ ev.stopPropagation(); goTop(); }
 },true);
 
