@@ -3131,6 +3131,15 @@
 "eh": "15:30",
 "chk": "2026-11-27"
 },
+"https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/archief-challenge": {
+"dates": {
+"2026-12-22": {
+"h": "13:00",
+"eh": "14:00"
+}
+},
+"chk": "2026-12-16"
+},
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/proefles-programmeren-robots-en-lego-voor-kinderen": {
 "dates": {
 "2026-12-12": {
