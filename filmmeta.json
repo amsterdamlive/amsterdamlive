@@ -838,6 +838,11 @@
 "st": "https://www.ketelhuis.nl/wp-content/uploads/2025/11/Hoe-lees-ik-een-film-lidewijde-paris.jpg",
 "tried": "2026-12-11"
 },
+"https://www.ketelhuis.nl/films/to-hold-a-mountain-film-soep/": {
+"d": "Elke zomer brengen Gara en de dertien-jarige Nada door op de uitgestrekte graslanden van het Sinjajevina-plateau in Montenegro. Te paard trekken ze door de indrukwekkende hooglanden, waar ze schapen en koeien hoeden, kaas maken, en in nauwe verbondenheid samenleven met de berg die ze ‘Moeder’ noemen. Wanneer de Montenegrijnse regering plannen aankondigt voor de aanleg […]",
+"st": "https://www.ketelhuis.nl/wp-content/uploads/2026/12/To-Hold-A-Mountain_st_5_jpg_sd-high.jpg",
+"tried": "2026-12-16"
+},
 "https://www.melkweg.nl/en/agenda/3x3-eyes-1991-12-12-2026": {
 "tried": "2026-12-09"
 },
@@ -21766,6 +21771,35 @@
 "yr": 2026,
 "yt": "oWofWD4gdbE"
 },
+"rehearsals for a revolution 2026": {
+"bd": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+"ca": "Pegah Ahangarani, Jamshid Ahangarani, Manijeh Hekmat",
+"dr": "Pegah Ahangarani",
+"du": 101,
+"gn": [
+"Documentary"
+],
+"im": "tt41593500",
+"lg": [
+"en",
+"fa"
+],
+"ol": "fa",
+"pp": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+"sf": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+"sy": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 1666864,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2026,
+"yt": "oWofWD4gdbE"
+},
 "reporters 1981 tapis rouge classiques x de uitkijk": {
 "dr": "Raymond Depardon",
 "du": 97,
@@ -28870,6 +28904,33 @@
 "tmdb": true,
 "tmid": 1596276,
 "tried": "2026-12-08",
+"v": 4,
+"yr": 2026
+},
+"to hold a mountain film soep": {
+"bd": "/fgTEyr4hpdEXdsnzZOssqQtipTj.jpg",
+"ca": "Mileva Gara Jovanović, Nada Stanišić",
+"dr": "Biljana Tutorov, Petar Glomazić",
+"du": 103,
+"gn": [
+"Documentary"
+],
+"im": "tt39150043",
+"lg": [
+"sr"
+],
+"ol": "sr",
+"pp": "/AoJILnMDlzP2JfYqAaH7RLPg3uG.jpg",
+"sf": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that shattered their family.",
+"sy": "In the remote highlands of Montenegro, a shepherd mother and daughter proudly defend their ancestral mountain from the threat of becoming a NATO military training ground, stirring memories of the violence that…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 1596276,
+"tried": "2026-12-16",
 "v": 4,
 "yr": 2026
 },

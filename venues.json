@@ -1415,6 +1415,12 @@
 "q": "addr",
 "area": "Oost"
 },
+"Cafe Quelle": {
+"lat": 52.36185,
+"lon": 4.86475,
+"q": "addr",
+"area": "West"
+},
 "Cafe Restaurant De Bazel": {
 "lat": 52.36484,
 "lon": 4.89249,
@@ -3522,6 +3528,9 @@
 "q": "name",
 "area": "Centrum"
 },
+"Heroes Music Bar, Zaandam": {
+"skip": true
+},
 "Hertspieghelplein": {
 "lat": 52.38153,
 "lon": 4.85135,
@@ -3910,6 +3919,12 @@
 "lon": 4.85046,
 "q": "addr",
 "area": "West"
+},
+"IVKO School": {
+"lat": 52.35097,
+"lon": 4.87035,
+"q": "name",
+"area": "Zuid"
 },
 "If I can’t dance, I don’t want to be part of your revolution": {
 "skip": true,
@@ -5610,6 +5625,12 @@
 "q": "addr",
 "area": "Oost"
 },
+"Parochiecentrum de Boom": {
+"lat": 52.29619,
+"lon": 4.95879,
+"q": "name",
+"area": "Zuidoost"
+},
 "Pastai Restaurant": {
 "lat": 52.36264,
 "lon": 4.86387,
@@ -7275,6 +7296,10 @@
 "lon": 4.91071,
 "q": "name",
 "area": "Noord"
+},
+"The Data Lawyers": {
+"skip": true,
+"q": "not found"
 },
 "The Dolphins Coffeeshop": {
 "lat": 52.36562,

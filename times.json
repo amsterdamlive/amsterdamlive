@@ -2615,6 +2615,11 @@
 "eh": "00:00",
 "chk": "2026-12-15"
 },
+"https://www.amsterdamalternative.nl/agenda/23829/panic-badger-live": {
+"h": "20:00",
+"eh": "22:30",
+"chk": "2026-12-16"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
