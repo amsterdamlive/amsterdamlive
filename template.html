@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Amsterdam Live</title>
+<script>/* language: English by default, Dutch with ?lang=nl or once chosen (nl.js does the swap) */(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}var m=location.search.match(/[?&]lang=(nl|en)\b/);if(m){l=m[1];try{localStorage.setItem('lang',l)}catch(e){}}window.LANG=l==='nl'?'nl':'en';window.langLink=function(box){if(!box||box.querySelector('.lgl'))return;var nl=LANG==='nl',a=document.createElement('a'),q=location.search.replace(/[?&]lang=(nl|en)\b/,'').replace(/^&/,'?');a.className='lgl';if(!document.getElementById('lgls')){var st=document.createElement('style');st.id='lgls';st.textContent='.flag .lgl{font:700 11px/1 Archivo,system-ui,sans-serif;letter-spacing:.08em;color:#9a948c;border:1px solid #4a4642;border-radius:3px;padding:4px 5px;text-decoration:none}.flag .lgl:hover{color:#fff}@media(max-width:520px){.flag .lgl{font-size:9px;border:0;padding:0;margin-right:-4px}}';document.head.appendChild(st)}a.href=(q?q+'&':'?')+'lang='+(nl?'en':'nl')+location.hash;a.onclick=function(){a.href=(q?q+'&':'?')+'lang='+(nl?'en':'nl')+location.hash};a.textContent=nl?'EN':'NL';a.lang=nl?'en':'nl';a.setAttribute('aria-label',nl?'Switch to English':'Nederlandse versie');a.setAttribute('data-notr','');box.insertBefore(a,box.firstChild)};if(LANG==='nl'){document.documentElement.lang='nl';document.write('<script src="nl.js"><\/script>')}})()</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -2912,7 +2913,7 @@ function venueLinks(){
     if(rest.length) frag.appendChild(document.createTextNode(' · '+rest.join(' · ')));
     n.replaceWith(frag); });
 }
-function foot(){ const bs=$('.flag .bs'); if(bs&&!bs.querySelector('.abt')){const a=document.createElement('a');a.href='about.html';a.className='abt';a.textContent='About';const xs=bs.querySelector('.xs'); const w=document.createElement('span'); w.className='bsr'; xs.replaceWith(w); w.append(a,xs);} const fr=$('.foot .fr'); if(fr&&!fr.querySelector('.about')){const a=document.createElement('a');a.href='about.html';a.className='about';a.textContent='About';fr.prepend(a);} }
+function foot(){ const bs=$('.flag .bs'); if(bs&&!bs.querySelector('.abt')){const a=document.createElement('a');a.href='about.html';a.className='abt';a.textContent='About';const xs=bs.querySelector('.xs'); const w=document.createElement('span'); w.className='bsr'; xs.replaceWith(w); w.append(a,xs);} { const w=$('.flag .bsr'); if(w&&window.langLink&&!w.querySelector('.lgl')){ langLink(w); } } const fr=$('.foot .fr'); if(fr&&!fr.querySelector('.about')){const a=document.createElement('a');a.href='about.html';a.className='about';a.textContent='About';fr.prepend(a);} }
 fetch('events.json').then(r=>r.json()).then(D=>{ const ev=D.events||D; const t=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10); VC={}; ev.forEach(e=>{ if(e.c!=='film'&&e.v&&(e.ed||e.d)>=t&&e.d<=new Date(Date.now()+28*864e5).toISOString().slice(0,10)) VC[e.v]=(VC[e.v]||0)+1; }); calm(); }).catch(()=>{});
 
 // ---------- welcome card and tour (V2) ----------
@@ -2983,7 +2984,7 @@ function welcome(){
   setTimeout(()=>w.querySelector('.go').focus(),50);
 }
 window.__welcome=welcome;
-setTimeout(()=>{ let seen=false; try{seen=localStorage.getItem('tour1')}catch(e){} if(!seen&&!/^#(sources|about|tour)/.test(location.hash)&&!location.search){ welcome(); } },1400);
+setTimeout(()=>{ let seen=false; try{seen=localStorage.getItem('tour1')}catch(e){} if(!seen&&!/^#(sources|about|tour)/.test(location.hash)&&!location.search.replace(/[?&]lang=(nl|en)\b/,'')){ welcome(); } },1400);
 })();
 
 function guideTab(k){ if(k==='src'){ if(document.getElementById('view-src').hidden) document.getElementById('srclink').click(); return; } if(k==='agenda'&&!document.getElementById('view-src').hidden){document.getElementById('tab-agenda').click();return;} const b=document.getElementById(k==='cin'?'tab-cin':k==='exh'?'tab-exh':'tab-agenda'); if(b&&b.getAttribute('aria-selected')!=='true') b.click(); }
