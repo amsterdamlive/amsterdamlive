@@ -8,7 +8,7 @@ import asyncio, json, os, re, subprocess, collections, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "_data", "probe", "pages")
-LIVE = "https://amsterdamlive.github.io/amsterdamlive/events.json"
+LIVE = "https://amsterdamlive.github.io/events.json"
 PER_SOURCE = 4
 SKIP = {"ade"}
 
