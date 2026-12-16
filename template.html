@@ -1263,6 +1263,7 @@ body.mapopen #totop{display:none}
 .apn .amap text.n{font-size:22px}
 .zd.many .zdh .syn{padding-right:34px}
 </style>
+<script data-goatcounter="https://amsterdamlive.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -1911,7 +1912,8 @@ function mapShell(){
   wrap.addEventListener("click",onMapBtn);
   m.list.addEventListener("mouseover",e=>{ const li=e.target.closest("li[data-i]"); setHot(li?MV.marks[+li.dataset.i]:MV.focus); });
   m.list.addEventListener("mouseleave",()=>setHot(MV.focus));
-  m.box.addEventListener("pointerdown",()=>{ if(MV.map) MV.map.scrollZoom.enable(); },{once:true});   // the wheel scrolls the page until you click the map
+  m.box.addEventListener("pointerdown",()=>{ if(MV.map) MV.map.scrollZoom.enable(); },{once:true});
+  m.box.addEventListener("wheel",e=>{ if(e.ctrlKey&&MV.map) MV.map.scrollZoom.enable(); },{capture:true,passive:true});   // a trackpad pinch zooms the map at once   // the wheel scrolls the page until you click the map
   sheetDrag(m);
   return m;
 }
@@ -2702,6 +2704,16 @@ document.querySelector("nav.tabs").addEventListener("click",ev=>{
   if(b.id==="tab-agenda"&&state.view==="map"){ ev.stopPropagation(); ACT["ag.view"]("list"); if(scrollY>40) goTop(); return; }
   if(b.id==="tab-exh"&&exState.map&&exState.view!=="mine"){ ev.stopPropagation(); ACT["ex.mode"]("list"); if(scrollY>40) goTop(); return; }
   if(scrollY>40){ ev.stopPropagation(); goTop(); }
+},true);
+
+/* anonymous counts (GoatCounter): which features get used. No cookies, nothing about the person */
+function gc(n){ try{ window.goatcounter?.count?.({path:n,title:n,event:true}); }catch(_){} }
+document.addEventListener("click",ev=>{
+  const t=ev.target.closest('button[role="tab"],button[data-a="ag.view"],button[data-a="ex.mode"],button.want,a[target="_blank"]'); if(!t) return;
+  if(t.matches('button[role="tab"]')){ if(t.getAttribute("aria-selected")!=="true") gc("tab-"+t.id.slice(4)); return; }
+  if(t.matches("button.want")){ if(!t.classList.contains("saved")) gc("mylist-add"); return; }
+  if(t.matches("button[data-a]")){ const v=t.dataset.v; if(v==="map") gc("map-open-"+(t.dataset.a==="ag.view"?"agenda":"exh")); else if(v==="mine") gc("mylist-open"); return; }
+  if(/^https?:/.test(t.href)&&!t.href.includes(location.host)) gc("event-link-"+(CUR||"page"));
 },true);
 
 /* a short label in the middle of the screen when the day changes */
