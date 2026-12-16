@@ -21738,21 +21738,33 @@
 "yr": 2026
 },
 "rehearsals for a revolution": {
+"bd": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+"ca": "Pegah Ahangarani, Jamshid Ahangarani, Manijeh Hekmat",
 "dr": "Pegah Ahangarani",
 "du": 101,
 "gn": [
 "Documentary"
 ],
+"im": "tt41593500",
 "lg": [
 "en",
 "fa"
 ],
+"ol": "fa",
+"pp": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+"sf": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
 "sy": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and…",
 "tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
 "tmdb": true,
-"tried": "2026-11-12",
+"tmid": 1666864,
+"tried": "2026-12-16",
 "v": 4,
-"yr": 2026
+"yr": 2026,
+"yt": "oWofWD4gdbE"
 },
 "reporters 1981 tapis rouge classiques x de uitkijk": {
 "dr": "Raymond Depardon",
@@ -28189,6 +28201,35 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 1998
+},
+"the tuba thieves": {
+"bd": "/8AfD24rEOwZ1kCdXwtIOJYVNnoy.jpg",
+"ca": "Nyeisha Prince, Russell Harvard, Geovanny Marroquin, Warren Snipe",
+"dr": "Alison O'Daniel",
+"du": 92,
+"gn": [
+"Documentary",
+"Drama"
+],
+"im": "tt7741736",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/2GVf5xMRp8CVWi6me0X56RueVlv.jpg",
+"sf": "A spate of robberies in Southern California schools had an oddly specific target: tubas. In this work of creative nonfiction, d/Deaf first-time feature director Alison O’Daniel presents the impact of these crimes from an unexpected angle. The film unfolds mimicking a game of telephone, where sound’s feeble transmissibility is proven as the story bends and weaves to human interpretation and miscommunication. The result is a stunning contribution to cinematic language. O’Daniel has developed a syntax of deafness that offers a complex, overlaid, surprising new texture, which offers a dimensional experience of deafness and reorients the audience auditorily in an unfamiliar and exhilarating way.",
+"sy": "A spate of robberies in Southern California schools had an oddly specific target: tubas. In this work of creative nonfiction, d/Deaf first-time feature director Alison O’Daniel presents the impact of these…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 692639,
+"tried": "2026-12-16",
+"v": 4,
+"yr": 2024,
+"yt": "NWOTqGQoZvQ"
 },
 "the uprising": {
 "dr": "Paul Greengrass",

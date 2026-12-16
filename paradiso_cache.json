@@ -64,6 +64,19 @@
 "t": "Mansur Brown",
 "u": "https://www.paradiso.nl/en/program/mansur-brown/2822089"
 },
+"2830365": {
+"chk": "2026-12-16",
+"d": "2026-12-07",
+"en": "2026-12-07T21:30:00+01:00",
+"loc": "Bitterzoet",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-12-07T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Kids With Buns",
+"u": "https://www.paradiso.nl/en/program/kids-with-buns/2830365"
+},
 "2837590": {
 "chk": "2026-11-29",
 "d": "2027-01-13",
@@ -102,6 +115,19 @@
 "status": "EventScheduled",
 "t": "Michael Prins + DEHAZE",
 "u": "https://www.paradiso.nl/en/program/michael-prins/2847418"
+},
+"2853007": {
+"chk": "2026-12-16",
+"d": "2026-12-07",
+"en": "2026-12-07T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-12-07T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Bente + Brittneysgat",
+"u": "https://www.paradiso.nl/en/program/bente/2853007"
 },
 "2853012": {
 "chk": "2026-12-13",
@@ -209,7 +235,16 @@
 },
 "2876931": {
 "chk": "2026-12-16",
-"d": "0000"
+"d": "2026-12-09",
+"en": "2026-12-09T22:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-12-09T20:30:00+01:00",
+"status": "EventScheduled",
+"t": "Opus Kink",
+"u": "https://www.paradiso.nl/en/program/opus-kink/2876931"
 },
 "2877137": {
 "chk": "2026-11-29",
@@ -341,6 +376,19 @@
 "t": "Michelle David & The True-Tones Festival",
 "u": "https://www.paradiso.nl/en/program/michelle-david-the-true-tones-festival/2887286"
 },
+"2888304": {
+"chk": "2026-12-16",
+"d": "2026-12-09",
+"en": "2026-12-09T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-12-09T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Gurriers + Enola Gay",
+"u": "https://www.paradiso.nl/en/program/gurriers/2888304"
+},
 "2888719": {
 "chk": "2026-12-16",
 "d": "2026-12-13",
@@ -457,6 +505,19 @@
 "status": "EventScheduled",
 "t": "Laugh Maroc",
 "u": "https://www.paradiso.nl/en/program/laugh-maroc/2892709"
+},
+"2892760": {
+"chk": "2026-12-16",
+"d": "2026-12-08",
+"en": "2026-12-08T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-12-08T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Benny Sings + Helena Casella",
+"u": "https://www.paradiso.nl/en/program/benny-sings/2892760"
 },
 "2892764": {
 "chk": "2026-12-16",
@@ -577,7 +638,16 @@
 },
 "2896656": {
 "chk": "2026-12-16",
-"d": "0000"
+"d": "2026-12-10",
+"en": "2026-12-10T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 1,
+"st": "2026-12-10T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Froukje + Jaïr Faria",
+"u": "https://www.paradiso.nl/en/program/froukje/2896656"
 },
 "2896660": {
 "chk": "2026-12-16",
@@ -826,6 +896,19 @@
 "t": "Jungle by Night",
 "u": "https://www.paradiso.nl/en/program/jungle-by-night/2905454"
 },
+"2905460": {
+"chk": "2026-12-16",
+"d": "2026-12-09",
+"en": "2026-12-09T21:30:00+01:00",
+"loc": "Zonnehuis",
+"p": null,
+"room": null,
+"so": 0,
+"st": "2026-12-09T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Dayna Kurtz & Robert Maché",
+"u": "https://www.paradiso.nl/en/program/dayna-kurtz-robert-mache/2905460"
+},
 "2905516": {
 "chk": "2026-11-29",
 "d": "2027-04-15",
@@ -997,16 +1080,7 @@
 },
 "2912968": {
 "chk": "2026-12-16",
-"d": "2026-12-11",
-"en": "2026-12-11T23:00:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Upstairs Room",
-"so": 0,
-"st": "2026-12-11T21:00:00+01:00",
-"status": "EventPostponed",
-"t": "Tonique & Man",
-"u": "https://www.paradiso.nl/en/program/tonique-man/2912968"
+"d": "0000"
 },
 "2913084": {
 "chk": "2026-12-16",
@@ -1983,6 +2057,19 @@
 "t": "Basht.",
 "u": "https://www.paradiso.nl/en/program/basht/2932092"
 },
+"2932710": {
+"chk": "2026-12-16",
+"d": "2026-12-07",
+"en": "2026-12-07T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 1,
+"st": "2026-12-07T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "Lelo - 19:30",
+"u": "https://www.paradiso.nl/en/program/lelo/2932710"
+},
 "2932816": {
 "chk": "2026-11-29",
 "d": "2027-03-30",
@@ -2243,6 +2330,19 @@
 "t": "Tomo Katsurada x Jonny Nash",
 "u": "https://www.paradiso.nl/en/program/tomo-katsurada-x-jonny-nash/2939050"
 },
+"2939071": {
+"chk": "2026-12-16",
+"d": "2026-12-07",
+"en": "2026-12-07T23:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-12-07T21:00:00+01:00",
+"status": "EventScheduled",
+"t": "Lelo - 22:00",
+"u": "https://www.paradiso.nl/en/program/lelo/2939071"
+},
 "2939185": {
 "chk": "2026-11-29",
 "d": "2027-03-01",
@@ -2450,6 +2550,10 @@
 "status": "EventScheduled",
 "t": "Cardinal Black",
 "u": "https://www.paradiso.nl/en/program/cardinal-black/2941112"
+},
+"2941187": {
+"chk": "2026-12-16",
+"d": "0000"
 },
 "2941197": {
 "chk": "2026-11-29",
@@ -3010,6 +3114,19 @@
 "t": "Rachel Chinouriri",
 "u": "https://www.paradiso.nl/en/program/rachel-chinouriri/2944842"
 },
+"2944874": {
+"chk": "2026-12-16",
+"d": "2026-12-08",
+"en": "2026-12-08T20:30:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Upstairs Room",
+"so": 0,
+"st": "2026-12-08T18:30:00+01:00",
+"status": "EventScheduled",
+"t": "DiP: Ephemeral Interval",
+"u": "https://www.paradiso.nl/en/program/dip-ephemeral-interval/2944874"
+},
 "2945035": {
 "chk": "2026-11-29",
 "d": "2027-05-18",
@@ -3529,6 +3646,19 @@
 "status": "EventScheduled",
 "t": "JGrrey",
 "u": "https://www.paradiso.nl/en/program/jgrrey/2949229"
+},
+"2949235": {
+"chk": "2026-12-16",
+"d": "2026-12-08",
+"en": "2026-12-08T21:30:00+01:00",
+"loc": "Tolhuistuin",
+"p": null,
+"room": null,
+"so": 1,
+"st": "2026-12-08T19:30:00+01:00",
+"status": "EventScheduled",
+"t": "Christine And The Queens - Rendez-vous",
+"u": "https://www.paradiso.nl/en/program/christine-and-the-queens-rendez-vous/2949235"
 },
 "2949285": {
 "chk": "2026-11-29",
@@ -4559,7 +4689,16 @@
 },
 "2955165": {
 "chk": "2026-12-16",
-"d": "0000"
+"d": "2026-12-11",
+"en": "2026-12-12T00:00:00+01:00",
+"loc": "Paradiso",
+"p": "Free",
+"room": "Main Hall",
+"so": 0,
+"st": "2026-12-11T22:00:00+01:00",
+"status": "EventScheduled",
+"t": "We Love 00s",
+"u": "https://www.paradiso.nl/en/program/we-love-00s/2955165"
 },
 "2955171": {
 "chk": "2026-11-29",

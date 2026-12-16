@@ -1280,8 +1280,10 @@
 "area": "Zuid"
 },
 "Buurtwerkplaats Noorderhof": {
-"skip": true,
-"q": "not found"
+"lat": 52.37107,
+"lon": 4.81899,
+"q": "text",
+"area": "Nieuw-West"
 },
 "CANDELA": {
 "lat": 52.3639,
@@ -2734,6 +2736,12 @@
 "lon": 4.91389,
 "q": "name",
 "area": "Noord"
+},
+"Dorpshuis van Driemond": {
+"lat": 52.29523,
+"lon": 4.99265,
+"q": "name",
+"area": "Zuidoost"
 },
 "Dufay Café": {
 "lat": 52.32356,
