@@ -1101,6 +1101,10 @@
 "q": "name",
 "area": "West"
 },
+"Bricks & Robots": {
+"skip": true,
+"q": "not found"
+},
 "Broedplaats Lutmaak": {
 "lat": 52.36043,
 "lon": 4.82357,
@@ -2748,6 +2752,10 @@
 "lon": 4.91389,
 "q": "name",
 "area": "Noord"
+},
+"Doornroosje": {
+"skip": true,
+"q": "not found"
 },
 "Dorpshuis van Driemond": {
 "lat": 52.29523,
@@ -8577,7 +8585,7 @@
 },
 "kunstRUIM": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "kwartier": {
 "lat": 52.34608,

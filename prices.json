@@ -454,6 +454,14 @@
 "t": "2026-11-29",
 "tk": "https://tickets.debalie.nl/en-GB/Show/Details/11839503"
 },
+"https://debalie.nl/programma/meer-of-minder-mening-16-01-2027/": {
+"p": "from €11,50",
+"pd": {
+"stadspas": "€9,75"
+},
+"t": "2026-12-17",
+"tk": "https://tickets.debalie.nl/nl-NL/Show/Details/11840182"
+},
 "https://debalie.nl/programma/mijn-liefste-vijand-connie-palmen-over-johnnie-walker-liefde-leven-en-verslaving-03-12-2026/": {
 "p": "from €11",
 "pd": {
@@ -1255,6 +1263,10 @@
 "p": "€18",
 "t": "2026-11-29"
 },
+"https://mezrab.nl/events/basma-jabr-quartet-lumi-album-release/": {
+"p": null,
+"t": "2026-12-17"
+},
 "https://mezrab.nl/events/basma-jabr-quartet/": {
 "p": null,
 "t": "2026-12-16"
@@ -1722,6 +1734,10 @@
 "https://mezrab.nl/events/the-original-mezrab-comedy-night-35/": {
 "p": "€14",
 "t": "2026-12-04"
+},
+"https://mezrab.nl/events/vintage-voudou-january/": {
+"p": null,
+"t": "2026-12-17"
 },
 "https://mezrab.nl/events/vintage-voudou-november/": {
 "p": null,
@@ -16035,75 +16051,75 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/0": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/1": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/10": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/11": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/12": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/13": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/14": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/15": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/16": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/17": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/18": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/19": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/2": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/20": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/21": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/22": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/23": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/24": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/25": {
 "p": null,
@@ -16111,7 +16127,7 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/26": {
 "p": null,
-"t": "2026-12-08"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/27": {
 "p": null,
@@ -16119,7 +16135,7 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/3": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/35": {
 "p": null,
@@ -16143,7 +16159,7 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/4": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/40": {
 "p": null,
@@ -16187,7 +16203,7 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/5": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/50": {
 "p": null,
@@ -16231,7 +16247,7 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/6": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/60": {
 "p": null,
@@ -16255,15 +16271,15 @@
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/7": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/8": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir/9": {
 "p": null,
-"t": "2026-12-09"
+"t": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/the-space-choir?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw/22": {
 "p": null,
@@ -16830,6 +16846,11 @@
 "p": "€18",
 "t": "2026-12-11"
 },
+"https://www.cinetol.nl/events/cafe-palestina-7": {
+"p": "€17,75",
+"t": "2026-12-17",
+"tk": "https://cinetol.stager.co/shop/cinetol-tickets/events/111634665"
+},
 "https://www.cinetol.nl/events/charli-lucas": {
 "p": "€17",
 "t": "2026-12-01"
@@ -16922,6 +16943,10 @@
 "https://www.cinetol.nl/events/jazz-lambaux-groupie": {
 "p": "€14,75",
 "t": "2026-12-02"
+},
+"https://www.cinetol.nl/events/jeanie-and-the-white-boys": {
+"p": "€16",
+"t": "2026-12-17"
 },
 "https://www.cinetol.nl/events/jgrrey": {
 "p": "€23,70",
@@ -17307,6 +17332,10 @@
 "p": null,
 "t": "2026-12-14"
 },
+"https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/bijlmer-parktheater-x-oba-maakplaats-zuidoost-kerstvakantie-workshop-kankantri-van-de-toekomst": {
+"p": null,
+"t": "2026-12-17"
+},
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/boeklet-the-book-nook-silent-reading-christmas-edition": {
 "p": "from €15",
 "t": "2026-12-04"
@@ -17418,6 +17447,10 @@
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/proefles-programmeren-robots-en-lego-voor-kinderen": {
 "p": "from €15",
 "t": "2026-12-07"
+},
+"https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/robotica-vakantiekamp-5-512-jaar-voorjaarsvakantie": {
+"p": "from €250",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/tours/rondleiding-david-montezinos-bibliothecaris-van-ets-haim": {
 "p": null,
@@ -17910,6 +17943,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/avant-garde-jazz-series-by-sun-mi-hong-1e-editie": {
 "p": "from €12,50",
 "t": "2026-11-02"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/avant-garde-jazz-series-door-sun-mi-hong-ft-joelle-leandre-and-mary-oliver": {
+"p": "from €15",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/avontuurlijke-topsolisten-nicolas-altstaedt-kian-soltani-and-radio-filharmonisch-orkest": {
 "p": null,
@@ -18555,6 +18592,10 @@
 "p": "from €38",
 "t": "2026-11-28"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/cloudburst-door-eva-ensemble-vocaal-amsterdam-in-weesp": {
+"p": "from €3,50",
+"t": "2026-12-17"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/cluster-formation-quartet-sin-palabras-albert-veenendaal-solo-piano": {
 "p": "from €8",
 "t": "2026-12-02"
@@ -18654,6 +18695,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/corecore-quib-chris-olsen": {
 "p": "from €14,25",
 "t": "2026-10-19"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/corinna-and-the-cosmopolitans-the-strange-life-of-peggy-lee": {
+"p": "from €18,50",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/countertenor-tim-mead-zingt-de-mooiste-barokarias-van-monteverdi-tot-purcell": {
 "p": "from €41",
@@ -20330,6 +20375,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/keo": {
 "p": null,
 "t": "2026-12-11"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerst-in-de-ban-van-schuberts-octet": {
+"p": "from €18",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerst-in-de-koepelkerk": {
 "p": null,
@@ -22179,6 +22228,10 @@
 "p": "from €11,50",
 "t": "2026-12-08"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sanki": {
+"p": "from €10",
+"t": "2026-12-17"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/santos-latif-gonzalez-trio-met-braziliaanse-jazz-en-choro": {
 "p": null,
 "t": "2026-12-11"
@@ -22450,6 +22503,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/something-about-sanna-bigband-speelt-veelzijdige-en-groovy-jazz-in-noord": {
 "p": null,
 "t": "2026-12-01"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/soms-is-het-raak-maar-meestal-is-het-mis": {
+"p": "from €9,50",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/sonce-and-friends": {
 "p": "from €15",
@@ -22826,6 +22883,10 @@
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-singing-room-pop-up-choir-experience-powered-by-zo-gospel-choir": {
 "p": "from €17,50",
 "t": "2026-10-22"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-singing-room-pop-up-choir-experience-powered-by-zo-gospel-choir-1": {
+"p": "from €15",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/the-soulful-sessions-david-michael-wyatt-us-and-josh-barry-uk": {
 "p": "from €28,20",
@@ -23395,6 +23456,10 @@
 "p": "from €24",
 "t": "2026-11-10"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/zojazz-stage-x-bimhuis-presents-diana-sidibe": {
+"p": "from €15",
+"t": "2026-12-17"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/zojazz-stage-x-rabobank-2gether-at-sunday-house-of-rhythms-2nd-edition": {
 "p": "from €8",
 "t": "2026-11-04"
@@ -23462,6 +23527,10 @@
 "https://www.iamsterdam.com/uit/agenda/festivals/events/amsterdamsch-galabal": {
 "p": "from €25",
 "t": "2026-10-29"
+},
+"https://www.iamsterdam.com/uit/agenda/festivals/events/artist-first": {
+"p": "from €10",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/automatic-noise-festival-vii": {
 "p": "from €23",
@@ -23566,6 +23635,10 @@
 "https://www.iamsterdam.com/uit/agenda/festivals/events/foodsteps-x-amsterdam-light-festival": {
 "p": "from €38,50",
 "t": "2026-12-15"
+},
+"https://www.iamsterdam.com/uit/agenda/festivals/events/freerun-parkour-and-trampoline-vakantiekamp": {
+"p": "from €140",
+"t": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/freerun-parkour-and-trampoline-vakantiekamp-ook-stadspas-7-13-jaar": {
 "p": "from €140",
@@ -27991,6 +28064,10 @@
 "p": "from €27,50",
 "t": "2026-10-26"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/theater-rast-and-ferhat-kaplan-onbegrijpelijk-rijk-derniere": {
+"p": "from €16",
+"t": "2026-12-17"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/theater-rotterdam-glen-faria-priscilla-vaudelle-zo-gospel-choir-man": {
 "p": "from €10",
 "t": "2026-12-05"
@@ -28547,6 +28624,18 @@
 "https://www.sundaymarket.nl/agenda": {
 "p": null,
 "t": "2026-12-13"
+},
+"https://www.verzetsmuseum.org/nl/agenda/buurtwandeling": {
+"p": null,
+"t": "2026-12-17"
+},
+"https://www.verzetsmuseum.org/nl/agenda/buurtwandeling-door-de-plantagebuurt": {
+"p": null,
+"t": "2026-12-17"
+},
+"https://www.verzetsmuseum.org/nl/agenda/buurtwandeling-door-de-plantagebuurt-1": {
+"p": null,
+"t": "2026-12-17"
 },
 "https://www.verzetsmuseum.org/nl/agenda/de-decembermoorden-en-het-bloedbad-van-moiwana": {
 "p": null,

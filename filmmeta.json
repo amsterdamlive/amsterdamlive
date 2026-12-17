@@ -488,6 +488,10 @@
 "st": "https://themovies.nl/content/uploads/sites/4/2026/12/movies-kerstboom-400x600.jpg",
 "tried": "2026-12-12"
 },
+"https://tolhuistuin.nl/en/events/how-to-catch-a-butterfly": {
+"d": "In 2021, 21-year-old Robert Aaron Long murders eight people at massage parlours in Atlanta, six of whom are women of Asian descent. He claims that his actions were an attempt to suppress his uncontrollable sexual desires. Dutch-Japanese filmmaker Kiriko Mechanicus begins writing letters to the young murderer to explore how his violent actions relate to her own sexuality. What do our racial fetishes reveal about our deepest, hidden desires?",
+"tried": "2026-12-17"
+},
 "https://www.amsterdamalternative.nl/agenda/23655/nature": {
 "d": "A series of short films by Berlin based artists coming to Amsterdam. Still (Hyeonju Lee, 10’)On an autumn day, she waits. Twin Trees (Niklas Buescher,",
 "st": "https://www.amsterdamalternative.nl/media/content/23298_large.jpg",
@@ -12133,6 +12137,32 @@
 "v": 4,
 "yr": 2026
 },
+"how to catch a butterfly": {
+"ca": "Kiriko Mechanicus",
+"dr": "Kiriko Mechanicus",
+"du": 26,
+"gn": [
+"Documentary"
+],
+"im": "tt39310618",
+"lg": [
+"en"
+],
+"ol": "en",
+"pp": "/4ikhsv98YUQHjAY80ihJqk6WT7o.jpg",
+"sf": "In 2021, 21-year-old Robert Aaron Long kills 6 Asian women in massage parlors in Atlanta, Georgia as a way to suppress his uncontrollable sexual desire. Dutch-Japanese filmmaker Kiriko Mechanicus writes letters to the young murderer to find out what his killings have to do with her sexual life. What do our racial fetishes tell us about our hidden human desires?",
+"sy": "In 2021, 21-year-old Robert Aaron Long kills 6 Asian women in massage parlors in Atlanta, Georgia as a way to suppress his uncontrollable sexual desire. Dutch-Japanese filmmaker Kiriko Mechanicus writes…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 1649647,
+"tried": "2026-12-17",
+"v": 4,
+"yr": 2026
+},
 "how to rob a bank": {
 "bd": "/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
 "ca": "Nicholas Hoult, Zoë Kravitz, Pete Davidson, John C. Reilly",
@@ -22206,6 +22236,37 @@
 "tried": "2026-10-14",
 "v": 4,
 "yr": 1996
+},
+"rose": {
+"bd": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+"ca": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek",
+"dr": "Markus Schleinzer",
+"du": 93,
+"gn": [
+"Drama",
+"History",
+"War"
+],
+"im": "tt25399154",
+"lg": [
+"de"
+],
+"ol": "de",
+"pp": "/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
+"rt": 7.7,
+"sf": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions about his identity grow and they force a reckoning.",
+"sy": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions…",
+"tm5": true,
+"tm6": true,
+"tm7": true,
+"tm8": true,
+"tm9": true,
+"tmdb": true,
+"tmid": 1176962,
+"tried": "2026-12-17",
+"v": 4,
+"yr": 2026,
+"yt": "KrmkNoxS6t4"
 },
 "rose hoe lees ik een film": {
 "bd": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",

@@ -1485,6 +1485,36 @@
 "eh": null,
 "chk": "2026-12-02"
 },
+"https://tolhuistuin.nl/en/events/the-space-choir/18": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/19": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/20": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/21": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/22": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
+"https://tolhuistuin.nl/en/events/the-space-choir/23": {
+"h": "17:30",
+"eh": null,
+"chk": "2026-12-17"
+},
 "https://tolhuistuin.nl/en/events/the-space-choir/24": {
 "h": "17:30",
 "eh": null,
@@ -2768,6 +2798,10 @@
 "h": "21:00",
 "chk": "2026-11-20"
 },
+"https://www.cinetol.nl/events/cafe-palestina-7": {
+"h": "13:00",
+"chk": "2026-12-17"
+},
 "https://www.cinetol.nl/events/charli-lucas": {
 "h": "20:30",
 "chk": "2026-11-10"
@@ -2839,6 +2873,10 @@
 "https://www.cinetol.nl/events/jazz-lambaux-groupie": {
 "h": "20:30",
 "chk": "2026-11-11"
+},
+"https://www.cinetol.nl/events/jeanie-and-the-white-boys": {
+"h": "20:00",
+"chk": "2026-12-17"
 },
 "https://www.cinetol.nl/events/jgrrey": {
 "h": "20:30",
@@ -3512,6 +3550,15 @@
 }
 },
 "chk": "2026-12-11"
+},
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerst-in-de-ban-van-schuberts-octet": {
+"dates": {
+"2026-12-19": {
+"h": "15:30",
+"eh": "16:45"
+}
+},
+"chk": "2026-12-17"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kerstspel-nieuw-vocaal-amsterdam-holland-baroque": {
 "dates": {
