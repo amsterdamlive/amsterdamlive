@@ -744,7 +744,7 @@
 },
 "https://tolhuistuin.nl/en/events/counter-gaze-metroscope-opening": {
 "none": true,
-"chk": "2026-11-22"
+"chk": "2026-12-17"
 },
 "https://tolhuistuin.nl/en/events/counter-gaze-metroscope-opening?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -2756,6 +2756,10 @@
 "h": "21:00",
 "chk": "2026-11-27"
 },
+"https://www.cinetol.nl/events/bongloard": {
+"h": "21:15",
+"chk": "2026-12-17"
+},
 "https://www.cinetol.nl/events/born-at-midnite-2": {
 "h": "20:30",
 "chk": "2026-12-09"
@@ -3986,14 +3990,6 @@
 }
 },
 "chk": "2026-11-23"
-},
-"https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/anjunadeep-ade": {
-"dates": {
-"2026-10-22": {
-"h": "23:00"
-}
-},
-"chk": "2026-10-17"
 },
 "https://www.iamsterdam.com/uit/agenda/tentoonstellingen/alle-tentoonstellingen/spatie-bis": {
 "dates": {

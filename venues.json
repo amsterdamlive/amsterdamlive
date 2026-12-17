@@ -697,6 +697,12 @@
 "q": "name",
 "area": "Centrum"
 },
+"Bar Blij": {
+"lat": 52.37002,
+"lon": 4.85417,
+"q": "addr",
+"area": "West"
+},
 "Bar Botanique": {
 "lat": 52.36345,
 "lon": 4.93033,
@@ -4202,6 +4208,12 @@
 "skip": true,
 "q": "not found"
 },
+"Keriko": {
+"lat": 52.36957,
+"lon": 4.90197,
+"q": "addr",
+"area": "Centrum"
+},
 "Kerkgebouw de Bron": {
 "lat": 52.35069,
 "lon": 4.93432,
@@ -6737,6 +6749,9 @@
 "q": "name",
 "area": "Centrum"
 },
+"Station Amsterdam Centraal": {
+"skip": true
+},
 "Station Holendrecht (nabij AMC)": {
 "skip": true,
 "q": "not found"
@@ -7299,7 +7314,7 @@
 },
 "The Data Lawyers": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "The Dolphins Coffeeshop": {
 "lat": 52.36562,
@@ -8158,6 +8173,12 @@
 "area": "Centrum"
 },
 "West Kleedt Aan": {
+"lat": 52.3728,
+"lon": 4.85938,
+"q": "name",
+"area": "West"
+},
+"West kleedt aan": {
 "lat": 52.3728,
 "lon": 4.85938,
 "q": "name",
