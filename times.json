@@ -2501,6 +2501,26 @@
 "eh": "22:00",
 "chk": "2026-12-18"
 },
+"https://www.amsterdamalternative.nl/agenda/23843/centre-of-attention-move-programme": {
+"h": "14:00",
+"eh": "15:30",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23844/centre-of-attention-move-programme": {
+"h": "14:00",
+"eh": "17:00",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23845/centre-of-attention-move-programme": {
+"h": "19:30",
+"eh": "21:00",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23846/finissage-group-exhibition-move": {
+"h": "17:00",
+"eh": "20:00",
+"chk": "2026-12-18"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
