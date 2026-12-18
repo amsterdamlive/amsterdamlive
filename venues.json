@@ -475,7 +475,7 @@
 },
 "Aristohal": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "Armada Music Headquarters": {
 "lat": 52.34214,
@@ -658,8 +658,10 @@
 "area": "Oost"
 },
 "Bajes Amsterdam": {
-"skip": true,
-"q": "not found"
+"lat": 52.33725,
+"lon": 4.92533,
+"q": "addr",
+"area": "Oost"
 },
 "Bajesdorp - GROND": {
 "lat": 52.37105,
@@ -1103,7 +1105,7 @@
 },
 "Bricks & Robots": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "Broedplaats Lutmaak": {
 "lat": 52.36043,
@@ -2755,7 +2757,7 @@
 },
 "Doornroosje": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "Dorpshuis van Driemond": {
 "lat": 52.29523,
@@ -7338,7 +7340,7 @@
 },
 "The Famous Boom Chicago Comedy Show": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "The Flying Dutchman Café": {
 "lat": 52.372,

@@ -11,25 +11,10 @@
 "none": true,
 "chk": "2026-12-13"
 },
-"https://hipsy.nl/event/225986-morning-ecstatic-dance-potluck-tobi": {
-"h": "10:00",
-"eh": "15:00",
-"chk": "2026-10-18"
-},
-"https://hipsy.nl/event/255344-queerstatic-lady-joker-": {
-"h": "18:00",
-"eh": "22:00",
-"chk": "2026-10-18"
-},
 "https://hipsy.nl/event/255377-ecstatic-dance-jethro": {
 "h": "18:00",
 "eh": "22:00",
 "chk": "2026-10-20"
-},
-"https://hipsy.nl/event/255377-ecstatic-dance-samaya": {
-"h": "18:00",
-"eh": "22:00",
-"chk": "2026-10-18"
 },
 "https://hipsy.nl/event/255381-cacao-ecstatic-dance-yarun-dee": {
 "h": "18:00",
@@ -216,6 +201,10 @@
 "eh": "23:00",
 "chk": "2026-10-24"
 },
+"https://hipsy.nl/event/263639-cacao-ecstatic-dance-b-art": {
+"none": true,
+"chk": "2026-12-18"
+},
 "https://hipsy.nl/event/271219-acroyoga-at-odessa-fairy-dragon": {
 "h": "16:00",
 "eh": "18:30",
@@ -230,10 +219,6 @@
 "h": "19:30",
 "chk": "2026-11-29"
 },
-"https://marineterrein.nl/agenda/afrogrooves": {
-"h": "20:00",
-"chk": "2026-10-18"
-},
 "https://marineterrein.nl/agenda/amsterdamse-nieuwjaarsduik-2027": {
 "h": "10:00",
 "eh": "14:00",
@@ -243,22 +228,10 @@
 "none": true,
 "chk": "2026-10-22"
 },
-"https://marineterrein.nl/agenda/bioblitz-7-verborgen-schimmelnetwerken": {
-"h": "16:00",
-"chk": "2026-10-18"
-},
 "https://marineterrein.nl/agenda/crcl-fest": {
 "h": "12:00",
 "eh": "18:00",
 "chk": "2026-10-29"
-},
-"https://marineterrein.nl/agenda/de-andere-quiz-2": {
-"h": "20:00",
-"chk": "2026-10-18"
-},
-"https://marineterrein.nl/agenda/de-weerbare-stad-wie-wordt-er-geholpen-in-tijden-van-nood": {
-"h": "17:45",
-"chk": "2026-10-18"
 },
 "https://marineterrein.nl/agenda/experience-day-codam": {
 "h": "12:30",
@@ -270,25 +243,10 @@
 "eh": "16:30",
 "chk": "2026-12-02"
 },
-"https://marineterrein.nl/agenda/klankconcerten-met-de-gongluider-van-amsterdam": {
-"h": "18:00",
-"eh": "19:00",
-"chk": "2026-10-18"
-},
-"https://marineterrein.nl/agenda/open-dag-codam-3": {
-"h": "12:30",
-"eh": "15:00",
-"chk": "2026-10-18"
-},
 "https://marineterrein.nl/agenda/ruil-je-feestkleding-kledingruil-2": {
 "h": "12:00",
 "eh": "17:00",
 "chk": "2026-11-17"
-},
-"https://marineterrein.nl/agenda/samen-zingen-in-de-kat": {
-"h": "20:00",
-"eh": "21:00",
-"chk": "2026-10-18"
 },
 "https://marineterrein.nl/agenda/terugkomdag-burgerreservisten-met-buurtpresentatie": {
 "h": "13:00",
@@ -320,48 +278,21 @@
 "eh": "16:00",
 "chk": "2026-12-02"
 },
-"https://parallel.am/programme/antidoto-ade": {
-"h": "17:00",
-"eh": "23:00",
-"chk": "2026-10-18"
-},
 "https://parallel.am/programme/baile-trama-8": {
 "none": true,
 "chk": "2026-11-19"
-},
-"https://parallel.am/programme/bambii-ade": {
-"h": "19:00",
-"chk": "2026-10-18"
-},
-"https://parallel.am/programme/basshall-presents-kybba": {
-"none": true,
-"chk": "2026-10-18"
 },
 "https://parallel.am/programme/cultur-fm": {
 "none": true,
 "chk": "2026-10-25"
 },
-"https://parallel.am/programme/descendants-ade-3": {
-"none": true,
-"chk": "2026-10-18"
-},
 "https://parallel.am/programme/disco-arabesquo-presents-the-official-afterparty-headlined-by-saint-levant": {
 "none": true,
 "chk": "2026-11-12"
 },
-"https://parallel.am/programme/eastern-margins-natural-mind-ade": {
-"h": "20:00",
-"eh": "01:00",
-"chk": "2026-10-18"
-},
 "https://parallel.am/programme/fi-di-gyal-dem": {
 "none": true,
 "chk": "2026-10-25"
-},
-"https://parallel.am/programme/gia-fu-ade": {
-"h": "17:00",
-"eh": "22:00",
-"chk": "2026-10-18"
 },
 "https://parallel.am/programme/hamdi": {
 "none": true,
@@ -375,10 +306,6 @@
 "none": true,
 "chk": "2026-11-16"
 },
-"https://parallel.am/programme/modus-ade-2": {
-"none": true,
-"chk": "2026-10-18"
-},
 "https://parallel.am/programme/nosaj-thing-presents-continua": {
 "h": "19:30",
 "chk": "2026-11-15"
@@ -386,11 +313,6 @@
 "https://parallel.am/programme/pornceptual-7": {
 "none": true,
 "chk": "2026-11-01"
-},
-"https://parallel.am/programme/pornceptual-8": {
-"h": "22:00",
-"eh": "07:00",
-"chk": "2026-10-18"
 },
 "https://parallel.am/programme/riria": {
 "none": true,
@@ -404,18 +326,9 @@
 "h": "20:00",
 "chk": "2026-10-18"
 },
-"https://parallel.am/programme/the-bausa": {
-"none": true,
-"chk": "2026-10-18"
-},
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
 "none": true,
 "chk": "2026-12-15"
-},
-"https://parallel.am/programme/theta-session": {
-"h": "07:00",
-"eh": "12:00",
-"chk": "2026-10-18"
 },
 "https://parallel.am/programme/twofaced": {
 "none": true,
@@ -440,11 +353,6 @@
 "eh": "07:00",
 "chk": "2026-12-04"
 },
-"https://radion.amsterdam/program/aura-ade-special-w-hayes-collective/": {
-"h": "23:00",
-"eh": "08:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/aura/": {
 "h": "23:00",
 "eh": "07:00",
@@ -455,54 +363,15 @@
 "eh": "07:00",
 "chk": "2026-12-03"
 },
-"https://radion.amsterdam/program/beyond-the-dance-floor-ade-edition-2/": {
-"h": "19:30",
-"eh": "23:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/breakfast-club-ade-runners-high/": {
-"h": "09:00",
-"eh": "19:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/breakfast-club-ade-second-wind/": {
-"h": "09:00",
-"eh": "19:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/breakfast-club-the-final-first-dance/": {
 "h": "09:00",
 "eh": "19:00",
 "chk": "2026-11-17"
 },
-"https://radion.amsterdam/program/club-night/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/de-reunie/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/dj-bone-presents-further-nye-2026/": {
 "h": "22:00",
 "eh": "07:00",
 "chk": "2026-10-31"
-},
-"https://radion.amsterdam/program/dj-bone-presents-further-x-homeless-homies-ade-2026/": {
-"h": "11:00",
-"eh": "22:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/frenzy-7yrs-wkndr/": {
-"h": "23:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/frenzy-x-raw-ade/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
 },
 "https://radion.amsterdam/program/frenzy/": {
 "h": "23:00",
@@ -524,21 +393,6 @@
 "eh": "21:30",
 "chk": "2026-11-03"
 },
-"https://radion.amsterdam/program/labyrinth-1-year-anniversary-ade/": {
-"h": "23:00",
-"eh": "09:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/labyrinth-weekend/": {
-"h": "23:00",
-"eh": "09:00",
-"chk": "2026-10-18"
-},
-"https://radion.amsterdam/program/lnr-ade-edition/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/pax-romana-saturnalia-iii/": {
 "h": "23:00",
 "eh": "10:00",
@@ -549,11 +403,6 @@
 "eh": "07:00",
 "chk": "2026-12-06"
 },
-"https://radion.amsterdam/program/radion-invites-fever-dream-x-patchwork-family/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/radion-invites-spandau20/": {
 "h": "23:00",
 "eh": "07:00",
@@ -563,11 +412,6 @@
 "h": "23:00",
 "eh": "07:00",
 "chk": "2026-11-19"
-},
-"https://radion.amsterdam/program/radion-invites-tssrct/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
 },
 "https://radion.amsterdam/program/radion-invites-vulged/": {
 "h": "21:30",
@@ -594,11 +438,6 @@
 "eh": "07:00",
 "chk": "2026-11-15"
 },
-"https://radion.amsterdam/program/vault-sesions-x-key-vinyl-ade/": {
-"h": "23:00",
-"eh": "15:00",
-"chk": "2026-10-18"
-},
 "https://radion.amsterdam/program/vault-sessions-12yrs-weekender/": {
 "h": "23:00",
 "chk": "2026-11-05"
@@ -607,11 +446,6 @@
 "h": "23:00",
 "eh": "06:00",
 "chk": "2026-12-09"
-},
-"https://radion.amsterdam/program/vault-sessions-radion-rodhad-anl/": {
-"h": "23:00",
-"eh": "07:00",
-"chk": "2026-10-18"
 },
 "https://radion.amsterdam/program/vault-sessions-x-bassiani-wkndr/": {
 "none": true,
@@ -773,10 +607,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/de-danskamer-23": {
-"none": true,
-"chk": "2026-10-18"
-},
 "https://tolhuistuin.nl/en/events/de-danskamer-24": {
 "none": true,
 "chk": "2026-11-22"
@@ -787,7 +617,7 @@
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25": {
 "none": true,
-"chk": "2026-12-11"
+"chk": "2026-12-18"
 },
 "https://tolhuistuin.nl/en/events/de-danskamer-25?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -797,10 +627,6 @@
 "h": "16:15",
 "eh": null,
 "chk": "2026-10-28"
-},
-"https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2": {
-"none": true,
-"chk": "2026-10-18"
 },
 "https://tolhuistuin.nl/en/events/de-publieke-tribune-2-2-2-2-2-2-2-2": {
 "none": true,
@@ -1168,11 +994,6 @@
 "eh": null,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/love-nut-hate-een-avond-over-migratie": {
-"h": "20:00",
-"eh": null,
-"chk": "2026-10-18"
-},
 "https://tolhuistuin.nl/en/events/love-nut-hate-een-avond-over-migratie?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "20:00",
 "eh": null,
@@ -1298,7 +1119,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12": {
 "none": true,
-"chk": "2026-12-11"
+"chk": "2026-12-18"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-12?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "none": true,
@@ -1306,7 +1127,7 @@
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-13": {
 "none": true,
-"chk": "2026-12-11"
+"chk": "2026-12-18"
 },
 "https://tolhuistuin.nl/en/events/one-fine-mess-9": {
 "none": true,
@@ -2650,28 +2471,39 @@
 "eh": "22:30",
 "chk": "2026-12-16"
 },
+"https://www.amsterdamalternative.nl/agenda/23833/somewhat-scripted-barely-rehearsed": {
+"h": "19:00",
+"eh": "21:00",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23834/memories-of-lightning-memoria-del-lampo": {
+"h": "20:00",
+"eh": "21:30",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23835/rephrase-magazine-invites-notes-on-home": {
+"h": "19:30",
+"eh": "21:30",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23836/leningrad-cowboys-go-america": {
+"h": "20:00",
+"eh": "21:30",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23837/grffnl-presents-beachcomber": {
+"h": "20:30",
+"eh": "22:00",
+"chk": "2026-12-18"
+},
+"https://www.amsterdamalternative.nl/agenda/23842/asako-i-ii": {
+"h": "20:00",
+"eh": "22:00",
+"chk": "2026-12-18"
+},
 "https://www.amsterdammuseum.nl/en/exhibition/meesterwerk-amsterdam/276334": {
 "none": true,
 "chk": "2026-11-01"
-},
-"https://www.amsterdammuseum.nl/en/public-program/100-jaar-tour-aim/274841": {
-"h": "15:30",
-"eh": "16:30",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/100-jaar-tour-hwh/274612": {
-"h": "15:00",
-"eh": "16:00",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/ade-wie-bewaart-de-nacht/290052": {
-"h": "07:30",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/amsterdam-museum-trakteert/275740": {
-"h": "12:00",
-"eh": "15:00",
-"chk": "2026-10-18"
 },
 "https://www.amsterdammuseum.nl/en/public-program/atlas-amsterdam-2026/309025": {
 "h": "20:00",
@@ -2683,29 +2515,10 @@
 "eh": "16:30",
 "chk": "2026-10-31"
 },
-"https://www.amsterdammuseum.nl/en/public-program/collectie-polonaise-show/292077": {
-"h": "20:00",
-"eh": "22:45",
-"chk": "2026-10-18"
-},
 "https://www.amsterdammuseum.nl/en/public-program/de-conservator-vertelt/290099": {
 "h": "15:00",
 "eh": "16:00",
 "chk": "2026-11-29"
-},
-"https://www.amsterdammuseum.nl/en/public-program/de-sint-nikolaasavond/291626": {
-"h": "17:00",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/depot-tour/276835": {
-"h": "14:00",
-"eh": "16:30",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/in-conversation-robin-de-puy/298861": {
-"h": "19:30",
-"eh": "21:30",
-"chk": "2026-10-18"
 },
 "https://www.amsterdammuseum.nl/en/public-program/inheemsheid-onder-kolonialiteit/304776": {
 "h": "18:30",
@@ -2742,25 +2555,10 @@
 "eh": "15:00",
 "chk": "2026-11-27"
 },
-"https://www.amsterdammuseum.nl/en/public-program/samen-jarig/275778": {
-"h": "13:30",
-"eh": "16:30",
-"chk": "2026-10-18"
-},
 "https://www.amsterdammuseum.nl/en/public-program/slot-symposium/292122": {
 "h": "09:30",
 "eh": "12:30",
 "chk": "2026-11-29"
-},
-"https://www.amsterdammuseum.nl/en/public-program/stadswandeling-museumstukken-in-de-stad/281754": {
-"h": "15:00",
-"eh": "16:15",
-"chk": "2026-10-18"
-},
-"https://www.amsterdammuseum.nl/en/public-program/the-art-cafe-workshops/275890": {
-"h": "14:00",
-"eh": "16:00",
-"chk": "2026-10-18"
 },
 "https://www.cinetol.nl/events/a-storytelling-night-on-neurodivergence": {
 "h": "19:00",
@@ -2970,6 +2768,10 @@
 "h": "20:30",
 "chk": "2026-10-28"
 },
+"https://www.cinetol.nl/events/sound-track-minifest": {
+"h": "20:00",
+"chk": "2026-12-18"
+},
 "https://www.cinetol.nl/events/souvenirs-from-slovenia": {
 "h": "20:00",
 "chk": "2026-12-15"
@@ -2981,6 +2783,14 @@
 "https://www.cinetol.nl/events/textures-3": {
 "h": "20:30",
 "chk": "2026-11-12"
+},
+"https://www.cinetol.nl/events/the-new-advertisers": {
+"h": "18:00",
+"chk": "2026-12-18"
+},
+"https://www.cinetol.nl/events/tilar": {
+"h": "20:00",
+"chk": "2026-12-18"
 },
 "https://www.cinetol.nl/events/tom-forever": {
 "h": "20:30",
@@ -2997,11 +2807,6 @@
 "https://www.cinetol.nl/events/winterstop": {
 "none": true,
 "chk": "2026-12-15"
-},
-"https://www.dehallen-amsterdam.nl/en/agenda/black-arts-culture-day": {
-"h": "13:00",
-"eh": "17:00",
-"chk": "2026-10-18"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/coffee-croissant-concert-3": {
 "h": "11:30",
@@ -3062,11 +2867,6 @@
 "h": "10:00",
 "chk": "2026-12-06"
 },
-"https://www.dehallen-amsterdam.nl/en/agenda/het-danspaleis-okt": {
-"h": "14:00",
-"eh": "16:00",
-"chk": "2026-10-18"
-},
 "https://www.dehallen-amsterdam.nl/en/agenda/kusum-creatieve-markt": {
 "h": "14:00",
 "eh": "18:00",
@@ -3076,11 +2876,6 @@
 "h": "20:00",
 "eh": "21:30",
 "chk": "2026-10-20"
-},
-"https://www.dehallen-amsterdam.nl/en/agenda/maak-het-zelf---festival-duurzame-thuismarkt": {
-"h": "12:00",
-"eh": "16:00",
-"chk": "2026-10-18"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/make-your-own-jeans-2-days-lab-treatments-one-week-course": {
 "none": true,
@@ -3109,11 +2904,6 @@
 "h": "19:00",
 "eh": "20:30",
 "chk": "2026-10-29"
-},
-"https://www.dehallen-amsterdam.nl/en/agenda/queer-tattoo-fest": {
-"h": "11:00",
-"eh": "20:00",
-"chk": "2026-10-18"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/roodkapje-3---het-kleine-theater": {
 "h": "15:00",
@@ -3157,11 +2947,6 @@
 "https://www.dehallen-amsterdam.nl/en/agenda/vinylmarkt": {
 "h": "11:00",
 "chk": "2026-12-04"
-},
-"https://www.dehallen-amsterdam.nl/en/agenda/vinylmarkt-the-vinyl-countdown-okt": {
-"h": "11:00",
-"eh": "17:00",
-"chk": "2026-10-18"
 },
 "https://www.dehallen-amsterdam.nl/en/agenda/who-started-the-natty-wine-thing-anyway": {
 "h": "19:00",
@@ -3683,6 +3468,14 @@
 },
 "chk": "2026-11-25"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/moss": {
+"dates": {
+"2027-04-17": {
+"h": "19:30"
+}
+},
+"chk": "2026-12-18"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/mr-cutts": {
 "dates": {
 "2027-02-11": {
@@ -4124,6 +3917,15 @@
 },
 "chk": "2026-10-24"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/alex-sijm-doe-niet-zo-spastisch": {
+"dates": {
+"2027-02-03": {
+"h": "19:30",
+"eh": "19:50"
+}
+},
+"chk": "2026-12-18"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/andrea-voets-resonate-productions-nothing-bigger-than-humanity": {
 "dates": {
 "2026-11-21": {
@@ -4162,6 +3964,15 @@
 }
 },
 "chk": "2026-11-19"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/benthe-and-lois-feenomenaal": {
+"dates": {
+"2027-02-24": {
+"h": "19:30",
+"eh": "19:50"
+}
+},
+"chk": "2026-12-18"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/bezoek-de-pakjesboot-in-weesp": {
 "dates": {
@@ -4266,6 +4077,23 @@
 }
 },
 "chk": "2026-10-26"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/club-guy-and-roni-hiiit-the-current": {
+"dates": {
+"2027-01-14": {
+"h": "20:30",
+"eh": "22:00"
+},
+"2027-01-15": {
+"h": "20:30",
+"eh": "22:00"
+},
+"2027-01-16": {
+"h": "20:30",
+"eh": "22:00"
+}
+},
+"chk": "2026-12-18"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/cold-war": {
 "dates": {
@@ -4483,6 +4311,15 @@
 }
 },
 "chk": "2026-11-12"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/filippo-and-aruth-black-and-white-cuphead": {
+"dates": {
+"2027-01-08": {
+"h": "19:30",
+"eh": "19:50"
+}
+},
+"chk": "2026-12-18"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/frisse-oren-tuimelaar-6-18-maanden": {
 "dates": {
@@ -4703,6 +4540,18 @@
 },
 "chk": "2026-12-08"
 },
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/kim-zeevalk-tegen-elk-aannemelijk-bod": {
+"dates": {
+"2027-01-08": {
+"h": "19:30"
+},
+"2027-01-09": {
+"h": "19:30",
+"eh": "21:00"
+}
+},
+"chk": "2026-12-18"
+},
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/klein-amsterdam-producties-nijntje-op-de-fiets-2": {
 "dates": {
 "2027-01-10": {
@@ -4877,6 +4726,17 @@
 }
 },
 "chk": "2026-11-17"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/negen": {
+"dates": {
+"2027-04-17": {
+"h": "19:30"
+},
+"2027-04-18": {
+"h": "15:00"
+}
+},
+"chk": "2026-12-18"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/nick-van-keulen-horen-zeggen": {
 "dates": {
