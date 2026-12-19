@@ -2287,19 +2287,6 @@
 "t": "54 Ultra + feel trip",
 "u": "https://www.paradiso.nl/en/program/54-ultra/2935118"
 },
-"2935881": {
-"chk": "2026-12-19",
-"d": "2026-12-04",
-"en": "2026-12-05T00:59:00+01:00",
-"loc": "Parallel",
-"p": null,
-"room": null,
-"so": 0,
-"st": "2026-12-04T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "Riria",
-"u": "https://www.paradiso.nl/en/program/riria-parallel/2935881"
-},
 "2935972": {
 "chk": "2026-11-29",
 "d": "2027-02-23",
@@ -2559,19 +2546,6 @@
 "status": "EventScheduled",
 "t": "Dressed Like Boys",
 "u": "https://www.paradiso.nl/en/program/dressed-like-boys/2939887"
-},
-"2940689": {
-"chk": "2026-12-19",
-"d": "2026-12-04",
-"en": "2026-12-05T00:59:00+01:00",
-"loc": "Paradiso",
-"p": "Free",
-"room": "Main Hall",
-"so": 0,
-"st": "2026-12-04T22:59:00+01:00",
-"status": "EventScheduled",
-"t": "Mama Africa",
-"u": "https://www.paradiso.nl/en/program/mama-africa/2940689"
 },
 "2940733": {
 "chk": "2026-11-29",
@@ -3527,7 +3501,7 @@
 "d": "2026-12-18",
 "en": "2026-12-19T00:59:00+01:00",
 "loc": "Paradiso",
-"p": "€20,70",
+"p": "Free",
 "room": null,
 "so": 0,
 "st": "2026-12-18T22:59:00+01:00",

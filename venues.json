@@ -1748,7 +1748,7 @@
 },
 "Centre of Attention": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "Centrum": {
 "lat": 52.36824,
@@ -2245,6 +2245,12 @@
 "area": null
 },
 "De Boule De Boule": {
+"lat": 52.36845,
+"lon": 4.90179,
+"q": "addr",
+"area": "Centrum"
+},
+"De Boule de Boule": {
 "lat": 52.36845,
 "lon": 4.90179,
 "q": "addr",
@@ -7219,6 +7225,12 @@
 "lon": 4.9132,
 "q": "name",
 "area": "Centrum"
+},
+"Tetterode": {
+"lat": 52.38083,
+"lon": 4.86125,
+"q": "name",
+"area": "West"
 },
 "Tha Dogg House by Snoop Dogg": {
 "skip": true,
