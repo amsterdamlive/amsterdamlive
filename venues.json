@@ -1746,6 +1746,10 @@
 "q": "name",
 "area": "West"
 },
+"Centre of Attention": {
+"skip": true,
+"q": "not found"
+},
 "Centrum": {
 "lat": 52.36824,
 "lon": 4.90066,
@@ -7454,7 +7458,7 @@
 },
 "The Social Hub Amsterdam City": {
 "skip": true,
-"q": "not found"
+"q": "not found (text)"
 },
 "The Stargate": {
 "skip": true,

@@ -178,11 +178,11 @@
 },
 "https://hipsy.nl/event/255429-conscious-kerstmis-samaya": {
 "none": true,
-"chk": "2026-12-12"
+"chk": "2026-12-19"
 },
 "https://hipsy.nl/event/255430-conscious-kerstmis-yona": {
 "none": true,
-"chk": "2026-12-12"
+"chk": "2026-12-19"
 },
 "https://hipsy.nl/event/255431-conscious-kerstmis-leela": {
 "none": true,
@@ -204,6 +204,10 @@
 "https://hipsy.nl/event/263639-cacao-ecstatic-dance-b-art": {
 "none": true,
 "chk": "2026-12-18"
+},
+"https://hipsy.nl/event/263642-ecstatic-journey-yona": {
+"none": true,
+"chk": "2026-12-19"
 },
 "https://hipsy.nl/event/271219-acroyoga-at-odessa-fairy-dragon": {
 "h": "16:00",
@@ -584,11 +588,6 @@
 "none": true,
 "chk": "2026-10-26"
 },
-"https://tolhuistuin.nl/en/events/culture-the-futures-we-make": {
-"h": "19:00",
-"eh": null,
-"chk": "2026-10-19"
-},
 "https://tolhuistuin.nl/en/events/culture-the-futures-we-make?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "19:00",
 "eh": null,
@@ -918,11 +917,6 @@
 "h": "19:30",
 "eh": null,
 "chk": "2026-10-26"
-},
-"https://tolhuistuin.nl/en/events/je-verhaal-klopt-maar-voor-wie-eigenlijk": {
-"h": "15:45",
-"eh": null,
-"chk": "2026-10-19"
 },
 "https://tolhuistuin.nl/en/events/je-verhaal-klopt-maar-voor-wie-eigenlijk?x-craft-preview=dcdf9298ee604684e504738816aa46a4794260fd872340dae81f3cc5613f3aabwmplfhqzjw": {
 "h": "15:45",
@@ -3171,6 +3165,15 @@
 },
 "chk": "2026-12-15"
 },
+"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/concertgebouworkest-kinderconcert-sacre-du-printemps-8": {
+"dates": {
+"2027-04-18": {
+"h": "13:00",
+"eh": "14:00"
+}
+},
+"chk": "2026-12-19"
+},
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/die-12-cellisten-der-berliner-philharmoniker": {
 "dates": {
 "2026-11-01": {
@@ -3235,23 +3238,6 @@
 }
 },
 "chk": "2026-10-30"
-},
-"https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/froukje": {
-"dates": {
-"2026-12-10": {
-"h": "19:30",
-"eh": "22:00"
-},
-"2026-12-11": {
-"h": "19:30",
-"eh": "22:00"
-},
-"2026-12-12": {
-"h": "19:00",
-"eh": "21:30"
-}
-},
-"chk": "2026-10-19"
 },
 "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/gallowstreet-en-gallowstreet-kids-edition": {
 "dates": {
@@ -3738,19 +3724,6 @@
 }
 },
 "chk": "2026-12-04"
-},
-"https://www.iamsterdam.com/uit/agenda/festivals/events/belgium-booms-en-de-brakke-grond-op-amsterdam-dance-event-2026": {
-"dates": {
-"2026-10-22": {
-"h": "09:30",
-"eh": "11:30"
-},
-"2026-10-23": {
-"h": "18:00",
-"eh": "04:00"
-}
-},
-"chk": "2026-10-19"
 },
 "https://www.iamsterdam.com/uit/agenda/festivals/events/eindejaarsbubbel-2026-chosen-family": {
 "dates": {
@@ -4377,7 +4350,7 @@
 "eh": "21:30"
 }
 },
-"chk": "2026-12-07"
+"chk": "2026-12-19"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/het-houten-huis-nordland-visual-theatre-tryater-club-guy-and-roni-grondtonen-9": {
 "dates": {
@@ -5010,6 +4983,19 @@
 }
 },
 "chk": "2026-11-02"
+},
+"https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/solid-ground-movement-wienaamik": {
+"dates": {
+"2027-01-09": {
+"h": "20:00",
+"eh": "21:00"
+},
+"2027-01-10": {
+"h": "15:00",
+"eh": "16:00"
+}
+},
+"chk": "2026-12-19"
 },
 "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/space-academy": {
 "dates": {
